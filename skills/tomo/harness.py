@@ -236,6 +236,9 @@ def compose(index, request, project=None, budget="balanced", meaning=None, exclu
     checks += [{"about": method["name"], "text": c} for c in (method or {}).get("done_when", [])[:2]]
     if project and facts["intent"] in CODE_INTENTS:
         checks.append({"about": "Project", "text": "The project's own tests pass, or the report says why they could not run."})
+    if facts["intent"] == "setup":
+        checks = [{"about": "Setup", "text": "Each installed part was started once on this computer, and its real output is shown."},
+                  {"about": "Setup", "text": "One small real task was finished with the whole setup."}] + checks
     if not checks:
         checks = [{"about": s["name"], "text": s["check"]} for s in steps if s.get("check")][:3] or [{"about": "Request", "text": "The result was compared with the request, and the report says what was not tested."}]
     checks = [dict(c, id="c%d" % n) for n, c in enumerate(checks[:5], 1)]
@@ -282,8 +285,8 @@ def _method(index, facts, allowed):
 
 
 def _limits(chosen, project):
-    out = ["%s has not been tested by TOMO" % ", ".join(r["name"] for r in chosen[:4])] if chosen and not any(r.get("verification_status") == "tested" for r in chosen) else []
-    out += ["%s: %s" % (r["name"], r["limitations"][0]) for r in chosen if r.get("limitations")][:3]
+    out = ["TOMO has not tested these helpers"] if chosen and not any(r.get("verification_status") == "tested" for r in chosen) else []
+    out += ["%s: %s" % (r["name"], r["limitations"][0].rstrip(".")) for r in chosen if r.get("limitations")][:3]
     if not project:
         out.append("No project was inspected, so versions and installed packages are unknown")
     return out
@@ -300,7 +303,7 @@ def instructions(p):
         lines += ["", "Method: %s (%s)" % (p["method"]["name"], p["method"]["id"])]
     lines += ["%d. %s: %s" % (n, s["name"], s["do"]) for n, s in enumerate(p.get("steps") or [], 1)]
     if p["selected"]:
-        lines += ["", "Helpers. Load one with its id only when a step needs it:"]
+        lines += ["", "Helpers. They were matched by words, so drop any that does not fit. Load one with its id only when a step needs it:"]
         lines += ["- %s (%s): %s" % (i["name"], i["id"], i["summary"]) for items in p["selected"].values() for i in items]
     if p.get("rejected"):
         lines += ["", "Left out:"] + ["- %s: %s" % (r["name"], r["reason"]) for r in p["rejected"][:3]]
@@ -311,7 +314,7 @@ def instructions(p):
     lines += ["", "Done only when each check has evidence:"] + ["- [%s] %s: %s" % (c["id"], c["about"], c["text"]) for c in p["checks"]]
     lines += ["", "Stop: " + " ".join(p["stop_when"])]
     if p.get("limits"):
-        lines += ["Known limits: " + ". ".join(p["limits"])]
+        lines += ["Known limits: " + ". ".join(p["limits"]) + "."]
     return "\n".join(lines)
 
 

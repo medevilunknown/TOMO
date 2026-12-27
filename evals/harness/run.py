@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """How well does the harness read a request? python3 evals/harness/run.py [--misses]
 
-The 60 requests were written by a separate AI agent before the rules below were first scored on them.
+Separate AI agents wrote both sets of 60 requests. The rules were tuned on `requests`, so only its first score was a fair test.
+`requests-2` was scored once, after the rules were frozen. Do not tune on it.
 This checks understanding and restraint. It does not check whether the plan leads to better work: evals/coding does.
 """
 import json

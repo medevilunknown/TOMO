@@ -1,0 +1,443 @@
+[
+ {
+  "n": 1,
+  "method": "fits",
+  "method_why": "Layout overflow needs its cause found",
+  "helpers": [
+   {
+    "id": "design.layout.responsive-content",
+    "verdict": "useful",
+    "why": "Stripes are Flutter overflow on a narrow screen"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "method": "fits",
+  "method_why": "Regression with unknown trigger",
+  "helpers": [
+   {
+    "id": "development.reliability.idempotency",
+    "verdict": "useful",
+    "why": "Idempotency keys are the standard guard against double charges"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "method": "fits",
+  "method_why": "Page needs a checked redesign, though the cause of exits should be measured",
+  "helpers": [
+   {
+    "id": "project.lighthouse",
+    "verdict": "useful",
+    "why": "Slow loading is a plausible cause of fast exits and this checks it"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "method": "fits",
+  "method_why": "Cost reduction with a measure",
+  "helpers": [
+   {
+    "id": "ai-agents.context.token-budgeting",
+    "verdict": "useful",
+    "why": "Trimming context directly cuts Claude spend"
+   },
+   {
+    "id": "project.tokscale",
+    "verdict": "neutral",
+    "why": "Only covers coding-agent logs; source of the bill is not stated"
+   },
+   {
+    "id": "project.ccusage",
+    "verdict": "neutral",
+    "why": "Same limit: local coding-agent logs, and duplicates Tokscale"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "method": "fits",
+  "method_why": "Tuning feel and playtesting",
+  "helpers": [
+   {
+    "id": "gaming.game-feel.combat-game-feel",
+    "verdict": "wrong",
+    "why": "About combat hits, not jump physics"
+   },
+   {
+    "id": "gaming.design.core-loop",
+    "verdict": "neutral",
+    "why": "Broad design idea; does not fix a floaty jump"
+   },
+   {
+    "id": "gaming.game-feel.coyote-time",
+    "verdict": "useful",
+    "why": "Standard jump-feel improvement"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "method": "fits",
+  "method_why": "One slow report to measure and speed up",
+  "helpers": [
+   {
+    "id": "development.data.query-plan-review",
+    "verdict": "useful",
+    "why": "EXPLAIN is the right first step and adds no infrastructure"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "method": "fits",
+  "method_why": "Visual redesign; interface wording is a loose match for slides",
+  "helpers": [
+   {
+    "id": "design.systems.type-scale",
+    "verdict": "useful",
+    "why": "Consistent type sizes quickly make slides look professional"
+   },
+   {
+    "id": "design.systems.color-roles",
+    "verdict": "neutral",
+    "why": "Interface token naming; little effect on a deck"
+   },
+   {
+    "id": "data-research.visualization.chart-choice",
+    "verdict": "neutral",
+    "why": "Only matters if the deck has poor charts, which is not stated"
+   },
+   {
+    "id": "project.oklch-picker",
+    "verdict": "neutral",
+    "why": "Specialist colour tool; would not change a rushed deck"
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "method": "fits",
+  "method_why": "New small app",
+  "helpers": [
+   {
+    "id": "security.practice.object-level-authorization",
+    "verdict": "useful",
+    "why": "Students must not see each other's marks"
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "method": "fits",
+  "method_why": "New automation with checks",
+  "helpers": [
+   {
+    "id": "ai-agents.agents.human-approval-gate",
+    "verdict": "useful",
+    "why": "Exactly the ask-before-saving requirement"
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "method": "fits",
+  "method_why": "Small playable game",
+  "helpers": [
+   {
+    "id": "project.phaser",
+    "verdict": "useful",
+    "why": "Light browser 2D framework that suits a card game"
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "method": "fits",
+  "method_why": "New internal page",
+  "helpers": [
+   {
+    "id": "security.practice.object-level-authorization",
+    "verdict": "neutral",
+    "why": "Support may view all orders; role permission and audit log are the real need"
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "method": "fits",
+  "method_why": "Offline is the core need, but its later-merge part must be dropped",
+  "helpers": [
+   {
+    "id": "development.reliability.idempotency",
+    "verdict": "wrong",
+    "why": "Targets repeated deliveries; there is no sync or network"
+   },
+   {
+    "id": "design.states.loading-states",
+    "verdict": "neutral",
+    "why": "Local reads are near instant; minor polish"
+   },
+   {
+    "id": "project.yjs",
+    "verdict": "wrong",
+    "why": "Sync and merge library when the user said sync never"
+   },
+   {
+    "id": "project.playwright",
+    "verdict": "neutral",
+    "why": "Generic testing tool; does not shape this app"
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "method": "fits",
+  "method_why": "Short video from photos",
+  "helpers": [
+   {
+    "id": "creative.video-generation.image-to-video",
+    "verdict": "useful",
+    "why": "Turns the only available material, photos, into motion"
+   },
+   {
+    "id": "creative.short-form-video.visual-pacing",
+    "verdict": "useful",
+    "why": "Keeps a 20 second clip engaging"
+   },
+   {
+    "id": "creative.short-form-video.seamless-loop",
+    "verdict": "neutral",
+    "why": "Optional polish"
+   },
+   {
+    "id": "prompt.creative.reel-script",
+    "verdict": "useful",
+    "why": "Gives the short clip an opening and payoff"
+   }
+  ]
+ },
+ {
+  "n": 22,
+  "method": "fits",
+  "method_why": "Consistent icon set needs an art brief",
+  "helpers": [
+   {
+    "id": "design.systems.color-roles",
+    "verdict": "wrong",
+    "why": "Interface colour naming, not illustration consistency"
+   },
+   {
+    "id": "project.oklch-picker",
+    "verdict": "neutral",
+    "why": "Could help pick a palette but does not unify style"
+   },
+   {
+    "id": "project.aseprite",
+    "verdict": "neutral",
+    "why": "Only suits pixel art, which was not requested"
+   }
+  ]
+ },
+ {
+  "n": 24,
+  "method": "fits",
+  "method_why": "Legacy runtime upgrade",
+  "helpers": [
+   {
+    "id": "guide.python-distutils",
+    "verdict": "neutral",
+    "why": "Mostly packaging code; a nightly script may never use it"
+   },
+   {
+    "id": "guide.python-pkg-resources",
+    "verdict": "neutral",
+    "why": "Narrow packaging API; not the main 2-to-3 work"
+   }
+  ]
+ },
+ {
+  "n": 26,
+  "method": "fits",
+  "method_why": "Legacy engine upgrade",
+  "helpers": [
+   {
+    "id": "guide.unity-find-object",
+    "verdict": "neutral",
+    "why": "Minor API deprecation; does not address pink materials or opening the project"
+   },
+   {
+    "id": "skill.dependency-upgrade",
+    "verdict": "neutral",
+    "why": "Generic stepwise advice, not Unity specific"
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "method": "fits",
+  "method_why": "PHP upgrade without rewrite",
+  "helpers": [
+   {
+    "id": "guide.php-dynamic-properties",
+    "verdict": "neutral",
+    "why": "A late PHP 8.2 deprecation; removed mysql functions and similar come first"
+   }
+  ]
+ },
+ {
+  "n": 29,
+  "method": null,
+  "method_why": "No method was suggested in the sheet",
+  "helpers": [
+   {
+    "id": "project.mise",
+    "verdict": "useful",
+    "why": "Quick way to install and pin Node and other runtimes"
+   }
+  ]
+ },
+ {
+  "n": 30,
+  "method": null,
+  "method_why": "No method was suggested in the sheet",
+  "helpers": [
+   {
+    "id": "project.vllm",
+    "verdict": "wrong",
+    "why": "GPU server for high throughput; poor fit for one person's PC"
+   }
+  ]
+ },
+ {
+  "n": 31,
+  "method": null,
+  "method_why": "No method was suggested in the sheet",
+  "helpers": [
+   {
+    "id": "project.awesome-mcp-servers",
+    "verdict": "useful",
+    "why": "Helps find Jira and design-file MCP servers for Cursor"
+   },
+   {
+    "id": "project.planning-with-files",
+    "verdict": "wrong",
+    "why": "Planning notes; does not connect Jira or designs"
+   }
+  ]
+ },
+ {
+  "n": 34,
+  "method": "fits",
+  "method_why": "Comparison question",
+  "helpers": [
+   {
+    "id": "setup.game-development",
+    "verdict": "useful",
+    "why": "Godot is free and simpler than Unreal"
+   }
+  ]
+ },
+ {
+  "n": 35,
+  "method": "fits",
+  "method_why": "Tool comparison under constraints",
+  "helpers": [
+   {
+    "id": "project.whisper-cpp",
+    "verdict": "useful",
+    "why": "Local transcription that supports Tamil and English"
+   },
+   {
+    "id": "model.qwen3-asr-1-7b",
+    "verdict": "wrong",
+    "why": "To my knowledge Tamil is not among its supported languages"
+   }
+  ]
+ },
+ {
+  "n": 38,
+  "method": "fits",
+  "method_why": "Design choice needing evidence",
+  "helpers": [
+   {
+    "id": "project.ccusage",
+    "verdict": "wrong",
+    "why": "Coding-agent usage report; does not answer the structure question"
+   },
+   {
+    "id": "project.helicone",
+    "verdict": "wrong",
+    "why": "Request monitoring; does not answer the structure question"
+   }
+  ]
+ },
+ {
+  "n": 40,
+  "method": "fits",
+  "method_why": "Wants to understand a technique",
+  "helpers": [
+   {
+    "id": "creative.cinematography.color-grading",
+    "verdict": "useful",
+    "why": "Shot matching before the look is exactly the topic"
+   }
+  ]
+ },
+ {
+  "n": 42,
+  "method": "fits",
+  "method_why": "Beginner wants a concept explained",
+  "helpers": [
+   {
+    "id": "ai-agents.retrieval.retrieval-augmented-generation",
+    "verdict": "useful",
+    "why": "This is the concept being asked about"
+   }
+  ]
+ },
+ {
+  "n": 46,
+  "method": "fits",
+  "method_why": "Security review before launch",
+  "helpers": [
+   {
+    "id": "development.reliability.retry-with-backoff",
+    "verdict": "wrong",
+    "why": "About failed calls, not login safety; careless retries can hurt login limits"
+   }
+  ]
+ },
+ {
+  "n": 47,
+  "method": "fits",
+  "method_why": "Read-only screen review requested",
+  "helpers": [
+   {
+    "id": "skill.accessibility-review",
+    "verdict": "useful",
+    "why": "Directly the review requested"
+   },
+   {
+    "id": "design.accessibility.contrast",
+    "verdict": "useful",
+    "why": "Key issue for poor eyesight"
+   }
+  ]
+ },
+ {
+  "n": 48,
+  "method": "fits",
+  "method_why": "Review of evidence and conclusions",
+  "helpers": [
+   {
+    "id": "data-research.visualization.chart-choice",
+    "verdict": "useful",
+    "why": "Charts are explicitly part of the review"
+   }
+  ]
+ }
+]

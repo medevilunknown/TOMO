@@ -88,6 +88,14 @@ Then ask in your own words:
 
 More about [the MCP server](docs/mcp.md).
 
+## Plan a piece of work
+
+```sh
+tomo harness compose "Improve combat in my Unity game, hits feel weak"
+```
+
+TOMO picks one method and a few helpers, lists what needs your permission and says how to check the result. It runs nothing itself. In a blind test an independent judge found 22 of 49 helpers useful and 10 wrong, so read the plan before you follow it. See [the harness](docs/harness.md).
+
 ## Browse
 
 <img align="right" src="assets/characters/tiger-book.webp" alt="" width="150">

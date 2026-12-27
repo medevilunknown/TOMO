@@ -1,0 +1,991 @@
+{
+ "model": "claude-sonnet-5-6",
+ "meanings": {
+  "my flutter app shows yellow and black stripes on the side when i open it on my moms small phone. on mine its fine": {
+   "intent": "fix",
+   "areas": [
+    "development",
+    "design"
+   ],
+   "terms": [
+    "RenderFlex overflow",
+    "responsive layout",
+    "Expanded and Flexible widgets",
+    "scrollable layout",
+    "MediaQuery and LayoutBuilder",
+    "text scale factor"
+   ],
+   "technologies": [
+    "Flutter"
+   ]
+  },
+  "Customers are getting charged twice when they tap Pay quickly. It started after last Thursday's release and I can't reproduce it on my laptop.": {
+   "intent": "fix",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "idempotency key",
+    "double submission",
+    "race condition",
+    "button debouncing",
+    "release regression",
+    "payment webhook retries",
+    "network latency simulation"
+   ]
+  },
+  "yaar mera character deewar ke andar ghus jata hai jab fast bhaagta hai, Godot use kar raha hu. kaise theek karu": {
+   "intent": "fix",
+   "areas": [
+    "gaming",
+    "development"
+   ],
+   "terms": [
+    "tunneling",
+    "continuous collision detection",
+    "CharacterBody move_and_slide",
+    "physics tick rate",
+    "collision shape thickness"
+   ],
+   "technologies": [
+    "Godot"
+   ]
+  },
+  "The bot I made for our help desk keeps making up refund rules that we don't have. How do I stop it?": {
+   "intent": "fix",
+   "areas": [
+    "ai-agents",
+    "business"
+   ],
+   "terms": [
+    "hallucination",
+    "retrieval grounding",
+    "system prompt constraints",
+    "refusal and escalation fallback",
+    "policy source citation",
+    "evaluation test set"
+   ]
+  },
+  "someone got into my wordpress site and now it sends visitors to a casino page. pls help, dont want to pay for one of those cleanup services": {
+   "intent": "fix",
+   "areas": [
+    "security",
+    "development"
+   ],
+   "terms": [
+    "malicious redirect",
+    "malware cleanup",
+    "backdoor removal",
+    "file integrity check",
+    "credential rotation",
+    "vulnerable plugin patching",
+    "incident response"
+   ],
+   "avoid": [
+    "paid cleanup services"
+   ],
+   "technologies": [
+    "WordPress"
+   ]
+  },
+  "The totals in my monthly sales sheet don't match the bank any more and I have no idea which row is wrong": {
+   "intent": "fix",
+   "areas": [
+    "business",
+    "productivity",
+    "data-research"
+   ],
+   "terms": [
+    "bank reconciliation",
+    "duplicate transactions",
+    "numbers stored as text",
+    "formula range error",
+    "running balance comparison",
+    "payment fees and timing differences"
+   ]
+  },
+  "People open my shop page and leave in like 5 seconds. it looks ok to me??": {
+   "intent": "improve",
+   "areas": [
+    "marketing",
+    "design",
+    "business"
+   ],
+   "terms": [
+    "bounce rate",
+    "page load speed",
+    "above-the-fold clarity",
+    "mobile usability",
+    "conversion rate optimization",
+    "session recording",
+    "traffic source mismatch"
+   ]
+  },
+  "our AI bill went from 200 to 1900 dollars in two months and the answers aren't any better. need to bring it down without switching away from Claude": {
+   "intent": "improve",
+   "areas": [
+    "ai-agents",
+    "development",
+    "business"
+   ],
+   "terms": [
+    "prompt caching",
+    "token usage audit",
+    "model routing",
+    "context trimming",
+    "Message Batches API",
+    "max output tokens",
+    "retry loop detection"
+   ],
+   "avoid": [
+    "switching away from Claude"
+   ],
+   "technologies": [
+    "Claude"
+   ]
+  },
+  "Jumping in my platformer feels floaty and kind of boring. Nothing is broken, it just isn't fun.": {
+   "intent": "improve",
+   "areas": [
+    "gaming",
+    "design"
+   ],
+   "terms": [
+    "game feel",
+    "fall gravity multiplier",
+    "variable jump height",
+    "coyote time",
+    "jump buffering",
+    "squash and stretch"
+   ]
+  },
+  "Our Postgres report takes 40 seconds to load for the big clients. I would rather not add another database or a caching server.": {
+   "intent": "improve",
+   "areas": [
+    "development",
+    "data-research"
+   ],
+   "terms": [
+    "EXPLAIN ANALYZE",
+    "query plan",
+    "composite index",
+    "materialized view",
+    "pre-aggregation",
+    "table partitioning"
+   ],
+   "avoid": [
+    "another database",
+    "caching server"
+   ],
+   "technologies": [
+    "PostgreSQL"
+   ]
+  },
+  "podcast ki awaaz bahut khokhli aati hai, jaise bathroom mein record kiya ho. thoda professional banana hai": {
+   "intent": "improve",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "room reverb",
+    "de-reverberation",
+    "acoustic treatment",
+    "close miking",
+    "equalization",
+    "compression"
+   ]
+  },
+  "my slides look like a school project. meeting with investors is on monday": {
+   "intent": "improve",
+   "areas": [
+    "design",
+    "business"
+   ],
+   "terms": [
+    "pitch deck",
+    "visual hierarchy",
+    "consistent type scale",
+    "limited color palette",
+    "one idea per slide",
+    "data visualization"
+   ]
+  },
+  "I want a small app where my tuition students can see their homework and marks. I have never coded before.": {
+   "intent": "build",
+   "areas": [
+    "education",
+    "development"
+   ],
+   "terms": [
+    "student portal",
+    "role-based access control",
+    "no-code app builder",
+    "row-level security",
+    "gradebook",
+    "authentication"
+   ],
+   "avoid": [
+    "requiring prior coding experience"
+   ]
+  },
+  "Need a little box that sits in the greenhouse and texts me when it gets too cold. Got a Raspberry Pi in a drawer already.": {
+   "intent": "build",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "temperature sensor",
+    "threshold alerting",
+    "SMS gateway",
+    "hysteresis",
+    "systemd service",
+    "heartbeat monitoring"
+   ],
+   "technologies": [
+    "Raspberry Pi"
+   ]
+  },
+  "Make me something that reads the invoices landing in my inbox and fills in our accounts sheet, but asks me before it saves anything": {
+   "intent": "build",
+   "areas": [
+    "ai-agents",
+    "productivity",
+    "business"
+   ],
+   "terms": [
+    "invoice data extraction",
+    "OCR",
+    "human-in-the-loop approval",
+    "email ingestion",
+    "duplicate detection",
+    "spreadsheet integration"
+   ],
+   "avoid": [
+    "saving without approval"
+   ]
+  },
+  "i wanna make a 2 player card game that runs in the browser, no unity please, my laptop dies": {
+   "intent": "build",
+   "areas": [
+    "gaming",
+    "development"
+   ],
+   "terms": [
+    "HTML5 game",
+    "WebSocket",
+    "authoritative server",
+    "turn-based state machine",
+    "lightweight frontend"
+   ],
+   "avoid": [
+    "Unity",
+    "heavy tooling that strains the laptop"
+   ]
+  },
+  "We need an internal page in React where support can look up an order and issue a refund, with a record of who did what. No Redux, we've been burned.": {
+   "intent": "build",
+   "areas": [
+    "development",
+    "business"
+   ],
+   "terms": [
+    "audit log",
+    "role-based access control",
+    "idempotency key",
+    "refund authorization",
+    "internal admin tool",
+    "server-side validation"
+   ],
+   "avoid": [
+    "Redux"
+   ],
+   "technologies": [
+    "React"
+   ]
+  },
+  "a notes app for field nurses that has to keep working with no signal at all and sync never, everything stays on the tablet": {
+   "intent": "build",
+   "areas": [
+    "development",
+    "security"
+   ],
+   "terms": [
+    "offline-first",
+    "local-only storage",
+    "encryption at rest",
+    "patient data privacy",
+    "device authentication",
+    "local backup"
+   ],
+   "avoid": [
+    "any sync",
+    "data leaving the tablet",
+    "network dependency"
+   ]
+  },
+  "need a 20 sec video of my handmade candles for insta, only have photos from my phone": {
+   "intent": "create",
+   "areas": [
+    "creative",
+    "marketing"
+   ],
+   "terms": [
+    "photo slideshow video",
+    "Ken Burns effect",
+    "9:16 vertical format",
+    "Instagram Reels",
+    "royalty-free music",
+    "text overlays"
+   ]
+  },
+  "Write the opening scene of a radio play about two lighthouse keepers who haven't spoken in a year. Please don't make it sound like AI wrote it.": {
+   "intent": "create",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "audio drama",
+    "subtext",
+    "sound design cues",
+    "distinct character voice",
+    "dramatic tension"
+   ],
+   "avoid": [
+    "AI-sounding prose"
+   ]
+  },
+  "bhai channel ke liye ek mast intro music chahiye, 8 second ka, copyright wala lafda nahi hona chahiye aur free ho": {
+   "intent": "create",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "intro jingle",
+    "royalty-free license",
+    "audio sting",
+    "AI music generation",
+    "commercial use rights"
+   ],
+   "avoid": [
+    "copyright issues",
+    "paid tools"
+   ]
+  },
+  "I need forty little icons of swords, potions and shields that all look like they came from the same artist.": {
+   "intent": "create",
+   "areas": [
+    "design",
+    "gaming"
+   ],
+   "terms": [
+    "icon set",
+    "style guide",
+    "visual consistency",
+    "limited color palette",
+    "sprite sheet",
+    "shared grid and stroke weight"
+   ],
+   "avoid": [
+    "inconsistent art style"
+   ]
+  },
+  "Can you do a poster for our school science fair? something with planets, not cartoonish, A3 size": {
+   "intent": "create",
+   "areas": [
+    "design",
+    "education"
+   ],
+   "terms": [
+    "visual hierarchy",
+    "print-ready PDF",
+    "A3 layout with bleed",
+    "300 DPI",
+    "astronomical illustration"
+   ],
+   "avoid": [
+    "cartoonish style"
+   ]
+  },
+  "We still run a Python 2.7 script every night that nobody dares touch. How do we get it onto something current without the night job failing?": {
+   "intent": "modernize",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "Python 3 migration",
+    "characterization tests",
+    "parallel run",
+    "rollback plan",
+    "dependency pinning",
+    "unicode and bytes handling"
+   ],
+   "avoid": [
+    "breaking the night job"
+   ],
+   "technologies": [
+    "Python 2.7"
+   ]
+  },
+  "Inherited an Angular 1 admin panel from 2015. Management wants it on a recent version but we can't stop shipping features meanwhile.": {
+   "intent": "modernize",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "AngularJS to Angular migration",
+    "incremental migration",
+    "strangler fig pattern",
+    "ngUpgrade hybrid app",
+    "characterization tests",
+    "route-by-route migration"
+   ],
+   "avoid": [
+    "feature freeze",
+    "big-bang rewrite"
+   ],
+   "technologies": [
+    "AngularJS 1.x"
+   ]
+  },
+  "my old game was made in unity 5 and it wont even open in the new one, everything is pink. want to bring it up to date and rerelease": {
+   "intent": "modernize",
+   "areas": [
+    "gaming",
+    "development"
+   ],
+   "terms": [
+    "Unity version upgrade",
+    "stepwise LTS upgrade",
+    "shader incompatibility",
+    "render pipeline material conversion",
+    "API deprecation",
+    "version control backup"
+   ],
+   "technologies": [
+    "Unity 5",
+    "C#"
+   ]
+  },
+  "Hamara billing software VB6 mein hai aur naye Windows pe nakhre karta hai. Isko aaj ke zamane ka banana hai, par data loss nahi chalega. Dukaan mein internet nahi hai, to bina net ke hi chalna chahiye.": {
+   "intent": "modernize",
+   "areas": [
+    "development",
+    "business"
+   ],
+   "terms": [
+    "VB6 to .NET migration",
+    "offline-first desktop application",
+    "data migration with reconciliation",
+    "database backup and restore",
+    "parallel run",
+    "OCX dependency compatibility"
+   ],
+   "avoid": [
+    "data loss",
+    "internet dependency",
+    "cloud-only software"
+   ],
+   "technologies": [
+    "VB6",
+    "Windows"
+   ]
+  },
+  "our site is all jquery and php 5 pages, host says they are dropping it in march. want to move to newer php, not a full rewrite in javascript": {
+   "intent": "modernize",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "PHP 8 migration",
+    "deprecated function removal",
+    "static compatibility analysis",
+    "Rector automated refactoring",
+    "staging environment",
+    "regression testing"
+   ],
+   "avoid": [
+    "full rewrite in JavaScript"
+   ],
+   "technologies": [
+    "PHP 5",
+    "jQuery"
+   ]
+  },
+  "just got a new macbook for work, whats the quickest way to get it ready for coding? i do mostly web stuff": {
+   "intent": "setup",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "development environment bootstrap",
+    "Homebrew Brewfile",
+    "Node version manager",
+    "dotfiles",
+    "SSH key setup"
+   ],
+   "technologies": [
+    "macOS"
+   ]
+  },
+  "I want a chatbot running on my own PC with the internet unplugged. Patient letters can't leave the building.": {
+   "intent": "setup",
+   "areas": [
+    "ai-agents",
+    "security"
+   ],
+   "terms": [
+    "local LLM inference",
+    "air-gapped deployment",
+    "quantized open-weight model",
+    "on-premises data privacy",
+    "offline installation"
+   ],
+   "avoid": [
+    "cloud AI services",
+    "patient data leaving the building"
+   ]
+  },
+  "How do I let Cursor see our Jira tickets and our design files so I can stop copy pasting everything": {
+   "intent": "setup",
+   "areas": [
+    "ai-agents",
+    "development",
+    "design"
+   ],
+   "terms": [
+    "Model Context Protocol",
+    "MCP server",
+    "Jira integration",
+    "design file context",
+    "OAuth scoped access",
+    "least privilege"
+   ],
+   "avoid": [
+    "manual copy pasting"
+   ],
+   "technologies": [
+    "Cursor",
+    "Jira"
+   ]
+  },
+  "college lab ke 30 windows computers pe same python aur jupyter dalna hai, internet bahut slow hai to offline install hi chalega": {
+   "intent": "setup",
+   "areas": [
+    "education",
+    "development"
+   ],
+   "terms": [
+    "offline installer",
+    "local wheelhouse",
+    "pinned requirements",
+    "silent unattended install",
+    "batch deployment script",
+    "reproducible environment"
+   ],
+   "avoid": [
+    "per-machine internet downloads"
+   ],
+   "technologies": [
+    "Windows",
+    "Python",
+    "Jupyter"
+   ]
+  },
+  "trying to get blender to use my graphics card for rendering, its only using the processor and i dont know where to switch it": {
+   "intent": "fix",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "GPU rendering",
+    "Cycles render device",
+    "CUDA OptiX HIP backend",
+    "graphics driver update",
+    "Blender system preferences"
+   ],
+   "technologies": [
+    "Blender"
+   ]
+  },
+  "Which is better for a first game, Unreal or something simpler? I'm 14 and I can't spend any money.": {
+   "intent": "choose",
+   "areas": [
+    "gaming",
+    "education"
+   ],
+   "terms": [
+    "beginner-friendly game engine",
+    "free and open-source engine",
+    "Godot",
+    "2D game prototyping",
+    "hardware requirements"
+   ],
+   "avoid": [
+    "paid tools"
+   ]
+  },
+  "Looking for something to transcribe two-hour interviews in Tamil and English for my thesis. The recordings can't be uploaded anywhere, so no cloud services.": {
+   "intent": "choose",
+   "areas": [
+    "data-research",
+    "education"
+   ],
+   "terms": [
+    "offline speech-to-text",
+    "local Whisper model",
+    "multilingual ASR",
+    "code-switching",
+    "speaker diarization",
+    "long-form audio transcription"
+   ],
+   "avoid": [
+    "cloud services",
+    "uploading recordings"
+   ]
+  },
+  "we're 6 people, need somewhere to track leads. hubspot is too much and spreadsheets are a mess": {
+   "intent": "choose",
+   "areas": [
+    "business",
+    "marketing"
+   ],
+   "terms": [
+    "lightweight CRM",
+    "sales pipeline tracking",
+    "small team lead management",
+    "contact deduplication",
+    "CSV import"
+   ],
+   "avoid": [
+    "HubSpot",
+    "spreadsheets",
+    "heavyweight CRM"
+   ]
+  },
+  "Is there a free thing like Photoshop? I only cut out backgrounds and put text on pictures, don't want a subscription": {
+   "intent": "choose",
+   "areas": [
+    "design",
+    "creative"
+   ],
+   "terms": [
+    "raster image editor",
+    "background removal",
+    "layer masking",
+    "text overlay",
+    "open-source software"
+   ],
+   "avoid": [
+    "subscription",
+    "paid software"
+   ]
+  },
+  "Should one assistant do the research, the writing and the checking, or should I split it into three that talk to each other?": {
+   "intent": "choose",
+   "areas": [
+    "ai-agents"
+   ],
+   "terms": [
+    "single-agent vs multi-agent architecture",
+    "orchestration",
+    "context handoff",
+    "evaluator-optimizer pattern",
+    "token cost"
+   ]
+  },
+  "can someone explain what an API is like im 10. my boss keeps saying it in meetings": {
+   "intent": "learn",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "application programming interface",
+    "request and response",
+    "integration",
+    "endpoint"
+   ],
+   "avoid": [
+    "technical jargon"
+   ]
+  },
+  "I shot a short film and the colours look different in every scene. I'd like to understand how people make them match, not just press an auto button.": {
+   "intent": "learn",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "color correction",
+    "shot matching",
+    "white balance",
+    "video scopes",
+    "exposure matching",
+    "color grading"
+   ],
+   "avoid": [
+    "one-click auto color matching"
+   ]
+  },
+  "What does it actually mean when a survey result says it could be off by 3 percent? Need to explain it to my team tomorrow": {
+   "intent": "learn",
+   "areas": [
+    "data-research"
+   ],
+   "terms": [
+    "margin of error",
+    "confidence interval",
+    "sampling error",
+    "confidence level",
+    "sample size"
+   ]
+  },
+  "mujhe samajhna hai ki ye AI wale apne documents se jawab kaise dete hain. zero se batao, paise wale course nahi chahiye": {
+   "intent": "learn",
+   "areas": [
+    "ai-agents",
+    "education"
+   ],
+   "terms": [
+    "retrieval-augmented generation",
+    "embeddings",
+    "vector search",
+    "document chunking",
+    "grounding"
+   ],
+   "avoid": [
+    "paid courses"
+   ]
+  },
+  "how do hackers get in even when the password is strong? teaching a class of seniors about staying safe online": {
+   "intent": "learn",
+   "areas": [
+    "security",
+    "education"
+   ],
+   "terms": [
+    "phishing",
+    "credential stuffing",
+    "social engineering",
+    "multi-factor authentication",
+    "session hijacking",
+    "password reuse"
+   ]
+  },
+  "App Store submission is on Friday. Can you go through my SwiftUI app and tell me what will get it rejected?": {
+   "intent": "review",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "App Store Review Guidelines",
+    "privacy manifest",
+    "App Privacy details",
+    "in-app purchase compliance",
+    "account deletion",
+    "crash testing"
+   ],
+   "technologies": [
+    "SwiftUI"
+   ]
+  },
+  "Before we email 12,000 people, check this newsletter for anything embarrassing or that would land in spam.": {
+   "intent": "review",
+   "areas": [
+    "marketing"
+   ],
+   "terms": [
+    "email deliverability",
+    "spam filter triggers",
+    "proofreading",
+    "SPF DKIM DMARC",
+    "unsubscribe compliance",
+    "link checking"
+   ]
+  },
+  "i let an ai write most of my login code. is it safe to put live??": {
+   "intent": "review",
+   "areas": [
+    "security",
+    "development"
+   ],
+   "terms": [
+    "authentication security review",
+    "password hashing",
+    "session management",
+    "injection",
+    "rate limiting",
+    "OWASP ASVS"
+   ]
+  },
+  "My grandmother can't read our clinic's booking page. Could you look over the screens and list what would trip up older people or someone with bad eyesight?": {
+   "intent": "review",
+   "areas": [
+    "design"
+   ],
+   "terms": [
+    "accessibility audit",
+    "WCAG 2.2",
+    "color contrast",
+    "text resizing",
+    "touch target size",
+    "low vision usability"
+   ]
+  },
+  "Please go over the numbers and charts in my dissertation chapter and tell me if my conclusions hold up. I did it all in R.": {
+   "intent": "review",
+   "areas": [
+    "data-research",
+    "education"
+   ],
+   "terms": [
+    "statistical validity",
+    "model assumptions",
+    "effect size",
+    "multiple comparisons",
+    "data visualization",
+    "reproducibility"
+   ],
+   "technologies": [
+    "R"
+   ]
+  },
+  "5 days in Vietnam with two toddlers, where should we stay and what do we skip": {
+   "intent": "choose",
+   "areas": [],
+   "terms": [
+    "family travel itinerary",
+    "single-base stay",
+    "transfer time minimisation",
+    "nap-friendly pacing",
+    "toddler travel health"
+   ]
+  },
+  "my dal always comes out watery, what am i doing wrong": {
+   "intent": "fix",
+   "areas": [],
+   "terms": [
+    "water-to-lentil ratio",
+    "reduction by simmering",
+    "starch breakdown",
+    "pressure cooking",
+    "tempering (tadka)"
+   ]
+  },
+  "Woke up with a stiff neck and now my arm tingles. Should I be worried?": {
+   "intent": "learn",
+   "areas": [],
+   "terms": [
+    "cervical radiculopathy",
+    "nerve root compression",
+    "paraesthesia",
+    "red flag symptoms",
+    "stroke warning signs",
+    "medical triage"
+   ]
+  },
+  "How do I get red wine out of a wool carpet?": {
+   "intent": "fix",
+   "areas": [],
+   "terms": [
+    "blotting",
+    "cold water dilution",
+    "wool-safe detergent",
+    "pH-neutral cleaner",
+    "tannin stain removal"
+   ]
+  },
+  "papa ke 60th birthday pe kya gift du, budget 3000": {
+   "intent": "choose",
+   "areas": [],
+   "terms": [
+    "milestone birthday gift",
+    "personalised keepsake",
+    "recipient interests",
+    "budget of INR 3000",
+    "experience gift"
+   ]
+  },
+  "What's the kindest way to tell my flatmate I'm moving out?": {
+   "intent": "learn",
+   "areas": [],
+   "terms": [
+    "difficult conversation",
+    "notice period",
+    "tenancy agreement obligations",
+    "nonviolent communication",
+    "handover plan"
+   ]
+  },
+  "I can run 5k but I'm dead by the end. how do i build up to a 10k by april": {
+   "intent": "improve",
+   "areas": [],
+   "terms": [
+    "progressive overload",
+    "aerobic base",
+    "easy conversational pace",
+    "long run progression",
+    "recovery days",
+    "5k to 10k training plan"
+   ]
+  },
+  "My knitting pattern says 'k2tog' and I keep ending up with too few stitches. What went wrong?": {
+   "intent": "fix",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "knit two together",
+    "decrease stitch",
+    "compensating increase",
+    "yarn over",
+    "stitch count",
+    "pattern repeat"
+   ]
+  },
+  "grandad's memory is getting worse, he forgot my name twice this week. what should we do": {
+   "intent": "learn",
+   "areas": [],
+   "terms": [
+    "cognitive decline",
+    "memory assessment",
+    "GP referral",
+    "dementia screening",
+    "reversible causes",
+    "delirium"
+   ]
+  },
+  "The doctor wrote me a new script for blood pressure tablets, can I take them with grapefruit juice?": {
+   "intent": "learn",
+   "areas": [],
+   "terms": [
+    "drug-food interaction",
+    "CYP3A4 inhibition",
+    "calcium channel blockers",
+    "antihypertensive medication",
+    "pharmacist consultation"
+   ]
+  },
+  "What wood should I use to build a treehouse platform that can hold three kids?": {
+   "intent": "choose",
+   "areas": [],
+   "terms": [
+    "pressure-treated softwood",
+    "structural grade timber",
+    "load-bearing joists",
+    "rot resistance",
+    "tree attachment bolts",
+    "live load"
+   ]
+  },
+  "which model of pushchair folds small enough for a plane cabin": {
+   "intent": "choose",
+   "areas": [],
+   "terms": [
+    "cabin-approved stroller",
+    "folded dimensions",
+    "hand luggage allowance",
+    "compact travel pushchair",
+    "airline gate check policy"
+   ]
+  }
+ }
+}

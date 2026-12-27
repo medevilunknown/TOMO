@@ -10,7 +10,7 @@ class Cli(HomeCase):
     def test_reading_commands(self):
         commands = (["search", "my attacks feel weak"], ["find", "create a multiplayer mobile game"], ["repos", "search", "3d browser"], ["repos", "3d browser"], ["get", "project.revim"], ["related", "project.motion"], ["explain", "dolly zoom"],
                      ["suggest", "animated landing page"], ["current", "flutter"], ["prompt", "prompt.creative.product-key-frame", "--set", "product=mug", "--version", "agent"], ["skill", "list"], ["skills", "search", "launch"], ["skill", "inspect", "research-brief"],
-                     ["harness", "list"], ["harness", "show", "debug"], ["setup", "recommend", "offline coding", "--ram", "16", "--os", "macos"], ["setup", "list"], ["model", "search", "offline coding"], ["graph", "project.revim"], ["graph", "project.revim", "--format", "mermaid"],
+                     ["harness", "list"], ["harness", "show", "debug"], ["harness", "compose", "my game hits feel weak"], ["connect"], ["connect", "scrapling"], ["setup", "recommend", "offline coding", "--ram", "16", "--os", "macos"], ["setup", "list"], ["model", "search", "offline coding"], ["graph", "project.revim"], ["graph", "project.revim", "--format", "mermaid"],
                      ["stats"], ["doctor"], ["mcp", "config", "--host", "vscode"], ["compat", "project.motion", "project.gsap"], ["completion", "zsh"], ["export", "--type", "harness"], ["config"])
         with ThreadPoolExecutor(4) as pool:
             plain = list(pool.map(lambda args: self.cli(*args).stdout, commands))
