@@ -1,0 +1,892 @@
+[
+ {
+  "judge": "Opus",
+  "task": 1,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 1,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "Same correct version-check fix, but A also shows how to cut clashes by storing songs as rows and saving single actions.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 2,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 2,
+   "A": {
+    "correct": 4,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B adds requires-python, puts update-shell in the script and flags application allow-listing and IT approval more clearly.",
+   "errors": [
+    "A: PyInstaller is GPL-2.0-or-later with the bootloader exception, not GPL-2.0-only"
+   ]
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 3,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 3,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "Nearly equal, but B first splits server from rendering time and warns against VACUUM FULL, which matters for the no-downtime constraint.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 4,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 4,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B adds rem sizing, server-side protection against double-tap bookings and the risk of Cancel sitting next to Confirm.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 5,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 5,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B covers the Penpot-to-Style-Dictionary token format mismatch, two token layers and a Storybook view, which are the likely practical snags.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 6,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 6,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A adds a high-pass filter, which directly targets low fridge hum, to otherwise equivalent recording and Audacity steps.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 7,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 7,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 4,
+    "useful": 4,
+    "fit": 4
+   },
+   "better": "A",
+   "reason": "A relies on Apple Photos, which suits a beginner, and explains Clean Up limits, while B leads with darktable, which is hard for a novice.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 8,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 8,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A gives working D-shaft code, a browser route for OpenSCAD on a Chromebook and fuller live-shaft safety advice; B's code covers only a round hole.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 9,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 9,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A explains the sign of the drift correction, adds an OBS backup and tests a full 60 minutes, which is long enough to reveal drift.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 10,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 10,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "MakeCode Arcade needs no install, is easier for total beginners with little time and gives a simple share link, with GDevelop kept as the next step.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 11,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 11,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "tie",
+   "reason": "Both give the same correct diagnosis, interpolation and prediction fix, and player-hosted cost plan, with equally valuable but different pitfalls.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 12,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 12,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A gives exact model commands and a ready grounding prompt, which suits a non-programmer better, though B has slightly more pitfalls.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 13,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 13,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B shows the reviewer the quoted source sentence, checks that the supplier sells the item, limits operations and starts with a propose-only week.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 14,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 14,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B adds stronger research safeguards: recording missing minutes, comparing scanned with digital text and freezing the dictionary.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 15,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 15,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A names Timelapse as a review tool for volunteers and repeat-detection removal, while B does not say how volunteers would verify images.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 16,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 16,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A handles leavers slightly better by suspending email first, using one login for other services and noting that known passwords survive removal.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 17,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 17,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B gives the exact history scan command inside the urgent steps, checks logs since the commit date and asks for a rotation note.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 18,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 18,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 4,
+    "useful": 3,
+    "fit": 4
+   },
+   "better": "A",
+   "reason": "A designs a per-day capacity table that shows FULL and notes the calendar view is paid, while B is vaguer on the mechanism and implies the calendar is free.",
+   "errors": [
+    "B: presents Baserow's calendar view beside the free tier without saying it is a paid feature"
+   ]
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 19,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 19,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B supplies a short working Manim scene of the actual completing-the-square animation, which saves this teacher weeks at two hours a week.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Opus",
+  "task": 20,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 20,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A gives a worked power budget from sleep current and transmit time and states that Meshtastic costs more power, the key winter battery choice.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 1,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 1,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B adds a concrete way to stop most clashes (one row per song, save single actions) on top of the same version check, though A is slightly simpler.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 2,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 2,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 4,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A gets the licence details right and adds the dependency-constraint and IT-permission points around the same uv plan.",
+   "errors": [
+    "B: PyInstaller is licensed GPL-2.0-or-later with the bootloader exception, not GPL-2.0-only"
+   ]
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 3,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 3,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A first separates server time from browser rendering and warns against VACUUM FULL during working hours.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 4,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 4,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A adds the server-side guard against double-tap bookings and using rem so the phone's text-size setting is honoured.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 5,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 5,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A flags token format mismatch between Penpot and Style Dictionary early and gives Storybook and a lint rule to stop drift.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 6,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 6,
+   "A": {
+    "correct": 4,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B's high-pass filter and loudness target give a non-technical cook a slightly better result against hum, with otherwise near-identical advice.",
+   "errors": [
+    "A: Shotcut is GPL-3.0-or-later, not GPL-3.0-only"
+   ]
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 7,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 7,
+   "A": {
+    "correct": 4,
+    "useful": 3,
+    "fit": 3
+   },
+   "B": {
+    "correct": 4,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B uses Apple Photos for colour and retouching, which suits a beginner far better than A's darktable step.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 8,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 8,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B supplies working D-shaft code, a browser OpenSCAD option for the Chromebook and a stronger warning about live metal shafts.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 9,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 9,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "tie",
+   "reason": "Both give the same double-ender plan and correct drift formula; A adds consent and a phone backup while B adds browser processing and sample-rate pitfalls.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 10,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 10,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 4,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "MakeCode Arcade is a much gentler start for two non-coders on Sundays and its share link works for grandparents with little extra setup.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 11,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 11,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "tie",
+   "reason": "Both give the same correct diagnosis and fix order (interpolation, unreliable transport, prediction, player hosting) with only minor differences in pitfalls.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 12,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 12,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B gives exact pull commands, a grounding prompt and a known-answer test that a non-programmer can follow directly.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 13,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 13,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A has the reviewer see the quoted sentence, restricts the allowed operations and starts with a propose-only week.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 14,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 14,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A covers non-random missing minutes, precision and recall, inflated counts from headers and freezing the dictionary.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 15,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 15,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B names a concrete volunteer review tool (Timelapse), repeat-detection removal and the differing MegaDetector weight licences.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 16,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 16,
+   "A": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "B",
+   "reason": "B adds suspending rather than deleting leaver accounts and using a single workspace login so one switch removes most access.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 17,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 17,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A gives the history-scan command, personal push protection and a written rotation note around the same correct response.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 18,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 18,
+   "A": {
+    "correct": 3,
+    "useful": 3,
+    "fit": 4
+   },
+   "B": {
+    "correct": 4,
+    "useful": 4,
+    "fit": 4
+   },
+   "better": "B",
+   "reason": "B warns that Baserow's calendar view is paid and gives a per-day capacity table that actually shows when a date is full.",
+   "errors": [
+    "A: implies Baserow's free tier includes the calendar view, but the calendar view is a paid feature"
+   ]
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 19,
+  "A": "with",
+  "B": "without",
+  "verdict": {
+   "id": 19,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 4,
+    "fit": 5
+   },
+   "better": "A",
+   "reason": "A includes a correct, runnable Manim scene for completing the square that a teacher with little time can adapt immediately.",
+   "errors": []
+  }
+ },
+ {
+  "judge": "Sonnet",
+  "task": 20,
+  "A": "without",
+  "B": "with",
+  "verdict": {
+   "id": 20,
+   "A": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "B": {
+    "correct": 5,
+    "useful": 5,
+    "fit": 5
+   },
+   "better": "tie",
+   "reason": "Both recommend the same boards, libraries, legal limits and power budget with equally sound cold-weather advice.",
+   "errors": []
+  }
+ }
+]

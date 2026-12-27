@@ -1,0 +1,102 @@
+[
+ {
+  "id": 1,
+  "area": "software development",
+  "task": "My little web app for our choir's sheet music works fine until two people edit the setlist at once, then one person's changes just vanish. I'm a beginner, I host it on a cheap shared server, and I can only work on it weekends. How do I stop this?"
+ },
+ {
+  "id": 2,
+  "area": "software development",
+  "task": "I maintain a Python command line tool used by colleagues on Windows, Mac and Linux. Half of them can't install it because of Python version clashes. I want one simple install method, no admin rights required, and it must work behind our corporate proxy. What should I do?"
+ },
+ {
+  "id": 3,
+  "area": "software development",
+  "task": "Our internal dashboard takes twelve seconds to load the orders page. It was quick last year, before the table passed two million rows. I'm a mid-level developer on PostgreSQL, we can't afford downtime during working hours, and no paid monitoring services are approved. How should I find and fix it?"
+ },
+ {
+  "id": 4,
+  "area": "design",
+  "task": "I'm designing a booking screen for a community swimming pool where many visitors are over seventy. They keep tapping the wrong things and giving up. I have no design budget, I know basic HTML and CSS, and it has to work on old Android phones. How should I approach this?"
+ },
+ {
+  "id": 5,
+  "area": "design",
+  "task": "Our product has twelve screens and every button looks slightly different. I'm the only designer among six developers. I want one shared source for colours and spacing that flows into code, using free software we can host ourselves, set up within two weeks. What's a sensible route?"
+ },
+ {
+  "id": 6,
+  "area": "creative video",
+  "task": "I film cooking videos on my phone in my kitchen, and the fridge hum and echo make my voice sound awful. I'm not technical, I edit on a five-year-old Windows laptop, and I don't want a subscription. How can I clean up the sound?"
+ },
+ {
+  "id": 7,
+  "area": "creative image",
+  "task": "I scanned about 600 family photos, but many are faded, scratched or sideways. I want to restore them at home without uploading anything online. I have a Mac with 16 GB of memory, little editing experience, and would like it finished before my mother's birthday in two months."
+ },
+ {
+  "id": 8,
+  "area": "creative 3D",
+  "task": "I want to 3D print a replacement knob for my grandfather's old radio. I've never modelled anything, I have calipers and access to a library printer, and the software must be free and run on a Chromebook or an old Linux laptop. Where do I start?"
+ },
+ {
+  "id": 9,
+  "area": "creative audio",
+  "task": "I'm starting an interview podcast with guests who join remotely. Their audio drifts out of sync with mine by the end of an hour, and some have poor internet. I need free open source tools, Windows on my side, and guests shouldn't have to install anything. How should I set this up?"
+ },
+ {
+  "id": 10,
+  "area": "games",
+  "task": "My twelve-year-old and I want to make a 2D platformer together that runs in a web browser so grandparents can play it. We have no coding experience, a shared Windows laptop, zero budget, and only Sunday afternoons. What should we use and what trips beginners up?"
+ },
+ {
+  "id": 11,
+  "area": "games",
+  "task": "In my multiplayer prototype, other players jitter and teleport whenever the connection is slightly slow, although it looks perfect on my home network. I'm an intermediate programmer, I want to keep server costs near zero, and it needs to support eight players. What's wrong and how do I fix it?"
+ },
+ {
+  "id": 12,
+  "area": "AI agents and local AI",
+  "task": "I want to ask questions about five years of my therapy journal and get answers that cite the right entries. Nothing may leave my computer. I have a laptop with 16 GB of memory and no graphics card, and I can follow terminal instructions but don't really program."
+ },
+ {
+  "id": 13,
+  "area": "AI agents and local AI",
+  "task": "I'm building an agent that reads incoming supplier emails and updates our inventory spreadsheet. I'm worried a strange email could trick it into doing something damaging. I write Python, the budget is small, and a human can approve changes once a day. How should I design it?"
+ },
+ {
+  "id": 14,
+  "area": "data and research",
+  "task": "For my sociology thesis I need to collect a few thousand public council meeting minutes, mostly PDFs, some of them scanned pages, and count how often housing topics come up. I know a little R, have a student laptop and four months. How do I do this reproducibly?"
+ },
+ {
+  "id": 15,
+  "area": "data and research (specialist: ecology)",
+  "task": "I have 40,000 trail camera images from a wildlife survey and need to filter out empty frames and identify mammals. Our field station has one desktop with a mid-range graphics card, unreliable internet, and volunteers with no coding skills. What workflow would you recommend, and where can it go wrong?"
+ },
+ {
+  "id": 16,
+  "area": "security",
+  "task": "I run IT for a twenty-person charity. People share passwords in a spreadsheet and two still have accounts after leaving. I'm part-time and self-taught, we can't spend more than a little, and staff resist anything complicated. What should I put in place first, and with which open tools?"
+ },
+ {
+  "id": 17,
+  "area": "security",
+  "task": "I'm a developer and I just realised an API key was committed to our public repository several months ago. We're a team of three, use GitHub, and have no security staff. What do I do right now, and how do we stop it happening again for free?"
+ },
+ {
+  "id": 18,
+  "area": "small business",
+  "task": "I run a bakery and take orders by phone, text and social media, and last month two wedding cakes got double booked. I want one place for orders that my staff can use on a cheap tablet, under 20 euros a month, keeping customer details within EU privacy rules."
+ },
+ {
+  "id": 19,
+  "area": "education",
+  "task": "I teach secondary school maths and want short animated explanations of things like completing the square, where shapes move as the algebra changes. I can manage a bit of Python, the school laptops are locked down Windows machines, and I have about two hours a week."
+ },
+ {
+  "id": 20,
+  "area": "specialist: amateur radio and embedded",
+  "task": "I want my garden weather sensors to report from my allotment 3 km away, where there is no mains power or wifi. I can solder, I've done a few Arduino projects, I'd like to stay licence-free in the UK, and batteries should last a whole winter."
+ }
+]
