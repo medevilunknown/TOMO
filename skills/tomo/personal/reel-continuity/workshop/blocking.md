@@ -12,7 +12,7 @@ Use a landscape rectangle. Measure x from the left, y from the top. Keep the cam
 | 2 s | Traveler stops at x=38%, feet behind safety line | Tail light reaches x=80% | Hold until the foot plants |
 | 4 s | Head turns right, shoulders drop | Last carriage clears right edge | Finish a small push toward the traveler |
 
-Hold the final pose to 6 s. The train leaves frame before the traveler looks down. Preserve the empty space to the right.
+Hold the final pose to 6 s. The train leaves frame before the traveler's shoulders drop. Preserve the empty space to the right.
 
 ## Make a rough preview
 

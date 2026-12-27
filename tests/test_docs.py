@@ -89,7 +89,7 @@ class Docs(unittest.TestCase):
         import yaml
         from tomo.scout import from_form
         forms = {p.name: yaml.safe_load(p.read_text(encoding="utf8")) for p in (ROOT / ".github" / "ISSUE_TEMPLATE").glob("[0-9]*.yml")}
-        self.assertEqual(len(forms), 11)
+        self.assertEqual(len(forms), 12)
         for name, form in forms.items():
             with self.subTest(name):
                 self.assertTrue(form["name"] and form["description"])

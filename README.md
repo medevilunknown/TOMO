@@ -98,7 +98,7 @@ TOMO picks one method and a few helpers, lists what needs your permission and sa
 
 ## Browse
 
-**[AI film workshop](skills/tomo/personal/reel-continuity/workshop/README.md)** · Plan a six-second scene with blocking diagrams you draw, a downloadable shot sheet, reusable prompts and an 18-point review. [Suggest a workshop or file](https://github.com/medevilunknown/TOMO/issues/new?template=workshop.yml)
+**[AI film workshop](skills/tomo/personal/reel-continuity/workshop/README.md)** · Plan a six-second scene with blocking diagrams you draw, a downloadable shot sheet, reusable prompts and an 18-point review. [Suggest a workshop or file](https://github.com/medevilunknown/TOMO/issues/new?template=12-workshop.yml)
 
 <img align="right" src="assets/characters/tiger-book.webp" alt="" width="150">
 

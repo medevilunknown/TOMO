@@ -20,3 +20,10 @@ body:
     attributes:
       label: Creator, original source or reuse terms
       description: Optional. If permission is unclear, share the original link only.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you send it
+      options:
+        - label: I made this or may share it, I named the original creator if I know them, and my text may be published under CC BY 4.0
+          required: true

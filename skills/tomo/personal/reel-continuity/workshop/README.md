@@ -15,6 +15,6 @@ Plan a six-second shot before spending a generation credit. You need three thumb
 
 ## Source and reuse
 
-Original TOMO exercise and worksheets. The format was inspired by Higgsfield's AI Film Workshop promotion. The creator's slides and checklist are not included. [Related community breakdown on Higgsfield](https://higgsfield.ai/%40mat_consultinglab/blogs/higgsfield-ai-filmmaking-pipeline-the-masterclass-breakdown).
+Original TOMO exercise and worksheets. The format was inspired by Higgsfield's AI Film Workshop promotion. The creator's slides and checklist are not included. [Related community breakdown on Higgsfield](https://higgsfield.ai/@mat_consultinglab/blogs/higgsfield-ai-filmmaking-pipeline-the-masterclass-breakdown).
 
 Share a workshop through GitHub Issues. A title and a useful idea or a link are enough. For someone else's deck, PDF, reference board or project file, link to the creator's original. Attach only material you have permission to share.
