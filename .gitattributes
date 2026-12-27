@@ -6,3 +6,5 @@ directory/** linguist-generated
 skills/tomo/index/** linguist-generated
 skills/tomo/engine.py linguist-generated
 skills/tomo/mcp.py linguist-generated
+# Test cases contain odd line endings and encodings on purpose
+evals/coding/cases/** -text
