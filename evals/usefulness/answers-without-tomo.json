@@ -1,0 +1,382 @@
+[
+ {
+  "id": 1,
+  "answer": "What's happening is a \"lost update\": two people load the setlist, both save, and the second save silently overwrites the first.\n\nThe simplest fix is a version number:\n\n1. Add a `version` column to the setlist, starting at 1.\n2. When the edit page loads, include the version in a hidden field.\n3. Save only if it hasn't changed, in one statement:\n   `UPDATE setlist SET items=?, version=version+1 WHERE id=? AND version=?`\n4. If zero rows changed, someone else saved first. Show both lists and let the person redo their change. Don't throw away what they typed.\n\nThis works with SQLite or MySQL, needs nothing new on your server, and fits in a weekend.\n\nIf clashes are common, store each song as its own row with a position, and save single actions (\"add song\", \"move song 7 up\") instead of the whole list. Two people adding songs then no longer collide. SortableJS gives you drag-and-drop for this, and htmx can refresh the list every few seconds with very little JavaScript.\n\nPitfalls:\n- Checking the version and then saving in two separate steps leaves a gap. Keep the check inside the UPDATE.\n- If you store the setlist in a text or JSON file, move it to SQLite first.\n- Don't use a \"someone is editing\" lock. People close tabs and it gets stuck.\n- Live collaborative tools (like Google Docs) are far more than you need, and cheap shared hosting often can't run them.\n- Back up the database before changing it.\n\nTo test, open the setlist in two browser windows, save in one, then in the other. The second should warn you. If you tell me your language and database, I can write the code.",
+  "projects": [
+   {
+    "repo": "SortableJS/Sortable",
+    "license": "MIT"
+   },
+   {
+    "repo": "bigskysoftware/htmx",
+    "license": "0BSD"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "answer": "Use uv. It installs without admin rights and fetches its own private Python for your tool, so whatever is already on a colleague's machine stops mattering.\n\n1. Package the tool properly: a `pyproject.toml` with a `[project.scripts]` entry and `requires-python`.\n2. Publish it to your internal package index (Artifactory, Nexus, GitLab). A wheel on a shared location also works.\n3. Give colleagues a short script (one PowerShell, one shell) that installs uv and then runs `uv tool install --python 3.12 yourtool`, followed by `uv tool update-shell`.\n4. Updates are `uv tool upgrade yourtool`.\n\nFor the proxy:\n- Set `HTTPS_PROXY` and `NO_PROXY`.\n- If the proxy inspects TLS, tell uv to use the system certificate store (`UV_SYSTEM_CERTS=1`, or `UV_NATIVE_TLS=1` on older versions).\n- Point `UV_DEFAULT_INDEX` at your internal index.\n- uv downloads Python from GitHub, which is often blocked. Mirror those files internally and set `UV_PYTHON_INSTALL_MIRROR`.\n\nPitfalls:\n- Test on a locked-down colleague's laptop, not yours. Application allow-listing may block programs run from the user folder, and then you need IT approval.\n- Check that IT permits installing uv. If the installer script is blocked, host the uv binary internally.\n- Pin the Python version, and constrain dependencies you know break.\n- Never put proxy passwords in the script.\n\nIf you may not install anything, the fallback is a standalone executable built with PyInstaller. You must build it separately on each operating system, and unsigned files can trigger antivirus or macOS warnings, so I would try uv first.",
+  "projects": [
+   {
+    "repo": "astral-sh/uv",
+    "license": "Apache-2.0 OR MIT"
+   },
+   {
+    "repo": "pypa/pipx",
+    "license": "MIT"
+   },
+   {
+    "repo": "pyinstaller/pyinstaller",
+    "license": "GPL-2.0-or-later WITH Bootloader-exception"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "answer": "Measure before changing anything.\n\n1. **Split the time.** In browser developer tools, check whether the 12 seconds is the server or rendering. Then log every query the page runs, with timings. Hundreds of tiny queries (an ORM \"N+1\") is as likely as one slow one.\n2. **Find the query.** Enable `pg_stat_statements` (it needs a restart, so do it out of hours if it isn't already loaded), or set `log_min_duration_statement = 500`, which only needs a reload.\n3. **Explain it.** Run `EXPLAIN (ANALYZE, BUFFERS)` with realistic parameters, ideally on a restored copy. It really executes the query, so be careful with writes. Paste the plan into pev2 to read it.\n4. Look for sequential scans on the big table, sorts spilling to disk, and estimates far from actual row counts.\n\n**Typical fixes**\n- A composite index matching filter then sort, e.g. `(status, created_at DESC)`. Build it with `CREATE INDEX CONCURRENTLY`.\n- Keyset pagination (`WHERE (created_at, id) < (...)`) instead of large `OFFSET`.\n- Drop or cache an exact `COUNT(*)` over all rows. This is a very common culprit.\n- Run `ANALYZE` and check that autovacuum is keeping up.\n- Default the page to recent orders.\n\n**Pitfalls**\n- `CONCURRENTLY` can't run inside a transaction, so check your migration tool. If it fails it leaves an invalid index that you must drop.\n- It waits for long-running transactions, so start it at a quiet time.\n- Functions on columns (`date(created_at) = ...`) stop a plain index being used.\n- Don't reach for partitioning. Two million rows is modest.\n- Never run `VACUUM FULL` during working hours; it locks the table.\n\nRecord before and after timings.",
+  "projects": [
+   {
+    "repo": "dalibo/pev2",
+    "license": "PostgreSQL"
+   },
+   {
+    "repo": "darold/pgbadger",
+    "license": "PostgreSQL"
+   },
+   {
+    "repo": "HypoPG/hypopg",
+    "license": "PostgreSQL"
+   },
+   {
+    "repo": "ankane/pghero",
+    "license": "MIT"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "answer": "Design for one job per screen, then watch people use it.\n\n**Start by watching.** Sit with three to five swimmers and their own phones. Say \"book a swim on Tuesday\" and don't help. Note every wrong tap and pause.\n\n**Layout**\n- One question per page: which day, then which time, then your name, then confirm.\n- One column of full-width buttons, at least 48px tall (56-64px is kinder), with 12px or more between them.\n- Body text 18-20px or larger, in `rem` so the phone's text-size setting works. Never block zoom.\n- Dark text on a plain light background.\n- Words on buttons, not icons: \"Book 10:00 Tuesday\", \"Go back\".\n- No calendar grid, dropdowns, swiping, pop-ups or time limits. List the next seven days as buttons.\n- Always offer a way back, a clear summary before confirming, and easy cancelling.\n- Errors in plain words next to the field, keeping what was typed.\n\n**Old Android**\nUse plain HTML forms that submit and load a new page, with no framework. Stick to simple block layout; old browsers may not support grid or flexbox `gap`, so use margins. Use real `<button>`, `<input>` and `<label>` elements. Test on the oldest phone you can borrow.\n\n**Tools**\nThe GOV.UK Design System has well-tested patterns for exactly this. Copy its ideas, not its crown branding or font. Lighthouse and axe catch contrast and labelling faults, but not confusion.\n\n**Pitfalls**\n- Small \"Cancel\" links near \"Confirm\".\n- Placeholder text used as the label.\n- Double taps creating two bookings: check on the server.\n- Forcing accounts and passwords. Ask only for what you need.\n- No fallback: show a phone number or \"book at the desk\" on every page.",
+  "projects": [
+   {
+    "repo": "alphagov/govuk-frontend",
+    "license": "MIT"
+   },
+   {
+    "repo": "dequelabs/axe-core",
+    "license": "MPL-2.0"
+   },
+   {
+    "repo": "GoogleChrome/lighthouse",
+    "license": "Apache-2.0"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "answer": "Keep design tokens (named colours and spacing) as JSON files in your developers' Git repository. That is the single source. Style Dictionary turns them into CSS variables, or whatever your platforms need. Penpot, which you can self-host with Docker, is where you design; it supports tokens and can import and export them as JSON.\n\nWeek 1:\n- Screenshot every button on all twelve screens side by side. This is also your argument for doing the work.\n- Agree on a small set: a few brand and neutral colours, a spacing scale (4, 8, 12, 16, 24, 32), one or two corner radii.\n- Use two layers: raw values (`blue-600`) and meanings (`button-primary-bg`). Screens use only the meanings.\n- Set up the repository and the Style Dictionary build, run automatically in CI.\n\nWeek 2:\n- Build one button component in code with a few variants (primary, secondary, danger; disabled and focus states).\n- Replace buttons screen by screen, sharing the work among the developers.\n- Show all variants in Storybook.\n- Add a lint rule (Stylelint) that rejects hard-coded colours.\n\nPitfalls:\n- Syncing both ways. Decide that Git wins, and import into Penpot from it.\n- Token format differences: check early that a Penpot export builds cleanly. The sd-transforms package may help.\n- Naming everything up front. Start with buttons, colour and spacing only.\n- Self-hosting needs an owner for updates and backups. Ask a developer to be that person.\n- No developer buy-in. Get one developer to pair with you in week one.\n\nCheck text contrast while choosing colours; it is much cheaper now than later.",
+  "projects": [
+   {
+    "repo": "penpot/penpot",
+    "license": "MPL-2.0"
+   },
+   {
+    "repo": "style-dictionary/style-dictionary",
+    "license": "Apache-2.0"
+   },
+   {
+    "repo": "storybookjs/storybook",
+    "license": "MIT"
+   },
+   {
+    "repo": "tokens-studio/sd-transforms",
+    "license": "MIT"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "answer": "Most of the improvement comes from how you record, so start there.\n\nWhile filming:\n- Switch the fridge off at the wall while you talk, and set a phone alarm to turn it back on.\n- Get the microphone close. A clip-on (lavalier) mic that plugs into your phone, about a hand's width below your chin, is cheap and helps more than any software. Check it fits your phone's socket.\n- Soften the room: towels on the counters, a rug, curtains closed, a duvet hung just out of shot. This is what fixes echo, which is very hard to remove afterwards.\n\nCleaning up with Audacity (free, no subscription):\n1. Record 5 to 10 seconds of silence with the kitchen as it is.\n2. Open your video's sound in Audacity. To open video files directly you may need the optional FFmpeg add-on; it will guide you.\n3. Select the silent part, choose Noise Reduction, click \"Get Noise Profile\".\n4. Select everything, open Noise Reduction again and apply gently (about 8 to 12 dB).\n5. Add a High-Pass Filter around 80 Hz, then Loudness Normalization at about -16 LUFS.\n6. Export as WAV.\n\nThen in Shotcut (free video editor), put the video on one track and the clean sound on another, line up the starts and mute the original.\n\nPitfalls:\n- Too much noise reduction makes you sound underwater. Less is better.\n- Keep your original files.\n- Sizzling and chopping will confuse noise removal, so record the voiceover separately for noisy parts.\n\nIf Audacity isn't enough, DeepFilterNet often does a better job on hum and noise, but it takes some typing to set up. Try it only if you have a patient friend. Test everything on a 30-second clip first.",
+  "projects": [
+   {
+    "repo": "audacity/audacity",
+    "license": "GPL-3.0"
+   },
+   {
+    "repo": "mltframework/shotcut",
+    "license": "GPL-3.0"
+   },
+   {
+    "repo": "Rikorose/DeepFilterNet",
+    "license": "MIT OR Apache-2.0"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "answer": "Two months is plenty if you don't try to perfect all 600.\n\n**Keep originals safe.** Copy the scans to a backup drive and only work on copies.\n\n1. **Week 1: rotate and sort.** Select sideways images in Finder or Preview and rotate them in batches. Make three folders: fine, faded, damaged. Pick the 30 to 50 your mother will care about most.\n2. **Weeks 2-3: fading.** darktable can copy one correction across many similar photos (white balance, levels). Apple Photos' Auto button is also quick, offline and good enough for many, though it isn't open source.\n3. **Weeks 4-6: scratches**, for your favourites only. Use GIMP's Heal tool, or IOPaint, where you brush over a scratch and it fills it in. IOPaint needs some Terminal setup and is no longer actively developed.\n4. **Optional:** Upscayl enlarges small photos for printing.\n5. **Week 7:** print a photo book or make a slideshow. Order early.\n\n**Pitfalls**\n- Face restorers such as GFPGAN can invent features. Your mother will notice if grandma no longer looks like grandma. Use them sparingly and compare side by side.\n- Don't save JPEGs repeatedly. Export once from the original, or work in TIFF.\n- If prints are badly faded or tiny, rescanning the important ones at 600 dpi or more beats any software.\n- Some tools download models on first use. That is fine, as your photos stay local; you can turn Wi-Fi off afterwards to be sure.\n- Turn off iCloud Photos syncing for the working folder if nothing should leave your Mac.",
+  "projects": [
+   {
+    "repo": "darktable-org/darktable",
+    "license": "GPL-3.0"
+   },
+   {
+    "repo": "Sanster/IOPaint",
+    "license": "Apache-2.0"
+   },
+   {
+    "repo": "upscayl/upscayl",
+    "license": "AGPL-3.0"
+   },
+   {
+    "repo": "TencentARC/GFPGAN",
+    "license": "Apache-2.0"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "answer": "Good first project. Most knobs are a cylinder with a shaped hole.\n\n**Measure first**\n- The shaft: diameter in two or three places. Is it round, D-shaped (measure flat to opposite side), splined, or fixed by a small screw?\n- The old or neighbouring knob: outer diameter, height, hole depth.\n- Clearance behind the knob, so it doesn't rub the case.\nPhotograph everything and write the numbers on a sketch.\n\n**Software**\n- On a Chromebook: Tinkercad in the browser. Free, very easy, but not open source.\n- On old Linux: OpenSCAD. You type shapes as short instructions, so changing a measurement is easy. SolveSpace is a light alternative. FreeCAD does more but is harder and heavier.\n\nIn OpenSCAD the core is:\n```\n$fn=80;\ndifference(){\n  cylinder(d=25,h=15);\n  translate([0,0,-1]) cylinder(d=6.2,h=11);\n}\n```\nUse your own numbers. For a D shaft, keep a flat inside the hole.\n\n**Printing**\nAsk the library what printer, material and file type they use (usually STL), and whether they slice it for you. PLA is fine for most knobs; PETG if the radio gets warm, as valve sets do.\n\nFirst print a short test ring with three holes, say 6.0, 6.2 and 6.4 mm. Printed holes usually come out small. Then print the knob with the hole facing up and fine layers (0.12-0.16 mm).\n\n**Pitfalls**\n- Forcing a tight knob can damage the old shaft or control. It should push on firmly by hand.\n- Thin walls around the hole crack: allow 2 mm or more.\n- Unplug the radio. Don't open the case: some old sets have live metal parts and shafts.\n- Keep any original pieces.",
+  "projects": [
+   {
+    "repo": "openscad/openscad",
+    "license": "GPL-2.0"
+   },
+   {
+    "repo": "solvespace/solvespace",
+    "license": "GPL-3.0"
+   },
+   {
+    "repo": "FreeCAD/FreeCAD",
+    "license": "LGPL-2.1"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "answer": "Don't record the call. Record each person on their own computer (a \"double-ender\"), and use the call only for talking. Bad internet then doesn't damage the recordings.\n\nSetup:\n- Use VDO.Ninja. Guests just open a link in Chrome or Edge. Its recording options can save each person's audio locally in the guest's browser; read the current documentation and test which link settings do this and how the file gets to you.\n- On your side, record your own mic in Audacity as well.\n- Ask everyone to wear headphones, close other apps, plug in power and, ideally, use a cable instead of Wi-Fi.\n- Keep a backup recording of the whole call with OBS.\n\nFixing drift: it happens because each sound card's clock runs slightly fast or slow.\n1. Clap or count down at the start and again at the end.\n2. In Audacity, line up the first clap.\n3. Measure the time between the claps on your track and on the guest's.\n4. Stretch the guest track with Change Speed: percent change = (guest duration / your duration - 1) x 100. A positive result speeds it up and shortens it.\n\nDrift is usually steady, so one correction works. If audio jumps in places, something dropped out; cut and realign each section.\n\nPitfalls:\n- Guests closing the tab before the file has saved or uploaded. Stay on until you have it.\n- Browser noise suppression or echo cancellation processing the recording. Check the settings and listen to a test.\n- Mixing 44.1 and 48 kHz. Use 48 kHz.\n- Running out of guest disk space.\n\nDo a 60-minute test with a friend before your first real guest, including the drift fix.",
+  "projects": [
+   {
+    "repo": "steveseguin/vdo.ninja",
+    "license": "AGPL-3.0"
+   },
+   {
+    "repo": "audacity/audacity",
+    "license": "GPL-3.0"
+   },
+   {
+    "repo": "obsproject/obs-studio",
+    "license": "GPL-2.0"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "answer": "Use GDevelop. It is free, works by picking \"when this happens, do that\" rules instead of typing code, has a platformer behaviour built in, and can export a game that runs in a browser.\n\nA plan for your Sundays:\n1. Follow GDevelop's platformer tutorial exactly, before inventing anything.\n2. Make one tiny level: a character, ground, one coin, one enemy, a finish flag.\n3. Publish it straight away and send grandma the link. Early applause keeps you both going.\n4. Then add your own art (Piskel is great for pixel drawings) and sounds (jsfxr).\n5. Add levels one at a time.\n\nShare it using GDevelop's own publish option, or export for the web and upload the zip to itch.io. A parent should own any accounts.\n\nSplit the jobs and swap them: one draws and designs levels, the other sets up rules, so nobody just watches.\n\nWhat trips beginners up:\n- Dreaming too big. Three short levels is a real game.\n- Using the picture itself for collisions. Use an invisible box as the player and attach the drawing to it, or the character snags and jitters.\n- Drawings of different sizes. Pick one grid size, such as 32 pixels, at the start.\n- Losing work on a shared laptop. Save to one named folder and keep a dated copy after each session.\n- Forgetting how the grandparents play. A phone or tablet has no keyboard, so add on-screen buttons or tell them to use a computer.\n- Using music or characters you found online. Make your own or use clearly free packs.\n\nEnd each Sunday with something that works and a note saying what comes next. Free cloud features have limits, so check them, but exporting the game yourself avoids most of that.",
+  "projects": [
+   {
+    "repo": "4ian/GDevelop",
+    "license": "MIT"
+   },
+   {
+    "repo": "piskelapp/piskel",
+    "license": "Apache-2.0"
+   },
+   {
+    "repo": "chr15m/jsfxr",
+    "license": "Unlicense"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "answer": "Your home network hides latency, jitter and packet loss. You are probably applying each received position immediately, so late packets cause freezes and bunched ones cause jumps.\n\n**Fix, in order**\n1. **Simulate bad networks** first: 150 ms latency, 30 ms jitter, 3% loss. Use your engine's simulator, clumsy on Windows, or `tc netem` on Linux.\n2. **Use unreliable, sequenced messages** for positions. Over TCP (including WebSockets), one lost packet stalls everything behind it.\n3. **Send at a fixed rate** (20-30 per second) with a tick number. Ignore older updates.\n4. **Interpolate remote players.** Buffer snapshots and draw others about 100 ms in the past, blending between the two around that time. This cures most of the jitter.\n5. **Extrapolate only briefly** (up to about 100 ms) when the buffer runs dry, then ease back instead of snapping.\n6. **Predict your own player**: move immediately, then when the server replies, rewind to its state and replay unacknowledged inputs.\n\n**Cost:** make one player the host. Eight players is easily manageable on a home upload. Players behind strict NAT need a relay: a platform relay such as Steam's, or a small self-hosted one.\n\nCheck what your engine already provides before writing your own. In Unity, Mirror has snapshot interpolation; in C++, ENet or GameNetworkingSockets give you the transport.\n\n**Pitfalls**\n- Interpolating with arrival time instead of the sender's tick.\n- Teleports and respawns need a flag so they aren't interpolated.\n- The host has an advantage and can cheat; fine for a prototype.\n- Shooting at delayed targets later needs lag compensation.",
+  "projects": [
+   {
+    "repo": "MirrorNetworking/Mirror",
+    "license": "MIT"
+   },
+   {
+    "repo": "lsalzman/enet",
+    "license": "MIT"
+   },
+   {
+    "repo": "ValveSoftware/GameNetworkingSockets",
+    "license": "BSD-3-Clause"
+   },
+   {
+    "repo": "colyseus/colyseus",
+    "license": "MIT"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "answer": "This is very doable. Expect a good search assistant, not a therapist, and expect it to be slow.\n\n**Setup**\n1. Back up the journal and turn on disk encryption. Keep the folder out of cloud sync.\n2. Export entries as plain text, one file per entry, named by date: `2023-04-17.txt`. Put the date on the first line too. This is what makes citations useful.\n3. Install Ollama, then download a chat model of about 7-9 billion parameters (a Qwen or Llama 4-bit version) and an embedding model such as `nomic-embed-text`. If it crawls, try a 3-4 billion model.\n4. Install AnythingLLM desktop, choose Ollama for both chat and embeddings, turn off telemetry, and add your folder.\n5. Once everything is downloaded, switch Wi-Fi off and check it still works. For certainty, use it that way.\n\nDon't pick any \"cloud\" model or API option, and don't turn on web search.\n\n**Asking well**\n\"What did I write about sleep in early 2022? Quote the lines and give each date.\" Ask about narrow topics and periods.\n\n**Pitfalls**\n- The assistant only reads a handful of passages per question. \"How have I changed over five years?\" will sound confident and miss most of it. Ask year by year and compare.\n- It can invent quotes or attach the wrong date. Open the cited entry before believing it.\n- Date filtering is weak; separate workspaces per year help.\n- The search index and chat history contain your journal. Protect and delete them as carefully as the original.\n- Handwritten pages need transcribing first.\n- Rereading hard periods can hurt. Go gently, and take anything heavy to your therapist.\n\nIf you only need to find entries, ordinary text search is faster and never makes things up.",
+  "projects": [
+   {
+    "repo": "ollama/ollama",
+    "license": "MIT"
+   },
+   {
+    "repo": "Mintplex-Labs/anything-llm",
+    "license": "MIT"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "answer": "Assume some email will trick the model, and design so that it can't matter much. The model reads; plain code decides; a person approves.\n\n1. Fetch emails with read-only access.\n2. Give one email to the model with no tools at all. It may only return fixed fields: supplier, item code, quantity, type of change, and the sentence it took them from. Validate with Pydantic.\n3. Check in Python: is the sender on your supplier list and does the email pass SPF/DKIM? Does that supplier sell that item? Is the quantity within a normal range? Reject anything else.\n4. Write proposals to a queue (SQLite is fine), not to the spreadsheet.\n5. Once a day, the person sees old value, new value, the quoted sentence and a link to the email, then approves or rejects.\n6. Only your code applies approved changes, keeping a change log and a dated backup.\n\nAllow only small operations such as \"add received stock\" or \"update delivery date\". No deleting rows, sending emails, changing prices or bank details, or opening links.\n\nFor cost, a small hosted model or a local one through Ollama is likely enough; test on real past emails.\n\nPitfalls:\n- Relying on \"ignore malicious instructions\" in the prompt. It helps a little and guarantees nothing.\n- Approval fatigue: highlight unusual changes and don't allow a blind \"approve all\".\n- Spreadsheet formula injection: treat text starting with =, +, - or @ as plain text.\n- Attachments: parse as few types as possible, never run macros.\n- Processing the same email twice: record message IDs.\n- Stale approvals: recheck the current value before applying.\n\nStart with a week where it only proposes, and compare with what you would have done.",
+  "projects": [
+   {
+    "repo": "pydantic/pydantic",
+    "license": "MIT"
+   },
+   {
+    "repo": "ollama/ollama",
+    "license": "MIT"
+   },
+   {
+    "repo": "567-labs/instructor",
+    "license": "MIT"
+   },
+   {
+    "repo": "streamlit/streamlit",
+    "license": "Apache-2.0"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "answer": "Build a small pipeline where raw files are never edited and every number can be regenerated by script.\n\n1. Decide the scope first: which councils, which years, what counts as a meeting. Write it down and check ethics and site terms.\n2. Collect. Look for an API or open data portal. Otherwise scrape with `rvest` plus `polite`, which respects robots.txt and pauses between requests. Keep a table with URL, council, date, download time and file checksum.\n3. Extract text with `pdftools`. If a page yields almost no text, treat it as scanned and OCR it with `tesseract`, using the right language data at about 300 dpi.\n4. Count with `quanteda`. Make a versioned dictionary of housing terms and phrases. Report mentions per 1,000 words and the share of meetings mentioning housing, not just raw counts.\n5. Validate. Hand-code a random sample of about 100 to 200 passages and report precision and recall. Check words in context for false hits such as \"House of Commons\".\n6. Reproducibility: use Git, `renv` for package versions, `targets` for the pipeline, and Quarto for the write-up.\n\nTimeline: month 1, scope and a pilot on 50 documents; month 2, full collection and OCR; month 3, dictionary and validation; month 4, analysis and writing. Run OCR overnight, saving each result.\n\nPitfalls:\n- Missing minutes are not random. Record gaps for each council.\n- OCR errors hide terms, so compare scanned and digital documents.\n- Attendance lists, addresses and repeated headers inflate counts.\n- Changing the dictionary after seeing results. Freeze it, and log later changes.\n- Minutes may contain names, so don't publish raw files without checking. Share code, URLs and checksums.\n- Back up to university storage.",
+  "projects": [
+   {
+    "repo": "ropensci/pdftools",
+    "license": "MIT"
+   },
+   {
+    "repo": "ropensci/tesseract",
+    "license": "Apache-2.0"
+   },
+   {
+    "repo": "quanteda/quanteda",
+    "license": "GPL-3.0"
+   },
+   {
+    "repo": "ropensci/targets",
+    "license": "MIT"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "answer": "Use AddaxAI (formerly EcoAssist), a point-and-click desktop app that runs offline and uses MegaDetector to find animals, people and vehicles. Install it and download all models while you have a good connection, then test with the network off.\n\n**Workflow**\n1. Copy cards into `site/camera/date` folders. Keep an untouched backup and never rename afterwards.\n2. Check camera clocks and log any errors.\n3. Run detection overnight. With a supported NVIDIA card, 40,000 images should take hours at most.\n4. Before trusting it, have someone hand-label 500-1,000 random images, including night shots. Compare, then choose the confidence threshold. Starting around 0.2 favours not losing animals.\n5. Run a species classifier only if one covers your region. SpeciesNet is broad; check its results on your own mammals.\n6. Volunteers review detections, ideally in Timelapse (free, Windows), with a short picture guide and an \"unsure\" option.\n7. Group images into independent events (e.g. 30 minutes apart) before analysis.\n\n**Where it goes wrong**\n- Small, distant, partly hidden or night-time animals get missed. Spot-check a sample of \"empty\" frames every batch.\n- Vegetation or rocks trigger repeated false positives. Use repeat-detection removal.\n- Classifiers confidently pick the wrong similar species, or one that doesn't live there.\n- Accuracy varies by camera site, so missed detections can bias occupancy estimates.\n- Volunteers accept suggestions too readily. Have two people check a subset.\n- Photos of people need a privacy rule.\n\nRecord model versions and thresholds. Note that some MegaDetector weights carry different licences (including AGPL) from the code.",
+  "projects": [
+   {
+    "repo": "PetervanLunteren/AddaxAI",
+    "license": "MIT"
+   },
+   {
+    "repo": "agentmorris/MegaDetector",
+    "license": "MIT"
+   },
+   {
+    "repo": "google/cameratrapai",
+    "license": "Apache-2.0"
+   },
+   {
+    "repo": "microsoft/CameraTraps",
+    "license": "MIT"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "answer": "Fix access first, in this order. Buy little and keep it simple.\n\n**This week**\n1. Close the leavers' accounts: email, files, finance, bank, social media, website. Suspend email first rather than delete. Change every shared password they could see, starting with email, banking and admin.\n2. Turn on two-step verification for email and admin accounts, then everyone. An authenticator app is better than texts. Print recovery codes and lock them away.\n3. Make sure two trusted people hold admin access.\n\n**This month**\n4. A password manager. Use Bitwarden's hosted service (ask about charity discounts). Create shared collections by team: finance, social media, office. Import the spreadsheet, change those passwords, then delete it, including copies and old versions. Vaultwarden is a free self-hosted alternative, but then you must patch, back up and rescue it, which is risky part-time.\n5. A one-page joiners and leavers checklist, plus a list of every account and who owns it. Review quarterly.\n\n**Next**\n6. If you don't already use them, check the charity offers for Google Workspace or Microsoft 365, and use that login for other services where possible. One switch then closes much of a leaver's access.\n7. Automatic updates, disk encryption and screen locks on laptops.\n8. A backup of important files that is separate from the live copy, with a test restore.\n\n**Bringing staff along**\nRun a 20-minute session, install the browser extension with them, and move one team first. Sell it as \"no more hunting for passwords\".\n\n**Pitfalls**\n- Forgotten master passwords: set up account recovery beforehand.\n- Accounts registered to personal emails.\n- Removing someone from the manager doesn't change passwords they already know.\n- Building single sign-on servers you can't maintain.\n\nThe UK's NCSC has a free small charity guide, if you're in Britain.",
+  "projects": [
+   {
+    "repo": "bitwarden/clients",
+    "license": "GPL-3.0"
+   },
+   {
+    "repo": "dani-garcia/vaultwarden",
+    "license": "AGPL-3.0"
+   },
+   {
+    "repo": "keepassxreboot/keepassxc",
+    "license": "GPL-3.0"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "answer": "Right now, treat the key as stolen. Public repositories are scanned by bots within minutes.\n\n1. Revoke it at the provider and create a new one. Do this before anything else, even if something breaks briefly.\n2. Put the new key in an environment variable or GitHub Actions secret, never in code.\n3. Check the provider's usage, billing and access logs as far back as they go. Look for unknown activity, new users, new keys or new resources, and remove them.\n4. If there is misuse or personal data could have been reached, contact the provider and check your legal duties to report it; some deadlines are very short.\n5. Write down what happened and when.\n\nDeleting the file does not remove the key from history. You can rewrite history with git-filter-repo, but forks, clones and cached views may keep it. Revoking is what protects you; rewriting is optional cleanup.\n\nStop it happening again:\n- Turn on GitHub secret scanning and push protection (free for public repositories).\n- Run Gitleaks as a pre-commit hook on all three machines, and as a GitHub Action.\n- Scan your whole history once with Gitleaks or TruffleHog, and rotate anything else you find.\n- Add `.env` to `.gitignore` and commit a `.env.example` with fake values.\n- Require two-factor login, and give each key the smallest permissions and a spending limit.\n\nPitfalls:\n- Hooks can be skipped or not installed, so keep the server-side checks too.\n- Push protection mainly knows common key formats; custom secrets can slip through.\n- If you do rewrite history, everyone must re-clone, or the old commits can come back.",
+  "projects": [
+   {
+    "repo": "gitleaks/gitleaks",
+    "license": "MIT"
+   },
+   {
+    "repo": "trufflesecurity/trufflehog",
+    "license": "AGPL-3.0"
+   },
+   {
+    "repo": "newren/git-filter-repo",
+    "license": "MIT"
+   },
+   {
+    "repo": "pre-commit/pre-commit",
+    "license": "MIT"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "answer": "One rule matters most: every order goes into one system before anyone says \"yes\".\n\nI would start with hosted Baserow, an online database you use in the tablet's browser. Its free tier may be enough; check current limits and prices (some features, such as the calendar view, are paid).\n\nSet up:\n- An Orders table: pickup date and time, product, size, flavour, allergens, name, phone, deposit, status, who took it.\n- A Days table with your maximum number of wedding cakes per day. Link each order to a day, count them, and show \"FULL\" when the limit is reached.\n- A view of upcoming orders sorted by pickup date.\n- A simple form for entering orders.\n\nThe software may warn rather than block, so staff must check the day before confirming. Confirm wedding cakes in writing.\n\nPrivacy:\n- Choose EU hosting, confirm where the data is stored, and sign the provider's data processing agreement.\n- Collect only what you need. Allergy details can count as health data, so record them only with the customer's clear agreement, for that order.\n- Give each staff member a login, turn on two-step sign-in where offered, and lock the tablet.\n- Publish a short privacy notice and delete old contact details on a set schedule. Keep invoices as long as tax law requires.\n\nPitfalls:\n- Orders left in text or social inboxes. Name one person to check them daily.\n- No internet. Print the week's orders every Monday.\n- Self-hosting to save money. Updates and backups become your job.\n- Never testing exports. Download a copy monthly.\n\nRun it alongside your current method for one week, and first enter every existing booking to catch clashes. If you'd rather just have a calendar, hosted Nextcloud from an EU provider is another option.",
+  "projects": [
+   {
+    "repo": "baserow/baserow",
+    "license": "MIT"
+   },
+   {
+    "repo": "nextcloud/server",
+    "license": "AGPL-3.0"
+   },
+   {
+    "repo": "gristlabs/grist-core",
+    "license": "Apache-2.0"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "answer": "Use Manim Community, a Python library made for exactly this. Render videos on your own computer and take only the MP4s to school, where they should play in PowerPoint or a browser with nothing installed. If you only have the locked laptop, ask IT before installing anything, or try a browser notebook such as Google Colab, if school policy allows.\n\n**First month, two hours a week**\n1. Install Manim and run the tutorial scene.\n2. Learn `Square`, `Rectangle`, `Text` and `Transform`.\n3. Build completing the square: an x by x square, a b by x rectangle split into two halves, move one half underneath, then drop in the missing (b/2) by (b/2) corner. Update the algebra at each step.\n4. Tidy it, try it on a class, and save it as your template.\n\nAfter that, aim for one short clip every week or two, 30 to 90 seconds each.\n\n**Tips**\n- Render with `-ql` while drafting and `-qh` for the final version.\n- `MathTex` needs a LaTeX installation (MiKTeX works). Start with `Text` if that slows you down.\n- `TransformMatchingTex` makes equation steps move nicely.\n- Put pauses between steps, or export several short clips so you can stop and ask what comes next.\n\n**Pitfalls**\n- Don't confuse Manim Community with the original `3b1b/manim`; their code differs, and many online examples are for the other one or are outdated.\n- Chasing polish eats your two hours.\n- The geometric picture assumes b is positive; say so, and handle negative b separately.\n- If coding becomes a burden, GeoGebra sliders do much of this in a browser, though its licence restricts commercial use.",
+  "projects": [
+   {
+    "repo": "ManimCommunity/manim",
+    "license": "MIT"
+   },
+   {
+    "repo": "3b1b/manim",
+    "license": "MIT"
+   },
+   {
+    "repo": "motion-canvas/motion-canvas",
+    "license": "MIT"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "answer": "Use LoRa at 868 MHz. It is licence-free in the UK within power and airtime limits, and 3 km is realistic with a clear-ish path.\n\n**Kit**\nTwo identical low-power boards, for example RAK4631 (nRF52840 plus SX1262). The allotment node has the sensors and battery; the home node is mains powered and passes readings on by USB or Wi-Fi.\n\n**Software, two routes**\n- Meshtastic: flash, configure, connect an I2C sensor such as a BME280. Little code, but limited sensor choice and more radio chatter.\n- Your own Arduino sketch with RadioLib: wake, read, send a few bytes, sleep. More work, best battery life and full control.\n\nThe Things Network only helps if a gateway reaches your plot; check its map.\n\n**Range**\nTest before building enclosures: walk one board out to the allotment. Height matters more than power. Mount antennas high, vertical and outdoors, and keep the cable short.\n\n**Legal**\nCheck Ofcom's IR 2030 for your sub-band. Commonly 25 mW ERP and 1% duty cycle at 868.0-868.6 MHz. Set the region correctly and count antenna gain.\n\n**Power**\nSend every 15-30 minutes. Sleep current decides everything: switch off sensor power and remove LEDs. Many dev boards waste milliamps, so measure yours. At an average 0.2 mA, six months uses about 900 mAh, so a 3000 mAh cell has good margin. A small solar panel is optional.\n\n**Pitfalls**\n- Never charge ordinary lithium-ion below 0°C. For no charging, use lithium AA cells with a suitable regulator.\n- Never transmit without the antenna.\n- Condensation: vented sensor shield, sealed electronics box, cable entry underneath.\n- Soil moisture probes corrode; use capacitive ones and seal the edges.\n- Send battery voltage, and alert yourself if readings stop.",
+  "projects": [
+   {
+    "repo": "meshtastic/firmware",
+    "license": "GPL-3.0"
+   },
+   {
+    "repo": "jgromes/RadioLib",
+    "license": "MIT"
+   }
+  ]
+ }
+]
