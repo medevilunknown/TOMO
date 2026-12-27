@@ -5,9 +5,10 @@
 **Setups**
 - `none`: Claude Code without additions.
 - `tomo`: the TOMO skill with its search.
-- `loop`: the TOMO skill and `skills/engineering/build-loop`.
+- `loop`: the TOMO skill and `skills/engineering/build-loop`. The AI decides by itself whether to use them.
+- `loop-on`: the same, plus one standing line: "Before you change code, load the build-loop skill and follow it."
 
-The request is the same in all three. It never mentions TOMO or a skill, so the AI must decide by itself to use one.
+The request is the same in all setups and never mentions TOMO or a skill. `loop-on` was added after a trial on a throwaway task in which the AI used no skill, and before any scored run.
 
 **Cases**
 - Two separate AI agents wrote the requests, the starting projects and the hidden tests. They were told not to look at TOMO.
@@ -17,9 +18,9 @@ The request is the same in all three. It never mentions TOMO or a skill, so the 
 
 **Scoring**
 - Only hidden tests decide. No AI judges. The score of a run is the weighted share of checks that pass.
-- First run: Claude Sonnet, 6 cases, 3 setups, 3 repeats, 54 runs in random order.
+- First run: Claude Sonnet, 6 cases, 4 setups, 2 repeats, 48 runs in random order.
 - Main result: the average score difference per case, against `none`. The 90% interval comes from drawing the cases again.
-- "Helps" needs a gain of at least 0.05 and an interval above zero. "Harms" is the reverse. Anything else is "no clear difference".
+- "Helps" needs a gain of at least 0.05 (on a scale from 0 to 1) and an interval above zero. "Harms" is the reverse. Anything else is "no clear difference".
 - Also reported: perfect runs, time, tokens, cost at list price, and how often a skill was used.
 
 **Honesty**

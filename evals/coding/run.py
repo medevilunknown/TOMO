@@ -18,7 +18,10 @@ ARMS = {
     "none": [],
     "tomo": ["skills/tomo"],
     "loop": ["skills/tomo", "skills/engineering/build-loop"],
+    "loop-on": ["skills/tomo", "skills/engineering/build-loop"],
 }
+# One standing line, as a person could put in their own instructions file.
+STANDING = {"loop-on": "Before you change code, load the build-loop skill and follow it."}
 SKIP = shutil.ignore_patterns("__pycache__", "*.pyc", "drafts", ".DS_Store")
 SHIPPED = {"current-practice", "reel-continuity"}  # private skills of the owner never go into a test
 CLEAN = ("PATH", "HOME", "USER", "LOGNAME", "LANG", "LC_ALL", "TMPDIR", "SHELL")
@@ -145,6 +148,8 @@ def trial(job):
         cmd = ["claude", "-p", "--model", a.model, "--setting-sources", "", "--strict-mcp-config", "--no-session-persistence",
                "--tools", "Bash,Read,Write,Edit,Glob,Grep,Skill", "--permission-mode", "acceptEdits", "--allowedTools", "Skill",
                "--settings", json.dumps(settings), "--max-budget-usd", str(a.max_usd), "--output-format", "stream-json", "--verbose"]
+        if arm in STANDING:
+            cmd += ["--append-system-prompt", STANDING[arm]]
         if ARMS[arm]:
             cmd += ["--plugin-dir", str(plugins / arm)]
         t0 = time.time()
@@ -198,7 +203,7 @@ def run(a):
     (out / "transcripts").mkdir(exist_ok=True)
     meta = {"model": a.model, "repeats": a.repeats, "claude_code": subprocess.run(["claude", "--version"], capture_output=True, text=True).stdout.strip(),
             "python": sys.version.split()[0], "cases": {c: digest(CASES / c) for c in names},
-            "arms": {m: digest(*[REPO / p for p in ARMS[m]]) for m in arms}, "runner": digest(__file__)}
+            "standing": STANDING, "arms": {m: digest(*[REPO / p for p in ARMS[m]]) for m in arms}, "runner": digest(__file__)}
     old = out / "meta.json"
     if old.exists() and json.loads(old.read_text()) != meta:
         sys.exit("The cases, skills, runner or model changed since this run started. Use a new --out folder.")
@@ -263,7 +268,7 @@ def report(path):
     line("runs that used a skill", lambda ts: sum(bool(t["skills"]) for t in ts), "%9d")
     line("runs that searched TOMO", lambda ts: sum(t["tomo_searches"] > 0 for t in ts), "%9d")
     print()
-    for m, b in (("tomo", "none"), ("loop", "none"), ("loop", "tomo")):
+    for m, b in (("tomo", "none"), ("loop", "none"), ("loop-on", "none"), ("loop-on", "tomo")):
         if m in arms and b in arms:
             d = difference(trials, m, b)
             print("%s against %s: %+.3f (90%% interval %+.3f to %+.3f): %s" % ((m, b) + d + (verdict(*d),)))
@@ -280,7 +285,7 @@ def main():
     r.add_argument("--model", default="claude-sonnet-5-6")
     r.add_argument("--cases", nargs="*")
     r.add_argument("--arms", nargs="*", choices=list(ARMS))
-    r.add_argument("--repeats", type=int, default=3)
+    r.add_argument("--repeats", type=int, default=2)
     r.add_argument("--jobs", type=int, default=4)
     r.add_argument("--timeout", type=int, default=1200)
     r.add_argument("--max-usd", type=float, default=2.0)
