@@ -31,6 +31,8 @@ KIND_WORDS = {
     "paper": ("research-paper",), "collection": ("collection",), "term": ("terminology", "technique"), "technique": ("technique",),
 }
 WORD = re.compile(r"[^\W_]+(?:\+\+|#)?", re.UNICODE)
+# "5 km" is a distance. Without this, the 5 would match version numbers in names.
+DISTANCE = re.compile(r"\b[0-9]+(?:[.,][0-9]+)? *(?:km|kilomet(?:er|re)s?|miles?)\b", re.ASCII)
 BUDGETS = {"minimal": 500, "balanced": 1500, "deep": 6000}
 
 
@@ -122,7 +124,7 @@ class Index:
     # -- query understanding -------------------------------------------------
     def parse(self, query):
         """Return ({token: weight}, wanted types, notes about corrections, every token said)."""
-        raw = tokens(str(query)[:600])
+        raw = tokens(DISTANCE.sub("km", str(query)[:600].lower()))
         out, notes, i = {}, [], 0
         while i < len(raw):
             hit = next((n for n in (3, 2, 1) if tuple(raw[i:i + n]) in self.synonyms and len(raw[i:i + n]) == n), 0)

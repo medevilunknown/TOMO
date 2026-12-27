@@ -25,6 +25,7 @@
 
 - An entry of type research paper, asset or integration no longer breaks `tomo build`
 - Typing the exact name of an entry now shows it first
+- A distance such as "within 5 km" no longer matches version numbers in names
 - "Speech to text" and "text to speech" no longer give the same results
 
 ### Changed

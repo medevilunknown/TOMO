@@ -874,6 +874,8 @@
   aliases:
     - store locations in database
     - find places nearby
+    - distance between two places
+    - shops within a distance
     - spatial database
   repo: postgis/postgis
   limitations:
