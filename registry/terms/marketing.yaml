@@ -1,0 +1,26 @@
+- id: term.call-to-action
+  type: terminology
+  name: Call to action
+  summary: The one thing you ask people to do next.
+  category: marketing
+  subcategory: content
+  aliases:
+    - cta
+    - button text landing page
+  verification_status: unverified
+  relations:
+    related_to:
+      - marketing.launch.positioning-statement
+
+- id: term.social-proof
+  type: terminology
+  name: Social proof
+  summary: Evidence that other people use or trust something.
+  category: marketing
+  subcategory: content
+  aliases:
+    - testimonials
+  verification_status: unverified
+  relations:
+    related_to:
+      - marketing.launch.positioning-statement

@@ -1,0 +1,346 @@
+- id: workflow.cinematic-website
+  type: workflow
+  name: Cinematic website
+  summary: Build a landing page with a story, 3D and motion that stays fast and usable.
+  category: design
+  subcategory: workflow
+  aliases:
+    - 3d website
+    - award style landing page
+    - animated landing page
+  stages:
+    - name: Story
+      do: Write what the visitor should feel and do
+      use:
+        - creative.cinematography.storyboarding
+        - marketing.launch.positioning-statement
+    - name: Direction
+      do: Choose type, colour and one signature idea
+      use:
+        - design.systems.distinctive-visual-direction
+    - name: Scene
+      do: Build the 3D part with a still fallback
+      check: The page makes sense without it
+      use:
+        - project.three-js
+        - project.react-three-fiber
+    - name: Motion
+      do: Add coordinated movement
+      check: Scrolling stays under the visitor's control
+      use:
+        - project.gsap
+        - design.motion.scroll-driven-animation
+    - name: Speed
+      do: Measure on a mid-range phone
+      use:
+        - development.frontend.interaction-performance
+        - project.lighthouse
+    - name: Access
+      do: Check keyboard, contrast and reduced motion
+      use:
+        - design.accessibility.keyboard-and-focus
+  done_when:
+    - The page is complete without scripts, fast on a phone and usable by keyboard
+  verification_status: unverified
+
+- id: workflow.product-commercial
+  type: workflow
+  name: AI product commercial
+  summary: Make a cinematic product commercial from message to final cut.
+  category: creative
+  subcategory: workflow
+  aliases:
+    - i want to create a cinematic product commercial using ai
+    - product ad video
+    - ai commercial
+  stages:
+    - name: Message
+      do: Choose one promise you can prove
+      use:
+        - marketing.launch.positioning-statement
+    - name: Board
+      do: List shots with camera and light
+      use:
+        - creative.cinematography.storyboarding
+        - creative.video-generation.camera-movement-language
+    - name: Stills
+      do: Make and approve key frames
+      check: The label matches the real product
+      use:
+        - creative.product.realistic-product-image
+        - creative.product.product-hero-shot
+        - prompt.creative.product-key-frame
+    - name: Clips
+      do: Animate one move per frame
+      use:
+        - creative.video-generation.image-to-video
+        - prompt.creative.shot-to-video
+        - model.ltx-2-5
+    - name: Edit
+      do: Cut, grade and add sound
+      use:
+        - creative.cinematography.color-grading
+        - creative.audio.sound-design-layers
+        - project.kdenlive
+    - name: Check
+      do: Compare continuity and claims
+      check: Every claim is true
+      use:
+        - skill.reel-continuity
+  done_when:
+    - Approved stills, a cut that works muted and a list of generation settings
+  verification_status: unverified
+
+- id: workflow.multiplayer-mobile-game
+  type: workflow
+  name: Multiplayer mobile game
+  summary: Go from core loop to a tested online build for phones.
+  category: gaming
+  subcategory: workflow
+  aliases:
+    - i want to build a multiplayer game with satisfying combat stylized graphics and optimized performance for
+      mobile
+    - online mobile game
+    - multiplayer combat game
+  stages:
+    - name: Loop
+      do: Prove the fun with grey boxes
+      use:
+        - gaming.design.core-loop
+    - name: Engine
+      do: Choose by team skill, target device and networking
+      use:
+        - project.godot
+        - project.flame
+        - project.phaser
+    - name: Feel
+      do: Tune one attack
+      check: Input delay was checked first
+      use:
+        - gaming.game-feel.combat-game-feel
+        - skill.game-feel-review
+    - name: Network
+      do: Add server authority and prediction
+      check: Tested with added delay
+      use:
+        - gaming.multiplayer.client-side-prediction
+        - project.nakama
+        - project.colyseus
+    - name: Style
+      do: Choose a cheap, clear look
+      use:
+        - term.stylized-rendering
+    - name: Budget
+      do: Measure on the weakest phone
+      use:
+        - gaming.optimization.frame-budget
+    - name: Playtest
+      do: Watch new players on real phones
+      use:
+        - gaming.design.playtesting
+  done_when:
+    - Two phones can finish a match on a poor connection within the frame budget
+  verification_status: unverified
+
+- id: workflow.improve-codebase
+  type: workflow
+  name: Improve an existing codebase
+  summary: Understand first, then fix what matters with tests in place.
+  category: development
+  subcategory: workflow
+  aliases:
+    - help me improve my existing codebase
+    - improve my project
+    - fix legacy project
+  stages:
+    - name: Map
+      do: Draw the project and follow one request
+      use:
+        - project.revim
+        - development.practice.codebase-orientation
+        - skill.codebase-explainer
+    - name: Versions
+      do: Record exact versions and unsupported parts
+      use:
+        - skill.current-practice
+        - harness.modernize
+    - name: Safety
+      do: Add tests around the main journeys
+      check: They fail when the code is broken
+      use:
+        - harness.test
+    - name: Review
+      do: Check access, secrets and dependencies
+      use:
+        - security.practice.object-level-authorization
+        - security.practice.dependency-hygiene
+    - name: Speed
+      do: Profile one slow journey
+      use:
+        - skill.performance-investigator
+    - name: Plan
+      do: Rank the work by risk and effort
+      use:
+        - skill.technical-debt
+  done_when:
+    - A ranked list with evidence, and the first item finished and tested
+  verification_status: unverified
+
+- id: workflow.launch-an-app
+  type: workflow
+  name: Launch an app
+  summary: Prepare, release and watch a public launch.
+  category: development
+  subcategory: workflow
+  aliases:
+    - release my app
+    - go live
+    - app launch plan
+  stages:
+    - name: Promise
+      do: Write who it is for
+      use:
+        - marketing.launch.positioning-statement
+    - name: First use
+      do: Shorten the way to a first result
+      use:
+        - skill.onboarding-design
+    - name: Ready
+      do: Work through reliability and rollback
+      check: Restore was practised
+      use:
+        - skill.launch-readiness
+    - name: Small
+      do: Release to a small group
+      use:
+        - term.canary-release
+    - name: Watch
+      do: Follow errors and activation
+      use:
+        - term.activation
+        - project.sentry
+    - name: Learn
+      do: Group feedback into themes
+      use:
+        - skill.review-mining
+  done_when:
+    - A rollback was practised and someone watches the first day
+  verification_status: unverified
+
+- id: workflow.local-ai-from-zero
+  type: workflow
+  name: Local AI from zero
+  summary: Choose, install and test a local model that fits your computer.
+  category: ai-agents
+  subcategory: workflow
+  aliases:
+    - run ai locally for beginners
+    - first local model
+    - offline ai
+  stages:
+    - name: Goal
+      do: Pick one task and five test questions
+    - name: Fit
+      do: Run tomo setup recommend
+      check: The estimate leaves free memory
+      use:
+        - ai-agents.local.quantization
+    - name: Install
+      do: Install one runner
+      use:
+        - project.ollama
+        - project.llama-cpp
+    - name: Test
+      do: Compare two model sizes on your questions
+      use:
+        - ai-agents.evaluation.prompt-regression-evaluation
+    - name: Connect
+      do: Add an editor or chat window
+      use:
+        - project.continue
+        - project.open-webui
+  done_when:
+    - The chosen model answers your five questions well enough without a connection
+  verification_status: unverified
+
+- id: workflow.document-assistant
+  type: workflow
+  name: Assistant for your documents
+  summary: Build an assistant that answers from your own files with sources.
+  category: ai-agents
+  subcategory: workflow
+  aliases:
+    - chat with my pdf
+    - rag app
+    - company knowledge bot
+  stages:
+    - name: Questions
+      do: Collect real questions and right answers
+    - name: Parse
+      do: Turn files into clean text
+      check: Tables survive
+      use:
+        - project.docling
+        - project.markitdown
+    - name: Search
+      do: Combine keywords and embeddings
+      use:
+        - model.bge-m3
+        - project.pgvector
+        - ai-agents.retrieval.retrieval-augmented-generation
+    - name: Answer
+      do: Answer only from found passages
+      check: Every claim links to a passage
+    - name: Protect
+      do: Treat documents as data and respect access rights
+      use:
+        - ai-agents.safety.prompt-injection-isolation
+    - name: Measure
+      do: Test search and answers separately
+      use:
+        - project.ragas
+  done_when:
+    - Known questions find the right passage, and unknown ones get an honest no
+  verification_status: unverified
+
+- id: workflow.short-video
+  type: workflow
+  name: Short vertical video
+  summary: Plan, cut and caption a video for Reels, Shorts or TikTok.
+  category: creative
+  subcategory: workflow
+  aliases:
+    - make a reel
+    - youtube shorts
+    - tiktok video
+    - viral video
+  stages:
+    - name: Hook
+      do: Write three honest openings
+      use:
+        - creative.short-form-video.hook-and-payoff
+    - name: Shots
+      do: Plan shots that cut on movement
+      use:
+        - creative.short-form-video.match-on-action
+    - name: Cut
+      do: Remove everything that repeats
+      use:
+        - creative.short-form-video.visual-pacing
+    - name: Sound
+      do: Add ambience, effects and music
+      use:
+        - creative.audio.sound-design-layers
+    - name: Captions
+      do: Add and correct captions
+      check: Readable without sound
+      use:
+        - creative.short-form-video.caption-timing
+        - project.whisperx
+    - name: Check
+      do: Watch on a phone
+      use:
+        - skill.reel-continuity
+  done_when:
+    - The point is clear without sound and the promise of the opening is kept
+  verification_status: unverified

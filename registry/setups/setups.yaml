@@ -1,0 +1,1064 @@
+- id: setup.macbook-air-m2-coding
+  type: setup
+  name: MacBook Air M2 coding
+  summary: Private coding help on an Apple Silicon laptop with a small local model.
+  category: development
+  subcategory: setup
+  aliases:
+    - macbook m2
+    - offline coding model for my macbook
+    - i want an offline coding model for my macbook
+    - local ai on mac
+    - local offline apple silicon programming
+  goals:
+    - Code help without sending code away
+    - Working without a connection
+  hardware:
+    os:
+      - macos
+    min_ram_gb: 8
+    gpu: apple
+    assumption: Written for 8 to 16 GB of unified memory. A model must fit beside your other apps.
+  required_software:
+    - VS Code or another editor
+    - Ollama
+  install:
+    - Check unified memory and free disk space.
+    - Install Ollama from its official site.
+    - Pull a small code model such as qwen2.5-coder:1.5b, or 7b with 16 GB.
+    - Connect the editor extension to http://localhost:11434.
+  verify:
+    - Turn off Wi-Fi and ask for a small function.
+    - Watch memory pressure in Activity Monitor.
+  remove:
+    - ollama rm qwen2.5-coder:1.5b
+    - Remove the app and the ~/.ollama folder
+  limitations:
+    - Small models make more mistakes than hosted ones.
+    - A fanless laptop slows down when it stays hot.
+  cost: free
+  cost_note: No subscription. Uses disk space and battery.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.ollama
+      - project.continue
+      - model.qwen2-5-coder-1-5b-instruct
+      - model.qwen2-5-coder-7b-instruct
+  optional_software:
+    - 'Original suggestion: Local · VS Code + Ollama + a small code model such as Qwen2.5-Coder 1.5B'
+    - Continue extension
+    - Open WebUI
+  config: |-
+    ollama pull qwen2.5-coder:1.5b
+    ollama run qwen2.5-coder:1.5b "Explain what a mutex is"
+  tags:
+    - original-recipe
+  variables:
+    project: Your computer, limits and goal
+  prompt: Adapt this candidate setup to {{project}}. Use the modernize playbook. Check unified memory and free disk.
+    Obtain an approved model revision, bind locally, then connect an editor client. Start with one file and disable
+    remote fallback. List prerequisites, costs, privacy, fallback and rollback. Do not install anything.
+  checks:
+    - Run a fixture offline and record peak memory, latency and test result.
+  sources:
+    - url: https://ollama.com/
+
+- id: setup.low-memory-laptop
+  type: setup
+  name: Low-memory laptop
+  summary: Useful AI on a computer with 8 GB of memory.
+  category: ai-agents
+  subcategory: setup
+  aliases:
+    - old laptop
+    - 8gb ram
+    - weak computer
+    - low end pc ai
+  goals:
+    - Short questions, summaries and small code tasks
+  hardware:
+    os:
+      - any
+    min_ram_gb: 8
+    gpu: none
+    assumption: About 3 GB must remain free for the system and a browser.
+  required_software:
+    - Ollama or llama.cpp
+  install:
+    - Close heavy apps.
+    - Install one local runner.
+    - Start with a model under one billion parameters, then try a larger one.
+  verify:
+    - Ask for a five-line summary of a text you know.
+    - Check that the system does not swap constantly.
+  remove:
+    - ollama rm qwen3:0.6b
+  limitations:
+    - Long documents and hard reasoning will fail often.
+  cost: free
+  cost_note: No subscription.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.ollama
+      - project.llama-cpp
+      - model.qwen3-0-6b
+      - model.gemma-4-e2b-it
+  optional_software:
+    - A hosted free tier for hard tasks
+  config: ollama pull qwen3:0.6b
+
+- id: setup.cpu-only
+  type: setup
+  name: CPU-only system
+  summary: Local models on a computer without a suitable graphics card.
+  category: ai-agents
+  subcategory: setup
+  aliases:
+    - no gpu
+    - run ai without graphics card
+    - cpu inference
+  goals:
+    - Offline text and transcription
+  hardware:
+    os:
+      - linux
+      - windows
+      - macos
+    min_ram_gb: 16
+    gpu: none
+    assumption: Speed depends on memory bandwidth more than on core count.
+  required_software:
+    - llama.cpp or Ollama
+  install:
+    - Install llama.cpp from its releases page or a package manager.
+    - Download a 4-bit GGUF file from the model's publisher.
+    - Start the local server.
+  verify:
+    - Open http://127.0.0.1:8080 and send a prompt.
+  remove:
+    - Delete the program folder and the model file
+  limitations:
+    - Large models are slow. Expect to wait.
+  cost: free
+  cost_note: No subscription.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.llama-cpp
+      - project.whisper-cpp
+      - model.qwen3-4b
+  optional_software:
+    - whisper.cpp
+  config: llama-server -m model.gguf -c 4096 --host 127.0.0.1
+
+- id: setup.windows-gaming-pc
+  type: setup
+  name: Windows gaming PC
+  summary: Use a gaming graphics card for local text and image models.
+  category: ai-agents
+  subcategory: setup
+  aliases:
+    - gaming pc ai
+    - rtx local ai
+    - windows local llm
+  goals:
+    - Local chat, coding help and images
+  hardware:
+    os:
+      - windows
+    min_ram_gb: 16
+    gpu: nvidia
+    assumption: Assumes an NVIDIA card with at least 8 GB of video memory and a current driver.
+    min_vram_gb: 8
+  required_software:
+    - Ollama
+    - ComfyUI
+  install:
+    - Update the graphics driver.
+    - Install Ollama for Windows.
+    - Install ComfyUI from its official release.
+    - Run one model at a time.
+  verify:
+    - Watch nvidia-smi while a prompt runs and confirm that video memory is used.
+  remove:
+    - Uninstall both programs and delete their model folders
+  limitations:
+    - Games and models compete for video memory.
+  cost: free
+  cost_note: No subscription. Higher power use.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.ollama
+      - project.comfyui
+      - model.qwen3-8b
+      - model.z-image-turbo
+  optional_software:
+    - Open WebUI
+    - Continue extension
+  config: |-
+    nvidia-smi
+    ollama pull qwen3:8b
+
+- id: setup.apple-silicon-workstation
+  type: setup
+  name: Apple Silicon workstation
+  summary: Run larger local models on a Mac with a lot of unified memory.
+  category: ai-agents
+  subcategory: setup
+  aliases:
+    - mac studio ai
+    - m3 max llm
+    - mlx setup
+  goals:
+    - Private work with larger models
+  hardware:
+    os:
+      - macos
+    min_ram_gb: 32
+    gpu: apple
+    assumption: Unified memory is shared, so leave at least 8 GB for the system.
+  required_software:
+    - mlx-lm or Ollama
+  install:
+    - Create a virtual environment.
+    - Install mlx-lm with pip.
+    - Run a 4-bit model from a trusted publisher.
+  verify:
+    - Compare your own test prompts with a smaller model.
+  remove:
+    - Delete the virtual environment and the cached models
+  limitations:
+    - Not every new model is supported on the first day.
+  cost: free
+  cost_note: No subscription.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.mlx-lm
+      - project.mlx
+      - project.ollama
+      - model.gpt-oss-20b
+      - model.qwen4-35b-a3b
+  optional_software:
+    - Open WebUI
+  config: |-
+    python -m pip install mlx-lm
+    mlx_lm.generate --model <publisher/model> --prompt "Hello"
+
+- id: setup.nvidia-workstation
+  type: setup
+  name: NVIDIA workstation
+  summary: Serve models to several people or agents from one Linux machine.
+  category: ai-agents
+  subcategory: setup
+  aliases:
+    - serve llm for team
+    - rtx 4090 server
+    - local ai server
+  goals:
+    - A shared private model server
+  hardware:
+    os:
+      - linux
+    min_ram_gb: 32
+    gpu: nvidia
+    assumption: Assumes 24 GB of video memory or more and a supported CUDA driver.
+    min_vram_gb: 24
+  required_software:
+    - vLLM or llama.cpp
+  install:
+    - Install the driver and check nvidia-smi.
+    - Install vLLM in its own environment.
+    - Serve one model on the local network only.
+  verify:
+    - Send one request to /v1/models, then several at once, and record errors.
+  remove:
+    - Stop the service and delete the environment and model cache
+  limitations:
+    - An open port gives everyone on the network access. Add authentication before sharing.
+  cost: free
+  cost_note: No subscription. Notable power use.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.vllm
+      - project.llama-cpp
+      - project.langfuse
+      - model.qwen3-8b
+      - model.gpt-oss-20b
+  optional_software:
+    - Langfuse
+    - Open WebUI
+  config: vllm serve Qwen/Qwen3-8B --host 127.0.0.1 --max-model-len 8192
+
+- id: setup.amd-workstation
+  type: setup
+  name: AMD workstation
+  summary: Local models on an AMD graphics card.
+  category: ai-agents
+  subcategory: setup
+  aliases:
+    - amd gpu ai
+    - rocm llm
+    - radeon local ai
+  goals:
+    - Local chat and coding help
+  hardware:
+    os:
+      - linux
+      - windows
+    min_ram_gb: 16
+    gpu: amd
+    assumption: Support depends on the exact card. Check the current ROCm or Vulkan support list first.
+    min_vram_gb: 8
+  required_software:
+    - llama.cpp or Ollama
+  install:
+    - Check your card in the runner's support list.
+    - Install the current driver.
+    - Try the Vulkan build of llama.cpp if ROCm does not support the card.
+  verify:
+    - Read the start-up log and confirm that layers are placed on the graphics card.
+  remove:
+    - Delete the program folder and the model files
+  limitations:
+    - Fewer tools are tested on AMD than on NVIDIA.
+  cost: free
+  cost_note: No subscription.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.llama-cpp
+      - project.ollama
+      - model.qwen3-8b
+  config: llama-server -m model.gguf -ngl 99 --host 127.0.0.1
+
+- id: setup.zero-subscription
+  type: setup
+  name: Zero-subscription setup
+  summary: A complete coding setup without a monthly payment.
+  category: development
+  subcategory: setup
+  aliases:
+    - free ai coding
+    - no subscription
+    - suggest a low-cost ai development setup
+    - cheap ai setup
+    - low budget ai development
+  goals:
+    - Coding help at no fixed cost
+  hardware:
+    os:
+      - any
+    min_ram_gb: 16
+    gpu: any
+    assumption: Local models are used by default. Hosted free tiers change often, so check their limits.
+  required_software:
+    - Git
+    - Ollama
+    - Aider, OpenCode or the Continue extension
+  install:
+    - Install a local model that fits your memory.
+    - Install one coding tool.
+    - Point it to the local model.
+    - Work in a branch.
+  verify:
+    - Ask for one small change with a test and read the difference.
+  remove:
+    - Remove the tool, the model and its configuration file
+  limitations:
+    - Expect more corrections than with paid models.
+  cost: free
+  cost_note: No fixed cost.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.ollama
+      - project.aider
+      - project.opencode
+      - project.continue
+      - model.qwen2-5-coder-7b-instruct
+  optional_software:
+    - A hosted free tier for hard tasks
+  config: |-
+    ollama pull qwen2.5-coder:7b
+    aider --model ollama_chat/qwen2.5-coder:7b
+
+- id: setup.student
+  type: setup
+  name: Student setup
+  summary: Study help that explains instead of doing the work for you.
+  category: education
+  subcategory: setup
+  aliases:
+    - ai for students
+    - study setup
+    - college ai tools
+  goals:
+    - Understanding sources
+    - Practising recall
+  hardware:
+    os:
+      - any
+    min_ram_gb: 8
+    gpu: none
+    assumption: A browser and a free account are enough. Local models are optional.
+  required_software:
+    - A chat assistant you may use
+    - Zotero
+  install:
+    - Read your school's rules on AI.
+    - Collect sources in Zotero.
+    - Ask for questions first and answers later.
+  verify:
+    - Explain the topic without notes after each session.
+  remove:
+    - Export your library, then uninstall
+  limitations:
+    - Assistants can be wrong. Check facts against sources.
+  cost: free
+  cost_note: Free options exist for each part.
+  offline: false
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.zotero
+      - education.learning.retrieval-practice
+      - skill.research-brief
+  optional_software:
+    - Anki
+    - Ollama
+
+- id: setup.privacy-first
+  type: setup
+  name: Privacy-first setup
+  summary: Keep prompts, files and models on your own computer.
+  category: ai-agents
+  subcategory: setup
+  aliases:
+    - private ai
+    - no data leaves my computer
+    - confidential documents ai
+  goals:
+    - Working with confidential material
+  hardware:
+    os:
+      - any
+    min_ram_gb: 16
+    gpu: any
+    assumption: A model must fit in memory. Policies at work may add rules.
+  required_software:
+    - Ollama or llama.cpp
+    - A firewall that can block outgoing traffic
+  install:
+    - Install the runner and one model while online.
+    - Bind the server to 127.0.0.1.
+    - Block outgoing traffic for the runner.
+    - Turn off telemetry in every added tool.
+  verify:
+    - Disconnect the network and repeat your normal task.
+    - Check the firewall log for blocked attempts.
+  remove:
+    - Delete models, chat history and configuration
+  limitations:
+    - Chat history is still stored on disk. Encrypt the disk.
+  cost: free
+  cost_note: No subscription.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.ollama
+      - project.open-webui
+      - project.jan
+      - model.qwen3-8b
+  optional_software:
+    - Open WebUI
+  config: curl http://127.0.0.1:11434/api/version
+
+- id: setup.game-development
+  type: setup
+  name: Game development
+  summary: Godot with an assistant that proposes small, measured changes.
+  category: gaming
+  subcategory: setup
+  aliases:
+    - gaming godot prototype
+    - ai for game dev
+    - game developer setup
+  goals:
+    - Prototyping and improving game feel
+  hardware:
+    os:
+      - any
+    min_ram_gb: 16
+    gpu: any
+    assumption: Use the weakest device you support for measurements.
+  required_software:
+    - Godot 4
+    - A coding assistant
+    - Git
+  install:
+    - Create a project under version control.
+    - Record a baseline video and frame time.
+    - Give the assistant one small script and one goal.
+    - Compare a single change in a branch.
+  verify:
+    - Check foot sliding and frame time at two speeds.
+  remove:
+    - Uninstall the tools. The project folder is independent
+  limitations:
+    - An assistant may mix Godot 3 and Godot 4 syntax. Name your version.
+  cost: varies
+  cost_note: Godot is free. The assistant may not be.
+  offline: false
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.godot
+      - project.godot-mcp
+      - harness.game-development
+      - skill.game-feel-review
+  optional_software:
+    - 'Original suggestion: Godot + existing coding model + local profiler'
+    - Godot MCP server
+    - Blender
+  tags:
+    - original-recipe
+  variables:
+    project: Your computer, limits and goal
+  prompt: Adapt this candidate setup to {{project}}. Use the build playbook. Use a machine that runs the target
+    scene. Record a baseline, give the model a minimal movement script, then compare a single proposed fix in a
+    copy. List prerequisites, costs, privacy, fallback and rollback. Do not install anything.
+  checks:
+    - Check foot sliding and frame time at two speeds.
+  sources:
+    - url: https://godotengine.org/
+
+- id: setup.flutter-developer
+  type: setup
+  name: Flutter developer setup
+  summary: An assistant that works with your installed Flutter version.
+  category: development
+  subcategory: setup
+  aliases:
+    - flutter ai
+    - my ai keeps writing outdated flutter code
+    - dart assistant
+  goals:
+    - Current, working Flutter code
+  hardware:
+    os:
+      - any
+    min_ram_gb: 16
+    gpu: none
+    assumption: Phone simulators need memory and disk space.
+  required_software:
+    - Flutter SDK
+    - A coding assistant
+    - An editor
+  install:
+    - Run flutter doctor.
+    - Tell the assistant your version from flutter --version.
+    - Connect documentation access for exact versions.
+    - Require flutter analyze and tests after each change.
+  verify:
+    - Ask for a widget that uses a recently changed API and see whether flutter analyze is clean.
+  remove:
+    - Remove the documentation server from the assistant's settings
+  limitations:
+    - Documentation can be newer than your installed version.
+  cost: varies
+  cost_note: Flutter is free. The assistant may not be.
+  offline: false
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.flutter
+      - project.context7
+      - skill.current-practice
+      - guide.flutter-withopacity
+  optional_software:
+    - Context7
+  config: |-
+    flutter --version
+    flutter analyze
+    flutter test
+
+- id: setup.full-stack-developer
+  type: setup
+  name: Full-stack developer setup
+  summary: A coding agent with tests, a browser and database access that is read-only.
+  category: development
+  subcategory: setup
+  aliases:
+    - web developer ai setup
+    - saas development setup
+  goals:
+    - Building and checking web features
+  hardware:
+    os:
+      - any
+    min_ram_gb: 16
+    gpu: none
+    assumption: Docker needs several gigabytes of memory.
+  required_software:
+    - Git
+    - A coding agent
+    - Docker
+    - Playwright
+  install:
+    - Write down the build and test commands for the agent.
+    - Add a browser test for the main journey.
+    - Give the agent a read-only database user.
+    - Review every change before merging.
+  verify:
+    - Break the main journey on purpose and confirm that the test fails.
+  remove:
+    - Remove servers from the agent's settings and revoke their keys
+  limitations:
+    - Every added server uses context and adds risk.
+  cost: varies
+  cost_note: The agent may charge for use.
+  offline: false
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.playwright
+      - project.playwright-mcp
+      - project.docker-compose
+      - project.postgres-mcp
+      - skill.architecture-review
+  optional_software:
+    - GitHub MCP server
+    - Postgres MCP server
+
+- id: setup.local-image-studio
+  type: setup
+  name: Local image studio
+  summary: Make images on your own graphics card with repeatable settings.
+  category: creative
+  subcategory: setup
+  aliases:
+    - gpu comfyui image generation
+    - local stable diffusion
+    - offline image generator
+  goals:
+    - Private image generation
+  hardware:
+    os:
+      - windows
+      - linux
+      - macos
+    min_ram_gb: 16
+    gpu: any
+    assumption: Needs vary by model. 8 GB of video memory is a practical starting point, not a guarantee.
+    min_vram_gb: 8
+  required_software:
+    - ComfyUI
+    - A model whose licence fits your use
+  install:
+    - Check GPU support, available VRAM and model rights.
+    - Install ComfyUI from its official release.
+    - Load a basic workflow without third-party nodes.
+    - Fix the seed and compare one lighting change at a time.
+  verify:
+    - Log peak memory, time and settings for two outputs.
+  remove:
+    - Delete the ComfyUI folder, including models
+  limitations:
+    - Third-party nodes run code on your computer.
+  cost: free
+  cost_note: No subscription.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.comfyui
+      - model.z-image-turbo
+      - model.flux-1-schnell
+      - model.stable-diffusion-xl-base-1-0
+  optional_software:
+    - 'Original suggestion: ComfyUI + approved SDXL weights'
+    - Real-ESRGAN
+    - rembg
+  tags:
+    - original-recipe
+  variables:
+    project: Your computer, limits and goal
+  prompt: Adapt this candidate setup to {{project}}. Use the create playbook. Check GPU support, available VRAM
+    and model rights. Load a basic workflow without third-party nodes. Fix the seed and compare one lighting change
+    at a time. List prerequisites, costs, privacy, fallback and rollback. Do not install anything.
+  checks:
+    - Log peak memory, time and settings for two outputs.
+  sources:
+    - url: https://github.com/Comfy-Org/ComfyUI
+
+- id: setup.ai-filmmaker
+  type: setup
+  name: AI filmmaker setup
+  summary: Plan with boards, generate short clips and finish in an editor.
+  category: creative
+  subcategory: setup
+  aliases:
+    - ai video setup
+    - make films with ai
+    - cinematic product commercial setup
+  goals:
+    - Short films and commercials
+  hardware:
+    os:
+      - any
+    min_ram_gb: 16
+    gpu: any
+    assumption: Local video models are demanding. Hosted ones cost money per clip.
+    min_vram_gb: 12
+  required_software:
+    - A storyboard document
+    - A video editor such as Kdenlive or Shotcut
+  install:
+    - Write the shot list first.
+    - Approve still frames.
+    - Generate one short clip per shot.
+    - Edit, add sound, then captions.
+  verify:
+    - Compare the first, middle and last frame of each clip with the approved still.
+  remove:
+    - Uninstall the tools and delete model files
+  limitations:
+    - Faces, hands and text drift. Plan cuts around it.
+  cost: varies
+  cost_note: Set a budget per shot before using paid services.
+  offline: false
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.comfyui
+      - project.kdenlive
+      - project.whisper
+      - model.wan2-2-ti2v-5b
+      - model.ltx-2-5
+      - harness.video-production
+  optional_software:
+    - ComfyUI
+    - Whisper
+    - Audacity
+
+- id: setup.reels-editor
+  type: setup
+  name: Reels editor
+  summary: Caption and check vertical videos on your own computer.
+  category: creative
+  subcategory: setup
+  aliases:
+    - shorts video captions whisper
+    - instagram reels editing
+    - tiktok editor
+  goals:
+    - Fast captions and clean cuts
+  hardware:
+    os:
+      - any
+    min_ram_gb: 8
+    gpu: none
+    assumption: Small transcription models run on a processor. Larger ones are more accurate and slower.
+  required_software:
+    - FFmpeg
+    - Whisper or whisper.cpp
+    - A video editor
+  install:
+    - Use a laptop with enough storage for source media.
+    - Transcribe a short clip you own.
+    - Correct names and line breaks.
+    - Render a vertical preview from a copy.
+  verify:
+    - Inspect captions on a phone and verify cut continuity.
+  remove:
+    - Uninstall Whisper and delete its model cache
+  limitations:
+    - Transcripts need a human check, mainly for names and mixed languages.
+  cost: free
+  cost_note: No subscription.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.ffmpeg
+      - project.whisper
+      - project.whisperx
+      - skill.reel-continuity
+  optional_software:
+    - 'Original suggestion: Local Whisper + FFmpeg + reel-continuity skill'
+    - WhisperX
+    - PySceneDetect
+  config: whisper clip.mp4 --model small --output_format srt
+  tags:
+    - original-recipe
+  variables:
+    project: Your computer, limits and goal
+  prompt: Adapt this candidate setup to {{project}}. Use the create playbook. Use a laptop with enough storage for
+    source media. Transcribe a short owned clip, review timing and render a vertical preview from a copy. List prerequisites,
+    costs, privacy, fallback and rollback. Do not install anything.
+  checks:
+    - Inspect captions on a phone and verify cut continuity.
+  sources:
+    - url: https://github.com/openai/whisper
+
+- id: setup.designer
+  type: setup
+  name: Designer setup
+  summary: Explore directions quickly and hand over clean components.
+  category: design
+  subcategory: setup
+  aliases:
+    - ai for designers
+    - ui designer tools
+  goals:
+    - Interface and brand work
+  hardware:
+    os:
+      - any
+    min_ram_gb: 8
+    gpu: none
+    assumption: A browser is enough for most of it.
+  required_software:
+    - Penpot or your current design tool
+  install:
+    - Write the direction in words before generating anything.
+    - Explore in the design tool.
+    - Keep colours, type and spacing as tokens.
+    - Test contrast and keyboard use.
+  verify:
+    - Put three screens side by side and remove what makes them generic.
+  remove:
+    - Uninstall and export your files first
+  limitations:
+    - Generated layouts repeat common patterns.
+  cost: varies
+  cost_note: Penpot is open source. Other tools may charge.
+  offline: false
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.penpot
+      - project.storybook
+      - project.style-dictionary
+      - harness.design
+      - skill.design-consistency
+  optional_software:
+    - Storybook
+    - Figma context server
+
+- id: setup.research-assistant
+  type: setup
+  name: Research assistant
+  summary: Collect papers, question them and keep every claim traceable.
+  category: data-research
+  subcategory: setup
+  aliases:
+    - papers hugging face ai setup
+    - literature review setup
+    - researcher setup
+  goals:
+    - Reviewing literature with evidence
+  hardware:
+    os:
+      - any
+    min_ram_gb: 8
+    gpu: none
+    assumption: Use public papers and a browser-capable device. Local models need more memory.
+  required_software:
+    - Zotero
+    - An assistant that accepts documents
+  install:
+    - Save sources in Zotero.
+    - Give the assistant selected passages.
+    - Ask for a table of claims with page numbers.
+    - Check hosted usage fees.
+  verify:
+    - Verify each quotation and page against the original.
+  remove:
+    - Export your library, then uninstall
+  limitations:
+    - Assistants invent references. Open every one.
+  cost: varies
+  cost_note: Zotero is free. Assistants may charge.
+  offline: false
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.zotero
+      - project.docling
+      - skill.research-brief
+      - data-research.research-discovery.evidence-matrix
+  optional_software:
+    - 'Original suggestion: Browser + Zotero + approved document model'
+    - Docling
+    - Ollama
+  tags:
+    - original-recipe
+  variables:
+    project: Your computer, limits and goal
+  prompt: Adapt this candidate setup to {{project}}. Use the research playbook. Use public papers and a browser-capable
+    device. Save sources, provide selected passages to the model and request a claim matrix. Check hosted usage
+    fees. List prerequisites, costs, privacy, fallback and rollback. Do not install anything.
+  checks:
+    - Verify each quotation and page against the original.
+  sources:
+    - url: https://www.zotero.org/
+
+- id: setup.revim-project-reviewer
+  type: setup
+  name: Revim project reviewer
+  summary: See a codebase as a map in Revim and let TOMO suggest what fits it.
+  category: development
+  subcategory: setup
+  aliases:
+    - github ai setup code review
+    - visualize my codebase
+    - understand what ai built
+    - find a tool to visualize my codebase
+  goals:
+    - Understanding and reviewing code made with AI
+  hardware:
+    os:
+      - any
+    min_ram_gb: 8
+    gpu: none
+    assumption: Use a sample repository on a development laptop first.
+  required_software:
+    - VS Code
+    - Node.js 20.11 or newer
+    - Revim
+  install:
+    - Follow the install steps in the Revim readme.
+    - Open your project so that Revim writes architecture.revim.
+    - Run tomo inspect on the same folder.
+    - Select a module, redact paths and share only approved context.
+  verify:
+    - Verify map bytes are unchanged and suggestions cite evidence.
+  remove:
+    - Uninstall the extension and delete architecture.revim if you do not want it
+  limitations:
+    - Revim is an early version. It reads imports, not run-time behaviour.
+  cost: free
+  cost_note: Revim is free. Your assistant may charge.
+  offline: true
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.revim
+      - skill.codebase-explainer
+      - skill.architecture-review
+      - harness.review
+  optional_software:
+    - 'Original suggestion: Local map + your approved coding assistant + Tomo'
+    - A coding agent
+  config: tomo inspect /path/to/project
+  tags:
+    - original-recipe
+  variables:
+    project: Your computer, limits and goal
+  prompt: Adapt this candidate setup to {{project}}. Use the review playbook. Use a sample repo on a development
+    laptop. Export a read-only Revim map. Select a module, redact paths and share only approved context. Check provider
+    fees first. List prerequisites, costs, privacy, fallback and rollback. Do not install anything.
+  checks:
+    - Verify map bytes are unchanged and suggestions cite evidence.
+  sources:
+    - url: https://github.com/medevilunknown/revim
+
+- id: setup.claude-code
+  type: setup
+  name: Claude Code with TOMO
+  summary: Connect TOMO to Claude Code as a skill or a local server.
+  category: ai-agents
+  subcategory: setup
+  aliases:
+    - connect tomo to claude
+    - claude code setup
+    - install tomo skill
+  goals:
+    - One connection to the TOMO registry
+  hardware:
+    os:
+      - any
+    min_ram_gb: 4
+    gpu: none
+    assumption: Models run in the cloud, so the computer matters little.
+  required_software:
+    - Claude Code
+    - Git
+    - Python 3.9 or newer
+  install:
+    - Clone TOMO.
+    - Preview the copy with tomo sync claude.
+    - Repeat it with --yes.
+    - Or add the MCP server.
+  verify:
+    - 'Ask: Use TOMO to find out why my attacks feel weak.'
+  remove:
+    - tomo sync claude --remove --yes, or claude mcp remove tomo
+  limitations:
+    - Needs an Anthropic account or another supported provider.
+  cost: paid
+  cost_note: TOMO is free. Claude Code use is charged by its provider.
+  offline: false
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.claude-code
+      - skill.tomo
+  config: claude mcp add tomo -- python3 /path/to/TOMO/skills/tomo/tomo.py mcp
+
+- id: setup.codex
+  type: setup
+  name: Codex CLI with TOMO
+  summary: Connect TOMO to OpenAI Codex.
+  category: ai-agents
+  subcategory: setup
+  aliases:
+    - connect tomo to codex
+    - openai codex setup
+  goals:
+    - One connection to the TOMO registry
+  hardware:
+    os:
+      - any
+    min_ram_gb: 4
+    gpu: none
+    assumption: Models run in the cloud.
+  required_software:
+    - Codex CLI
+    - Git
+    - Python 3.9 or newer
+  install:
+    - Clone TOMO.
+    - Preview with tomo sync codex.
+    - Repeat it with --yes.
+    - Or add the MCP server.
+  verify:
+    - 'Ask: Use TOMO to find a library for scroll animation.'
+  remove:
+    - tomo sync codex --remove --yes, or codex mcp remove tomo
+  limitations:
+    - Needs an OpenAI account.
+  cost: paid
+  cost_note: TOMO is free. Codex use is charged by its provider.
+  offline: false
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.codex
+      - skill.tomo
+  config: codex mcp add tomo -- python3 /path/to/TOMO/skills/tomo/tomo.py mcp

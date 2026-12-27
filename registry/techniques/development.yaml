@@ -1,0 +1,549 @@
+- id: development.data.query-plan-review
+  type: technique
+  name: Query plan review
+  summary: Ask the database how it runs a slow query before changing anything.
+  category: development
+  subcategory: data
+  aliases:
+    - slow sql
+    - database slow
+    - missing index
+    - explain analyze
+    - n+1 queries
+  problem: A page is slow and the database is the suspect.
+  use_when:
+    - A page is slow and the database is the suspect
+  how:
+    - Find the slowest and the most frequent queries in the logs.
+    - Read the plan with realistic data.
+    - Look for full scans, bad row estimates and repeated queries.
+    - Try one index or rewrite and compare again.
+  checks:
+    - The plan and the time both improved on production-like data.
+    - Writes did not become noticeably slower.
+  relations:
+    works_with:
+      - project.postgres-mcp
+    related_to:
+      - development.quality.runtime-profiling
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: development.embedded.sensor-smoothing
+  type: technique
+  name: Sensor smoothing
+  summary: Filtering trades response speed for noise reduction.
+  category: development
+  subcategory: embedded
+  aliases:
+    - iot esp32 jitter readings
+  tags:
+    - robotics
+  problem: 'Sensor readings jump although the real value is steady.'
+  how:
+    - 'Record raw values while nothing changes and measure the noise.'
+    - 'Remove single spikes with a small median filter, then smooth with a moving or exponential average.'
+    - 'Measure the delay this adds and compare it with the reaction time you need.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Using recorded data for {{project}}, compare a moving average and exponential smoothing. Document sample
+    interval, missing readings and lag.
+  checks:
+    - Replay a known step and report settling time.
+  sources:
+    - url: https://docs.platformio.org/
+  verification_status: unverified
+
+- id: development.frontend.interaction-performance
+  type: technique
+  name: Interaction performance
+  summary: Keep the main thread free so taps get a quick response.
+  category: development
+  subcategory: frontend
+  aliases:
+    - website lag when clicking
+    - inp
+    - page freezes
+    - react slow render
+  problem: The page loads quickly but reacts late.
+  use_when:
+    - The page loads quickly but reacts late
+  how:
+    - Record a slow interaction in the browser's performance panel.
+    - Split long tasks and move heavy work to a worker.
+    - Avoid rendering parts that did not change.
+    - Show feedback before the work finishes.
+  checks:
+    - Interaction to Next Paint is 200 ms or less for most visits.
+  relations:
+    works_with:
+      - project.web-vitals
+      - project.lighthouse
+    related_to:
+      - development.quality.runtime-profiling
+  sources:
+    - url: https://web.dev/articles/inp
+      title: web.dev on INP
+      quote: 200 milliseconds
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: development.observability.structured-logging
+  type: technique
+  name: Structured logging
+  summary: Write logs as fields so they can be searched and counted.
+  category: development
+  subcategory: observability
+  aliases:
+    - better logs
+    - debug production
+    - log json
+    - trace request
+  problem: Logs exist, but nobody can answer what happened.
+  use_when:
+    - Logs exist, but nobody can answer what happened
+  how:
+    - Give each request an identifier and pass it on.
+    - Log events with named fields.
+    - Leave out passwords, tokens and personal data.
+    - Decide what each level means.
+  checks:
+    - One identifier finds the whole story of a request.
+    - A search for secrets finds nothing.
+  relations:
+    works_with:
+      - project.opentelemetry-collector
+    related_to:
+      - security.practice.secret-management
+  sources:
+    - url: https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html
+      title: OWASP logging
+      quote: Logging Cheat Sheet
+  difficulty: beginner
+  verification_status: unverified
+
+- id: development.performance.list-virtualization
+  type: technique
+  name: List virtualization
+  summary: Only visible rows and a buffer need active views.
+  category: development
+  subcategory: performance
+  aliases:
+    - my app is slow when opening long lists
+    - long list lag
+    - flatlist slow
+    - infinite feed slow
+    - app slow opening long lists
+    - scrolling jank
+    - flutter scrolling jank feed lag
+  tags:
+    - mobile
+  problem: The app slows down or uses too much memory when a long list opens.
+  why: Only the rows on screen cost layout, paint and memory.
+  use_when:
+    - Lists hold hundreds of rows or more
+  avoid_when:
+    - The list is short
+    - Browser find and printing must cover every row
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Profile {{project}} in a release-like build. Compare lazy rows, stable identity and sized image decoding
+    one change at a time.
+  checks:
+    - Report frame time and memory before and after on the same device.
+  relations:
+    works_with:
+      - project.tanstack-virtual
+      - project.flash-list
+    related_to:
+      - development.quality.runtime-profiling
+  sources:
+    - url: https://docs.flutter.dev/perf
+  verification_status: unverified
+
+- id: development.practice.codebase-orientation
+  type: technique
+  name: Codebase orientation
+  summary: Learn an unfamiliar project from its entry points, data and tests before changing it.
+  category: development
+  subcategory: practice
+  aliases:
+    - understand codebase
+    - help me improve my existing codebase
+    - new to this project
+    - explain this project
+    - find a tool to visualize my codebase
+    - what did ai build
+  problem: You have a large project and no idea where to begin.
+  use_when:
+    - You have a large project and no idea where to begin
+  how:
+    - Read the readme, manifests and build commands.
+    - Find entry points and follow one request from start to end.
+    - Draw the main parts and how they depend on each other.
+    - Run the tests before changing anything.
+  checks:
+    - You can say where a small change belongs and which tests cover it.
+  relations:
+    works_with:
+      - project.revim
+      - skill.codebase-explainer
+    related_to:
+      - development.practice.version-aware-coding
+  difficulty: beginner
+  verification_status: unverified
+
+- id: development.practice.emerging-language-support
+  type: technique
+  name: Emerging language support
+  summary: New or private languages need a versioned specification and examples.
+  category: development
+  subcategory: practice
+  aliases:
+    - new languages compiler syntax mend blood experimental
+  tags:
+    - software
+  problem: 'An assistant invents syntax for a language it has seen little or nothing of.'
+  how:
+    - 'Give it the specification, the compiler version and a few programs that work.'
+    - 'Ask for small pieces and compile each one.'
+    - 'Save corrected mistakes as examples for the next session.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} locate the supplied grammar, supported compiler revision and fixtures. Distinguish implemented
+    syntax from proposals.
+  checks:
+    - Run a minimal positive and negative fixture when tooling exists.
+  sources:
+    - url: https://github.com/tree-sitter/tree-sitter
+  verification_status: unverified
+
+- id: development.practice.skill-discovery
+  type: technique
+  name: Skill discovery
+  summary: Match a missing capability to a reusable instruction package.
+  category: development
+  subcategory: practice
+  aliases:
+    - find skills repo tools agent install
+  tags:
+    - software
+  problem: 'A task keeps going wrong because the assistant lacks a procedure that somebody has probably written already.'
+  how:
+    - 'Describe the missing ability as a result, not as a tool name.'
+    - 'Compare two or three skills by their instructions, scripts and permissions.'
+    - 'Try one on a harmless example before you keep it.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: List current capabilities for {{project}}. Identify the single missing workflow. Compare a local checklist
+    against one external skill. Inspect source, permissions and maintenance before adoption.
+  checks:
+    - State why a dependency is needed or why to skip it.
+  sources:
+    - url: https://github.com/vercel-labs/skills
+  verification_status: unverified
+
+- id: development.practice.small-reversible-changes
+  type: technique
+  name: Small reversible changes
+  summary: Change one thing at a time and keep a way back.
+  category: development
+  subcategory: practice
+  aliases:
+    - safe refactoring
+    - ai changed too many files
+    - big pull request
+  problem: Large changes break things and nobody knows which part caused it.
+  use_when:
+    - Large changes break things and nobody knows which part caused it
+  how:
+    - Add a test that describes today's behaviour.
+    - Split moving code from changing code.
+    - Commit each step that passes.
+    - Hide unfinished work behind a flag.
+  checks:
+    - Each commit can be reverted alone.
+  relations:
+    related_to:
+      - development.practice.codebase-orientation
+  difficulty: beginner
+  verification_status: unverified
+
+- id: development.practice.technique-benchmark
+  type: technique
+  name: Technique benchmark
+  summary: Compare a new technique against the existing baseline on a representative workload.
+  category: development
+  subcategory: practice
+  aliases:
+    - faster modern optimization new techniques performance proof
+  tags:
+    - software
+  problem: 'A new method is said to be faster or better, and there is no proof for your own case.'
+  how:
+    - 'Write down the current number and how it was measured.'
+    - 'Change one thing and use the same data and machine.'
+    - 'Repeat enough times to see the normal variation.'
+    - 'Keep the old method if the gain is within that variation.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Evaluate {{project}} under the same inputs, build profile and device. Report correctness, repeated timings,
+    peak memory and tradeoffs.
+  checks:
+    - Retain the baseline when apparent gains are smaller than run-to-run variation.
+  sources:
+    - url: https://github.com/google/benchmark
+  verification_status: unverified
+
+- id: development.practice.version-aware-coding
+  type: technique
+  name: Version-aware coding
+  summary: A supported solution depends on the resolved toolchain and target.
+  category: development
+  subcategory: practice
+  aliases:
+    - my ai keeps using old code
+    - ai writes outdated code
+    - my ai keeps writing outdated flutter code
+    - deprecated api
+    - wrong version code
+    - ai keeps using old code
+    - legacy code
+    - modern latest legacy deprecated old code api migration
+  tags:
+    - software
+  problem: An assistant writes code for an older or newer version than the one installed.
+  why: Models learn from many versions at once. The lockfile and the matching documentation settle which one applies.
+  use_when:
+    - Generated code uses removed or deprecated APIs
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Compare {{project}} against the installed version and current stable docs. Cite version ranges. Give a
+    compatible patch and separate optional migration.
+  checks:
+    - Compile and test the smallest changed example using the actual target.
+  relations:
+    works_with:
+      - project.context7
+      - skill.current-practice
+      - harness.modernize
+  sources:
+    - url: https://context7.com/
+  verification_status: unverified
+
+- id: development.quality.first-session-checklist
+  type: technique
+  name: First session checklist
+  summary: Lead users to a useful result and a reason to return.
+  category: development
+  subcategory: quality
+  aliases:
+    - users do not come back
+    - onboarding flow
+    - users quit after signup
+    - getting started onboarding come back tomorrow
+  tags:
+    - app-development
+  problem: 'New users open the product and leave before they get anything useful.'
+  how:
+    - 'Name the first useful result and count the steps to reach it.'
+    - 'Remove or postpone every step that is not needed for it.'
+    - 'Show progress with two to four tasks that do real work.'
+    - 'Give an honest reason to come back.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Design three to five optional steps ending in a saved result. Show the next useful action
+    tomorrow. Define activation and next-day return events.
+  checks:
+    - Test skip, resume and completion with a fresh account.
+  relations:
+    works_with:
+      - skill.onboarding-design
+  sources:
+    - url: https://developer.apple.com/design/human-interface-guidelines/onboarding
+  verification_status: unverified
+
+- id: development.quality.launch-rehearsal
+  type: technique
+  name: Launch rehearsal
+  summary: Practice failure recovery before rollout.
+  category: development
+  subcategory: quality
+  aliases:
+    - help me prepare my app for launch
+    - is my app ready to launch
+    - production ready
+    - prepare my app for launch
+    - 100000 users launch bugs release tomorrow
+  tags:
+    - app-development
+  problem: 'A large launch is planned, and nobody has practised what happens when something breaks.'
+  how:
+    - 'Choose the three most likely failures and write who does what.'
+    - 'Cause each one on purpose in a test environment.'
+    - 'Practise going back to the previous version and measure the time.'
+    - 'Fix what was unclear and repeat.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Map critical journeys. Test interrupted connections, duplicate taps and restarts in
+    a local fixture. Separate total users from peak concurrency. Rank blockers and define rollback triggers.
+  checks:
+    - Give reproduction steps and distinguish untested capacity from measured results.
+  relations:
+    works_with:
+      - skill.launch-readiness
+      - harness.launch-readiness
+  sources:
+    - url: https://sre.google/sre-book/
+  verification_status: unverified
+
+- id: development.quality.review-mining
+  type: technique
+  name: Review mining
+  summary: Turn low ratings into product decisions.
+  category: development
+  subcategory: quality
+  aliases:
+    - analyze competitor reviews
+    - what do users complain about
+    - competitor app store complaints reviews screenshot
+  tags:
+    - app-development
+  problem: 'There are hundreds of low ratings, and it is unclear which complaint to fix first.'
+  how:
+    - 'Collect only reviews you may use, with date, version and rating.'
+    - 'Group them by the task that failed, not by the words used.'
+    - 'Count each group, keep example quotes and check whether it still happens.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Group authorized anonymized one and two star reviews into up to five themes. Deduplicate,
+    count and state the sample window. For each theme check our flow. Draft a fix for gaps or a screenshot headline
+    for verified strengths.
+  checks:
+    - Trace each claim to evidence and flag sampling bias.
+  relations:
+    works_with:
+      - skill.review-mining
+  sources:
+    - url: https://developer.apple.com/app-store/ratings-and-reviews/
+  verification_status: unverified
+
+- id: development.quality.runtime-profiling
+  type: technique
+  name: Runtime profiling
+  summary: Find the highest measured cost in one user flow.
+  category: development
+  subcategory: quality
+  aliases:
+    - app is slow
+    - find performance bottleneck
+    - make my app faster
+    - 10x performance
+    - 10x performance bottleneck slow app
+  tags:
+    - app-development
+  problem: 'The program is slow, and changes are based on guesses.'
+  how:
+    - 'Choose one slow action and measure it several times.'
+    - 'Record a profile of that action with production-like data.'
+    - 'Fix the largest cost only, then measure again.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Choose a repeatable workload. Record baseline timings and trace the critical path. Propose
+    one reversible optimization. Repeat under identical conditions and report median, spread and memory.
+  checks:
+    - Report inconclusive results when variance hides the gain.
+  relations:
+    works_with:
+      - skill.performance-investigator
+  sources:
+    - url: https://developer.chrome.com/docs/devtools/performance/
+  verification_status: unverified
+
+- id: development.quality.test-suite-triage
+  type: technique
+  name: Test suite triage
+  summary: Separate unstable tests from expensive ones.
+  category: development
+  subcategory: quality
+  aliases:
+    - tests are slow
+    - tests fail randomly
+    - flaky tests
+    - flaky tests slow purge
+  tags:
+    - app-development
+  problem: 'The test suite takes too long or fails at random, and people have started to ignore it.'
+  how:
+    - 'Record time and result for each test over many runs.'
+    - 'Separate random failures from slow tests, because the repairs differ.'
+    - 'Fix shared state, real clocks and network use first.'
+    - 'Remove a test only when another one covers the same behaviour.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Use CI history to rank duration and inconsistent outcomes at the same revision. Isolate
+    shared state and propose a minimal repair. Preserve unique assertions.
+  checks:
+    - Repeat in shuffled order. Never delete a test merely to improve timing.
+  relations:
+    works_with:
+      - skill.test-suite-cleanup
+  sources:
+    - url: https://docs.pytest.org/en/stable/explanation/flaky.html
+  verification_status: unverified
+
+- id: development.reliability.idempotency
+  type: technique
+  name: Idempotency
+  summary: Repeated deliveries produce one intended effect.
+  category: development
+  subcategory: reliability
+  aliases:
+    - duplicate webhook retry repeated job
+  tags:
+    - automation
+  problem: 'A request or event arrives more than once, and its effect happens more than once.'
+  how:
+    - 'Give every operation a unique key that the sender keeps when it repeats.'
+    - 'Store the key together with the result in one transaction.'
+    - 'Return the stored result when the key is seen again.'
+    - 'Expire keys only after the longest possible repeat.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Design {{project}} around an event identifier, durable status and safe retries. Define recovery after
+    a crash between writes.
+  checks:
+    - Replay a duplicate and an out-of-order event on fixtures.
+  sources:
+    - url: https://docs.n8n.io/
+  verification_status: unverified
+
+- id: development.reliability.retry-with-backoff
+  type: technique
+  name: Retry with backoff
+  summary: Repeat failed calls after growing, slightly random waits, and then stop.
+  category: development
+  subcategory: reliability
+  aliases:
+    - api call fails sometimes
+    - rate limit 429
+    - network errors
+    - exponential backoff
+  problem: Temporary failures become errors, or retries overload a service.
+  use_when:
+    - Temporary failures become errors, or retries overload a service
+  avoid_when:
+    - The error is caused by the request itself
+  how:
+    - Retry only errors that can go away, such as timeouts and 429 or 503.
+    - Double the wait and add randomness.
+    - Set a maximum number of tries and a total time limit.
+    - Retry writes only when they are safe to repeat.
+  checks:
+    - Tests show the limit is respected.
+    - A dead service causes no flood of calls.
+  relations:
+    related_to:
+      - development.reliability.idempotency
+  difficulty: intermediate
+  verification_status: unverified

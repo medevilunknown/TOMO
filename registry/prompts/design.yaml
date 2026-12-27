@@ -1,0 +1,129 @@
+- id: prompt.design.screen-critique
+  type: prompt
+  name: Screen critique
+  summary: Get specific, ranked feedback on one screen.
+  category: design
+  subcategory: review
+  aliases:
+    - review my ui
+    - ui feedback prompt
+    - why does my design look bad
+  objective: Get specific, ranked feedback on one screen.
+  use_when:
+    - A screen feels wrong and you cannot say why
+  variables:
+    screen: Image or description
+    task: What a person must do here
+    audience: Who uses it and on which device
+  prompt: |
+    Critique this screen: {{screen}}. Task: {{task}}. Audience: {{audience}}.
+    Say what you notice first, second and third. Compare that with the order the task needs.
+    List at most five problems, most harmful first. For each: what you see, whom it hurts, one concrete change with values.
+    Check text contrast, touch size, keyboard order, empty, loading and error states, and long text.
+    Name two things that work and must stay.
+    End with the one change to make if there is only an hour.
+  output: Five ranked problems with concrete changes.
+  checks:
+    - Each problem refers to something visible.
+    - Changes include values, not adjectives.
+  failure_cases:
+    - Taste presented as fact. Ask who is harmed.
+  follow_ups:
+    - Apply the first change and compare side by side.
+  example:
+    screen: a settings page with 14 equal cards
+    task: turn off email alerts
+    audience: busy shop owners on phones
+  relations:
+    related_to:
+      - design.systems.type-scale
+      - design.layout.dashboard-hierarchy
+    works_with:
+      - harness.design
+  verification_status: unverified
+
+- id: prompt.design.visual-direction
+  type: prompt
+  name: Visual direction
+  summary: Find a look that belongs to this product and no other.
+  category: design
+  subcategory: direction
+  aliases:
+    - my ui looks generic prompt
+    - make my website unique
+    - design direction
+  objective: Find a look that belongs to this product and no other.
+  use_when:
+    - The design looks like a template
+  variables:
+    product: What it does and for whom
+    character: Three words it should express and one it must avoid
+    fixed: Logo, colours or components that must stay
+  prompt: |
+    Create three visual directions for {{product}}. Character: {{character}}. Fixed: {{fixed}}.
+    Draw each from a different source outside software, such as a place, a craft or printed matter, and explain the link to the product.
+    For each give: type pairing with a reason, five colour roles in light and dark with contrast values, spacing character, image style, one signature detail and where it is not used.
+    Say what each direction makes harder.
+    Avoid: purple gradients, glowing blobs, rows of identical cards, and centred text everywhere, unless the source calls for them.
+    Recommend one and describe its first screen from top to bottom.
+  output: Three directions and one described screen.
+  checks:
+    - 'Hidden logo test: it still fits only this product.'
+    - Text contrast is at least 4.5 to 1.
+  failure_cases:
+    - Three versions of the same idea. Ask for different sources.
+  follow_ups:
+    - Build only the first screen, then judge.
+  example:
+    product: a repair log for shared bicycles
+    character: practical, dry, friendly; not sporty
+    fixed: the name
+  relations:
+    related_to:
+      - design.systems.distinctive-visual-direction
+  verification_status: unverified
+
+- id: prompt.design.motion-spec
+  type: prompt
+  name: Motion spec
+  summary: Specify an interface animation that a developer can build exactly.
+  category: design
+  subcategory: motion
+  aliases:
+    - animation spec
+    - microinteraction prompt
+    - button animation prompt
+  objective: Specify an interface animation that a developer can build exactly.
+  use_when:
+    - An interaction feels lifeless or unclear
+  variables:
+    interaction: Trigger, element and result
+    platform: Web, iOS, Android or framework and version
+    library: Animation library already in use, or none
+  prompt: |
+    Specify motion for {{interaction}} on {{platform}}. Library: {{library}}.
+    Say what the motion explains. If it explains nothing, recommend none.
+    Give a table: element, property, from, to, delay, duration or spring values, easing.
+    Animate position, scale and opacity where possible.
+    Describe interruption: what happens when the person taps again halfway.
+    Give the reduced-motion version and the focus behaviour.
+    Then write the smallest implementation for the stated version and mark any function you are not certain exists.
+  output: A table, interruption rules and a small implementation.
+  checks:
+    - Feedback starts within 100 ms.
+    - It works with a keyboard and with reduced motion.
+  failure_cases:
+    - Several moving parts compete. Keep one lead.
+  follow_ups:
+    - Test at quarter speed.
+  example:
+    interaction: tapping save turns the icon into a check mark
+    platform: React 19 web app
+    library: Motion
+  relations:
+    related_to:
+      - design.interaction.microinteractions
+      - design.motion.easing
+    works_with:
+      - project.motion
+  verification_status: unverified

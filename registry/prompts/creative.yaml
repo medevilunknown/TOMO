@@ -1,0 +1,449 @@
+- id: prompt.creative.product-key-frame
+  type: prompt
+  name: Product key frame
+  summary: Create one believable still of a real product to approve before any video is made.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - make this product image look realistic
+    - product photo prompt
+    - cinematic product shot
+  objective: Create one believable still of a real product to approve before any video is made.
+  use_when:
+    - A product image looks pasted or plastic
+  variables:
+    product: What it is, its size, shape and colours
+    material: Each main surface and its finish
+    surface: What it stands on
+    mood: One mood and the time of day
+    aspect_ratio: For example 4:5 or 16:9
+  prompt: |
+    Photograph {{product}} standing on {{surface}}.
+    Materials: {{material}}. Each material reflects light differently.
+    Light: one large soft source from the left and slightly behind, with a narrow strip light on the right edge. The shadow side stays about two stops darker.
+    Camera: 85 mm lens at product height, about one metre away. The front label is sharp and the background falls off gently.
+    Contact: a tight dark shadow where the product touches the surface, and a faint reflection that fades within a few centimetres.
+    Mood: {{mood}}. Frame {{aspect_ratio}}, with empty space on the right third for text.
+    Leave the label area plain. The real artwork will be added afterwards.
+  short_prompt: 85 mm photo of {{product}} on {{surface}}, {{material}}, one soft light from back left, thin rim
+    light right, tight contact shadow, {{mood}}, blank label, {{aspect_ratio}}
+  output: One still with a clean label area.
+  checks:
+    - The size looks right beside the surface.
+    - Shadow and highlight come from the same light.
+    - No invented text or logo.
+  failure_cases:
+    - Models often write nonsense on labels. Add the real label in an editor.
+    - Several light descriptions cancel each other out. Keep one.
+  follow_ups:
+    - Change only the light direction and compare.
+    - Use the approved still with prompt.creative.shot-to-video.
+  example:
+    product: a 30 ml amber glass bottle with a black dropper
+    material: glossy glass, matte rubber, uncoated paper label
+    surface: wet dark slate
+    mood: calm early morning
+    aspect_ratio: '4:5'
+  relations:
+    related_to:
+      - creative.product.realistic-product-image
+      - creative.image-generation.material-roughness
+    works_with:
+      - project.comfyui
+      - model.flux-1-schnell
+  verification_status: unverified
+
+- id: prompt.creative.natural-portrait
+  type: prompt
+  name: Natural portrait
+  summary: Make a portrait with believable skin and light.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - realistic portrait prompt
+    - fix plastic skin
+    - ai face looks fake
+  objective: Make a portrait with believable skin and light.
+  use_when:
+    - Portraits look smooth or artificial
+  variables:
+    person: Age range, features, hair and clothes of a fictional person
+    place: Where they are
+    light: One light source and its direction
+    expression: A small, specific expression
+  prompt: |
+    Portrait of {{person}} in {{place}}. Expression: {{expression}}.
+    Light: {{light}}. No other source. The far side of the face falls into soft shadow.
+    Skin: visible pores on nose and cheeks, slight redness around the nostrils, fine lines when the face moves, a few stray hairs. No retouching.
+    Camera: 85 mm at f/2.8, eye level, focus on the nearer eye. The ears are slightly soft.
+    Colour: natural, low contrast, no heavy sharpening.
+  constraints:
+    - Describe fictional people, or have permission from the real person.
+  output: One portrait of a fictional person.
+  checks:
+    - Catchlights match the light source.
+    - Texture varies across the face.
+    - Both ears and all teeth look plausible.
+  failure_cases:
+    - Too many skin words exaggerate texture. Remove half of them.
+    - A beauty style add-on can override the skin description.
+  follow_ups:
+    - Keep the wording fixed and change only the light.
+  example:
+    person: a woman in her sixties with short grey hair and a wool coat
+    place: a bakery doorway
+    light: overcast daylight from the street on the left
+    expression: about to laugh
+  relations:
+    related_to:
+      - creative.image-generation.skin-microtexture
+      - creative.image-generation.motivated-lighting
+  verification_status: unverified
+
+- id: prompt.creative.character-sheet
+  type: prompt
+  name: Character reference sheet
+  summary: Fix a character’s look before making many images of them.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - consistent character prompt
+    - character turnaround
+    - same character in every image
+  objective: Fix a character’s look before making many images of them.
+  use_when:
+    - A character will appear in several images or shots
+  variables:
+    character: Body, face, hair and clothes in fixed words
+    signature: Two details nobody else has
+    art_style: The drawing or photo style
+  prompt: |
+    Create a reference sheet for one character: {{character}}.
+    Signature details that must appear in every view: {{signature}}.
+    Show the same character four times at the same scale: front, three-quarter, side and back. Neutral standing pose, arms slightly away from the body.
+    Add three small head studies: neutral, happy, angry.
+    Plain light background, even light, no props. Style: {{art_style}}.
+    Clothes, colours and proportions are identical in every view.
+  output: A sheet with four views and three expressions.
+  checks:
+    - Signature details appear in every view.
+    - Height and proportions match across views.
+    - The back view agrees with the front.
+  failure_cases:
+    - Pockets and buttons change between views. Correct them by editing one view.
+  follow_ups:
+    - Use the front view as the reference image for each scene.
+    - Write down the exact words and never change them.
+  example:
+    character: a short, sturdy courier, about 30, round face, black curly bob, yellow raincoat, grey boots
+    signature: a red patch on the left sleeve and one missing coat button
+    art_style: clean ink lines with flat colour
+  relations:
+    related_to:
+      - creative.image-generation.character-consistency
+      - creative.fashion.garment-continuity
+    works_with:
+      - project.ip-adapter
+  verification_status: unverified
+
+- id: prompt.creative.food-still
+  type: prompt
+  name: Food still
+  summary: Photograph a dish so that it looks fresh and true to the recipe.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - food photo prompt
+    - menu photo prompt
+  objective: Photograph a dish so that it looks fresh and true to the recipe.
+  use_when:
+    - A dish looks flat or greasy
+  variables:
+    dish: The dish and its visible ingredients
+    tableware: Plate, surface and one prop
+    angle: Overhead, 45 degrees or low
+  prompt: |
+    Photograph {{dish}} on {{tableware}}. Camera angle: {{angle}}.
+    Light: one window behind and to the left, with a white card in front to lift the shadows.
+    Show texture where it matters: crisp edges, moisture, crumbs that fell naturally.
+    One bite or one spoonful is missing so the inside is visible.
+    Colours stay true to cooked food. The background is darker than the dish and out of focus.
+  output: One appetising, honest still.
+  checks:
+    - Every ingredient belongs to the recipe.
+    - Steam or shine has a plausible cause.
+  failure_cases:
+    - Requests for steam can look like fog. Add it only for hot dishes.
+  follow_ups:
+    - Make a matching overhead version for a menu.
+  example:
+    dish: masala dosa with coconut chutney
+    tableware: a steel plate on dark wood with a small brass bowl
+    angle: 45 degrees
+  relations:
+    related_to:
+      - creative.product.food-photography
+  verification_status: unverified
+
+- id: prompt.creative.architecture-exterior
+  type: prompt
+  name: Architectural exterior
+  summary: Show a building with straight lines, true scale and a clear time of day.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - building render prompt
+    - house exterior visualization
+  objective: Show a building with straight lines, true scale and a clear time of day.
+  use_when:
+    - Vertical lines lean or scale is unclear
+  variables:
+    building: Type, floors, materials and openings
+    site: Street, plants and neighbours
+    time: Season and time of day
+  prompt: |
+    Exterior view of {{building}} on {{site}}.
+    Two-point perspective: the camera is level at 1.6 metres and all vertical edges are parallel to the frame.
+    Time: {{time}}. The sun direction is the same for the building, trees and people.
+    Show scale with one person near the entrance and a normal door height.
+    Materials meet at believable joints. Windows reflect the sky and show a little of the inside.
+    Leave a quarter of the frame as sky.
+  output: One exterior view for discussion, not for construction.
+  checks:
+    - Vertical edges are parallel.
+    - Number of floors and windows matches the description.
+  failure_cases:
+    - Models invent openings. Compare with the drawings.
+  follow_ups:
+    - Repeat with the same view at dusk.
+  example:
+    building: a three-floor brick library with tall timber windows
+    site: a corner plot with two plane trees
+    time: late October, four in the afternoon
+  relations:
+    related_to:
+      - creative.architecture.two-point-perspective
+  verification_status: unverified
+
+- id: prompt.creative.shot-to-video
+  type: prompt
+  name: Still to video shot
+  summary: Animate an approved still with one camera move and one action.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - image to video prompt
+    - cinematic video prompt
+    - animate product shot
+  objective: Animate an approved still with one camera move and one action.
+  use_when:
+    - You have an approved first frame
+  variables:
+    frame: What the still shows
+    action: One physical action
+    camera_move: One move, its speed and end framing
+    duration: Length, for example 5 seconds
+  prompt: |
+    Start exactly from the supplied frame: {{frame}}.
+    Action: {{action}}. It begins after half a second and finishes before the end.
+    Camera: {{camera_move}}. Constant speed, no cut, no zoom unless stated.
+    Everything not mentioned stays still. Shape, label, clothes and light direction do not change.
+    Contact is physical: when something touches a surface, it stops, bends or splashes.
+    Length: {{duration}}. The last frame is stable for editing.
+  short_prompt: 'From this frame ({{frame}}): {{action}}. Camera: {{camera_move}}. {{duration}}, one shot, nothing
+    else changes.'
+  output: One short clip that starts on the approved frame.
+  checks:
+    - The first frame equals the still.
+    - Objects keep their shape in the middle and at the end.
+    - Only one camera move is visible.
+  failure_cases:
+    - Two actions in one clip usually blend together. Split them.
+    - Text on objects drifts. Track the real label in an editor.
+  follow_ups:
+    - Generate the next shot from its own approved still.
+    - Run skill.reel-continuity on the finished cut.
+  example:
+    frame: an amber bottle on wet slate
+    action: one drop falls from the dropper and lands beside the bottle
+    camera_move: slow push in of about 20 centimetres
+    duration: 5 seconds
+  relations:
+    related_to:
+      - creative.video-generation.image-to-video
+      - creative.video-generation.camera-movement-language
+    works_with:
+      - model.wan2-2-i2v-a14b
+      - model.ltx-2-5
+  verification_status: unverified
+
+- id: prompt.creative.storyboard-from-brief
+  type: prompt
+  name: Storyboard from a brief
+  summary: Turn a message into a numbered shot list that can be filmed or generated.
+  category: creative
+  subcategory: filmmaking
+  aliases:
+    - shot list prompt
+    - plan a commercial
+    - video storyboard
+  objective: Turn a message into a numbered shot list that can be filmed or generated.
+  use_when:
+    - You know the message but not the shots
+  variables:
+    message: The one thing viewers should remember
+    audience: Who watches and where
+    duration: Total length in seconds
+    limits: Budget, places, people and rights
+  prompt: |
+    Plan a {{duration}} second video for {{audience}}. Message: {{message}}. Limits: {{limits}}.
+    First give three different approaches in one sentence each and say which is strongest and why.
+    Then develop that one as a table: shot number, seconds, framing, subject action, camera move, light direction, sound, purpose.
+    Rules: one action per shot. Movement direction continues across cuts. The seconds add up to the total. Remove any shot whose purpose repeats another.
+    Finish with the three riskiest shots and a simpler replacement for each.
+  output: Three approaches, one table and three fallbacks.
+  checks:
+    - Seconds add up.
+    - Every shot has its own purpose.
+    - Claims about the product can be proven.
+  failure_cases:
+    - Long tables hide a weak idea. Read the approaches first.
+  follow_ups:
+    - Make key frames with prompt.creative.product-key-frame.
+  example:
+    message: this bag survives a monsoon commute
+    audience: city cyclists on Instagram
+    duration: '20'
+    limits: one day, one actor, no drones
+  relations:
+    related_to:
+      - creative.cinematography.storyboarding
+      - creative.cinematography.screen-direction
+    works_with:
+      - skill.video-direction
+  verification_status: unverified
+
+- id: prompt.creative.dialogue-coverage
+  type: prompt
+  name: Dialogue coverage plan
+  summary: Plan positions and shots for a conversation that shifts in power.
+  category: creative
+  subcategory: filmmaking
+  aliases:
+    - film a dialogue scene
+    - conversation shots
+  objective: Plan positions and shots for a conversation that shifts in power.
+  use_when:
+    - A talking scene feels static
+  variables:
+    scene: Who talks, where, and what changes
+    equipment: Cameras, lenses and time available
+  prompt: |
+    Plan coverage for this scene: {{scene}}. Available: {{equipment}}.
+    1. State what each person wants and the line where the balance shifts.
+    2. Give start and end positions for both people, and one movement caused by the shift.
+    3. Draw the camera line in words and keep every setup on one side of it.
+    4. List at most six setups: framing, lens, height, who is favoured, which lines.
+    5. Mark two reactions that matter more than the words.
+    6. Say what to drop if time runs out.
+  output: A plan with positions, six setups and a fallback.
+  checks:
+    - Eye lines cross correctly.
+    - The framing changes at the shift, not at random.
+  failure_cases:
+    - Too many setups. The fallback should tell a complete scene.
+  follow_ups:
+    - Turn the setups into a schedule ordered by lighting.
+  example:
+    scene: a daughter tells her father she sold the shop; at the end he comforts her
+    equipment: one camera, 35 and 85 mm, four hours
+  relations:
+    related_to:
+      - creative.cinematography.blocking
+      - creative.cinematography.shot-reverse-shot
+  verification_status: unverified
+
+- id: prompt.creative.reel-script
+  type: prompt
+  name: Short video script
+  summary: Write a short vertical video with an honest opening and a payoff.
+  category: creative
+  subcategory: short-form-video
+  aliases:
+    - reel script
+    - youtube shorts script
+    - hook ideas
+  objective: Write a short vertical video with an honest opening and a payoff.
+  use_when:
+    - You have a topic but viewers leave early
+  variables:
+    topic: What the video shows or teaches
+    proof: Real footage or facts you have
+    duration: Seconds
+    platform: Where it will be posted
+  prompt: |
+    Write a {{duration}} second vertical video for {{platform}} about {{topic}}. Available proof: {{proof}}.
+    Give three openings of at most two seconds: a visible result, a question, and a surprising contrast. Each must be true and answered in the video.
+    Choose the strongest and write a table: time, picture, spoken words, on-screen text, sound.
+    Something new appears whenever the idea changes. No sentence repeats what the picture already says.
+    The end answers the opening and, if it fits, leads back into the first frame.
+    Mark every line that needs footage I did not list.
+  output: Three openings and one timed script.
+  checks:
+    - The opening is answered.
+    - Text is readable at the given speed.
+    - Missing footage is marked.
+  failure_cases:
+    - Scripts run long. Read it aloud with a timer.
+  follow_ups:
+    - Cut a third of the words and compare.
+  example:
+    topic: why knives slip on tomatoes
+    proof: close-ups of a dull and a sharp knife
+    duration: '25'
+    platform: Instagram Reels
+  relations:
+    related_to:
+      - creative.short-form-video.hook-and-payoff
+      - creative.short-form-video.seamless-loop
+  verification_status: unverified
+
+- id: prompt.creative.manga-page
+  type: prompt
+  name: Manga page plan
+  summary: Lay out one page so the eye follows the action.
+  category: creative
+  subcategory: illustration
+  aliases:
+    - comic page prompt
+    - manga panels prompt
+  objective: Lay out one page so the eye follows the action.
+  use_when:
+    - A page is confusing or has no rhythm
+  variables:
+    scene: What happens on the page
+    reading_direction: Right to left, or left to right
+    turn: The surprise or decision at the end
+  prompt: |
+    Plan one page. Scene: {{scene}}. Reading direction: {{reading_direction}}.
+    Use four to six panels. For each give size, position, camera, action, gaze direction and text of at most 20 words.
+    The most important moment gets the largest panel and the least text.
+    Movement and gaze point to the next panel. Text balloons sit in reading order and never cover hands or faces.
+    The last panel sets up: {{turn}}.
+    Then describe the page as a thumbnail using only black, white and grey areas.
+  output: A panel plan and a tonal thumbnail.
+  checks:
+    - The order is clear without text.
+    - One panel clearly dominates.
+  failure_cases:
+    - Image models rarely follow a full page. Draw or generate panels one at a time.
+  follow_ups:
+    - Generate each panel with the character sheet as reference.
+  example:
+    scene: a courier finds the address does not exist
+    reading_direction: right to left
+    turn: the door opens anyway
+  relations:
+    related_to:
+      - creative.illustration.manga-panel-flow
+  verification_status: unverified

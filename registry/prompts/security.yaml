@@ -1,0 +1,82 @@
+- id: prompt.security.access-rule-review
+  type: prompt
+  name: Access rule review
+  summary: Check that people can reach only their own data.
+  category: security
+  subcategory: review
+  aliases:
+    - check my rls policies
+    - is my api secure
+    - authorization review
+  objective: Check that people can reach only their own data.
+  use_when:
+    - An app stores data for several people
+  variables:
+    system: Framework, database and how users sign in
+    rules: Code or policies that decide access
+    roles: Kinds of users and what each may do
+  prompt: |
+    Review access control in my own project. System: {{system}}. Roles: {{roles}}.
+    Rules: {{rules}}
+    Build a table of resource by action by role with allow, deny or unclear.
+    For each allow, name the line that enforces it on the server. If there is none, mark a gap.
+    Look at lists, search, exports, files, background jobs and admin tools too.
+    For each gap give the risk in one sentence, the fix, and a test in which another ordinary user is refused.
+    Work from code and local tests only. Do not send requests to live systems.
+  output: An access table, gaps and refusal tests.
+  checks:
+    - Every allow has a line number.
+    - Tests use two ordinary accounts.
+  failure_cases:
+    - Hidden buttons are mistaken for protection.
+  follow_ups:
+    - Add the tests to the automated checks.
+  example:
+    system: Next.js with Supabase
+    rules: supabase/policies.sql
+    roles: member, team owner, support
+  relations:
+    related_to:
+      - security.practice.object-level-authorization
+    works_with:
+      - skill.security-basics-review
+  verification_status: unverified
+
+- id: prompt.security.threat-sketch
+  type: prompt
+  name: Threat sketch
+  summary: Think through what could go wrong before building a feature.
+  category: security
+  subcategory: planning
+  aliases:
+    - threat model prompt
+    - security planning
+  objective: Think through what could go wrong before building a feature.
+  use_when:
+    - A feature handles money, files or personal data
+  variables:
+    feature: What it does and which data it uses
+    actors: Who uses it and who might misuse it
+  prompt: |
+    Sketch threats for {{feature}}. Actors: {{actors}}.
+    Draw the data flow in text and mark each point where data crosses from less trusted to more trusted.
+    At each point ask: can someone pretend to be another person, change data, deny an action, read too much, stop the service, or gain rights?
+    Keep the eight most realistic risks. Give likelihood, harm, one prevention, one way to notice it.
+    Name the three that must be solved before release and who should decide on the rest.
+    Stay at the level of design and defence.
+  output: Eight ranked risks with defences.
+  checks:
+    - Each risk belongs to a real step in the flow.
+    - Prevention and detection are both covered.
+  failure_cases:
+    - Long generic lists. Keep eight.
+  follow_ups:
+    - Turn the top three into tests.
+  example:
+    feature: share an invoice by link
+    actors: customers, their accountants, strangers with a link
+  relations:
+    related_to:
+      - term.threat-modeling
+      - security.practice.least-privilege
+  verification_status: unverified

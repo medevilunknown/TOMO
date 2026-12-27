@@ -1,0 +1,542 @@
+- id: design.accessibility.contrast
+  type: technique
+  name: Text contrast
+  summary: Make text stand out enough from its background.
+  category: design
+  subcategory: accessibility
+  aliases:
+    - text hard to read
+    - wcag contrast
+    - accessible colors
+  problem: People struggle to read text in daylight or with low vision.
+  use_when:
+    - People struggle to read text in daylight or with low vision
+  how:
+    - Measure each text and background pair.
+    - Aim for at least 4.5 to 1, or 3 to 1 for large text.
+    - Check text over images at the brightest point.
+  checks:
+    - An automated check passes.
+    - Text is readable on a phone outdoors.
+  relations:
+    works_with:
+      - project.axe-core
+      - project.pa11y
+    related_to:
+      - design.systems.color-roles
+  sources:
+    - url: https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
+      title: WCAG 2.2 contrast
+      quote: contrast ratio of at least 4.5:1
+  difficulty: beginner
+  verification_status: unverified
+
+- id: design.accessibility.keyboard-and-focus
+  type: technique
+  name: Keyboard and focus
+  summary: Let people reach and use everything without a mouse.
+  category: design
+  subcategory: accessibility
+  aliases:
+    - tab key does not work
+    - focus ring
+    - screen reader
+    - accessible website
+  problem: Some controls cannot be reached, or focus disappears.
+  use_when:
+    - Some controls cannot be reached, or focus disappears
+  how:
+    - Use native buttons, links and inputs.
+    - Keep the focus order the same as the visual order.
+    - Show a strong focus outline.
+    - Move focus into dialogs and back when they close.
+  checks:
+    - The main task can be completed using only the keyboard.
+    - Focus is always visible.
+  relations:
+    works_with:
+      - project.radix-primitives
+      - project.axe-core
+    related_to:
+      - design.accessibility.contrast
+  difficulty: beginner
+  verification_status: unverified
+
+- id: design.graphic.optical-alignment
+  type: technique
+  name: Optical alignment
+  summary: Visual mass may require an offset from geometric center.
+  category: design
+  subcategory: graphic
+  aliases:
+    - logo centered looks off graphic
+  tags:
+    - design
+  problem: 'An icon, triangle or logo is centred by the numbers but looks wrong.'
+  how:
+    - 'Align the visual weight, not the bounding box.'
+    - 'Move by a pixel or two and look at it small and mirrored.'
+    - 'Store the correction in the graphic itself so that every use is right.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Compare {{project}} on a strict grid and with small optical offsets. Preserve clear space and brand geometry.
+  checks:
+    - Review monochrome at 16, 32 and 128 px.
+  sources:
+    - url: https://inkscape.org/
+  verification_status: unverified
+
+- id: design.interaction.microinteractions
+  type: technique
+  name: Microinteractions
+  summary: Use small responses to confirm an action, show state or prevent mistakes.
+  category: design
+  subcategory: interaction
+  aliases:
+    - my buttons feel lifeless
+    - ui feels static
+    - hover effects
+    - button feedback
+  problem: The interface works but feels lifeless.
+  use_when:
+    - The interface works but feels lifeless
+  avoid_when:
+    - The action happens dozens of times a minute
+  how:
+    - Choose moments that need confirmation, such as save, copy or fail.
+    - Respond within about 100 ms.
+    - Keep the motion short and tied to the cause.
+    - Provide a version without motion.
+  checks:
+    - People know the action worked without reading.
+    - It works with a keyboard.
+  relations:
+    works_with:
+      - project.motion
+      - project.rive-runtime
+    related_to:
+      - design.interaction.spring-interaction
+      - design.motion.easing
+  difficulty: beginner
+  verification_status: unverified
+
+- id: design.interaction.shared-element-transition
+  type: technique
+  name: Shared element transition
+  summary: A persistent element visually links two screens.
+  category: design
+  subcategory: interaction
+  aliases:
+    - card expands detail screen connected animation
+  tags:
+    - ui
+  problem: 'A screen changes and people lose track of the item they selected.'
+  how:
+    - 'Choose one element that exists on both screens, such as the picture.'
+    - 'Animate its position and size, and fade everything else.'
+    - 'Make the way back the exact reverse.'
+    - 'Replace movement with a short fade when reduced motion is on.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} map the thumbnail to its destination, preserve aspect ratio and restore scroll on back.
+    Provide an instant fallback and move focus to the heading.
+  checks:
+    - Test interrupted navigation and reduced motion.
+  sources:
+    - url: https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API
+  verification_status: unverified
+
+- id: design.interaction.spring-interaction
+  type: technique
+  name: Spring interaction
+  summary: A damped return makes a pressed control feel responsive.
+  category: design
+  subcategory: interaction
+  aliases:
+    - my buttons feel lifeless
+    - ui feels dead
+    - button animation
+    - button bounce
+    - buttons feel lifeless
+    - button bounce premium smooth tap
+  tags:
+    - ui
+  problem: Buttons and controls respond, but feel lifeless.
+  why: A spring reacts to how fast the control was moving, so interruptions stay smooth.
+  avoid_when:
+    - The person asked for reduced motion
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Adapt {{project}} using the current motion library or CSS. Show immediate press feedback and a short damped
+    return. Preserve focus and touch target. Offer reduced motion.
+  checks:
+    - Rapidly tap and navigate by keyboard. Verify no layout shift.
+  relations:
+    implements: []
+    works_with:
+      - project.motion
+      - project.react-spring
+      - project.react-native-reanimated
+  sources:
+    - url: https://motion.dev/
+  verification_status: unverified
+
+- id: design.layout.dashboard-hierarchy
+  type: technique
+  name: Dashboard hierarchy
+  summary: Put the decision first, then the evidence, then the detail.
+  category: design
+  subcategory: layout
+  aliases:
+    - dashboard design
+    - admin panel design
+    - too many charts
+    - data heavy ui
+  problem: The dashboard shows everything and answers nothing.
+  use_when:
+    - The dashboard shows everything and answers nothing
+  how:
+    - Write the question each view must answer.
+    - Put the main number with its comparison at the top.
+    - Use one chart type per question and label it directly.
+    - Move rare filters out of sight.
+  checks:
+    - A new person answers the main question within ten seconds.
+    - Every chart has a unit and a time range.
+  relations:
+    works_with:
+      - project.echarts
+      - project.recharts
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: design.layout.responsive-content
+  type: technique
+  name: Responsive layout
+  summary: Let content decide where a layout changes, not device names.
+  category: design
+  subcategory: layout
+  aliases:
+    - mobile layout broken
+    - media queries
+    - responsive website
+    - container queries
+  problem: The page breaks on some screens.
+  use_when:
+    - The page breaks on some screens
+  how:
+    - Start with the narrowest layout.
+    - Widen it until it looks wrong and add a change there.
+    - Use container queries for reused components.
+    - Test with long words and large text.
+  checks:
+    - Nothing scrolls sideways at 320 px.
+    - Touch targets are at least 44 px where space allows.
+  relations:
+    works_with:
+      - project.tailwindcss
+  sources:
+    - url: https://www.w3.org/WAI/WCAG22/Understanding/reflow.html
+      title: WCAG 2.2 reflow
+      quote: 320 CSS pixels
+  difficulty: beginner
+  verification_status: unverified
+
+- id: design.motion.easing
+  type: technique
+  name: Easing
+  summary: Change speed during a movement so it feels natural.
+  category: design
+  subcategory: motion
+  aliases:
+    - animation feels robotic
+    - ease in ease out
+    - cubic bezier
+    - smooth animation
+  problem: Movement looks mechanical.
+  use_when:
+    - Movement looks mechanical
+  how:
+    - Use ease-out for things that enter or respond to a tap.
+    - Use ease-in-out for things that move from place to place.
+    - Keep most interface motion between 150 and 300 ms.
+    - Never use linear timing except for constant movement such as a spinner.
+  checks:
+    - Nothing delays the next action.
+    - Reduced motion is respected.
+  relations:
+    works_with:
+      - project.gsap
+      - project.motion
+    related_to:
+      - design.interaction.spring-interaction
+  difficulty: beginner
+  verification_status: unverified
+
+- id: design.motion.parallax
+  type: technique
+  name: Parallax
+  summary: Layers move at distinct rates to suggest depth.
+  category: design
+  subcategory: motion
+  aliases:
+    - scroll depth slower background website
+  tags:
+    - web
+  problem: 'A page or scene feels flat although it has several layers.'
+  how:
+    - 'Give distant layers less movement than near ones.'
+    - 'Keep the difference small and move with transforms only.'
+    - 'Never move text that people are reading.'
+    - 'Turn it off when reduced motion is on.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Create {{project}} with two transform layers and native scrolling. Keep text stationary. Disable the effect
+    for reduced motion. Add a timeline library only for coordinated scenes.
+  checks:
+    - Profile low-end scrolling and check keyboard access.
+  relations:
+    works_with:
+      - project.gsap
+      - project.motion
+  sources:
+    - url: https://gsap.com/
+  verification_status: unverified
+
+- id: design.motion.scroll-driven-animation
+  type: technique
+  name: Scroll-driven animation
+  summary: Link animation progress to scroll position.
+  category: design
+  subcategory: motion
+  aliases:
+    - animated landing page
+    - animate on scroll
+    - apple style website
+    - scroll storytelling
+    - libraries for an animated landing page
+  problem: A landing page needs a story, but scripts make scrolling jerky.
+  use_when:
+    - A landing page needs a story, but scripts make scrolling jerky
+  avoid_when:
+    - The page exists mainly to complete a task
+  how:
+    - Animate only transform and opacity.
+    - Try CSS scroll timelines first and fall back to a visible static state.
+    - Use GSAP or Motion for long coordinated scenes.
+    - Never take control of scrolling away from people.
+  checks:
+    - All content is readable without scripts.
+    - Scrolling stays smooth on a mid-range phone.
+  relations:
+    works_with:
+      - project.gsap
+      - project.motion
+      - project.lenis
+    related_to:
+      - design.motion.parallax
+  sources:
+    - url: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations
+      title: MDN scroll-driven animations
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: design.navigation.command-palette
+  type: technique
+  name: Command palette
+  summary: A keyboard launcher exposes indexed actions.
+  category: design
+  subcategory: navigation
+  aliases:
+    - mac windows shortcut quick search
+  tags:
+    - desktop
+  problem: 'Frequent users dig through menus for actions they know by name.'
+  how:
+    - 'List the actions people use most, with their everyday names as synonyms.'
+    - 'Open it with one shortcut and also with a visible button.'
+    - 'Show recent actions first and explain when nothing matches.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Specify {{project}} with scoped commands, shortcut hints, fuzzy matching and focus restoration. Separate
+    destructive actions from navigation.
+  checks:
+    - Test keyboard only, duplicate names and empty results.
+  sources:
+    - url: https://www.radix-ui.com/
+  verification_status: unverified
+
+- id: design.states.empty-states
+  type: technique
+  name: Empty states
+  summary: Use an empty screen to explain what belongs there and offer the first step.
+  category: design
+  subcategory: states
+  aliases:
+    - blank screen
+    - no data screen
+    - first use screen
+  problem: New users see a blank screen and do not know what to do.
+  use_when:
+    - New users see a blank screen and do not know what to do
+  how:
+    - Say what will appear here.
+    - Offer one action that fills it.
+    - Treat no results, no data yet and an error differently.
+  checks:
+    - A new user can act without help.
+  relations:
+    related_to:
+      - development.quality.first-session-checklist
+  difficulty: beginner
+  verification_status: unverified
+
+- id: design.states.loading-states
+  type: technique
+  name: Loading states
+  summary: Show progress in a way that fits how long the wait is.
+  category: design
+  subcategory: states
+  aliases:
+    - skeleton screen
+    - spinner
+    - app feels slow
+    - loading screen
+  problem: People think the app is broken while it loads.
+  use_when:
+    - People think the app is broken while it loads
+  how:
+    - Show nothing for very short waits to avoid flashes.
+    - Use a skeleton when the layout is known.
+    - Use real progress and a cancel option for long work.
+    - Keep old content visible while refreshing.
+  checks:
+    - The layout does not jump when content arrives.
+    - Slow networks still show a clear state.
+  relations:
+    works_with:
+      - project.tanstack-query
+    related_to:
+      - design.states.empty-states
+  difficulty: beginner
+  verification_status: unverified
+
+- id: design.systems.color-roles
+  type: technique
+  name: Color roles
+  summary: Name colours by job, such as surface, text, action and danger.
+  category: design
+  subcategory: systems
+  aliases:
+    - color palette for app
+    - dark mode colors
+    - design tokens
+    - which colors
+  problem: Colours clash, or dark mode breaks.
+  use_when:
+    - Colours clash, or dark mode breaks
+  how:
+    - List the roles before picking colours.
+    - Choose a neutral range, one action colour and state colours.
+    - Give each role a light and a dark value.
+    - Check text contrast for every pair in use.
+  checks:
+    - Body text reaches a contrast of 4.5 to 1.
+    - No state relies on colour alone.
+  relations:
+    works_with:
+      - project.oklch-picker
+      - project.style-dictionary
+    related_to:
+      - design.accessibility.contrast
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: design.systems.distinctive-visual-direction
+  type: technique
+  name: Distinctive visual direction
+  summary: Choose a point of view before choosing components.
+  category: design
+  subcategory: systems
+  aliases:
+    - my ui looks generic
+    - looks ai generated
+    - website looks like template
+    - make ui unique
+    - boring design
+  problem: The interface looks like every other template.
+  use_when:
+    - The interface looks like every other template
+  avoid_when:
+    - The product must follow an existing system
+  how:
+    - Write three words for the product's character and one for what it must not be.
+    - Collect references from outside software, such as print, places or objects.
+    - Decide type, colour and one signature detail first.
+    - Apply the detail in a few places and keep everything else quiet.
+  checks:
+    - Hide the logo. Can people still tell the product?
+    - Contrast and usability did not get worse.
+  relations:
+    works_with:
+      - project.shadcn-ui
+      - project.google-fonts
+    related_to:
+      - design.systems.type-scale
+      - design.systems.color-roles
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: design.systems.spacing-scale
+  type: technique
+  name: Spacing scale
+  summary: Use a small set of distances to show what belongs together.
+  category: design
+  subcategory: systems
+  aliases:
+    - spacing looks off
+    - padding margin
+    - layout feels crowded
+    - white space
+  problem: The layout feels crowded or uneven.
+  use_when:
+    - The layout feels crowded or uneven
+  how:
+    - Choose steps such as 4, 8, 12, 16, 24, 32, 48 and 64.
+    - Put related things closer together than unrelated ones.
+    - Give the outside more space than the inside.
+  checks:
+    - Groups are clear without borders.
+  relations:
+    related_to:
+      - design.systems.type-scale
+  difficulty: beginner
+  verification_status: unverified
+
+- id: design.systems.type-scale
+  type: technique
+  name: Type scale
+  summary: Limit text to a few related sizes with clear jobs.
+  category: design
+  subcategory: systems
+  aliases:
+    - font sizes
+    - typography looks bad
+    - which font size
+    - text hierarchy
+  problem: Text sizes look random and nothing stands out.
+  use_when:
+    - Text sizes look random and nothing stands out
+  how:
+    - Set body text first, at least 16 px on the web.
+    - Choose about five sizes with a constant ratio.
+    - Give each size one role and a line height.
+    - Keep lines of reading text around 45 to 75 characters.
+  checks:
+    - Headings are clear when the page is blurred.
+    - Text still works at 200 percent zoom.
+  relations:
+    related_to:
+      - design.systems.spacing-scale
+  difficulty: beginner
+  verification_status: unverified

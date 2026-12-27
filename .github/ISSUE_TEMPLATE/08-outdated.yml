@@ -1,0 +1,35 @@
+name: Report outdated knowledge
+description: Something was correct once and is not any more
+title: '[Outdated] '
+body:
+- type: markdown
+  attributes:
+    value: Answer in your own words. Only the first questions are required, and "unknown" is a good answer. This form is public, so leave out private details, passwords
+      and keys.
+- type: input
+  id: entry
+  attributes:
+    label: Which entry or page?
+    description: The id or a link
+  validations:
+    required: true
+- type: textarea
+  id: wrong
+  attributes:
+    label: What is outdated?
+  validations:
+    required: true
+- type: textarea
+  id: now
+  attributes:
+    label: What is correct now?
+    description: With the version, if you know it
+  validations:
+    required: false
+- type: input
+  id: source
+  attributes:
+    label: Official source
+    placeholder: https://
+  validations:
+    required: false

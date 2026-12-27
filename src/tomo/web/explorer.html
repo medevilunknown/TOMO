@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="TOMO. One repo. A world of knowledge. Search techniques, tools, prompts, skills and AI setups by describing what you want.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="IMG_FAVICON_">
+<title>TOMO explorer</title>
+<style>
+:root{color-scheme:light;--ground:#f3edf7;--page:#fffdfe;--ink:#1b1420;--soft:#5d5166;--sand:#f9bd75;--line:#1b1420;--quiet:#d9cde0;--focus:#5a2ea6;--link:#7a2e4a;--code:#ece3f2;
+--red:#b5443c;--teal:#2c6a6e;--ochre:#c98420;--blue:#3a6592;--plum:#6a4f91;--moss:#66763a}
+:root[data-theme=dark]{color-scheme:dark;--ground:#211829;--page:#2d2238;--ink:#fbf2ee;--soft:#c6b6cf;--sand:#8a4a4f;--line:#0f0a14;--quiet:#4b3b59;--focus:#ffc27a;--link:#ffb0a0;--code:#1b1322;
+--red:#d9675d;--teal:#4d9a9e;--ochre:#e3a344;--blue:#6595c8;--plum:#9a7cc6;--moss:#94a75b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:1rem/1.55 ui-rounded,"SF Pro Rounded","Hiragino Maru Gothic ProN","Arial Rounded MT Bold",Nunito,Quicksand,system-ui,sans-serif;font-weight:450}
+h1,h2,h3,.book b{font-family:"Arial Rounded MT Bold",ui-rounded,"SF Pro Rounded",Nunito,Quicksand,system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.sky{display:block;width:100%;height:min(38.5vw,52vh);min-height:140px;object-fit:cover;object-position:50% 0;background:#f59ba0}
+.ground{background:var(--sand);border-bottom:2.5px solid var(--line);padding:clamp(14px,2.4vw,28px) clamp(14px,4vw,56px) clamp(18px,2.6vw,30px)}
+h1{margin:0 0 .5em;font-size:clamp(1.45rem,3.1vw,2.35rem);line-height:1.12;font-weight:800;letter-spacing:-.015em}
+.ask{display:flex;gap:10px;max-width:880px}
+.ask label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ask input{flex:1;min-width:0;border:2.5px solid var(--line);border-radius:14px;background:var(--page);padding:.72em .95em;font-size:clamp(1rem,1.5vw,1.18rem)}
+.ghost{border:2.5px solid var(--line);border-radius:14px;background:var(--page);padding:0 .9em;min-height:44px}
+.tries{margin:.75em 0 0;display:flex;flex-wrap:wrap;gap:4px 18px}
+.tries button{background:none;border:0;padding:.3em 0;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.kinds{display:flex;flex-wrap:wrap;gap:6px;overflow-x:auto;padding:14px clamp(14px,4vw,56px) 4px}
+.kinds button{flex:none;display:flex;align-items:center;gap:7px;background:none;border:2.5px solid transparent;border-radius:14px;padding:4px 12px 4px 6px;min-height:48px}
+.kinds img{width:36px;height:36px}
+.kinds button[aria-pressed=true]{background:var(--page);border-color:var(--line)}
+.sift{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:8px clamp(14px,4vw,56px) 16px;color:var(--soft)}
+.sift select{border:1.5px solid var(--quiet);background:var(--page);border-radius:9px;padding:.45em .5em;color:var(--ink);max-width:100%;min-height:40px}
+.sift label{display:flex;gap:6px;align-items:center;min-height:40px}
+.sift output{margin-left:auto}
+main{display:grid;grid-template-columns:minmax(300px,5fr) 7fr;gap:clamp(16px,2.4vw,36px);padding:0 clamp(14px,4vw,56px) 60px;align-items:start}
+#shelf{list-style:none;margin:0;padding:0}
+#shelf li{margin:0 0 7px}
+.book{display:block;width:100%;text-align:left;background:var(--page);border:1.5px solid var(--line);border-left:14px solid var(--spine);border-radius:5px 9px 9px 5px;padding:10px 14px 11px}
+.book:hover{border-left-width:20px;padding-left:8px}
+.book[aria-current=true]{border-left-width:30px;padding-left:12px;margin-right:-4px}
+.book b{font-weight:750}
+.book span{display:block;color:var(--soft)}
+.book small{display:block;font-size:.86rem;color:var(--soft);margin-top:3px}
+#open{background:var(--page);border:2.5px solid var(--line);border-top:12px solid var(--spine,var(--plum));border-radius:9px;padding:clamp(16px,2.4vw,32px);position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;overflow-wrap:anywhere}
+#open h2{margin:0 0 .2em;font-size:clamp(1.4rem,2.3vw,1.95rem);line-height:1.15;letter-spacing:-.012em}
+#open h3{margin:1.5em 0 .35em;font-size:1.04rem}
+#open p{margin:.35em 0;max-width:70ch}
+#open ul,#open ol{margin:.3em 0;padding-left:1.35em;max-width:72ch}
+#open li{margin:.22em 0}
+.facts{color:var(--soft);font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.act{border:2px solid var(--line);border-radius:11px;background:var(--page);padding:.45em .9em;min-height:44px;font-weight:650}
+.act.main{background:var(--sand)}
+.act[aria-pressed=true]{background:var(--code)}
+pre{white-space:pre-wrap;background:var(--code);border-radius:8px;padding:14px 16px;margin:.4em 0;font:inherit}
+pre.code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px 14px;margin:.4em 0}
+.fields label{font-size:.9rem;color:var(--soft)}
+.fields input{display:block;width:100%;border:1.5px solid var(--quiet);background:var(--ground);color:var(--ink);border-radius:8px;padding:.5em .65em;margin-top:2px;font-size:1rem}
+a,.go{color:var(--link);font-weight:650}
+.go{background:none;border:0;padding:.15em 0;text-align:left;text-decoration:underline;text-underline-offset:3px}
+svg text{font-size:12px;fill:var(--ink)}
+svg .edge{stroke:var(--quiet);stroke-width:1.6}
+svg .kind{fill:var(--soft);font-size:10px}
+svg g[role=button]{cursor:pointer}
+.empty{text-align:center;padding:16px 8px}
+.empty img{width:min(300px,76%);height:auto}
+.wide{overflow-x:auto}
+table{border-collapse:collapse;min-width:520px;width:100%}
+th,td{text-align:left;vertical-align:top;border-top:1.5px solid var(--quiet);padding:8px 12px 8px 0}
+th:first-child{width:7.5em;color:var(--soft);font-weight:600}
+#back{display:none;margin-bottom:14px}
+#open:focus-visible{outline:none}
+#tray{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--ink);color:var(--page);border-radius:14px;padding:8px 10px 8px 18px;display:flex;gap:12px;align-items:center}
+#tray[hidden]{display:none}
+#tray button{border:0;border-radius:9px;background:var(--page);color:var(--ink);padding:.4em .9em;min-height:40px;font-weight:650}
+@media (max-width:820px){.kinds{flex-wrap:nowrap}main{display:block}#open{display:none;position:static;max-height:none}.reading #open{display:block}.reading #shelf,.reading .kinds,.reading .sift{display:none}#back{display:inline-block}.reading main{padding-top:16px}.sift output{margin-left:0;width:100%}}
+@media (prefers-reduced-motion:no-preference){.book{transition:border-left-width .12s,padding-left .12s}}
+</style>
+<body>
+<header>
+<img class="sky" src="IMG_BANNER_" alt="TOMO. A tiger holds up an open book while riding a woolly mammoth loaded with books, at sunset.">
+<div class="ground">
+<h1>One repo. A world of knowledge.</h1>
+<div class="ask" role="search"><label for="q">What do you want to make or fix?</label><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="What do you want to make or fix?"><button class="ghost" id="theme" type="button">Dark</button></div>
+<div class="tries" id="tries" aria-label="Example searches"></div>
+</div>
+</header>
+<nav class="kinds" id="kinds" aria-label="Kind"></nav>
+<div class="sift">
+<select id="cat" aria-label="Topic"><option value="">All topics</option></select>
+<select id="lic" aria-label="License"><option value="">Any license</option></select>
+<label><input type="checkbox" id="off"> Works offline</label>
+<label><input type="checkbox" id="saved"> Saved</label>
+<output id="count" aria-live="polite"></output>
+</div>
+<main><ul id="shelf"></ul><section id="open" tabindex="-1" aria-label="Entry"></section></main>
+<div id="tray" hidden><span id="trayText"></span><button type="button" id="compare">Compare</button><button type="button" id="clear">Clear</button></div>
+<script>
+/*SEARCH*/
+</script>
+<script>
+const ROWS = /*ROWS*/null, tomo = tomoSearch(ROWS, /*SYNONYMS*/null, /*CONSTANTS*/null);
+const $ = id => document.getElementById(id), byId = tomo.byId;
+const KINDS = [['', 'Everything', 'IMG_ICON_LIBRARY_', null], ['prompts', 'Prompts', 'IMG_ICON_PROMPTS_', ['prompt']], ['skills', 'Skills and harnesses', 'IMG_ICON_SKILLS_', ['skill', 'harness', 'workflow']],
+  ['tools', 'Tools and libraries', 'IMG_ICON_TOOLS_', ['tool', 'library', 'framework', 'repository', 'mcp-server']], ['models', 'Models and data', 'IMG_ICON_MODELS_', ['model', 'dataset']],
+  ['setups', 'AI setups', 'IMG_ICON_SETUPS_', ['setup']], ['ideas', 'Techniques and terms', null, ['technique', 'terminology', 'research-paper']], ['guides', 'Guides and collections', null, ['migration-guide', 'collection']]];
+const SPINE = { prompt: 'red', skill: 'teal', harness: 'teal', workflow: 'teal', model: 'blue', dataset: 'blue', technique: 'plum', terminology: 'plum', setup: 'moss', 'migration-guide': 'moss', collection: 'moss' };
+const NAME = { 'mcp-server': 'MCP server', setup: 'AI setup', terminology: 'Term', 'migration-guide': 'Migration guide' };
+const TOPIC = { 'ai-agents': 'AI and agents', 'data-research': 'Data and research', gaming: 'Games', creative: 'Creative work', design: 'Interface design' };
+const TRUST = { unverified: 'not verified yet', 'community-submitted': 'sent in by the community', 'source-verified': 'checked against its source', tested: 'tested', 'needs-review': 'needs review' };
+const label = s => s.charAt(0).toUpperCase() + s.slice(1).replace(/[-_]/g, ' ');
+const kindName = t => NAME[t] || label(t), topicName = c => TOPIC[c] || label(c);
+const link = r => r.url || (r.repo && 'https://github.com/' + r.repo) || (r.sources && r.sources[0].url);
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('tomo-' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('tomo-' + k, JSON.stringify(v)); } catch { /* private mode: keep going without saving */ } } };
+let kind = '', current = null, picked = [], saved = new Set(store.get('saved', [])), brief = store.get('brief', '');
+
+function el(parent, tag, text, props) { const e = document.createElement(tag); if (text != null) e.textContent = text; Object.assign(e, props); parent && parent.append(e); return e; }
+function safeLink(parent, url, text) { if (/^https:\/\//.test(url || '')) return el(parent, 'a', text, { href: url, target: '_blank', rel: 'noopener noreferrer' }); }
+
+function setTheme(t) { document.documentElement.dataset.theme = t; $('theme').textContent = t === 'dark' ? 'Light' : 'Dark'; $('theme').setAttribute('aria-label', 'Switch to ' + (t === 'dark' ? 'light' : 'dark') + ' colors'); }
+setTheme(store.get('theme', matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+$('theme').onclick = () => { const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; setTheme(t); store.set('theme', t); };
+
+for (const [key, name, icon] of KINDS) { const b = el($('kinds'), 'button', null, { type: 'button' }); b.dataset.k = key; if (icon) el(b, 'img', null, { src: icon, alt: '' }); else b.style.paddingLeft = '12px'; el(b, 'span', name); b.onclick = () => { kind = key; list(); }; }
+for (const c of [...new Set(ROWS.map(r => r.category))].sort((a, b) => topicName(a).localeCompare(topicName(b)))) $('cat').add(new Option(topicName(c), c));
+const licenses = {}; for (const r of ROWS) if (r.license && !/LICENSING|unknown|other/i.test(r.license)) licenses[r.license] = (licenses[r.license] || 0) + 1;
+for (const [l] of Object.entries(licenses).sort((a, b) => b[1] - a[1]).slice(0, 14)) $('lic').add(new Option(l, l));
+for (const t of ['my attacks feel weak', 'offline coding model', 'plastic AI image', 'my UI looks generic', 'animated landing page', 'too many tokens']) el($('tries'), 'button', t, { type: 'button', onclick() { $('q').value = t; list(); } });
+
+function pass(r) {
+  const types = KINDS.find(k => k[0] === kind)[3];
+  return (!types || types.includes(r.type)) && (!$('cat').value || r.category === $('cat').value) && (!$('lic').value || r.license === $('lic').value) && (!$('off').checked || r.offline === true) && (!$('saved').checked || saved.has(r.id));
+}
+const START = ['collection', 'workflow', 'setup', 'harness', 'technique', 'prompt', 'skill'];
+function list() {
+  const q = $('q').value.trim();
+  const all = q ? tomo.search(q, 60, pass) : ROWS.filter(pass).sort((a, b) => ((START.indexOf(a.type) + 9) % 9) - ((START.indexOf(b.type) + 9) % 9) || a.name.localeCompare(b.name)).map(row => ({ row, why: '', notes: [] }));
+  const shown = all.slice(0, q ? 60 : 80), shelf = $('shelf');
+  for (const b of $('kinds').children) b.setAttribute('aria-pressed', b.dataset.k === kind);
+  shelf.replaceChildren();
+  $('count').textContent = all.length ? (all.length === 1 ? '1 entry' : `${all.length} entries`) + (all.length > shown.length ? `, first ${shown.length} shown` : '') + (all[0].notes.length ? ` (${all[0].notes.join(', ')})` : '') : '';
+  if (!all.length) {
+    const box = el(el(shelf, 'li'), 'div', null, { className: 'empty' });
+    el(box, 'img', null, { src: 'IMG_TIGER_SLEEP_', alt: 'A small tiger asleep on a stack of books' });
+    el(box, 'p', $('saved').checked ? 'Nothing saved here yet. Open an entry and choose Save.' : 'Nothing matches. Describe what you see or want in other words, or clear the filters.');
+    el(box, 'button', 'Clear search and filters', { className: 'act', type: 'button', onclick: reset });
+  }
+  for (const h of shown) {
+    const b = el(el(shelf, 'li'), 'button', null, { className: 'book', type: 'button' });
+    b.dataset.id = h.row.id; b.style.setProperty('--spine', `var(--${SPINE[h.row.type] || 'ochre'})`);
+    el(b, 'b', h.row.name); el(b, 'span', h.row.summary); el(b, 'small', kindName(h.row.type) + ' in ' + topicName(h.row.category).toLowerCase().replace(/^ai /, 'AI ') + (h.why ? '. ' + h.why : ''));
+    if (current && h.row.id === current.id) b.setAttribute('aria-current', 'true');
+    b.onclick = () => go(h.row.id);
+  }
+}
+function reset() { $('q').value = ''; $('cat').value = ''; $('lic').value = ''; $('off').checked = $('saved').checked = false; kind = ''; list(); $('q').focus(); }
+
+function copy(button, text, pre) {
+  const done = navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject();
+  done.then(() => { const old = button.textContent; button.textContent = 'Copied'; setTimeout(() => { button.textContent = old; }, 1600); }, () => { getSelection().selectAllChildren(pre); button.textContent = 'Text selected. Copy it with your keyboard'; });
+}
+function bullets(box, title, items, ordered) { if (!items || !items.length) return; el(box, 'h3', title); const l = el(box, ordered ? 'ol' : 'ul'); for (const i of items) el(l, 'li', i); }
+function para(box, title, text) { if (!text) return; el(box, 'h3', title); el(box, 'p', text); }
+function code(box, title, text) { if (!text) return; el(box, 'h3', title); el(box, 'pre', text, { className: 'code' }); }
+function jump(box, id) { const r = byId.get(id); if (r) el(box, 'button', r.name, { className: 'go', type: 'button', onclick: () => go(id) }); }
+
+function neighbours(id) {
+  const out = [];
+  for (const r of ROWS) for (const [k, ts] of Object.entries(r.relations || {})) for (const t of ts) if (r.id === id || t === id) { const o = r.id === id ? t : r.id; if (byId.has(o) && !out.some(x => x[0] === o)) out.push([o, k.replace(/_/g, ' ')]); }
+  return out;
+}
+function drawGraph(box, r) {
+  const near = neighbours(r.id).slice(0, 10); if (!near.length) return;
+  el(box, 'h3', 'Connected to');
+  const NS = 'http://www.w3.org/2000/svg', mk = (p, t, a, text) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (text) e.textContent = text; p.append(e); return e; };
+  const rows = Math.ceil(near.length / 2), H = rows * 54 + 24, svg = mk(box, 'svg', { viewBox: `0 0 640 ${H}`, width: '100%', role: 'group', 'aria-label': 'Connections of ' + r.name });
+  const short = s => s.length > 25 ? s.slice(0, 24) + '…' : s, nodes = [];
+  near.forEach(([id, k], i) => {
+    const left = i % 2 === 0, x = left ? 100 : 540, y = 36 + Math.floor(i / 2) * 54;
+    mk(svg, 'line', { x1: 320, y1: H / 2, x2: x, y2: y, class: 'edge' }); nodes.push([id, k, x, y]);
+  });
+  const mid = mk(svg, 'g', {}); mk(mid, 'rect', { x: 230, y: H / 2 - 17, width: 180, height: 34, rx: 8, fill: 'var(--sand)', stroke: 'var(--line)', 'stroke-width': 2 }); mk(mid, 'text', { x: 320, y: H / 2 + 4, 'text-anchor': 'middle' }, short(r.name));
+  for (const [id, k, x, y] of nodes) {
+    const o = byId.get(id), g = mk(svg, 'g', { role: 'button', tabindex: 0, 'aria-label': `${o.name}, ${k}` });
+    mk(g, 'rect', { x: x - 92, y: y - 20, width: 184, height: 40, rx: 7, fill: 'var(--page)', stroke: `var(--${SPINE[o.type] || 'ochre'})`, 'stroke-width': 2 });
+    mk(g, 'text', { x, y: y - 2, 'text-anchor': 'middle' }, short(o.name)); mk(g, 'text', { x, y: y + 13, 'text-anchor': 'middle', class: 'kind' }, k);
+    g.onclick = () => go(id); g.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(id); } };
+  }
+}
+
+function open(id, focus) {
+  const r = byId.get(id), box = $('open'); if (!r) return;
+  current = r; box.replaceChildren(); box.scrollTop = 0; box.style.setProperty('--spine', `var(--${SPINE[r.type] || 'ochre'})`); document.body.classList.add('reading');
+  document.title = r.name + ' in TOMO';
+  el(box, 'button', 'Back to results', { id: 'back', className: 'act', type: 'button', onclick: close });
+  el(box, 'h2', r.name); el(box, 'p', r.summary);
+  el(box, 'p', `${kindName(r.type)} in ${topicName(r.category)}, ${TRUST[r.verification_status]}${r.last_verified ? ' on ' + r.last_verified : ''}.${r.status === 'archived' ? ' Archived upstream.' : ''}`, { className: 'facts' });
+  const row = el(box, 'div', null, { className: 'row' }), url = link(r);
+  if (url) { const a = safeLink(row, url, r.repo ? 'Open on GitHub' : r.hub_id ? 'Open on Hugging Face' : 'Open the source'); if (a) a.className = 'act', a.style.color = 'inherit', a.style.textDecoration = 'none'; }
+  const s = el(row, 'button', '', { className: 'act', type: 'button' }), paint = () => { s.textContent = saved.has(id) ? 'Saved' : 'Save'; s.setAttribute('aria-pressed', saved.has(id)); }; paint();
+  s.onclick = () => { saved.has(id) ? saved.delete(id) : saved.add(id); store.set('saved', [...saved]); paint(); if ($('saved').checked) list(); };
+  const c = el(row, 'button', '', { className: 'act', type: 'button' }), paintC = () => { c.textContent = picked.includes(id) ? 'Remove from comparison' : 'Add to comparison'; }; paintC();
+  c.onclick = () => { picked = picked.includes(id) ? picked.filter(x => x !== id) : [...picked, id].slice(-3); paintC(); tray(); };
+  para(box, 'The problem', r.problem); para(box, 'Why it works', r.why); bullets(box, 'Use it when', r.use_when); bullets(box, 'Avoid it when', r.avoid_when); bullets(box, 'How', r.how, true); bullets(box, 'Goals', r.goals);
+  if (r.hardware) { const h = r.hardware; bullets(box, 'Hardware', [h.os && 'Systems: ' + h.os.join(', '), h.min_ram_gb && `Memory: ${h.min_ram_gb} GB or more`, h.min_vram_gb && `Video memory: ${h.min_vram_gb} GB or more`, h.gpu && 'GPU: ' + h.gpu, h.assumption].filter(Boolean)); }
+  if (r.prompt) {
+    el(box, 'h3', 'Prompt'); const vars = Object.entries(r.variables || {}), values = {}, fields = el(box, 'div', null, { className: 'fields' }), pre = el(box, 'pre');
+    const fill = t => t.replace(/\{\{\s*([a-z][a-z0-9_]*)\s*\}\}/g, (m, k) => values[k] || m); let version = 'prompt';
+    const show = () => { pre.textContent = fill(r[version]); };
+    for (const [k, v] of vars) { const l = el(fields, 'label', label(k)), i = el(l, 'input', null, { placeholder: v }); if (k === 'project') { i.value = brief; values[k] = brief; } i.oninput = () => { values[k] = i.value.trim(); if (k === 'project') { brief = i.value; store.set('brief', brief); } show(); }; }
+    show(); const bar = el(box, 'div', null, { className: 'row' }), cp = el(bar, 'button', 'Copy prompt', { className: 'act main', type: 'button' }); cp.onclick = () => copy(cp, pre.textContent, pre);
+    if (r.short_prompt) { const t = el(bar, 'button', 'Show short version', { className: 'act', type: 'button' }); t.onclick = () => { version = version === 'prompt' ? 'short_prompt' : 'prompt'; t.textContent = version === 'prompt' ? 'Show short version' : 'Show full version'; show(); }; }
+    if (r.example) { const ex = el(bar, 'button', 'Fill with the example', { className: 'act', type: 'button' }); ex.onclick = () => { [...fields.querySelectorAll('input')].forEach((i, n) => { i.value = r.example[vars[n][0]] || ''; values[vars[n][0]] = i.value; }); show(); }; }
+  }
+  bullets(box, 'Needs', r.context); bullets(box, 'Allowed', r.allowed); bullets(box, 'Ask a person first', r.approval);
+  if (r.stages) { el(box, 'h3', 'Stages'); const ol = el(box, 'ol'); for (const st of r.stages) { const li = el(ol, 'li'); el(li, 'b', st.name + ': '); li.append(st.do + (st.check ? ' Check: ' + st.check : '')); if (st.use) { const d = el(li, 'div', null, { className: 'row', style: 'margin:2px 0;gap:2px 14px' }); st.use.forEach(u => jump(d, u)); } } }
+  if (r.technology) { code(box, 'Before', r.previous); code(box, 'Now', r.current); para(box, 'Applies to', r.requires_version); bullets(box, 'Risks', r.risks); para(box, 'Go back', r.rollback); }
+  if (r.engines) bullets(box, 'Engine notes', Object.entries(r.engines).map(([k, v]) => k + ': ' + v));
+  bullets(box, 'Required', r.required_software); bullets(box, 'Optional', r.optional_software); bullets(box, 'Install', r.install, true); code(box, 'Settings', r.config); bullets(box, 'Check that it works', r.verify); bullets(box, 'Remove it', r.remove);
+  para(box, 'Performance', r.performance); para(box, 'Accessibility', r.accessibility); para(box, 'Compare before and after', r.evaluate); para(box, 'Expected result', r.output); bullets(box, 'Quality checks', r.checks); bullets(box, 'Done when', r.done_when); bullets(box, 'Stop when', r.stop_when); bullets(box, 'Known failures', r.failure_cases); bullets(box, 'Limits', r.limitations); para(box, 'Cost', r.cost_note); bullets(box, 'Next', r.follow_ups);
+  if (r.items) { el(box, 'h3', 'In this collection'); const ul = el(box, 'ul'); for (const i of r.items) { const li = el(ul, 'li'); jump(li, i); el(li, 'div', byId.get(i)?.summary); } }
+  if (r.path) { el(box, 'h3', 'Skill folder'); el(box, 'p', r.path); }
+  if (r.repo || r.hub_id) bullets(box, 'Facts from upstream', [r.repo || r.hub_id, 'License: ' + r.license, r.language && 'Language: ' + r.language, r.release && 'Release: ' + r.release, r.last_push && 'Last change: ' + r.last_push, r.parameters && 'Stored parameters: ' + r.parameters.toLocaleString('en'), r.gated && 'Access must be requested'].filter(Boolean));
+  drawGraph(box, r);
+  if (r.sources) { el(box, 'h3', 'Sources'); const ul = el(box, 'ul'); for (const x of r.sources) safeLink(el(ul, 'li'), x.url, x.title || new URL(x.url).hostname); }
+  el(box, 'p', r.id, { className: 'facts' });
+  for (const b of document.querySelectorAll('.book')) b.dataset.id === id ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current');
+  if (focus) { if (matchMedia('(max-width:820px)').matches) box.scrollIntoView(); box.focus({ preventScroll: true }); }
+}
+function close() { const id = current && current.id; current = null; document.body.classList.remove('reading'); history.replaceState(null, '', location.pathname + location.search); welcome(); const b = [...document.querySelectorAll('.book')].find(b => b.dataset.id === id); if (b) b.focus(); }
+function welcome() {
+  const box = $('open'); box.replaceChildren(); box.style.removeProperty('--spine'); document.title = 'TOMO explorer';
+  const w = el(box, 'div', null, { className: 'empty' }); el(w, 'img', null, { src: 'IMG_TIGER_MAP_', alt: 'A small tiger studying a map' }); el(w, 'h2', 'Describe it in your own words'); 
+  const p = el(w, 'p', 'You do not need to know what something is called. Try “the camera zooms while the background stretches” and TOMO names it, explains it and shows what helps.'); p.style.margin = '8px auto';
+}
+function tray() { $('tray').hidden = !picked.length; $('trayText').textContent = picked.length === 1 ? '1 picked, add another' : picked.length + ' picked'; $('compare').disabled = picked.length < 2; }
+$('clear').onclick = () => { picked = []; tray(); if (current) open(current.id); };
+$('compare').onclick = () => {
+  const box = $('open'), rs = picked.map(i => byId.get(i)); current = null; box.replaceChildren(); document.body.classList.add('reading');
+  el(box, 'button', 'Back to results', { id: 'back', className: 'act', type: 'button', onclick: close }); el(box, 'h2', 'Comparison');
+  const t = el(el(box, 'div', null, { className: 'wide' }), 'table'), head = el(t, 'tr'); el(head, 'th', ''); for (const r of rs) jump(el(head, 'th'), r.id);
+  const line = (n, f) => { const v = rs.map(f); if (v.some(Boolean)) { const tr = el(t, 'tr'); el(tr, 'th', n); v.forEach(x => el(tr, 'td', x || 'not stated')); } };
+  line('Purpose', r => r.summary); line('Kind', r => kindName(r.type)); line('License', r => r.license); line('Language', r => r.language); line('Last change', r => r.last_push); line('Works offline', r => r.offline === true ? 'yes' : ''); line('Cost', r => r.cost_note || r.cost);
+  line('Memory', r => r.hardware && r.hardware.min_ram_gb && r.hardware.min_ram_gb + ' GB'); line('Limits', r => (r.limitations || []).join(' ')); line('Avoid when', r => (r.avoid_when || []).join(' ')); line('Status', r => r.status); line('Checked', r => TRUST[r.verification_status]);
+  box.focus({ preventScroll: true });
+};
+function go(id) { if (decodeURIComponent(location.hash.slice(1)) === id) open(id, true); else location.hash = encodeURIComponent(id); }
+addEventListener('hashchange', () => { const id = decodeURIComponent(location.hash.slice(1)); byId.has(id) ? open(id, true) : close(); });
+let wait; $('q').oninput = () => { clearTimeout(wait); wait = setTimeout(() => { document.body.classList.remove('reading'); list(); }, 90); };
+$('q').onkeydown = e => { if (e.key === 'Enter') { clearTimeout(wait); list(); const b = document.querySelector('.book'); if (b) go(b.dataset.id); } };
+for (const i of ['cat', 'lic', 'off', 'saved']) $(i).onchange = list;
+addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); $('q').focus(); } if (e.key === 'Escape' && document.body.classList.contains('reading')) close(); });
+const start = decodeURIComponent(location.hash.slice(1)); list(); byId.has(start) ? open(start) : welcome();
+</script>
+</body>
+</html>

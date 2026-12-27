@@ -1,0 +1,112 @@
+name: Submit a prompt
+description: A prompt that works for you
+title: '[Prompt] '
+body:
+- type: markdown
+  attributes:
+    value: Answer in your own words. Only the first questions are required, and "unknown" is a good answer. This form is public, so leave out private details, passwords
+      and keys.
+- type: input
+  id: name
+  attributes:
+    label: Name
+    placeholder: 'For example: Product photo with a readable label'
+  validations:
+    required: true
+- type: textarea
+  id: help
+  attributes:
+    label: What does it help with?
+    description: What problem does somebody have before they find this?
+    placeholder: Product pictures look flat and the label cannot be read
+  validations:
+    required: true
+- type: textarea
+  id: phrases
+  attributes:
+    label: What would someone type to find it?
+    description: Two or three phrases from people who do not know its name. Any language.
+  validations:
+    required: false
+- type: textarea
+  id: prompt
+  attributes:
+    label: The prompt
+    description: Write {{variable}} for the parts that people replace.
+  validations:
+    required: true
+- type: textarea
+  id: example
+  attributes:
+    label: Example
+    description: What you filled in and what came out
+  validations:
+    required: false
+- type: textarea
+  id: fails
+  attributes:
+    label: When does it fail?
+  validations:
+    required: false
+- type: input
+  id: link
+  attributes:
+    label: Link
+    description: Where can people see it?
+    placeholder: https://
+  validations:
+    required: false
+- type: input
+  id: creator
+  attributes:
+    label: Creator
+    description: Who made it? Say so if it was you.
+  validations:
+    required: false
+- type: input
+  id: license
+  attributes:
+    label: License
+    description: For example MIT. Write unknown if you are not sure.
+  validations:
+    required: false
+- type: dropdown
+  id: category
+  attributes:
+    label: Category
+    options:
+    - AI and agents
+    - Development
+    - Design
+    - Creative
+    - Gaming
+    - Data and research
+    - Security
+    - Productivity
+    - Business
+    - Marketing
+    - Education
+    - Not sure
+  validations:
+    required: false
+- type: textarea
+  id: tested
+  attributes:
+    label: What did you test?
+    description: Version, computer and result. Leave it empty if you did not test it.
+  validations:
+    required: false
+- type: input
+  id: credit
+  attributes:
+    label: Name for the credits
+    description: Optional. A nickname is fine.
+  validations:
+    required: false
+- type: checkboxes
+  id: agree
+  attributes:
+    label: Before you send it
+    options:
+    - label: I made this or may share it, I named the original creator if I know them, and my text may be published under CC BY 4.0
+      required: true

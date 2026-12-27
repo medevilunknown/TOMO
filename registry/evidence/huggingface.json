@@ -1,0 +1,740 @@
+{
+ "ai4bharat/indic-parler-tts": {
+  "license": "apache-2.0",
+  "gated": "auto",
+  "parameters": 937803241,
+  "task": "text-to-speech",
+  "revision": "660bc53c64ae83150613264111708a0465211237",
+  "last_modified": "2026-10-06",
+  "checked": "2026-12-27"
+ },
+ "ai4bharat/indictrans2-en-indic-dist-200M": {
+  "license": "mit",
+  "gated": "auto",
+  "parameters": 274584576,
+  "task": "translation",
+  "revision": "2cfd0a20057756d756bf3e53528f492afc52f91a",
+  "last_modified": "2026-10-08",
+  "checked": "2026-12-27"
+ },
+ "ai4bharat/IndicVoices": {
+  "license": "cc-by-4.0",
+  "gated": "auto",
+  "parameters": null,
+  "task": null,
+  "revision": "c96f9088f138cf89d419da7e8e643e1f05c00a87",
+  "last_modified": "2026-06-15",
+  "checked": "2026-12-27"
+ },
+ "allenai/c4": {
+  "license": "odc-by",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+  "last_modified": "2024-01-09",
+  "checked": "2026-12-27"
+ },
+ "allenai/objaverse": {
+  "license": "odc-by",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "d77892b9b88fbd7967754d6f022fe8fe2bec15a9",
+  "last_modified": "2026-12-09",
+  "checked": "2026-12-27"
+ },
+ "BAAI/bge-m3": {
+  "license": "mit",
+  "gated": false,
+  "parameters": null,
+  "task": "sentence-similarity",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "last_modified": "2024-07-03",
+  "checked": "2026-12-27"
+ },
+ "bigcode/the-stack-v2": {
+  "license": "other",
+  "gated": "auto",
+  "parameters": null,
+  "task": null,
+  "revision": "b84e2366c1d9e6966a869939bf9c74e848cf28ac",
+  "last_modified": "2026-12-21",
+  "checked": "2026-12-27"
+ },
+ "black-forest-labs/FLUX.1-dev": {
+  "license": "flux-1-dev-non-commercial-license",
+  "gated": "auto",
+  "parameters": 11901408320,
+  "task": "text-to-image",
+  "revision": "45d95c497444bbaebe766e1528792fc9158c0c3a",
+  "last_modified": "2026-11-19",
+  "checked": "2026-12-27"
+ },
+ "black-forest-labs/FLUX.1-schnell": {
+  "license": "apache-2.0",
+  "gated": "auto",
+  "parameters": 11891178560,
+  "task": "text-to-image",
+  "revision": "169573f54945f633efbe126a40a5676b4228363c",
+  "last_modified": "2026-11-19",
+  "checked": "2026-12-27"
+ },
+ "black-forest-labs/FLUX.2-klein-9B": {
+  "license": "flux-non-commercial-license",
+  "gated": "auto",
+  "parameters": 9078581248,
+  "task": "image-to-image",
+  "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "last_modified": "2026-11-19",
+  "checked": "2026-12-27"
+ },
+ "cais/hle": {
+  "license": "mit",
+  "gated": "auto",
+  "parameters": null,
+  "task": null,
+  "revision": "5a81a4c7271a2a2a312b9a690f0c2fde837e4c29",
+  "last_modified": "2026-01-20",
+  "checked": "2026-12-27"
+ },
+ "cais/mmlu": {
+  "license": "mit",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "last_modified": "2024-03-08",
+  "checked": "2026-12-27"
+ },
+ "deepseek-ai/DeepSeek-R1": {
+  "license": "mit",
+  "gated": false,
+  "parameters": 684489845504,
+  "task": "text-generation",
+  "revision": "56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad",
+  "last_modified": "2025-03-27",
+  "checked": "2026-12-27"
+ },
+ "deepseek-ai/DeepSeek-V3.2": {
+  "license": "mit",
+  "gated": false,
+  "parameters": 685355329792,
+  "task": "text-generation",
+  "revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+  "last_modified": "2025-12-01",
+  "checked": "2026-12-27"
+ },
+ "depth-anything/Depth-Anything-V2-Small": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": null,
+  "task": "depth-estimation",
+  "revision": "03876f8651c73a60fe4c2c48294e09fcb6838fcf",
+  "last_modified": "2024-07-08",
+  "checked": "2026-12-27"
+ },
+ "detection-datasets/coco": {
+  "license": "unknown",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "cf0b22332314a937e9dc8a1957b21725430bb41d",
+  "last_modified": "2023-03-15",
+  "checked": "2026-12-27"
+ },
+ "docling-project/SmolDocling-256M-preview": {
+  "license": "cdla-permissive-2.0",
+  "gated": false,
+  "parameters": 256484928,
+  "task": "image-text-to-text",
+  "revision": "015d2764e7052ac745834ae1e303a9aad99ee1f0",
+  "last_modified": "2026-12-01",
+  "checked": "2026-12-27"
+ },
+ "facebook/nllb-200-distilled-600M": {
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "parameters": null,
+  "task": "translation",
+  "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+  "last_modified": "2024-02-14",
+  "checked": "2026-12-27"
+ },
+ "facebook/sam2.1-hiera-large": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 224447154,
+  "task": "mask-generation",
+  "revision": "665f8e2ad61cf5f53d65644ff27c8ee525124610",
+  "last_modified": "2025-08-15",
+  "checked": "2026-12-27"
+ },
+ "fancyzhx/ag_news": {
+  "license": "unknown",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+  "last_modified": "2024-03-07",
+  "checked": "2026-12-27"
+ },
+ "google-research-datasets/mbpp": {
+  "license": "cc-by-4.0",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+  "last_modified": "2024-01-04",
+  "checked": "2026-12-27"
+ },
+ "google/embeddinggemma-300m": {
+  "license": "gemma",
+  "gated": "manual",
+  "parameters": 302863104,
+  "task": "sentence-similarity",
+  "revision": "57c266a740f537b4dc058e1b0cda161fd15afa75",
+  "last_modified": "2025-09-25",
+  "checked": "2026-12-27"
+ },
+ "google/fleurs": {
+  "license": "cc-by-4.0",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "last_modified": "2026-05-15",
+  "checked": "2026-12-27"
+ },
+ "google/gemma-4-12B-it": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 11959730224,
+  "task": "any-to-any",
+  "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+  "last_modified": "2026-10-30",
+  "checked": "2026-12-27"
+ },
+ "google/gemma-4-E2B-it": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 5123178051,
+  "task": "any-to-any",
+  "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+  "last_modified": "2026-11-03",
+  "checked": "2026-12-27"
+ },
+ "google/gemma-4-E4B-it": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 7996156490,
+  "task": "any-to-any",
+  "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+  "last_modified": "2026-11-03",
+  "checked": "2026-12-27"
+ },
+ "google/MusicCaps": {
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "0a51889b340037bb75a9a0858af2e4ece21f7f89",
+  "last_modified": "2023-03-08",
+  "checked": "2026-12-27"
+ },
+ "hexgrad/Kokoro-82M": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": null,
+  "task": "text-to-speech",
+  "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "last_modified": "2025-04-10",
+  "checked": "2026-12-27"
+ },
+ "HuggingFaceFW/fineweb": {
+  "license": "odc-by",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+  "last_modified": "2025-07-11",
+  "checked": "2026-12-27"
+ },
+ "HuggingFaceFW/fineweb-edu": {
+  "license": "odc-by",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+  "last_modified": "2025-07-11",
+  "checked": "2026-12-27"
+ },
+ "HuggingFaceH4/ultrachat_200k": {
+  "license": "mit",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "8049631c405ae6576f93f445c6b8166f76f5505a",
+  "last_modified": "2024-10-16",
+  "checked": "2026-12-27"
+ },
+ "Idavidrein/gpqa": {
+  "license": "cc-by-4.0",
+  "gated": "auto",
+  "parameters": null,
+  "task": null,
+  "revision": "83022cefff930aea54f654c0b282e74b9eeda5c6",
+  "last_modified": "2026-09-21",
+  "checked": "2026-12-27"
+ },
+ "ILSVRC/imagenet-1k": {
+  "license": "other",
+  "gated": "auto",
+  "parameters": null,
+  "task": null,
+  "revision": "49e2ee26f3810fb5a7536bbf732a7b07389a47b5",
+  "last_modified": "2025-09-17",
+  "checked": "2026-12-27"
+ },
+ "Lightricks/LTX-2.5": {
+  "license": "ltx-2.x-community-license-agreement",
+  "gated": "auto",
+  "parameters": null,
+  "task": "image-to-video",
+  "revision": "69ecadd4932572caf956135d41cbcdbd697aa442",
+  "last_modified": "2026-11-26",
+  "checked": "2026-12-27"
+ },
+ "microsoft/Florence-2-large": {
+  "license": "mit",
+  "gated": false,
+  "parameters": 776721497,
+  "task": "image-text-to-text",
+  "revision": "21a599d414c4d928c9032694c424fb94458e3594",
+  "last_modified": "2025-08-04",
+  "checked": "2026-12-27"
+ },
+ "microsoft/TRELLIS.2-4B": {
+  "license": "mit",
+  "gated": false,
+  "parameters": null,
+  "task": "image-to-3d",
+  "revision": "af44b45f2e35a493886929c6d786e563ec68364d",
+  "last_modified": "2025-12-27",
+  "checked": "2026-12-27"
+ },
+ "mistralai/Devstral-Small-2-24B-Instruct-2512": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 24011361280,
+  "task": null,
+  "revision": "d9ff3a2e073c5593f4d4fef4513eb067e862839f",
+  "last_modified": "2026-11-24",
+  "checked": "2026-12-27"
+ },
+ "mozilla-foundation/common_voice_17_0": {
+  "license": "unknown",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "11dc88355e899d1bf2df74f01b904a8544a17b33",
+  "last_modified": "2025-10-24",
+  "checked": "2026-12-27"
+ },
+ "nvidia/HelpSteer3": {
+  "license": "cc-by-4.0",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "f6d145777bcbde96137596340fab89793acd1031",
+  "last_modified": "2025-11-16",
+  "checked": "2026-12-27"
+ },
+ "nvidia/parakeet-tdt-0.6b-v3": {
+  "license": "cc-by-4.0",
+  "gated": false,
+  "parameters": 627057286,
+  "task": "automatic-speech-recognition",
+  "revision": "541d1f99c6b0c3cd0b11a95167540bb8edefd82b",
+  "last_modified": "2026-08-05",
+  "checked": "2026-12-27"
+ },
+ "openai/gpt-oss-120b": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 116829156672,
+  "task": "text-generation",
+  "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "last_modified": "2025-08-26",
+  "checked": "2026-12-27"
+ },
+ "openai/gpt-oss-20b": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 20914757184,
+  "task": "text-generation",
+  "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "last_modified": "2025-08-26",
+  "checked": "2026-12-27"
+ },
+ "openai/gsm8k": {
+  "license": "mit",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "740312add88f781978c0658806c59bc2815b9866",
+  "last_modified": "2026-03-23",
+  "checked": "2026-12-27"
+ },
+ "openai/openai_humaneval": {
+  "license": "mit",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+  "last_modified": "2024-01-04",
+  "checked": "2026-12-27"
+ },
+ "openai/whisper-large-v3-turbo": {
+  "license": "mit",
+  "gated": false,
+  "parameters": 808878080,
+  "task": "automatic-speech-recognition",
+  "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+  "last_modified": "2024-10-04",
+  "checked": "2026-12-27"
+ },
+ "openai/whisper-small": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 241734912,
+  "task": "automatic-speech-recognition",
+  "revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
+  "last_modified": "2024-02-29",
+  "checked": "2026-12-27"
+ },
+ "OpenAssistant/oasst2": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "179dd21fc55192153d94adb0e0ce8f69e222bf75",
+  "last_modified": "2024-01-11",
+  "checked": "2026-12-27"
+ },
+ "openslr/librispeech_asr": {
+  "license": "cc-by-4.0",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "71cacbfb7e2354c4226d01e70d77d5fca3d04ba1",
+  "last_modified": "2025-07-25",
+  "checked": "2026-12-27"
+ },
+ "poloclub/diffusiondb": {
+  "license": "cc0-1.0",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "fb620fbe49fa4420e0734bd9c0df11f51176b61f",
+  "last_modified": "2024-01-22",
+  "checked": "2026-12-27"
+ },
+ "princeton-nlp/SWE-bench_Verified": {
+  "license": "unknown",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "c104f840cc67f8b6eec6f759ebc8b2693d585d4a",
+  "last_modified": "2025-02-18",
+  "checked": "2026-12-27"
+ },
+ "pyannote/speaker-diarization-community-1": {
+  "license": "cc-by-4.0",
+  "gated": "auto",
+  "parameters": null,
+  "task": "automatic-speech-recognition",
+  "revision": "3533c8cf8e369892e6b79ff1bf80f7b0286a54ee",
+  "last_modified": "2025-09-29",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen-Image-2.1": {
+  "license": "qwen-research",
+  "gated": false,
+  "parameters": 7115124736,
+  "task": "text-to-image",
+  "revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+  "last_modified": "2026-09-30",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen2.5-Coder-1.5B-Instruct": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 1543714304,
+  "task": "text-generation",
+  "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+  "last_modified": "2025-01-12",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen2.5-Coder-7B-Instruct": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 7615616512,
+  "task": "text-generation",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "last_modified": "2025-01-12",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen3-0.6B": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 751632384,
+  "task": "text-generation",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "last_modified": "2025-07-26",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen3-14B": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 14768307200,
+  "task": "text-generation",
+  "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "last_modified": "2025-07-26",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen3-4B": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 4022468096,
+  "task": "text-generation",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "last_modified": "2025-07-26",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen3-8B": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 8190735360,
+  "task": "text-generation",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "last_modified": "2025-07-26",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen3-ASR-1.7B": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 2349217408,
+  "task": "automatic-speech-recognition",
+  "revision": "7278e1e70fe206f11671096ffdd38061171dd6e5",
+  "last_modified": "2026-01-30",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen3-Coder-30B-A3B-Instruct": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 30532122624,
+  "task": "text-generation",
+  "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+  "last_modified": "2025-12-03",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen3-Embedding-0.6B": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 595776512,
+  "task": "feature-extraction",
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "last_modified": "2026-04-20",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen3-Omni-30B-A3B-Instruct": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 35259818545,
+  "task": "any-to-any",
+  "revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+  "last_modified": "2025-09-22",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen3-Reranker-0.6B": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 595776512,
+  "task": "text-ranking",
+  "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "last_modified": "2026-04-16",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen3-VL-8B-Instruct": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 8767123696,
+  "task": "image-text-to-text",
+  "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "last_modified": "2025-10-15",
+  "checked": "2026-12-27"
+ },
+ "Qwen/Qwen4-35B-A3B": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 56823261843,
+  "task": "image-text-to-text",
+  "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "last_modified": "2026-12-08",
+  "checked": "2026-12-27"
+ },
+ "rajpurkar/squad": {
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "7b6d24c440a36b6815f21b70d25016731768db1f",
+  "last_modified": "2024-03-04",
+  "checked": "2026-12-27"
+ },
+ "Salesforce/GiftEvalPretrain": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "6830b624de7ed2b3d3e5b85bb6959d81dcc5d874",
+  "last_modified": "2025-01-21",
+  "checked": "2026-12-27"
+ },
+ "Salesforce/wikitext": {
+  "license": "cc-by-sa-3.0, gfdl",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "last_modified": "2024-01-04",
+  "checked": "2026-12-27"
+ },
+ "sentence-transformers/all-MiniLM-L6-v2": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 22713728,
+  "task": "sentence-similarity",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "last_modified": "2026-06-01",
+  "checked": "2026-12-27"
+ },
+ "stabilityai/stable-audio-open-1.0": {
+  "license": "stable-audio-community",
+  "gated": "auto",
+  "parameters": 1213448210,
+  "task": "text-to-audio",
+  "revision": "f21265c1e2710b3bd2386596943f0007f55f802e",
+  "last_modified": "2025-06-19",
+  "checked": "2026-12-27"
+ },
+ "stabilityai/stable-diffusion-xl-base-1.0": {
+  "license": "openrail++",
+  "gated": false,
+  "parameters": 2567463684,
+  "task": "text-to-image",
+  "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+  "last_modified": "2023-10-30",
+  "checked": "2026-12-27"
+ },
+ "stanfordnlp/imdb": {
+  "license": "other",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "e6281661ce1c48d982bc483cf8a173c1bbeb5d31",
+  "last_modified": "2024-01-04",
+  "checked": "2026-12-27"
+ },
+ "tencent/Hunyuan3D-2.1": {
+  "license": "tencent-hunyuan-community",
+  "gated": false,
+  "parameters": null,
+  "task": "image-to-3d",
+  "revision": "0b94677654c57bb9a6b6845cd7b704ccf551d327",
+  "last_modified": "2025-10-17",
+  "checked": "2026-12-27"
+ },
+ "tencent/HunyuanVideo-1.5": {
+  "license": "tencent-hunyuan-community",
+  "gated": false,
+  "parameters": null,
+  "task": "text-to-video",
+  "revision": "9b49404b3f5df2a8f0b31df27a0c7ab872e7b038",
+  "last_modified": "2025-12-25",
+  "checked": "2026-12-27"
+ },
+ "Tongyi-MAI/Z-Image-Turbo": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": 6154908736,
+  "task": "text-to-image",
+  "revision": "f332072aa78be7aecdf3ee76d5c247082da564a6",
+  "last_modified": "2026-01-30",
+  "checked": "2026-12-27"
+ },
+ "uoft-cs/cifar10": {
+  "license": "unknown",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "0b2714987fa478483af9968de7c934580d0bb9a2",
+  "last_modified": "2024-01-04",
+  "checked": "2026-12-27"
+ },
+ "Wan-AI/Wan2.2-I2V-A14B": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": null,
+  "task": "image-to-video",
+  "revision": "206a9ee1b7bfaaf8f7e4d81335650533490646a3",
+  "last_modified": "2025-08-07",
+  "checked": "2026-12-27"
+ },
+ "Wan-AI/Wan2.2-TI2V-5B": {
+  "license": "apache-2.0",
+  "gated": false,
+  "parameters": null,
+  "task": "text-to-video",
+  "revision": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+  "last_modified": "2025-08-07",
+  "checked": "2026-12-27"
+ },
+ "wikimedia/wikipedia": {
+  "license": "cc-by-sa-3.0, gfdl",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "last_modified": "2024-01-09",
+  "checked": "2026-12-27"
+ },
+ "ylecun/mnist": {
+  "license": "mit",
+  "gated": false,
+  "parameters": null,
+  "task": null,
+  "revision": "77f3279092a1c1579b2250db8eafed0ad422088c",
+  "last_modified": "2024-08-08",
+  "checked": "2026-12-27"
+ },
+ "zai-org/GLM-5.4": {
+  "license": "other",
+  "gated": false,
+  "parameters": 753985860610,
+  "task": "text-generation",
+  "revision": "e123c583d8cea643b7fec941d9b4b925a4ca4c2b",
+  "last_modified": "2026-12-23",
+  "checked": "2026-12-27"
+ },
+ "ZhengPeng7/BiRefNet": {
+  "license": "mit",
+  "gated": false,
+  "parameters": 220700242,
+  "task": "image-segmentation",
+  "revision": "ee8863f3d5a45cee9a24359528309b5b8b8ced06",
+  "last_modified": "2026-12-19",
+  "checked": "2026-12-27"
+ }
+}

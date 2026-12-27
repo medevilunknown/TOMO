@@ -1,0 +1,62 @@
+# License, archive state and last push come from registry/evidence/github.json. Do not add them here.
+- id: project.growthbook
+  type: tool
+  name: growthbook
+  summary: Feature flags and experiments.
+  category: business
+  subcategory: analytics
+  aliases:
+    - ab testing
+  repo: growthbook/growthbook
+
+- id: project.plausible-analytics
+  type: tool
+  name: Plausible Analytics
+  summary: Lightweight web analytics.
+  category: business
+  subcategory: analytics
+  aliases:
+    - simple website stats
+  repo: plausible/analytics
+
+- id: project.posthog
+  type: tool
+  name: posthog
+  summary: Product analytics, feature flags and session replay.
+  category: business
+  subcategory: analytics
+  aliases:
+    - track users
+    - retention
+    - activation
+  repo: PostHog/posthog
+
+- id: project.umami
+  type: tool
+  name: umami
+  summary: Privacy-focused web analytics.
+  category: business
+  subcategory: analytics
+  aliases:
+    - google analytics alternative
+  repo: umami-software/umami
+
+- id: project.formbricks
+  type: tool
+  name: formbricks
+  summary: Open source surveys and user feedback.
+  category: business
+  subcategory: research
+  aliases:
+    - user survey
+  repo: formbricks/formbricks
+
+- id: project.cal-diy
+  type: tool
+  name: Cal.diy
+  summary: Open source scheduling.
+  category: business
+  subcategory: scheduling
+  aliases:
+    - calendly alternative
+  repo: calcom/cal.diy

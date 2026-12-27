@@ -1,0 +1,1136 @@
+# License, archive state and last push come from registry/evidence/github.json. Do not add them here.
+- id: project.browser-use
+  type: library
+  name: browser-use
+  summary: Lets agents operate a browser to complete web tasks.
+  category: ai-agents
+  subcategory: browser
+  aliases:
+    - ai uses website
+    - browser automation agent
+  repo: browser-use/browser-use
+
+- id: project.stagehand
+  type: framework
+  name: stagehand
+  summary: Browser automation framework mixing code with natural language steps.
+  category: ai-agents
+  subcategory: browser
+  aliases:
+    - ai browser testing
+  repo: browserbase/stagehand
+
+- id: project.aider
+  type: tool
+  name: Aider
+  summary: Terminal pair programmer that edits a Git repository with many model providers, including local ones.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - cli coding assistant
+    - ai pair programming
+  repo: Aider-AI/aider
+  relations:
+    works_with:
+      - project.ollama
+
+- id: project.claude-code
+  type: tool
+  name: Claude Code
+  summary: Anthropic's agentic coding tool for the terminal, IDE and web.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - claude code cli
+  repo: anthropics/claude-code
+
+- id: project.cline
+  type: tool
+  name: cline
+  summary: Coding agent inside VS Code that asks before each file change or command.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - vscode ai agent
+  repo: cline/cline
+
+- id: project.codex
+  type: tool
+  name: Codex CLI
+  summary: OpenAI's coding agent for the terminal.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - codex cli
+  repo: openai/codex
+
+- id: project.continue
+  type: tool
+  name: continue
+  summary: Open source coding assistant for editors and CI with configurable models.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - copilot alternative
+    - local copilot
+  repo: continuedev/continue
+  relations:
+    works_with:
+      - project.ollama
+    alternative_to:
+      - project.cline
+
+- id: project.gemini-cli
+  type: tool
+  name: Gemini CLI
+  summary: Google's open source terminal agent for Gemini models.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - gemini terminal
+  repo: google-gemini/gemini-cli
+
+- id: project.goose
+  type: tool
+  name: goose
+  summary: Extensible local agent with desktop and command line versions.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - block goose
+    - local agent
+  repo: aaif-goose/goose
+
+- id: project.mini-swe-agent
+  type: tool
+  name: mini-swe-agent
+  summary: Minimal software engineering agent, good for studying how an agent loop works.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - simple coding agent
+    - learn agents
+  repo: SWE-agent/mini-swe-agent
+
+- id: project.opencode
+  type: tool
+  name: OpenCode
+  summary: Open source terminal coding agent that works with many providers.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - open source claude code alternative
+  repo: anomalyco/opencode
+
+- id: project.openhands
+  type: tool
+  name: OpenHands
+  summary: Platform for software development agents that run in a sandbox.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - autonomous developer agent
+  repo: OpenHands/OpenHands
+
+- id: project.qwen-code
+  type: tool
+  name: qwen-code
+  summary: Terminal coding agent tuned for Qwen models.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - qwen cli
+  repo: QwenLM/qwen-code
+
+- id: project.spec-kit
+  type: tool
+  name: spec-kit
+  summary: Toolkit for spec-driven development with coding agents.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - spec driven development
+    - plan before code
+  repo: github/spec-kit
+
+- id: project.tabby
+  type: tool
+  name: tabby
+  summary: Self-hosted coding assistant server with completion and chat.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - self hosted copilot
+    - private code completion
+  repo: TabbyML/tabby
+  limitations:
+    - Repository is archived
+
+- id: project.zed
+  type: tool
+  name: zed
+  summary: Fast collaborative code editor written in Rust with agent support.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - fast editor
+  repo: zed-industries/zed
+
+- id: project.gitingest
+  type: tool
+  name: gitingest
+  summary: Turns a Git repository into a text digest for prompts.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - github repo to prompt
+  repo: coderamp-labs/gitingest
+
+- id: project.llmlingua
+  type: library
+  name: LLMLingua
+  summary: Compresses prompts to reduce token use.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - prompt too long
+    - consume fewer tokens
+    - prompt compression
+  repo: microsoft/LLMLingua
+
+- id: project.repomix
+  type: tool
+  name: repomix
+  summary: Packs a repository into one model-friendly file with token counts and secret checks.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - put codebase in prompt
+    - repo to text
+  repo: yamadashy/repomix
+  relations:
+    alternative_to:
+      - project.gitingest
+
+- id: project.deepeval
+  type: framework
+  name: deepeval
+  summary: Unit-test style evaluation framework for language model output.
+  category: ai-agents
+  subcategory: evaluation
+  aliases:
+    - evaluate llm
+    - pytest for llm
+  repo: confident-ai/deepeval
+
+- id: project.inspect-ai
+  type: framework
+  name: inspect_ai
+  summary: Evaluation framework from the UK AI Security Institute.
+  category: ai-agents
+  subcategory: evaluation
+  aliases:
+    - model evaluation framework
+  repo: UKGovernmentBEIS/inspect_ai
+
+- id: project.lm-evaluation-harness
+  type: tool
+  name: lm-evaluation-harness
+  summary: Standard harness for running language model benchmarks.
+  category: ai-agents
+  subcategory: evaluation
+  aliases:
+    - benchmark llm
+  repo: EleutherAI/lm-evaluation-harness
+
+- id: project.promptfoo
+  type: tool
+  name: promptfoo
+  summary: Tests and compares prompts, agents and models from config files, including red-team checks.
+  category: ai-agents
+  subcategory: evaluation
+  aliases:
+    - test my prompt
+    - prompt regression
+    - compare models
+  repo: promptfoo/promptfoo
+
+- id: project.ragas
+  type: library
+  name: ragas
+  summary: Metrics and test generation for retrieval-augmented applications.
+  category: ai-agents
+  subcategory: evaluation
+  aliases:
+    - evaluate rag
+  repo: vibrantlabsai/ragas
+  relations:
+    alternative_to:
+      - project.deepeval
+
+- id: project.exo
+  type: tool
+  name: exo
+  summary: Runs models across several everyday devices.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - cluster macs
+    - split model over devices
+  repo: exo-explore/exo
+
+- id: project.gpt4all
+  type: tool
+  name: gpt4all
+  summary: Desktop app for running models locally on ordinary computers.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - local chatbot cpu
+  repo: nomic-ai/gpt4all
+  limitations:
+    - Little recent activity
+
+- id: project.jan
+  type: tool
+  name: jan
+  summary: Offline desktop chat app for local models.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - offline chatgpt desktop
+  repo: janhq/jan
+
+- id: project.koboldcpp
+  type: tool
+  name: koboldcpp
+  summary: Single-file local runner for GGUF models with a story-writing interface.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - kobold
+    - local roleplay writing
+  repo: LostRuins/koboldcpp
+
+- id: project.llama-cpp
+  type: tool
+  name: llama.cpp
+  summary: C and C++ inference for GGUF models on CPUs, Apple Silicon and GPUs.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - gguf
+    - run model on cpu
+    - quantized model
+  repo: ggml-org/llama.cpp
+
+- id: project.llamafile
+  type: tool
+  name: llamafile
+  summary: Packages a model and its runtime into one executable file.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - single file llm
+  repo: mozilla-ai/llamafile
+
+- id: project.llmfit
+  type: tool
+  name: llmfit
+  summary: Terminal tool that estimates which models fit the current hardware.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - which model fits my computer
+    - vram check
+  repo: AlexsJones/llmfit
+
+- id: project.mlx
+  type: library
+  name: mlx
+  summary: Array framework for machine learning on Apple Silicon.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - apple silicon ml
+    - mac gpu machine learning
+  repo: ml-explore/mlx
+
+- id: project.mlx-lm
+  type: tool
+  name: mlx-lm
+  summary: Runs and fine-tunes language models on Apple Silicon with MLX.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - local llm macbook
+    - fine tune on mac
+  repo: ml-explore/mlx-lm
+
+- id: project.ollama
+  type: tool
+  name: Ollama
+  summary: Downloads and runs open models locally with a simple command and API.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - run llm locally
+    - offline ai
+    - local model on laptop
+  repo: ollama/ollama
+  relations:
+    alternative_to:
+      - project.llama-cpp
+      - project.mlx-lm
+
+- id: project.open-webui
+  type: tool
+  name: open-webui
+  summary: Self-hosted chat interface for Ollama and OpenAI-compatible servers.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - local chatgpt interface
+  repo: open-webui/open-webui
+  relations:
+    works_with:
+      - project.ollama
+
+- id: project.sglang
+  type: tool
+  name: sglang
+  summary: Serving framework for language and vision models with fast structured output.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - llm serving
+  repo: sgl-project/sglang
+
+- id: project.vllm
+  type: tool
+  name: vLLM
+  summary: High-throughput model serving engine for GPUs.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - serve llm many users
+    - fast inference server
+  repo: vllm-project/vllm
+
+- id: project.awesome-mcp-servers
+  type: repository
+  name: awesome-mcp-servers
+  summary: Large community list of MCP servers grouped by purpose.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - find mcp server
+    - mcp list
+  repo: punkpeye/awesome-mcp-servers
+
+- id: project.aws-mcp-servers
+  type: mcp-server
+  name: AWS MCP servers
+  summary: Collection of MCP servers for AWS services and documentation.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - aws mcp
+  repo: awslabs/mcp
+
+- id: project.chrome-devtools-mcp
+  type: mcp-server
+  name: Chrome DevTools MCP server
+  summary: MCP server that exposes Chrome DevTools for debugging and performance traces.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - devtools mcp
+    - agent debug web page
+  repo: ChromeDevTools/chrome-devtools-mcp
+
+- id: project.context7
+  type: mcp-server
+  name: Context7
+  summary: MCP server that returns version-specific library documentation to a coding agent.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - ai uses old docs
+    - up to date docs
+    - outdated code
+  repo: upstash/context7
+
+- id: project.exa-mcp-server
+  type: mcp-server
+  name: exa-mcp-server
+  summary: MCP server for Exa web and code search.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - web search mcp
+  repo: exa-labs/exa-mcp-server
+
+- id: project.fastmcp
+  type: framework
+  name: fastmcp
+  summary: Python framework that turns functions into MCP tools with little boilerplate.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - fast mcp python
+  repo: PrefectHQ/fastmcp
+  relations:
+    alternative_to:
+      - project.mcp-python-sdk
+
+- id: project.figma-context-mcp
+  type: mcp-server
+  name: Figma-Context-MCP
+  summary: MCP server that passes simplified Figma layout data to coding agents.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - figma to code mcp
+  repo: GLips/Figma-Context-MCP
+
+- id: project.firecrawl-mcp-server
+  type: mcp-server
+  name: firecrawl-mcp-server
+  summary: MCP server that adds Firecrawl scraping and search to an assistant.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - scrape mcp
+  repo: firecrawl/firecrawl-mcp-server
+
+- id: project.github-mcp-server
+  type: mcp-server
+  name: GitHub MCP server
+  summary: GitHub's own MCP server for issues, pull requests, code search and actions.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - github mcp
+    - agent opens pull request
+  repo: github/github-mcp-server
+
+- id: project.godot-mcp
+  type: mcp-server
+  name: godot-mcp
+  summary: MCP server that launches Godot, runs projects and returns debug output.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - godot mcp
+  repo: Coding-Solo/godot-mcp
+  relations:
+    requires:
+      - project.godot
+
+- id: project.mcp-for-blender
+  type: mcp-server
+  name: mcp-for-blender
+  summary: Connects an assistant to Blender so it can create and edit 3D scenes.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - blender mcp
+    - 3d modeling with ai
+  repo: ahujasid/mcp-for-blender
+  relations:
+    requires:
+      - project.blender
+
+- id: project.mcp-grafana
+  type: mcp-server
+  name: mcp-grafana
+  summary: MCP server for Grafana dashboards, data sources and incidents.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - grafana mcp
+    - observability agent
+  repo: grafana/mcp-grafana
+
+- id: project.mcp-inspector
+  type: tool
+  name: MCP Inspector
+  summary: Visual tool for testing and debugging MCP servers.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - debug mcp server
+    - test mcp
+  repo: modelcontextprotocol/inspector
+
+- id: project.mcp-python-sdk
+  type: library
+  name: MCP Python SDK
+  summary: Official Python SDK for writing MCP servers and clients.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - build mcp server python
+  repo: modelcontextprotocol/python-sdk
+
+- id: project.mcp-reference-servers
+  type: repository
+  name: MCP reference servers
+  summary: Reference MCP servers maintained by the protocol project, such as filesystem, fetch, git and memory.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - official mcp servers
+    - filesystem mcp
+  repo: modelcontextprotocol/servers
+
+- id: project.mcp-server-cloudflare
+  type: mcp-server
+  name: mcp-server-cloudflare
+  summary: MCP servers for Cloudflare products.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - cloudflare mcp
+  repo: cloudflare/mcp-server-cloudflare
+
+- id: project.mcp-server-qdrant
+  type: mcp-server
+  name: mcp-server-qdrant
+  summary: MCP server that stores and retrieves memories in Qdrant.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - vector memory mcp
+  repo: qdrant/mcp-server-qdrant
+
+- id: project.mcp-typescript-sdk
+  type: library
+  name: MCP TypeScript SDK
+  summary: Official TypeScript SDK for writing MCP servers and clients.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - build mcp server node typescript
+  repo: modelcontextprotocol/typescript-sdk
+
+- id: project.mongodb-mcp-server
+  type: mcp-server
+  name: mongodb-mcp-server
+  summary: MCP server for MongoDB databases and Atlas.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - mongodb mcp
+  repo: mongodb-js/mongodb-mcp-server
+
+- id: project.notion-mcp-server
+  type: mcp-server
+  name: notion-mcp-server
+  summary: Official Notion MCP server.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - notion mcp
+  repo: makenotion/notion-mcp-server
+
+- id: project.playwright-mcp
+  type: mcp-server
+  name: Playwright MCP server
+  summary: MCP server that lets an agent drive a browser through accessibility snapshots.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - browser mcp
+    - agent clicks website
+  repo: microsoft/playwright-mcp
+
+- id: project.postgres-mcp
+  type: mcp-server
+  name: postgres-mcp
+  summary: MCP server for PostgreSQL with health checks, index advice and configurable access.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - postgres mcp
+    - database agent
+    - slow query
+  repo: crystaldba/postgres-mcp
+
+- id: project.sentry-mcp-server-and-cli
+  type: mcp-server
+  name: Sentry MCP server and CLI
+  summary: MCP server for looking up Sentry errors from an assistant.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - sentry mcp
+    - error tracking agent
+  repo: getsentry/toolkit
+
+- id: project.serena
+  type: mcp-server
+  name: serena
+  summary: MCP server offering symbol-level code search and editing through language servers.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - semantic code search
+    - agent reads whole files
+    - token saving
+  repo: oraios/serena
+
+- id: project.supabase-mcp-server
+  type: mcp-server
+  name: Supabase MCP server
+  summary: MCP server that connects assistants to Supabase projects.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - supabase mcp
+  repo: supabase/mcp
+
+- id: project.terraform-mcp-server
+  type: mcp-server
+  name: terraform-mcp-server
+  summary: MCP server for Terraform registry data and workspaces.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - terraform mcp
+  repo: hashicorp/terraform-mcp-server
+
+- id: project.unity-mcp
+  type: mcp-server
+  name: unity-mcp
+  summary: MCP bridge that lets assistants manage assets, scenes and scripts in the Unity editor.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - unity mcp
+  repo: CoplayDev/unity-mcp
+
+- id: project.cognee
+  type: library
+  name: cognee
+  summary: Turns documents and conversations into a queryable memory graph.
+  category: ai-agents
+  subcategory: memory
+  aliases:
+    - ai memory graph
+  repo: topoteretes/cognee
+
+- id: project.graphiti
+  type: library
+  name: graphiti
+  summary: Builds temporal knowledge graphs for agent memory.
+  category: ai-agents
+  subcategory: memory
+  aliases:
+    - knowledge graph memory
+  repo: getzep/graphiti
+
+- id: project.letta
+  type: framework
+  name: letta
+  summary: Platform for stateful agents that manage their own memory, formerly MemGPT.
+  category: ai-agents
+  subcategory: memory
+  aliases:
+    - memgpt
+    - persistent agent
+  repo: letta-ai/letta
+
+- id: project.mem0
+  type: library
+  name: mem0
+  summary: Memory layer that stores and recalls facts across agent sessions.
+  category: ai-agents
+  subcategory: memory
+  aliases:
+    - agent forgets
+    - long term memory
+  repo: mem0ai/mem0
+
+- id: project.helicone
+  type: tool
+  name: helicone
+  summary: Observability and gateway for model requests.
+  category: ai-agents
+  subcategory: observability
+  aliases:
+    - llm logs
+    - token cost dashboard
+  repo: Helicone/helicone
+
+- id: project.langfuse
+  type: tool
+  name: langfuse
+  summary: Self-hostable tracing, prompt management and evaluation for model apps.
+  category: ai-agents
+  subcategory: observability
+  aliases:
+    - trace llm calls
+    - see agent steps
+  repo: langfuse/langfuse
+  relations:
+    alternative_to:
+      - project.phoenix
+
+- id: project.openllmetry
+  type: library
+  name: openllmetry
+  summary: OpenTelemetry instrumentation for model providers and vector databases.
+  category: ai-agents
+  subcategory: observability
+  aliases:
+    - opentelemetry llm
+  repo: traceloop/openllmetry
+
+- id: project.phoenix
+  type: tool
+  name: phoenix
+  summary: Tracing and evaluation for language model apps, built on OpenTelemetry.
+  category: ai-agents
+  subcategory: observability
+  aliases:
+    - llm tracing
+  repo: Arize-ai/phoenix
+
+- id: project.adk-python
+  type: framework
+  name: Agent Development Kit for Python
+  summary: Google's code-first Python toolkit for building, evaluating and deploying agents.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - google agent development kit
+    - gemini agents
+  repo: google/adk-python
+
+- id: project.agent-framework
+  type: framework
+  name: agent-framework
+  summary: Microsoft framework for building and orchestrating agents in Python and .NET.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - autogen successor
+    - semantic kernel agents
+    - dotnet agents
+  repo: microsoft/agent-framework
+  relations:
+    replaces:
+      - project.autogen
+
+- id: project.autogen
+  type: framework
+  name: autogen
+  summary: Microsoft Research framework for conversational multi-agent programs.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - multi agent conversation
+  repo: microsoft/autogen
+  limitations:
+    - No longer maintained. Microsoft points to Agent Framework
+
+- id: project.crewai
+  type: framework
+  name: crewAI
+  summary: Python framework for role-based groups of agents and event-driven flows.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - multi agent team
+    - role playing agents
+  repo: crewAIInc/crewAI
+  relations:
+    alternative_to:
+      - project.langgraph
+
+- id: project.deepagents
+  type: framework
+  name: deepagents
+  summary: Agent harness with planning, subagents and a file system built on LangGraph.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - deep agent
+    - agent harness
+  repo: langchain-ai/deepagents
+  relations:
+    requires:
+      - project.langgraph
+
+- id: project.haystack
+  type: framework
+  name: haystack
+  summary: Python framework for search, retrieval and agent pipelines.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - rag pipeline
+  repo: deepset-ai/haystack
+
+- id: project.langgraph
+  type: framework
+  name: langgraph
+  summary: Library for building stateful agents as graphs with persistence and human approval steps.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - agent graph
+    - stateful agent workflow
+  repo: langchain-ai/langgraph
+
+- id: project.llama-index
+  type: framework
+  name: llama_index
+  summary: Framework for connecting documents and data to language model applications.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - rag framework
+    - chat with documents
+  repo: run-llama/llama_index
+
+- id: project.mastra
+  type: framework
+  name: mastra
+  summary: TypeScript framework for agents, workflows and evaluation.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - typescript agents
+  repo: mastra-ai/mastra
+
+- id: project.openai-agents-python
+  type: framework
+  name: OpenAI Agents SDK for Python
+  summary: Lightweight Python SDK for multi-agent workflows with handoffs, guardrails and tracing.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - openai agents sdk
+  repo: openai/openai-agents-python
+
+- id: project.pydantic-ai
+  type: framework
+  name: pydantic-ai
+  summary: Python agent framework with typed, validated outputs.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - typed agent
+    - structured output python
+  repo: pydantic/pydantic-ai
+
+- id: project.semantic-kernel
+  type: framework
+  name: semantic-kernel
+  summary: SDK for adding model calls and plugins to C#, Python and Java apps.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - dotnet ai sdk
+  repo: microsoft/semantic-kernel
+
+- id: project.smolagents
+  type: framework
+  name: smolagents
+  summary: Small library for agents that write their actions as code.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - simple agent library
+    - code agent
+  repo: huggingface/smolagents
+
+- id: project.vercel-ai-sdk
+  type: library
+  name: Vercel AI SDK
+  summary: TypeScript toolkit for streaming model output, tool calls and chat interfaces.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - ai sdk
+    - chat ui streaming
+    - nextjs chatbot
+  repo: vercel/ai
+
+- id: project.dspy
+  type: framework
+  name: dspy
+  summary: Programs language models with typed modules and optimizes prompts against a metric.
+  category: ai-agents
+  subcategory: prompt-optimization
+  aliases:
+    - automatic prompt optimization
+  repo: stanfordnlp/dspy
+
+- id: project.claude-cookbooks
+  type: repository
+  name: claude-cookbooks
+  summary: Notebooks with worked examples for building with Claude.
+  category: ai-agents
+  subcategory: prompts
+  aliases:
+    - claude examples
+  repo: anthropics/claude-cookbooks
+
+- id: project.openai-cookbook
+  type: repository
+  name: openai-cookbook
+  summary: Examples and guides for the OpenAI API.
+  category: ai-agents
+  subcategory: prompts
+  aliases:
+    - openai examples
+  repo: openai/openai-cookbook
+
+- id: project.prompt-engineering-guide
+  type: repository
+  name: Prompt-Engineering-Guide
+  summary: Guides, papers and lessons on prompt and context engineering.
+  category: ai-agents
+  subcategory: prompts
+  aliases:
+    - learn prompting
+  repo: dair-ai/Prompt-Engineering-Guide
+
+- id: project.prompts-chat
+  type: repository
+  name: prompts.chat
+  summary: Community collection of prompts, formerly Awesome ChatGPT Prompts.
+  category: ai-agents
+  subcategory: prompts
+  aliases:
+    - prompt library
+    - chatgpt prompts
+  repo: f/prompts.chat
+
+- id: project.daytona
+  type: tool
+  name: daytona
+  summary: Infrastructure for running AI-generated code in isolated environments.
+  category: ai-agents
+  subcategory: sandbox
+  aliases:
+    - agent sandbox
+  repo: daytonaio/daytona
+  limitations:
+    - Development moved to a private codebase in June 2026
+
+- id: project.e2b
+  type: tool
+  name: E2B
+  summary: Isolated cloud sandboxes for running code written by agents.
+  category: ai-agents
+  subcategory: sandbox
+  aliases:
+    - run ai code safely
+    - sandbox
+  repo: e2b-dev/E2B
+
+- id: project.agentskills
+  type: repository
+  name: Agent Skills specification
+  summary: Specification and documentation for the open Agent Skills format.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - skill.md format
+    - skill specification
+  repo: agentskills/agentskills
+
+- id: project.anthropic-skills
+  type: repository
+  name: Anthropic skills
+  summary: Example agent skills published by Anthropic, useful for studying how instructions, scripts and references
+    are packaged.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - claude skills examples
+    - reusable agent instructions
+  repo: anthropics/skills
+
+- id: project.hugging-face-skills
+  type: repository
+  name: Hugging Face skills
+  summary: Agent skills for Hugging Face Hub workflows such as datasets, training and evaluation.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - hf skills
+    - hugging face agent
+  repo: huggingface/skills
+
+- id: project.openai-skills
+  type: repository
+  name: OpenAI skills
+  summary: Skill catalog for OpenAI Codex.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - codex skills
+  repo: openai/skills
+
+- id: project.skills-cli
+  type: tool
+  name: Skills CLI
+  summary: Command line tool for finding and installing agent skills from Git repositories.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - install skills
+    - npx skills
+    - find skills
+  repo: vercel-labs/skills
+
+- id: project.superpowers
+  type: repository
+  name: superpowers
+  summary: Skill collection that gives coding agents a plan, test and review process.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - agent workflow skills
+    - tdd skills
+  repo: obra/superpowers
+
+- id: project.instructor
+  type: library
+  name: instructor
+  summary: Gets validated structured data from language models with Pydantic.
+  category: ai-agents
+  subcategory: tool-calling
+  aliases:
+    - json from llm
+    - structured output
+  repo: 567-labs/instructor
+
+- id: project.litellm
+  type: tool
+  name: litellm
+  summary: One interface and proxy for many model providers with cost tracking.
+  category: ai-agents
+  subcategory: tool-calling
+  aliases:
+    - switch llm provider
+    - llm gateway
+    - api cost
+  repo: BerriAI/litellm
+
+- id: project.outlines
+  type: library
+  name: outlines
+  summary: Constrains generation to a schema, regex or grammar.
+  category: ai-agents
+  subcategory: tool-calling
+  aliases:
+    - guaranteed valid json
+    - constrained decoding
+  repo: dottxt-ai/outlines

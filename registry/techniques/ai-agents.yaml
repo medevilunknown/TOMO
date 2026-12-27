@@ -1,0 +1,374 @@
+- id: ai-agents.agents.agent-harness
+  type: technique
+  name: Agent harness
+  summary: A harness coordinates model calls, state, tools and stop conditions.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - plan test repair loop deepagents runtime
+  tags:
+    - agents
+  problem: 'An agent works well in a demo but loses track, repeats itself or never stops on longer work.'
+  how:
+    - 'Write down the goal, the allowed tools and the stop condition before the first model call.'
+    - 'Keep state outside the conversation, in a file or a database.'
+    - 'Check each step with something other than the model''s own opinion, such as a test.'
+    - 'Limit retries, time and spending.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Map {{project}} to a bounded sequence of plan, action, check and report. Identify allowed tools, time
+    budget and what must wait for approval.
+  checks:
+    - Simulate a failed check and ensure the loop exits.
+  relations:
+    works_with:
+      - project.deepagents
+      - project.langgraph
+  sources:
+    - url: https://github.com/langchain-ai/deepagents
+  verification_status: unverified
+
+- id: ai-agents.agents.custom-skill-authoring
+  type: technique
+  name: Custom skill authoring
+  summary: A skill captures a repeatable procedure with explicit triggers.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - create my own skill contribute template
+  tags:
+    - agents
+  problem: 'You explain the same procedure to an assistant again and again, and the result varies.'
+  how:
+    - 'Take one task that already went well and write its steps in order.'
+    - 'Describe in one sentence when the skill applies and when it does not.'
+    - 'Move long reference material into separate files that are read only when needed.'
+    - 'Try it in a new conversation with a request you did not use while writing.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Distill {{project}} into a private skill. Define inputs, exclusions, allowed actions, expected output
+    and two success cases.
+  checks:
+    - Run a negative case and remove identifying details.
+  sources:
+    - url: https://agentskills.io/specification
+  verification_status: unverified
+
+- id: ai-agents.agents.human-approval-gate
+  type: technique
+  name: Human approval gate
+  summary: Stop the agent before actions that are hard to undo.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - agent asks before deleting
+    - human in the loop
+    - approve ai actions
+  problem: An agent could spend money, delete data or contact people by mistake.
+  use_when:
+    - An agent could spend money, delete data or contact people by mistake
+  how:
+    - List actions that cost, publish, delete or contact someone.
+    - Show exactly what will happen and to what.
+    - Make approval apply to one action, not to everything after it.
+  checks:
+    - Declining leaves everything unchanged.
+  relations:
+    related_to:
+      - ai-agents.safety.prompt-injection-isolation
+  difficulty: beginner
+  verification_status: unverified
+
+- id: ai-agents.context.progressive-disclosure
+  type: technique
+  name: Progressive disclosure
+  summary: Show an agent a short index first and details only on request.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - too many instructions
+    - large claude.md
+    - skill too long
+  problem: Long instruction files crowd out the real task.
+  use_when:
+    - Long instruction files crowd out the real task
+  how:
+    - Write a one-line description that says when to use each file.
+    - Keep the main file short and link to details.
+    - Test that the agent opens the right file for real requests.
+  checks:
+    - Unrelated requests load no extra files.
+  relations:
+    works_with:
+      - project.agentskills
+    related_to:
+      - ai-agents.context.token-budgeting
+  difficulty: beginner
+  verification_status: unverified
+
+- id: ai-agents.context.token-budgeting
+  type: technique
+  name: Token budgeting
+  summary: Give the assistant only what the current step needs.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - my ai agent consumes too many tokens
+    - reduce token usage
+    - context window full
+    - ai cost too high
+    - llm api bill
+  problem: The agent is slow and expensive because it reads too much.
+  use_when:
+    - The agent is slow and expensive because it reads too much
+  how:
+    - Measure tokens per step first.
+    - Search for symbols before opening whole files.
+    - Load instructions only when they are needed.
+    - Summarize finished work and drop raw output.
+    - Use a smaller model for simple steps.
+  checks:
+    - Tokens per finished task fall while results stay as good.
+    - Nothing required was removed.
+  relations:
+    works_with:
+      - project.serena
+      - project.repomix
+      - project.llmlingua
+      - project.litellm
+    related_to:
+      - ai-agents.context.progressive-disclosure
+  difficulty: beginner
+  verification_status: unverified
+
+- id: ai-agents.evaluation.prompt-regression-evaluation
+  type: technique
+  name: Prompt regression evaluation
+  summary: A fixed example set helps isolate behavior changes.
+  category: ai-agents
+  subcategory: evaluation
+  aliases:
+    - model changed prompt quality benchmark
+  tags:
+    - ai
+  problem: 'A prompt was edited or a model was replaced, and nobody can say whether results improved.'
+  how:
+    - 'Collect 20 or more real inputs, including the ones that failed before.'
+    - 'Write what a good answer must contain for each.'
+    - 'Run the old and new versions on the same inputs and compare case by case.'
+    - 'Keep the failures and add new ones over time.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Build a rubric for {{project}} with ordinary, ambiguous and missing-input cases. Compare two versions
+    blind on identical inputs. Record model versions, cost and failures.
+  checks:
+    - Report disagreements and preserve a held-out set.
+  relations:
+    works_with:
+      - project.promptfoo
+      - project.deepeval
+  sources:
+    - url: https://github.com/f/prompts.chat-mcp
+  verification_status: unverified
+
+- id: ai-agents.hugging-face.dataset-discovery
+  type: technique
+  name: Dataset discovery
+  summary: Dataset cards describe provenance and intended use.
+  category: ai-agents
+  subcategory: hugging-face
+  aliases:
+    - hf datasets
+    - find a dataset
+    - huggingface datasets hf corpus training
+  tags:
+    - hugging-face
+  problem: 'There are many datasets for the topic, and it is unclear which one is suitable or permitted.'
+  how:
+    - 'Filter by task, language and size before you open anything.'
+    - 'Read the card for origin, consent, license and known gaps.'
+    - 'Look at a random sample of rows, not only the first page.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Find data candidates for {{project}}. Compare consent, splits, language, size, redistribution terms and
+    limitations.
+  checks:
+    - Exclude unclear rights from the publishable set.
+  sources:
+    - url: https://huggingface.co/datasets
+  verification_status: unverified
+
+- id: ai-agents.hugging-face.hugging-face-skills
+  type: technique
+  name: Hugging Face skills
+  summary: A collection of agent instructions for Hub workflows.
+  category: ai-agents
+  subcategory: hugging-face
+  aliases:
+    - huggingface agent skills hf integration
+  tags:
+    - hugging-face
+  problem: 'An assistant uses the Hugging Face Hub from memory and gets commands or formats wrong.'
+  how:
+    - 'Pick the one skill that matches the task instead of adding all of them.'
+    - 'Read its instructions and scripts before use.'
+    - 'Give it a token with the least access that works.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Compare {{project}} with the available skill descriptions. Select the narrowest match and summarize permissions
+    before use.
+  checks:
+    - Confirm the exact revision and inspect included scripts.
+  sources:
+    - url: https://github.com/huggingface/skills
+  verification_status: unverified
+
+- id: ai-agents.hugging-face.model-discovery
+  type: technique
+  name: Model discovery
+  summary: A model card describes intended use, requirements and limits.
+  category: ai-agents
+  subcategory: hugging-face
+  aliases:
+    - huggingface models hf inference local weights
+  tags:
+    - hugging-face
+  problem: 'Thousands of models match the task, and the most downloaded one may not fit your computer, language or license.'
+  how:
+    - 'Write down the language, memory, license and speed you need.'
+    - 'Filter by those facts first and read the cards of three candidates.'
+    - 'Run the same ten inputs of your own through each.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} shortlist two model cards. Compare modality, license, hardware, missing evaluation data
+    and gated access.
+  checks:
+    - Verify task fit and revision before downloading.
+  sources:
+    - url: https://huggingface.co/models
+  verification_status: unverified
+
+- id: ai-agents.hugging-face.spaces-discovery
+  type: technique
+  name: Spaces discovery
+  summary: Spaces can showcase interactive model demos.
+  category: ai-agents
+  subcategory: hugging-face
+  aliases:
+    - huggingface spaces demo hf playground
+  tags:
+    - hugging-face
+  problem: 'You want to try a model before spending time on installing it.'
+  how:
+    - 'Search Spaces for the task and prefer those from the model''s own authors.'
+    - 'Use invented or public input, because a Space may store what you send.'
+    - 'Check which model and settings the demo uses before you judge the result.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Identify a demo related to {{project}} and describe a test using synthetic public input. Avoid uploading
+    private samples.
+  checks:
+    - Record the demo owner, model and reproducibility limits.
+  sources:
+    - url: https://huggingface.co/spaces
+  verification_status: unverified
+
+- id: ai-agents.local.quantization
+  type: technique
+  name: Quantization
+  summary: Store model weights with fewer bits so a model fits in less memory.
+  category: ai-agents
+  subcategory: local
+  aliases:
+    - gguf q4
+    - run big model on small computer
+    - 4 bit model
+    - model too big for my gpu
+  problem: The model does not fit on the computer.
+  use_when:
+    - The model does not fit on the computer
+  how:
+    - 'Estimate memory: parameters times bits divided by eight, plus room for context.'
+    - Start with a 4-bit or 5-bit version from a trusted publisher.
+    - Compare it with the original on your own tasks.
+  checks:
+    - Memory stays below the limit with your longest input.
+    - Your own test cases still pass.
+  relations:
+    works_with:
+      - project.llama-cpp
+      - project.ollama
+    related_to:
+      - ai-agents.context.token-budgeting
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: ai-agents.retrieval.retrieval-augmented-generation
+  type: technique
+  name: Retrieval-augmented generation
+  summary: Find relevant passages first, then answer from them.
+  category: ai-agents
+  subcategory: retrieval
+  aliases:
+    - rag
+    - chat with my documents
+    - chatbot knows my data
+    - ai hallucinates
+  problem: The model does not know your documents or invents facts.
+  use_when:
+    - The model does not know your documents or invents facts
+  avoid_when:
+    - The whole text fits in the context window
+  how:
+    - Split documents along their headings.
+    - Combine keyword and embedding search, then rerank.
+    - Pass only the best passages, with their sources.
+    - Say that nothing was found when nothing fits.
+  checks:
+    - Measure whether the right passage was found separately from the answer.
+    - Each claim links to a passage.
+  relations:
+    works_with:
+      - project.llama-index
+      - project.haystack
+      - model.bge-m3
+      - project.pgvector
+    related_to:
+      - ai-agents.evaluation.prompt-regression-evaluation
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: ai-agents.safety.prompt-injection-isolation
+  type: technique
+  name: Prompt injection isolation
+  summary: Treat text from outside as data and limit what the agent can do after reading it.
+  category: ai-agents
+  subcategory: safety
+  aliases:
+    - prompt injection
+    - agent tricked by website
+    - secure ai agent
+    - llm security
+  problem: A web page or email can tell the agent to do something harmful.
+  use_when:
+    - A web page or email can tell the agent to do something harmful
+  how:
+    - Mark outside text clearly and never merge it with instructions.
+    - Remove access to secrets or sending while reading untrusted text.
+    - Ask a person before actions that send, pay or delete.
+    - Test with hostile examples in a safe copy.
+  checks:
+    - A planted instruction causes no action.
+    - Every risky tool needs approval.
+  relations:
+    works_with:
+      - project.garak
+      - project.promptfoo
+    related_to:
+      - security.practice.least-privilege
+  sources:
+    - url: https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html
+      title: OWASP prompt injection prevention
+      quote: Prompt Injection
+  difficulty: advanced
+  verification_status: unverified

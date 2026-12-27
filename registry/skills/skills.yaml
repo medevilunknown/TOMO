@@ -1,0 +1,421 @@
+- id: skill.accessibility-review
+  type: skill
+  name: Accessibility review
+  summary: Review an interface for people who use a keyboard, screen reader, zoom, captions or reduced motion, and
+    suggest fixes.
+  category: design
+  subcategory: design
+  aliases:
+    - a11y audit
+    - wcag check
+  path: skills/design/accessibility-review
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.axe-core
+      - project.pa11y
+    related_to:
+      - design.accessibility.keyboard-and-focus
+      - design.accessibility.contrast
+
+- id: skill.architecture-review
+  type: skill
+  name: Architecture review
+  summary: Review how a system is divided and where it will fail or resist change.
+  category: development
+  subcategory: engineering
+  aliases:
+    - review my architecture
+    - system design review
+  path: skills/engineering/architecture-review
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.review
+      - project.revim
+      - project.dependency-cruiser
+
+- id: skill.codebase-explainer
+  type: skill
+  name: Codebase explainer
+  summary: Explain an unfamiliar codebase through its entry points, main parts and one real request.
+  category: development
+  subcategory: engineering
+  aliases:
+    - explain this codebase
+    - understand what ai built
+  path: skills/engineering/codebase-explainer
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.revim
+    implements:
+      - development.practice.codebase-orientation
+
+- id: skill.cost-optimization
+  type: skill
+  name: Cost optimization
+  summary: Reduce hosting, storage and AI model costs without harming what matters.
+  category: development
+  subcategory: engineering
+  aliases:
+    - cloud bill too high
+    - reduce api costs
+  path: skills/engineering/cost-optimization
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.litellm
+    related_to:
+      - ai-agents.context.token-budgeting
+
+- id: skill.current-practice
+  type: skill
+  name: Current practice
+  summary: Check current techniques, deprecated APIs and version-sensitive code against the real project and official
+    sources.
+  category: development
+  subcategory: modernization
+  aliases:
+    - latest syntax
+    - deprecation warnings
+    - my ai keeps using old code
+    - unfamiliar languages
+  path: skills/tomo/personal/current-practice
+  verification_status: unverified
+  relations:
+    implements:
+      - development.practice.version-aware-coding
+    works_with:
+      - harness.modernize
+      - project.context7
+
+- id: skill.database-performance
+  type: skill
+  name: Database performance
+  summary: Find out why database access is slow and fix it with evidence from query plans.
+  category: development
+  subcategory: engineering
+  aliases:
+    - slow database
+    - index advice
+  path: skills/engineering/database-performance
+  verification_status: unverified
+  relations:
+    implements:
+      - development.data.query-plan-review
+
+- id: skill.dependency-upgrade
+  type: skill
+  name: Dependency upgrade
+  summary: Plan and carry out dependency upgrades in small checked steps.
+  category: development
+  subcategory: engineering
+  aliases:
+    - update packages safely
+    - major version upgrade
+  path: skills/engineering/dependency-upgrade
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.modernize
+      - project.renovate
+      - project.osv-scanner
+    related_to:
+      - security.practice.dependency-hygiene
+
+- id: skill.design-consistency
+  type: skill
+  name: Design consistency
+  summary: Find and repair inconsistencies in type, colour, spacing, components and wording across screens.
+  category: design
+  subcategory: design
+  aliases:
+    - ui inconsistent
+    - clean up design system
+  path: skills/design/design-consistency
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.design
+      - project.style-dictionary
+    related_to:
+      - design.systems.color-roles
+      - design.systems.type-scale
+
+- id: skill.documentation-writer
+  type: skill
+  name: Documentation writer
+  summary: Write documentation that gets a specific reader to a result, with every command checked.
+  category: development
+  subcategory: engineering
+  aliases:
+    - write docs
+    - fix outdated readme
+  path: skills/engineering/documentation-writer
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.document
+
+- id: skill.error-handling-review
+  type: skill
+  name: Error handling review
+  summary: Check how a program behaves when things fail and make failures clear and recoverable.
+  category: development
+  subcategory: engineering
+  aliases:
+    - improve error handling
+    - better error messages
+  path: skills/engineering/error-handling-review
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.reliability.retry-with-backoff
+      - development.reliability.idempotency
+
+- id: skill.game-feel-review
+  type: skill
+  name: Game feel review
+  summary: Review why a game action feels weak, stiff, floaty or unresponsive and choose the smallest set of fixes.
+  category: gaming
+  subcategory: creative
+  aliases:
+    - why does my game feel bad
+    - combat feels weak review
+  path: skills/creative/game-feel-review
+  verification_status: unverified
+  relations:
+    implements:
+      - gaming.game-feel.combat-game-feel
+    works_with:
+      - harness.game-development
+
+- id: skill.launch-readiness
+  type: skill
+  name: Launch readiness
+  summary: Decide with evidence whether an application is ready for a major launch.
+  category: development
+  subcategory: engineering
+  aliases:
+    - production readiness
+    - go live check
+  path: skills/engineering/launch-readiness
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.launch-readiness
+    implements:
+      - development.quality.launch-rehearsal
+
+- id: skill.onboarding-design
+  type: skill
+  name: Onboarding design
+  summary: Design a short first-use journey that reaches a useful result, with events to measure it.
+  category: business
+  subcategory: product
+  aliases:
+    - improve activation
+    - first time user experience
+  path: skills/product/onboarding-design
+  verification_status: unverified
+  relations:
+    implements:
+      - development.quality.first-session-checklist
+
+- id: skill.performance-investigator
+  type: skill
+  name: Performance investigator
+  summary: Find and fix the largest measured performance cost in a project.
+  category: development
+  subcategory: engineering
+  aliases:
+    - make it faster
+    - find bottleneck
+  path: skills/engineering/performance-investigator
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.optimize
+    implements:
+      - development.quality.runtime-profiling
+
+- id: skill.product-analytics
+  type: skill
+  name: Product analytics
+  summary: Define a few trustworthy product events and answer one product question with them.
+  category: business
+  subcategory: product
+  aliases:
+    - tracking plan
+    - which events to track
+  path: skills/product/product-analytics
+  verification_status: unverified
+  relations:
+    works_with:
+      - project.posthog
+      - project.umami
+    related_to:
+      - marketing.analytics.cohort-retention
+
+- id: skill.project-handover
+  type: skill
+  name: Project handover
+  summary: Prepare a project so another person or team can run and change it.
+  category: development
+  subcategory: engineering
+  aliases:
+    - handover document
+    - transfer project
+  path: skills/engineering/project-handover
+  verification_status: unverified
+  relations:
+    related_to:
+      - skill.codebase-explainer
+
+- id: skill.reel-continuity
+  type: skill
+  name: Reel continuity
+  summary: Review a short shot list for continuity of hands, props and movement between cuts.
+  category: creative
+  subcategory: tomo
+  aliases:
+    - continuity check
+    - props change between shots
+  path: skills/tomo/personal/reel-continuity
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.short-form-video.match-on-action
+
+- id: skill.regression-guard
+  type: skill
+  name: Regression guard
+  summary: Make sure a fixed or finished behaviour does not break again.
+  category: development
+  subcategory: quality
+  aliases:
+    - bug came back
+    - prevent regression
+  path: skills/quality/regression-guard
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.test
+      - harness.debug
+
+- id: skill.research-brief
+  type: skill
+  name: Research brief
+  summary: Answer a question from sources with traceable evidence and honest uncertainty.
+  category: data-research
+  subcategory: research
+  aliases:
+    - literature review
+    - fact check
+  path: skills/research/research-brief
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.research
+      - project.zotero
+    implements:
+      - data-research.research-discovery.evidence-matrix
+
+- id: skill.review-mining
+  type: skill
+  name: Review mining
+  summary: Turn a permitted collection of product reviews into ranked, evidence-backed product decisions.
+  category: business
+  subcategory: product
+  aliases:
+    - analyze app reviews
+    - competitor complaints
+  path: skills/product/review-mining
+  verification_status: unverified
+  relations:
+    implements:
+      - development.quality.review-mining
+
+- id: skill.security-basics-review
+  type: skill
+  name: Security basics review
+  summary: Review your own project for common security mistakes in access rules, secrets, dependencies and settings.
+  category: security
+  subcategory: quality
+  aliases:
+    - is my app secure
+    - security check before release
+  path: skills/quality/security-basics-review
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.review
+      - project.gitleaks
+      - project.semgrep
+    implements:
+      - security.review.pre-release-review
+
+- id: skill.technical-debt
+  type: skill
+  name: Technical debt
+  summary: Rank technical debt by the cost it causes and pick the next repair.
+  category: development
+  subcategory: engineering
+  aliases:
+    - messy codebase priorities
+    - what to refactor first
+  path: skills/engineering/technical-debt
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.refactor
+      - project.revim
+
+- id: skill.test-suite-cleanup
+  type: skill
+  name: Test suite cleanup
+  summary: Repair slow, flaky or redundant tests while keeping their unique coverage.
+  category: development
+  subcategory: engineering
+  aliases:
+    - flaky test repair
+    - slow test suite
+  path: skills/engineering/test-suite-cleanup
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.test
+    implements:
+      - development.quality.test-suite-triage
+
+- id: skill.tomo
+  type: skill
+  name: TOMO
+  summary: The one skill to install. It finds the right technique, tool, prompt, skill or setup from a plain description.
+  category: ai-agents
+  subcategory: tomo
+  aliases:
+    - tomo skill
+    - universal skill
+    - one skill for everything
+  path: skills/tomo
+  verification_status: unverified
+
+- id: skill.video-direction
+  type: skill
+  name: Video direction
+  summary: Direct a short filmed or AI-generated video from message to shot list, prompts and continuity checks.
+  category: creative
+  subcategory: creative
+  aliases:
+    - direct a video
+    - create a reusable video direction skill
+  path: skills/creative/video-direction
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.video-production
+    related_to:
+      - creative.cinematography.storyboarding
+      - skill.reel-continuity

@@ -1,0 +1,24 @@
+- id: business.finance.unit-economics
+  type: technique
+  name: Unit economics
+  summary: Per-unit contribution reveals key cost drivers.
+  category: business
+  subcategory: finance
+  aliases:
+    - startup pricing margin cost
+  tags:
+    - business
+  problem: 'Sales grow, but it is unclear whether one more customer earns or loses money.'
+  how:
+    - 'Choose one unit, such as a customer or an order.'
+    - 'List only the costs that grow with that unit, including payment fees and support.'
+    - 'Calculate a low, base and high case and find the assumption that changes the answer most.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} separate observed values from assumptions. Show revenue less variable cost per unit and
+    a low, base and high usage scenario.
+  checks:
+    - Reconcile units and flag missing costs.
+  sources:
+    - url: https://www.libreoffice.org/
+  verification_status: unverified

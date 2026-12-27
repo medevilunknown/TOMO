@@ -1,0 +1,25 @@
+- id: education.learning.retrieval-practice
+  type: technique
+  name: Retrieval practice
+  summary: Learners recall before seeing a solution.
+  category: education
+  subcategory: learning
+  aliases:
+    - study revision exam recall
+  tags:
+    - education
+  problem: 'Rereading feels productive, but the material is gone a few days later.'
+  how:
+    - 'Close the material and write down what you remember.'
+    - 'Check it, and mark only the gaps.'
+    - 'Repeat after a day, a few days and a week.'
+    - 'Mix older topics into each round.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Turn {{project}} into one worked example, two independent attempts and a delayed mixed quiz. Put answers
+    after the questions.
+  checks:
+    - Include one transfer problem with changed assumptions.
+  sources:
+    - url: https://apps.ankiweb.net/
+  verification_status: unverified

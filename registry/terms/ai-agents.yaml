@@ -1,0 +1,212 @@
+- id: term.few-shot-prompting
+  type: terminology
+  name: Few-shot prompting
+  summary: Showing the model a few examples of the wanted result.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - give examples to ai
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.evaluation.prompt-regression-evaluation
+
+- id: term.guardrail
+  type: terminology
+  name: Guardrail
+  summary: A check that limits what a model may receive or do.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - stop ai doing bad things
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.safety.prompt-injection-isolation
+
+- id: term.model-context-protocol
+  type: terminology
+  name: Model Context Protocol
+  summary: An open standard for connecting assistants to tools and data.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - mcp
+    - connect ai to apps
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: term.prompt-caching
+  type: terminology
+  name: Prompt caching
+  summary: Reusing the processed beginning of a prompt to save time and money.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - same instructions every request cost
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.context.token-budgeting
+
+- id: term.reranking
+  type: terminology
+  name: Reranking
+  summary: Sorting search results again with a more careful model.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - search results wrong order
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.retrieval.retrieval-augmented-generation
+
+- id: term.subagent
+  type: terminology
+  name: Subagent
+  summary: A second agent that handles part of the work with its own context.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - agent delegates work
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: term.tool-calling
+  type: terminology
+  name: Tool calling
+  summary: A model asking the program to run a defined function.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - function calling
+    - ai uses api
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: term.context-window
+  type: terminology
+  name: Context window
+  summary: The amount of text a model can consider at once.
+  category: ai-agents
+  subcategory: models
+  aliases:
+    - ai forgets earlier messages
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.context.token-budgeting
+
+- id: term.distillation
+  type: terminology
+  name: Distillation
+  summary: Training a small model to imitate a larger one.
+  category: ai-agents
+  subcategory: models
+  aliases:
+    - make model smaller
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.local.quantization
+
+- id: term.embedding
+  type: terminology
+  name: Embedding
+  summary: A list of numbers that represents meaning, so similar texts are close together.
+  category: ai-agents
+  subcategory: models
+  aliases:
+    - text to vector
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.retrieval.retrieval-augmented-generation
+
+- id: term.fine-tuning
+  type: terminology
+  name: Fine-tuning
+  summary: Training an existing model further on your own examples.
+  category: ai-agents
+  subcategory: models
+  aliases:
+    - train ai on my data
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.retrieval.retrieval-augmented-generation
+
+- id: term.hallucination
+  type: terminology
+  name: Hallucination
+  summary: Confident output that is not supported by facts.
+  category: ai-agents
+  subcategory: models
+  aliases:
+    - ai makes things up
+    - ai lies
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.retrieval.retrieval-augmented-generation
+
+- id: term.kv-cache
+  type: terminology
+  name: KV cache
+  summary: Stored results that let a model continue text without reading it all again.
+  category: ai-agents
+  subcategory: models
+  aliases:
+    - long context uses memory
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.local.quantization
+
+- id: term.mixture-of-experts
+  type: terminology
+  name: Mixture of experts
+  summary: A model that uses only some of its parts for each token.
+  category: ai-agents
+  subcategory: models
+  aliases:
+    - moe
+    - a3b meaning
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.local.quantization
+
+- id: term.sampling-temperature
+  type: terminology
+  name: Sampling temperature
+  summary: A setting that controls how varied the output is.
+  category: ai-agents
+  subcategory: models
+  aliases:
+    - ai too random
+    - same answer every time
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.evaluation.prompt-regression-evaluation
+
+- id: term.token
+  type: terminology
+  name: Token
+  summary: A piece of text that a model reads or writes. Usage is counted in tokens.
+  category: ai-agents
+  subcategory: models
+  aliases:
+    - what is a token
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.context.token-budgeting

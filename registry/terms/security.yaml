@@ -1,0 +1,80 @@
+- id: term.cross-site-request-forgery
+  type: terminology
+  name: Cross-site request forgery
+  summary: An attack that makes a signed-in browser send an unwanted request.
+  category: security
+  subcategory: practice
+  aliases:
+    - csrf token
+  verification_status: unverified
+  relations:
+    related_to:
+      - security.practice.password-and-session-handling
+
+- id: term.cross-site-scripting
+  type: terminology
+  name: Cross-site scripting
+  summary: An attack in which a page runs script supplied by someone else.
+  category: security
+  subcategory: practice
+  aliases:
+    - xss
+    - user input shows html
+  verification_status: unverified
+  relations:
+    related_to:
+      - security.practice.object-level-authorization
+
+- id: term.passkey
+  type: terminology
+  name: Passkey
+  summary: A sign-in method that uses a key kept on the device instead of a password.
+  category: security
+  subcategory: practice
+  aliases:
+    - login without password
+  verification_status: unverified
+  relations:
+    related_to:
+      - security.practice.password-and-session-handling
+
+- id: term.software-bill-of-materials
+  type: terminology
+  name: Software bill of materials
+  summary: A list of every component in a product.
+  category: security
+  subcategory: practice
+  aliases:
+    - sbom
+    - what is inside my app
+  verification_status: unverified
+  relations:
+    related_to:
+      - security.practice.dependency-hygiene
+
+- id: term.sql-injection
+  type: terminology
+  name: SQL injection
+  summary: An attack in which input changes a database query.
+  category: security
+  subcategory: practice
+  aliases:
+    - user input in sql
+    - prepared statements
+  verification_status: unverified
+  relations:
+    related_to:
+      - security.practice.object-level-authorization
+
+- id: term.threat-modeling
+  type: terminology
+  name: Threat modeling
+  summary: Asking what could go wrong before building.
+  category: security
+  subcategory: practice
+  aliases:
+    - what could attackers do
+  verification_status: unverified
+  relations:
+    related_to:
+      - security.practice.least-privilege

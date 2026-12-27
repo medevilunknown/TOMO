@@ -1,0 +1,89 @@
+# License, archive state and last push come from registry/evidence/github.json. Do not add them here.
+- id: project.activepieces
+  type: tool
+  name: activepieces
+  summary: Open source workflow automation.
+  category: productivity
+  subcategory: automation
+  aliases:
+    - automation open source
+  repo: activepieces/activepieces
+  relations:
+    alternative_to:
+      - project.n8n
+
+- id: project.dify
+  type: tool
+  name: dify
+  summary: Visual platform for building model applications.
+  category: productivity
+  subcategory: automation
+  aliases:
+    - no code ai app
+  repo: langgenius/dify
+
+- id: project.flowise
+  type: tool
+  name: Flowise
+  summary: Visual builder for model workflows.
+  category: productivity
+  subcategory: automation
+  aliases:
+    - low code llm
+  repo: FlowiseAI/Flowise
+  limitations:
+    - Repository is archived
+
+- id: project.langflow
+  type: tool
+  name: langflow
+  summary: Visual builder for agents and retrieval flows.
+  category: productivity
+  subcategory: automation
+  aliases:
+    - drag and drop ai workflow
+  repo: langflow-ai/langflow
+
+- id: project.n8n
+  type: tool
+  name: n8n
+  summary: Workflow automation with a visual editor. Check its fair-code licence.
+  category: productivity
+  subcategory: automation
+  aliases:
+    - zapier alternative
+    - automate tasks
+  repo: n8n-io/n8n
+  limitations:
+    - Fair-code licence limits some commercial use
+
+- id: project.appflowy
+  type: tool
+  name: AppFlowy
+  summary: Open source workspace for notes and projects.
+  category: productivity
+  subcategory: notes
+  aliases:
+    - notion alternative
+  repo: AppFlowy-IO/AppFlowy
+
+- id: project.logseq
+  type: tool
+  name: logseq
+  summary: Local-first outliner and knowledge base.
+  category: productivity
+  subcategory: notes
+  aliases:
+    - note taking
+    - second brain
+  repo: logseq/logseq
+
+- id: project.memos
+  type: tool
+  name: memos
+  summary: Self-hosted quick notes.
+  category: productivity
+  subcategory: notes
+  aliases:
+    - simple notes server
+  repo: usememos/memos

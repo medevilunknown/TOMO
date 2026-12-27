@@ -1,0 +1,88 @@
+import json
+import shutil
+import subprocess
+import sys
+import unittest
+
+from .base import INDEX, ROOT
+from tomo.engine import BUDGETS, Index, estimate_tokens, fill, fit, brief
+
+CASES = json.loads((ROOT / "evals" / "queries.json").read_text(encoding="utf8"))
+
+
+class Search(unittest.TestCase):
+    def test_required_queries(self):
+        for group in ("required", "multilingual"):
+            for query, good in CASES[group]:
+                with self.subTest(query):
+                    self.assertTrue(set(good) & {h["id"] for h in INDEX.search(query, limit=5)})
+
+    def test_nonsense_gives_nothing(self):
+        for q in CASES["nothing"] + ["", "   ", "!!!"]:
+            self.assertEqual(INDEX.search(q), [], q)
+
+    def test_benchmark_floor(self):
+        r = json.loads(subprocess.run([sys.executable, str(ROOT / "evals" / "run.py"), "--json"], capture_output=True, text=True, encoding="utf8").stdout)
+        self.assertGreaterEqual(r["held_out"]["success_at_5"], 0.7)
+        self.assertLess(r["p95_ms"], 100)
+        self.assertEqual(r["labels_not_in_registry"], [])
+
+    def test_results_explain_themselves(self):
+        for h in INDEX.search("my attacks feel weak"):
+            self.assertTrue(h["why"])
+            self.assertIn(h["confidence"], ("exact", "strong", "partial", "weak"))
+        self.assertTrue(any("read" in n for n in INDEX.search("anmation libary")[0]["notes"]))
+
+    def test_filters(self):
+        self.assertTrue(all(h["type"] == "model" for h in INDEX.search("coding", types=("model",))))
+        self.assertTrue(all("mit" in h["license"].lower() for h in INDEX.search("react animation", license="MIT")))
+        self.assertTrue(all(h["category"] != "gaming" for h in INDEX.search("attacks feel weak", limit=20, exclude_categories=("gaming",))))
+        self.assertTrue(all(INDEX.resources[h["id"]]["offline"] for h in INDEX.search("coding", limit=20, offline=True)))
+
+    def test_deterministic(self):
+        again = Index.load(ROOT / "skills" / "tomo" / "index")
+        for q, _ in CASES["required"]:
+            self.assertEqual([h["id"] for h in INDEX.search(q)], [h["id"] for h in again.search(q)])
+
+    def test_hostile_input(self):
+        for q in ("(" * 5000, "a" * 100000, "'; drop table --", "../../etc/passwd", "\x00\x01", "🦣🐯", "{{x}}"):
+            INDEX.search(q)
+
+    def test_budgets(self):
+        hits = INDEX.search("react", limit=40)
+        kept, used = fit(hits, "minimal")
+        self.assertLess(len(kept), len(hits))
+        self.assertLessEqual(used, BUDGETS["minimal"])
+        self.assertEqual(used, sum(estimate_tokens(brief(h)) for h in kept))
+
+    def test_fill(self):
+        self.assertEqual(fill("Make {{a}} for {{ b }}", {"a": "x {{b}}"}), ("Make x {{b}} for {{ b }}", ["b"]))
+
+    def test_final_scenarios(self):
+        for goal, need in (("Create a multiplayer mobile game", {"workflow.multiplayer-mobile-game"}), ("Create a cinematic product commercial", {"workflow.product-commercial"}), ("Improve my existing codebase", {"workflow.improve-codebase"})):
+            plan = INDEX.plan(goal)
+            self.assertTrue(need & {h["id"] for h in plan["approach"]}, goal)
+            self.assertGreaterEqual(len(plan), 4, goal)
+
+
+@unittest.skipUnless(shutil.which("node"), "needs Node.js")
+class Explorer(unittest.TestCase):
+    def test_browser_search_equals_python(self):
+        from tomo.explorer import constants
+        queries = [q for g in ("required", "multilingual", "held_out") for q, _ in CASES[g]] + CASES["nothing"] + ["supabase rls", "c++ library", "project.revim"]
+        code = "const f=require(process.argv[1]);let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const d=JSON.parse(s),t=f(d.rows,d.syn,d.c);console.log(JSON.stringify(d.q.map(q=>t.search(q,5).map(h=>h.row.id))))})"
+        data = json.dumps({"rows": list(INDEX.resources.values()), "syn": INDEX.words, "c": constants(), "q": queries})
+        r = subprocess.run(["node", "-e", code, str(ROOT / "src" / "tomo" / "web" / "search.js")], input=data, capture_output=True, text=True, encoding="utf8")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        for q, ids in zip(queries, json.loads(r.stdout)):
+            with self.subTest(q):
+                self.assertEqual(ids, [h["id"] for h in INDEX.search(q, limit=5)])
+
+    def test_page_is_self_contained_and_escaped(self):
+        from tomo.explorer import page
+        evil = dict(INDEX.resources["term.churn"], name="</script><img src=x onerror=alert(1)>")
+        text = page([evil], {})
+        self.assertNotIn("</script><img", text)
+        self.assertNotRegex(text, r"IMG_[A-Z_]+_|/\*[A-Z]+\*/")
+        self.assertNotRegex(text, r"(src|href)=\"https?://")
+        self.assertNotIn("innerHTML", text)

@@ -1,0 +1,13 @@
+- id: term.spaced-repetition
+  type: terminology
+  name: Spaced repetition
+  summary: Reviewing something at growing intervals.
+  category: education
+  subcategory: learning
+  aliases:
+    - remember longer
+    - flashcards
+  verification_status: unverified
+  relations:
+    related_to:
+      - education.learning.retrieval-practice

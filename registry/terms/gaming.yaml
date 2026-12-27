@@ -1,0 +1,351 @@
+- id: term.blend-space
+  type: terminology
+  name: Blend space
+  summary: A set of clips mixed by values such as speed and direction.
+  category: gaming
+  subcategory: animation
+  aliases:
+    - mix walk and run
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.game-feel.animation-blending
+
+- id: term.motion-matching
+  type: terminology
+  name: Motion matching
+  summary: Choosing the best frame from a large animation database at every moment.
+  category: gaming
+  subcategory: animation
+  aliases:
+    - natural movement database
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.game-feel.animation-blending
+
+- id: term.rigging
+  type: terminology
+  name: Rigging
+  summary: Adding bones and controls to a model so it can be animated.
+  category: gaming
+  subcategory: animation
+  aliases:
+    - add bones to 3d model
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.game-feel.inverse-kinematics
+
+- id: term.dynamic-difficulty
+  type: terminology
+  name: Dynamic difficulty
+  summary: Adjusting challenge to how the player is doing.
+  category: gaming
+  subcategory: design
+  aliases:
+    - game adapts to player
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.design.playtesting
+
+- id: term.flow-state
+  type: terminology
+  name: Flow state
+  summary: Full concentration that appears when challenge matches skill.
+  category: gaming
+  subcategory: design
+  aliases:
+    - difficulty balance
+    - game too hard
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.design.playtesting
+
+- id: term.game-design-document
+  type: terminology
+  name: Game design document
+  summary: A living description of the game's goals, rules, content and limits.
+  category: gaming
+  subcategory: design
+  aliases:
+    - gdd
+    - game plan document
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.design.core-loop
+
+- id: term.juice
+  type: terminology
+  name: Juice
+  summary: Extra feedback that makes simple actions satisfying.
+  category: gaming
+  subcategory: design
+  aliases:
+    - juicy
+    - satisfying game
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.game-feel.combat-game-feel
+
+- id: term.metroidvania
+  type: terminology
+  name: Metroidvania
+  summary: A game of one connected map that opens as abilities are gained.
+  category: gaming
+  subcategory: design
+  aliases:
+    - unlock areas with abilities
+  verification_status: unverified
+
+- id: term.roguelike
+  type: terminology
+  name: Roguelike
+  summary: A game built on repeated runs, random content and lasting loss.
+  category: gaming
+  subcategory: design
+  aliases:
+    - permadeath random runs
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.world.seeded-generation
+
+- id: term.delta-time
+  type: terminology
+  name: Delta time
+  summary: The time since the last frame, used to keep speed independent of frame rate.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - game speed changes with fps
+    - dt
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.game-feel.momentum
+
+- id: term.entity-component-system
+  type: terminology
+  name: Entity component system
+  summary: A design that keeps data in small components and behaviour in systems that process them.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - ecs
+  verification_status: unverified
+
+- id: term.fixed-time-step
+  type: terminology
+  name: Fixed time step
+  summary: Running simulation at a constant rate, separate from drawing.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - physics jitter
+    - fixed update
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.multiplayer.client-side-prediction
+
+- id: term.hitbox
+  type: terminology
+  name: Hitbox
+  summary: The invisible area of an attack that can hit something.
+  category: gaming
+  subcategory: movement
+  aliases:
+    - attack area
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.game-feel.combat-game-feel
+
+- id: term.hurtbox
+  type: terminology
+  name: Hurtbox
+  summary: The invisible area of a character that can be hit.
+  category: gaming
+  subcategory: movement
+  aliases:
+    - damage area
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.game-feel.combat-game-feel
+
+- id: term.invincibility-frames
+  type: terminology
+  name: Invincibility frames
+  summary: A short time in which a character cannot be hurt, often after being hit or while dodging.
+  category: gaming
+  subcategory: movement
+  aliases:
+    - i-frames
+    - iframes
+    - cannot be hit while dodging
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.game-feel.animation-cancellation
+
+- id: term.root-motion
+  type: terminology
+  name: Root motion
+  summary: Character movement that comes from the animation clip instead of from code.
+  category: gaming
+  subcategory: movement
+  aliases:
+    - animation moves character
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.game-feel.foot-planting
+
+- id: term.telegraph
+  type: terminology
+  name: Telegraph
+  summary: A clear warning before an enemy attacks.
+  category: gaming
+  subcategory: movement
+  aliases:
+    - enemy warning signal
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.game-feel.anticipation
+
+- id: term.lag-compensation
+  type: terminology
+  name: Lag compensation
+  summary: Checking a shot against where targets were when the player fired.
+  category: gaming
+  subcategory: networking
+  aliases:
+    - my shots do not hit online
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.multiplayer.client-side-prediction
+
+- id: term.rollback-netcode
+  type: terminology
+  name: Rollback netcode
+  summary: Predicting the other player's input and rewinding when the guess was wrong.
+  category: gaming
+  subcategory: networking
+  aliases:
+    - fighting game online
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.multiplayer.client-side-prediction
+
+- id: term.server-authority
+  type: terminology
+  name: Server authority
+  summary: Letting only the server decide what really happened.
+  category: gaming
+  subcategory: networking
+  aliases:
+    - stop cheating
+    - anti cheat basics
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.multiplayer.client-side-prediction
+
+- id: term.tick-rate
+  type: terminology
+  name: Tick rate
+  summary: How often a game server updates the world each second.
+  category: gaming
+  subcategory: networking
+  aliases:
+    - server updates per second
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.multiplayer.client-side-prediction
+
+- id: term.baked-lighting
+  type: terminology
+  name: Baked lighting
+  summary: Light calculated ahead of time and stored in textures.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - lightmap
+    - cheap shadows
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.optimization.frame-budget
+
+- id: term.normal-map
+  type: terminology
+  name: Normal map
+  summary: A texture that fakes small surface detail with light.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - bumpy texture without geometry
+  verification_status: unverified
+
+- id: term.occlusion-culling
+  type: terminology
+  name: Occlusion culling
+  summary: Skipping objects that are hidden behind others.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - do not draw hidden objects
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.optimization.draw-call-batching
+
+- id: term.overdraw
+  type: terminology
+  name: Overdraw
+  summary: Drawing the same pixel several times in one frame.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - transparent particles slow
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.optimization.frame-budget
+
+- id: term.physically-based-rendering
+  type: terminology
+  name: Physically based rendering
+  summary: Shading that follows how light and materials behave.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - pbr
+    - realistic material game
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.material-roughness
+
+- id: term.stylized-rendering
+  type: terminology
+  name: Stylized rendering
+  summary: Shading that favours a clear art style over realism.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - toon shader
+    - cel shading
+    - stylized graphics
+    - cartoon look
+  verification_status: unverified

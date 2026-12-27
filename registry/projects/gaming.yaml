@@ -1,0 +1,672 @@
+# License, archive state and last push come from registry/evidence/github.json. Do not add them here.
+- id: project.motion-matching
+  type: repository
+  name: Motion-Matching
+  summary: Example code for motion matching in character animation.
+  category: gaming
+  subcategory: animation
+  aliases:
+    - natural character movement
+  repo: orangeduck/Motion-Matching
+
+- id: project.ozz-animation
+  type: library
+  name: ozz-animation
+  summary: Skeletal animation runtime and toolset in C++.
+  category: gaming
+  subcategory: animation
+  aliases:
+    - skeletal animation library
+  repo: guillaumeblanc/ozz-animation
+
+- id: project.spine-runtimes
+  type: library
+  name: Spine runtimes
+  summary: Runtimes for Spine 2D skeletal animation. Use needs a Spine licence.
+  category: gaming
+  subcategory: animation
+  aliases:
+    - 2d skeleton animation
+  repo: EsotericSoftware/spine-runtimes
+  limitations:
+    - Needs a Spine editor licence
+
+- id: project.aseprite
+  type: tool
+  name: aseprite
+  summary: Pixel art and sprite animation editor.
+  category: gaming
+  subcategory: asset-pipeline
+  aliases:
+    - pixel art
+    - sprite sheet
+  repo: aseprite/aseprite
+  limitations:
+    - Source is available, but it is not open source
+
+- id: project.gltf
+  type: repository
+  name: glTF
+  summary: Specification for the glTF 3D asset format.
+  category: gaming
+  subcategory: asset-pipeline
+  aliases:
+    - gltf
+    - glb format
+  repo: KhronosGroup/glTF
+
+- id: project.gltf-transform
+  type: tool
+  name: glTF-Transform
+  summary: Optimizes and edits glTF files.
+  category: gaming
+  subcategory: asset-pipeline
+  aliases:
+    - glb too big
+    - compress 3d model
+  repo: donmccurdy/glTF-Transform
+
+- id: project.pixelorama
+  type: tool
+  name: Pixelorama
+  summary: Free pixel art editor made with Godot.
+  category: gaming
+  subcategory: asset-pipeline
+  aliases:
+    - free pixel art
+  repo: Orama-Interactive/Pixelorama
+
+- id: project.miniaudio
+  type: library
+  name: miniaudio
+  summary: Single-file audio playback and capture in C.
+  category: gaming
+  subcategory: audio
+  aliases:
+    - simple audio library
+  repo: mackron/miniaudio
+
+- id: project.entt
+  type: library
+  name: entt
+  summary: Header-only entity component system for C++.
+  category: gaming
+  subcategory: ecs
+  aliases:
+    - entt ecs
+  repo: skypjack/entt
+
+- id: project.flecs
+  type: library
+  name: flecs
+  summary: Entity component system for C and C++.
+  category: gaming
+  subcategory: ecs
+  aliases:
+    - ecs c++
+  repo: SanderMertens/flecs
+
+- id: project.babylon-js
+  type: framework
+  name: Babylon.js
+  summary: 3D engine for games and scenes in the browser.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - web 3d engine
+  repo: BabylonJS/Babylon.js
+
+- id: project.bevy
+  type: framework
+  name: Bevy
+  summary: Data-driven game engine in Rust built around an ECS.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - rust game engine
+  repo: bevyengine/bevy
+
+- id: project.defold
+  type: framework
+  name: defold
+  summary: Lightweight engine for 2D and mobile games with Lua scripts.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - small mobile game engine
+  repo: defold/defold
+
+- id: project.excalibur
+  type: framework
+  name: Excalibur
+  summary: 2D game engine in TypeScript.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - typescript game
+  repo: excaliburjs/Excalibur
+
+- id: project.flame
+  type: framework
+  name: Flame
+  summary: 2D game engine on top of Flutter.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - flutter game
+  repo: flame-engine/flame
+  relations:
+    requires:
+      - project.flutter
+
+- id: project.godot
+  type: framework
+  name: Godot
+  summary: Free 2D and 3D game engine with its own editor and GDScript or C# scripting.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - make a game free
+    - 2d game engine
+  repo: godotengine/godot
+  relations:
+    alternative_to:
+      - project.bevy
+      - project.defold
+
+- id: project.libgdx
+  type: framework
+  name: libgdx
+  summary: Java framework for desktop, Android and web games.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - java game
+  repo: libgdx/libgdx
+
+- id: project.littlejs
+  type: framework
+  name: LittleJS
+  summary: Very small 2D engine for browser games.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - tiny game engine
+    - game jam js
+  repo: KilledByAPixel/LittleJS
+
+- id: project.love2d
+  type: framework
+  name: LÖVE
+  summary: 2D game framework scripted in Lua.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - lua game
+  repo: love2d/love
+
+- id: project.monogame
+  type: framework
+  name: MonoGame
+  summary: C# framework for cross-platform games.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - xna
+    - c# game
+  repo: MonoGame/MonoGame
+
+- id: project.o3de
+  type: framework
+  name: o3de
+  summary: Open 3D engine for games and simulations.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - open 3d engine
+  repo: o3de/o3de
+
+- id: project.phaser
+  type: framework
+  name: phaser
+  summary: 2D game framework for browsers.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - html5 game
+    - browser game 2d
+  repo: phaserjs/phaser
+
+- id: project.playcanvas-engine
+  type: framework
+  name: PlayCanvas engine
+  summary: WebGL and WebGPU runtime for 3D games and scenes.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - browser 3d game
+  repo: playcanvas/engine
+
+- id: project.raylib
+  type: library
+  name: raylib
+  summary: Simple C library for learning game programming.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - learn game programming c
+  repo: raysan5/raylib
+
+- id: project.sdl
+  type: library
+  name: SDL
+  summary: Cross-platform layer for windows, input, audio and graphics.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - sdl3
+    - input and window library
+  repo: libsdl-org/SDL
+
+- id: project.behaviortree-cpp
+  type: library
+  name: BehaviorTree.CPP
+  summary: Behavior trees in C++ for games and robots.
+  category: gaming
+  subcategory: game-ai
+  aliases:
+    - enemy ai behavior tree
+  repo: BehaviorTree/BehaviorTree.CPP
+
+- id: project.limboai
+  type: library
+  name: limboai
+  summary: Behavior trees and state machines for Godot 4.
+  category: gaming
+  subcategory: game-ai
+  aliases:
+    - godot enemy ai
+  repo: limbonaut/limboai
+  relations:
+    requires:
+      - project.godot
+
+- id: project.ml-agents
+  type: library
+  name: ml-agents
+  summary: Trains agents in Unity environments.
+  category: gaming
+  subcategory: game-ai
+  aliases:
+    - train ai to play game
+  repo: Unity-Technologies/ml-agents
+
+- id: project.recastnavigation
+  type: library
+  name: recastnavigation
+  summary: Navigation mesh generation and pathfinding.
+  category: gaming
+  subcategory: game-ai
+  aliases:
+    - enemy pathfinding
+    - navmesh
+  repo: recastnavigation/recastnavigation
+
+- id: project.ldtk
+  type: tool
+  name: ldtk
+  summary: Modern 2D level editor.
+  category: gaming
+  subcategory: level-design
+  aliases:
+    - 2d level design
+  repo: deepnight/ldtk
+
+- id: project.tiled
+  type: tool
+  name: tiled
+  summary: Tile map editor for 2D games.
+  category: gaming
+  subcategory: level-design
+  aliases:
+    - 2d level editor
+    - tilemap
+  repo: mapeditor/tiled
+
+- id: project.agones
+  type: tool
+  name: agones
+  summary: Runs dedicated game servers on Kubernetes.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - host game servers
+  repo: agones-dev/agones
+
+- id: project.colyseus
+  type: framework
+  name: Colyseus
+  summary: Server framework for real-time multiplayer games in Node.js.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - multiplayer server
+    - game rooms
+  repo: colyseus/colyseus
+
+- id: project.com-unity-netcode-gameobjects
+  type: library
+  name: com.unity.netcode.gameobjects
+  summary: Unity's networking library for GameObjects.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - unity netcode
+  repo: Unity-Technologies/com.unity.netcode.gameobjects
+
+- id: project.gamenetworkingsockets
+  type: library
+  name: GameNetworkingSockets
+  summary: Reliable and unreliable messages over UDP for games.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - udp game networking
+  repo: ValveSoftware/GameNetworkingSockets
+
+- id: project.ggpo
+  type: library
+  name: ggpo
+  summary: Rollback networking for fast peer-to-peer games.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - fighting game netcode
+    - rollback
+  repo: pond3r/ggpo
+
+- id: project.lightyear
+  type: library
+  name: lightyear
+  summary: Networking with prediction and rollback for Bevy.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - bevy multiplayer
+  repo: cBournhonesque/lightyear
+  relations:
+    requires:
+      - project.bevy
+
+- id: project.mirror
+  type: library
+  name: Mirror
+  summary: High-level networking for Unity.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - unity multiplayer
+  repo: MirrorNetworking/Mirror
+
+- id: project.nakama
+  type: tool
+  name: Nakama
+  summary: Game server with accounts, matchmaking, chat and leaderboards.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - matchmaking
+    - leaderboard server
+  repo: heroiclabs/nakama
+  relations:
+    alternative_to:
+      - project.colyseus
+
+- id: project.open-match
+  type: framework
+  name: open-match
+  summary: Framework for building matchmaking systems.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - custom matchmaking
+  repo: googleforgames/open-match
+
+- id: project.basis-universal
+  type: tool
+  name: basis_universal
+  summary: GPU texture compression that transcodes to many formats.
+  category: gaming
+  subcategory: optimization
+  aliases:
+    - texture memory
+    - ktx2
+  repo: BinomialLLC/basis_universal
+
+- id: project.meshoptimizer
+  type: library
+  name: meshoptimizer
+  summary: Optimizes meshes for rendering and size.
+  category: gaming
+  subcategory: optimization
+  aliases:
+    - mesh simplification
+    - lod
+  repo: zeux/meshoptimizer
+
+- id: project.renderdoc
+  type: tool
+  name: renderdoc
+  summary: Captures and inspects graphics frames.
+  category: gaming
+  subcategory: optimization
+  aliases:
+    - debug shader
+    - gpu debugging
+  repo: baldurk/renderdoc
+
+- id: project.tracy
+  type: tool
+  name: tracy
+  summary: Real-time frame profiler for games.
+  category: gaming
+  subcategory: optimization
+  aliases:
+    - game fps drops
+    - frame time profiler
+  repo: wolfpld/tracy
+
+- id: project.box2d
+  type: library
+  name: box2d
+  summary: 2D physics engine for games.
+  category: gaming
+  subcategory: physics
+  aliases:
+    - 2d physics
+  repo: erincatto/box2d
+
+- id: project.bullet3
+  type: library
+  name: bullet3
+  summary: Collision detection and physics simulation, also used in robotics.
+  category: gaming
+  subcategory: physics
+  aliases:
+    - bullet physics
+  repo: bulletphysics/bullet3
+
+- id: project.cannon-es
+  type: library
+  name: cannon-es
+  summary: Lightweight 3D physics in JavaScript.
+  category: gaming
+  subcategory: physics
+  aliases:
+    - threejs physics
+  repo: pmndrs/cannon-es
+  limitations:
+    - No recent releases
+
+- id: project.joltphysics
+  type: library
+  name: JoltPhysics
+  summary: Multi-core rigid body physics for games.
+  category: gaming
+  subcategory: physics
+  aliases:
+    - 3d physics engine
+  repo: jrouwe/JoltPhysics
+
+- id: project.rapier
+  type: library
+  name: rapier
+  summary: 2D and 3D physics in Rust with JavaScript bindings.
+  category: gaming
+  subcategory: physics
+  aliases:
+    - web physics
+    - deterministic physics
+  repo: dimforge/rapier
+  relations:
+    alternative_to:
+      - project.cannon-es
+
+- id: project.fastnoiselite
+  type: library
+  name: FastNoiseLite
+  summary: Portable noise functions for terrain and textures.
+  category: gaming
+  subcategory: procedural
+  aliases:
+    - terrain noise
+    - perlin noise
+  repo: Auburn/FastNoiseLite
+
+- id: project.wavefunctioncollapse
+  type: repository
+  name: WaveFunctionCollapse
+  summary: Generates tile maps and images that resemble an example.
+  category: gaming
+  subcategory: procedural
+  aliases:
+    - procedural level
+    - wfc
+  repo: mxgmn/WaveFunctionCollapse
+
+- id: project.bgfx
+  type: library
+  name: bgfx
+  summary: Rendering library that hides graphics API differences.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - cross platform rendering
+  repo: bkaradzic/bgfx
+
+- id: project.filament
+  type: library
+  name: filament
+  summary: Physically based renderer for mobile and desktop.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - pbr renderer mobile
+  repo: google/filament
+
+- id: project.pixijs
+  type: library
+  name: pixijs
+  summary: Fast 2D rendering for the web.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - 2d webgl
+    - many sprites
+  repo: pixijs/pixijs
+
+- id: project.sdl-gpu
+  type: library
+  name: sdl-gpu
+  summary: Hardware-accelerated 2D drawing for SDL.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - sdl gpu 2d
+  repo: grimfang4/sdl-gpu
+
+- id: project.wgpu
+  type: library
+  name: wgpu
+  summary: Portable graphics in Rust based on WebGPU.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - webgpu rust
+  repo: gfx-rs/wgpu
+
+- id: project.lygia
+  type: library
+  name: lygia
+  summary: Reusable shader functions in several shading languages.
+  category: gaming
+  subcategory: shaders
+  aliases:
+    - shader library
+  repo: patriciogonzalezvivo/lygia
+
+- id: project.thebookofshaders
+  type: repository
+  name: thebookofshaders
+  summary: Interactive introduction to fragment shaders.
+  category: gaming
+  subcategory: shaders
+  aliases:
+    - learn shaders
+  repo: patriciogonzalezvivo/thebookofshaders
+
+- id: project.godot-voxel
+  type: library
+  name: godot_voxel
+  summary: Voxel terrain module for Godot.
+  category: gaming
+  subcategory: terrain
+  aliases:
+    - minecraft like terrain
+  repo: Zylann/godot_voxel
+  relations:
+    requires:
+      - project.godot
+
+- id: project.terrain3d
+  type: library
+  name: Terrain3D
+  summary: Editable terrain system for Godot 4.
+  category: gaming
+  subcategory: terrain
+  aliases:
+    - godot terrain
+  repo: TokisanGames/Terrain3D
+  relations:
+    requires:
+      - project.godot
+
+- id: project.effekseer
+  type: tool
+  name: Effekseer
+  summary: Particle effect editor with game engine runtimes.
+  category: gaming
+  subcategory: vfx
+  aliases:
+    - particle effects editor
+  repo: effekseer/Effekseer
+
+- id: project.kinoglitch
+  type: repository
+  name: KinoGlitch
+  summary: Glitch image effects for Unity.
+  category: gaming
+  subcategory: vfx
+  aliases:
+    - glitch effect unity
+  repo: keijiro/KinoGlitch
