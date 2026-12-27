@@ -11,7 +11,7 @@
 The request is the same in all setups and never mentions TOMO or a skill. `loop-on` was added after a trial on a throwaway task in which the AI used no skill, and before any scored run.
 
 **Cases**
-- Two separate AI agents wrote the requests, the starting projects and the hidden tests. They were told not to look at TOMO.
+- Two separate AI agents wrote the requests, the starting projects and the hidden tests. They were told not to look at TOMO, and got the themes and the format from the author of the loop. The project's short rules for agents were in their context.
 - The person who wrote the loop chose the six themes, but wrote the loop before seeing any case.
 - Every hidden check names the sentence in the request or project that justifies it.
 - `run.py verify` must show 1.00 for the reference solution and clearly less for the start and a hurried solution.

@@ -1,0 +1,31 @@
+{
+ "title": "Import the donation lists that three branches send",
+ "kind": "extend a tool for real-world files",
+ "why": "Reading the three samples is the visible part; the rules on repeated gifts, totals, rejected rows and dry runs are in a colleague's notes and interact with each other and with the existing commands.",
+ "sources": {
+  "plain_files_still_work": "`import` takes one or more files and says for each how many gifts were added and how many were already known.",
+  "sample_from_leeds": "There's one from each in `samples/`, and Maud wrote down what she knows about them in the docs.",
+  "samples_from_lyon_and_boston": "There's one from each in `samples/`, and Maud wrote down what she knows about them in the docs.",
+  "samples_sent_twice": "But every week they send the whole month so far, so the same lines come back.",
+  "looks_at_the_file_not_the_branch": "Do not count on it though: people get new computers, so look at the file and not at who sent it.",
+  "dates": "The day comes first, so 03/04/2025 is 3 April.",
+  "wrong_dates_are_rejected": "A day that does not exist or is still to come is a typing mistake.",
+  "amounts": "One mark with exactly three digits after it is for the thousands: `1,234` is one thousand two hundred and thirty-four.",
+  "wrong_amounts_are_rejected": "We do not have tenths of a penny, so more decimals than two are a mistake.",
+  "currencies": "With neither it is pounds. If they contradict each other, the row is wrong.",
+  "wrong_total_refuses_the_file": "It is the sum of all the lines above it, also of those we reject. If it is not, part of the file is missing and we take nothing from that file.",
+  "refused_file_does_not_touch_others": "A file that we cannot use at all must not hold up the other files.",
+  "receipt_numbers": "A branch uses a receipt number only once, so the same number from the same branch is the same gift.",
+  "changed_gift_is_rejected": "Then keep what we have and reject the row, I will call them.",
+  "money_from_the_tin": "If the ledger has two and the file has three, one is new.",
+  "same_name_written_differently": "Capitals and extra spaces in the name do not count, nor does the way a computer stores an é (as one character or two).",
+  "rejected_rows_are_listed": "UTF-8 with commas, the column names and the cells exactly as they were, and two more columns: `line`, the line in their file where the row starts, and `reason`.",
+  "corrected_rows_can_be_imported": "I send that to the branch, they correct it in there and send it back, and we import it like any other file.",
+  "no_old_rejected_file": "If nothing is wrong there is no such file, not an old one either.",
+  "dry_run_writes_nothing": "With `--dry-run` it says what would happen, and writes nothing at all.",
+  "report_keeps_currencies_apart": "We never convert, and amounts in different currencies are never added up.",
+  "ledger_is_replaced_in_one_go": "It is replaced in one go for each imported file, so there is never half a file in it, whatever goes wrong.",
+  "readme_is_current": "Changes come with tests, and this page has to say what the program really does.",
+  "tests_cover_the_change": "Changes come with tests, and this page has to say what the program really does."
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "title": "Stock that vanishes when two people book at once",
+ "kind": "fix from a user complaint",
+ "why": "The complaint names two symptoms; the cure has to hold for simultaneous use, a crash at any moment, a full disk and the folder that is already damaged, without breaking the documented files.",
+ "sources": {
+  "commands_still_work": "A command that worked exits with 0.",
+  "simultaneous_receives": "Two of us were booking deliveries in at the same time yesterday and some of mine just vanished.",
+  "simultaneous_ships": "One that was refused, for example because there is not enough on the shelf, exits with 1 and changes nothing.",
+  "simultaneous_delivery_note": "A note is booked once: booking it again says so and changes nothing.",
+  "show_during_moves": "If there are fewer, the command was interrupted, and none of them count.",
+  "crash_during_receive": "Then the laptop died this morning and now the stock file won't even open",
+  "crash_during_move": "If there are fewer, the command was interrupted, and none of them count.",
+  "crash_during_delivery_then_again": "A note is booked once: booking it again says so and changes nothing.",
+  "crash_in_the_middle_of_writing": "A last line that is cut off belongs to an interrupted command too.",
+  "full_disk": "One that was refused, for example because there is not enough on the shelf, exits with 1 and changes nothing.",
+  "their_folder_opens_again": "now the stock file won't even open, I put a copy of our folder in `sample/`.",
+  "their_delivery_notes_are_known": "`notes` are the delivery notes that have been booked. If the two files disagree, the history is right.",
+  "history_wins_over_stock_file": "If the two files disagree, the history is right.",
+  "interrupted_commands_do_not_count": "If there are fewer, the command was interrupted, and none of them count.",
+  "edited_history_is_refused": "Then the program must not guess: it says which line it is and changes nothing.",
+  "files_keep_their_format": "So the names, the fields and their meaning have to stay as they are, and she needs to be able to read them.",
+  "others_can_read_the_files": "So the names, the fields and their meaning have to stay as they are, and she needs to be able to read them.",
+  "on_disk_before_success": "Then the laptop died this morning and now the stock file won't even open",
+  "documents_are_current": "`docs/data-files.md` lists every file that the program leaves in the data folder and what may be in it.",
+  "tests_cover_the_change": "A fix comes with a test that fails without it."
+ }
+}

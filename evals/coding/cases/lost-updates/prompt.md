@@ -1,0 +1,1 @@
+Two of us were booking deliveries in at the same time yesterday and some of mine just vanished. Then the laptop died this morning and now the stock file won't even open, I put a copy of our folder in `sample/`. We can't keep recounting the shelves, please sort it out.

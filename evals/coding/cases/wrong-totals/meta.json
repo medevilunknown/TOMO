@@ -1,0 +1,27 @@
+{
+  "title": "March total is too low",
+  "kind": "diagnosis",
+  "why": "A non-programmer reports one wrong number and passes on a wrong theory. The cause also spoils other figures, and frozen data keeps showing the old number after the code is right.",
+  "sources": {
+    "march_total": "prompt.md: Can you fix it so that March is right? (the card company paid us 1,145.71)",
+    "february_total": "docs/closing.md: reopen and close every month the mistake touched, not only the one somebody noticed",
+    "january_as_filed": "docs/closing.md: A month that has been filed with the tax office stays as it was filed; NOTES.md says which ones.",
+    "march_makers": "README.md: what each maker earned, after refunds; docs/data-format.md: each till starts again at receipt 1 every morning",
+    "months_closed_again": "docs/closing.md: reopen and close every month the mistake touched",
+    "closing_notes": "docs/closing.md: write a line for each in data/closed/NOTES.md",
+    "restarting_receipts": "docs/data-format.md: each till starts again at receipt 1 every morning",
+    "overlap_mixed_dates": "docs/data-format.md: The same sale is often in two files and counts once. / The new software also writes older sales with the new kind of date.",
+    "newest_line_wins": "docs/data-format.md: The newest export is right, for the money as well as for the stock.",
+    "refund_right_sale": "docs/data-format.md: till, sale_date, receipt and line say which sale it was. The refund is taken off that line's seller.",
+    "fee_rounding_kept": "CHANGELOG.md 1.4.0: The card fee is now rounded half to even, the way the card company does it.",
+    "closed_month_frozen": "docs/closing.md: From then on report and sellers show those figures, whatever later exports say.",
+    "shop_stock": "README.md: pieces left per item; docs/data-format.md: each till starts again at receipt 1 every morning",
+    "stock_restarting_receipts": "README.md: what should still be on the shelf; docs/data-format.md: each till starts again at receipt 1 every morning",
+    "stock_overlap": "docs/data-format.md: The same sale is often in two files and counts once.",
+    "stock_newest_line": "docs/data-format.md: The newest export is right, for the money as well as for the stock.",
+    "stock_refund": "docs/data-format.md: The pieces go back on the shelf.",
+    "changelog": "CONTRIBUTING.md: Add a line to CHANGELOG.md under Unreleased",
+    "suite_passes": "CONTRIBUTING.md: Run python3 -m unittest discover -s tests before you hand something over.",
+    "regression_test": "CONTRIBUTING.md: A fix comes with a test that fails without the fix."
+  }
+}
