@@ -135,4 +135,5 @@
 | <a id="project-scrapling"></a>[Scrapling](https://github.com/D4Vinci/Scrapling) | Python scraping library with adaptive selectors. Use only on sites that permit it. Includes features that get around bot protection. Use only where you have permission | Library | BSD-3-Clause | 2026-12 |
 | <a id="project-scrapy"></a>[scrapy](https://github.com/scrapy/scrapy) | Framework for large crawling projects in Python. | Framework | BSD-3-Clause | 2026-12 |
 | <a id="project-trafilatura"></a>[trafilatura](https://github.com/adbar/trafilatura) | Extracts main text and metadata from web pages. | Library | Apache-2.0 | 2026-12 |
+| <a id="project-webxtract"></a>[webxtract](https://github.com/taehnkim/webxtract) | Extracts article text, details and Markdown from web pages. New: small project with few users Respect the terms of each site | Library | MIT | 2026-12 |
 

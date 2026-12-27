@@ -187,9 +187,23 @@
     - save tokens
   items:
     - ai-agents.context.token-budgeting
+    - ai-agents.evaluation.whole-session-cost
+    - ai-agents.context.stable-prompt-prefix
+    - ai-agents.context.tool-output-filtering
+    - ai-agents.context.short-instruction-files
+    - ai-agents.context.fresh-session
+    - ai-agents.context.on-demand-tool-loading
+    - ai-agents.context.symbol-level-retrieval
+    - ai-agents.context.effort-and-model-routing
+    - ai-agents.context.concise-output
+    - ai-agents.context.batched-context-edits
     - ai-agents.context.progressive-disclosure
+    - project.ccusage
+    - project.rtk
+    - project.semble
     - project.serena
     - project.repomix
+    - project.toon
     - project.llmlingua
     - project.litellm
     - term.prompt-caching
@@ -288,4 +302,52 @@
     - model.indictrans2-en-indic-dist-200m
     - dataset.indicvoices
     - dataset.fleurs
+  verification_status: unverified
+
+- id: collection.token-research
+  type: collection
+  name: Research on tokens and cost
+  summary: Studies of what lowers the cost of AI agents, including ideas that made it worse.
+  category: ai-agents
+  subcategory: collection
+  aliases:
+    - papers about token cost
+    - recent findings on agent cost
+  items:
+    - paper.where-the-tokens-go
+    - paper.context-has-a-price
+    - paper.mark-now-sweep-later
+    - paper.complexity-trap
+    - paper.evaluating-agents-md
+    - paper.cavewoman
+    - paper.chain-of-draft
+    - paper.swelsp
+    - paper.history-aware-routing
+    - paper.silent-and-costly
+    - paper.lost-in-multi-turn
+  verification_status: unverified
+
+- id: collection.code-made-animation
+  type: collection
+  name: Animation made with code
+  summary: Tools and skills that make 3D scenes, motion graphics and video from code instead of a video model.
+  category: creative
+  subcategory: collection
+  aliases:
+    - animation with claude code
+    - 3d video without credits
+  items:
+    - creative.animation.code-made-animation
+    - project.3d-animator-lite
+    - project.hyperframes
+    - project.remotion
+    - project.video-shotcraft
+    - project.motion-skills
+    - project.motion-design-skill
+    - project.img2threejs
+    - project.pixelcore
+    - project.cpp-3d-styles
+    - project.blender-skills
+    - project.sculta
+    - project.bob
   verification_status: unverified

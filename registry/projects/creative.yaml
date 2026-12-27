@@ -598,3 +598,252 @@
   aliases:
     - text to video open source
   repo: Wan-Video/Wan2.2
+
+- id: project.3d-animator-lite
+  type: repository
+  name: 3D Animator Lite
+  summary: Agent skill that writes short looping 3D scenes in three.js and draws them on your computer.
+  category: creative
+  subcategory: animation
+  aliases:
+    - 3d animation with claude
+    - animation without video model
+    - no credits 3d video
+  repo: codesiddhant/3d-animator-lite
+  limitations:
+    - Free to use, also for paid work, but the skill may not be passed on or changed and shared
+    - Makes one loop of 6 to 10 seconds. Longer films need the paid version
+    - 'New: created in December 2026'
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.hyperframes
+  type: framework
+  name: HyperFrames
+  summary: Writes videos as web pages that people and agents can edit down to a frame.
+  category: creative
+  subcategory: video-editing
+  aliases:
+    - video from html
+    - ai edits my video
+  repo: heygen-com/hyperframes
+  limitations:
+    - Some media features use online services
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.img2threejs
+  type: repository
+  name: img2threejs
+  summary: Rebuilds an object from one photo as editable three.js code.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - photo to 3d code
+    - image to threejs
+  repo: img2threejs/img2threejs
+  limitations:
+    - The hidden side of an object is a guess
+    - Optional generators are paid services
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.video-shotcraft
+  type: repository
+  name: video-shotcraft
+  summary: Skill that makes product videos from your own screens with tuned shots.
+  category: creative
+  subcategory: motion-graphics
+  aliases:
+    - product promo from my website
+    - launch video with claude
+  repo: Vincentwei1021/video-shotcraft
+  limitations:
+    - Needs a page or app that it can capture
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.openmotion
+  type: tool
+  name: OpenMotion
+  summary: Motion video studio in which an agent and a person edit the same project.
+  category: creative
+  subcategory: motion-graphics
+  aliases:
+    - open source motion studio
+  repo: nexu-io/openmotion
+  limitations:
+    - The cloud version is a separate service
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.motion-design-skill
+  type: repository
+  name: Motion design skill
+  summary: Teaches agents timing, easing and choreography for any animation library.
+  category: creative
+  subcategory: animation
+  aliases:
+    - ai animation feels wrong
+    - motion principles for agents
+  repo: LottieFiles/motion-design-skill
+  limitations:
+    - Principles only. It draws nothing itself
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.motion-skills
+  type: repository
+  name: motion-skills
+  summary: Skills for explainers, animated charts, captions and code-drawn video.
+  category: creative
+  subcategory: motion-graphics
+  aliases:
+    - animated chart video
+    - lower thirds with code
+  repo: iart-ai/motion-skills
+  limitations:
+    - Some parts use Remotion, which has its own license terms
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.pixelcore
+  type: repository
+  name: pixelcore
+  summary: Skill and small engine for lit, layered and moving pixel art.
+  category: creative
+  subcategory: animation
+  aliases:
+    - pixel art with ai agent
+    - living pixel art
+  repo: xikhar/pixelcore
+  limitations:
+    - 'New: created in December 2026'
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.cpp-3d-styles
+  type: repository
+  name: cpp-3d-styles
+  summary: Recipes with code for short 3D films in different looks, written in C++.
+  category: creative
+  subcategory: animation
+  aliases:
+    - 3d film in c++
+    - render styles in code
+  repo: petergpt/cpp-3d-styles
+  limitations:
+    - 'New: created in December 2026'
+    - You need a C++ compiler
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.blender-skills
+  type: repository
+  name: Blender skills
+  summary: Skills and tools that let an agent build, animate, render and check Blender scenes.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - blender skill for claude
+    - agent uses blender
+  repo: EL4CTEO/blender-skills
+  limitations:
+    - Made for Blender 5.2 and 5.3
+    - An agent can change your scene. Work on a copy
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.rust-blender-mcp
+  type: mcp-server
+  name: rust-blender-mcp
+  summary: MCP server for Blender that can undo every step and sends many edits at once.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - blender mcp with undo
+    - control blender with fewer calls
+  repo: EL4CTEO/rust-blender-mcp
+  limitations:
+    - 'New: created in December 2026'
+    - An agent can change your scene. Work on a copy
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.blender-anything
+  type: repository
+  name: blender-anything
+  summary: Rebuilds a real place from a phone video as a Blender scene.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - video of room to blender
+    - rebuild a real place in 3d
+  repo: TiElixir/blender-anything
+  limitations:
+    - 'New: created in December 2026'
+    - It reports which measurements are guesses
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.nanolize
+  type: repository
+  name: nanolize
+  summary: Skill and system from NVIDIA researchers for making 3D films with code.
+  category: creative
+  subcategory: animation
+  aliases:
+    - code to video research
+  repo: NVlabs/nanolize
+  limitations:
+    - The full example needs four CUDA graphics cards and paid model use
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.sculta
+  type: tool
+  name: Sculta
+  summary: Small 3D modeling engine that agents control with a short text language.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - 3d modeling without blender
+    - text to 3d model code
+  repo: wrong-nebula/sculta
+  limitations:
+    - GPL-3.0 license
+    - 'New: created in December 2026'
+    - Makes shapes from geometry, not detailed characters
+  relations:
+    related_to:
+      - creative.animation.code-made-animation
+
+- id: project.bob
+  type: tool
+  name: Bob
+  summary: Single small program that models, lights and renders 3D scenes from a script.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - 3d renderer for ai agents
+    - render mug from script
+  repo: Bndrwe/bob
+  limitations:
+    - 'New: created in December 2026'
+    - Speed claims come from the author
+  relations:
+    related_to:
+      - creative.animation.code-made-animation

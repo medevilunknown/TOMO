@@ -6,7 +6,7 @@
 
 | Category | Entries |
 |---|---|
-| [AI and agents](ai-agents.md) | 16 |
+| [AI and agents](ai-agents.md) | 24 |
 | [Development](development.md) | 31 |
 | [Interface design](design.md) | 13 |
 | [Creative work](creative.md) | 36 |

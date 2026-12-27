@@ -3,9 +3,23 @@
 ai-agents.agents.agent-harness | Agent harness | A harness coordinates model calls, state, tools and stop conditions. | plan test repair loop deepagents runtime
 ai-agents.agents.custom-skill-authoring | Custom skill authoring | A skill captures a repeatable procedure with explicit triggers. | create my own skill contribute template
 ai-agents.agents.human-approval-gate | Human approval gate | Stop the agent before actions that are hard to undo. | agent asks before deleting, human in the loop, approve ai actions
+ai-agents.context.batched-context-edits | Batched context edits | Clean up old context rarely and in large steps, because each change breaks the cache. | clearing context made it more expensive, when to compact the conversation
+ai-agents.context.code-execution-with-tools | Code between tools | Let the agent write a small program that calls tools and returns only the result. | large data passes through the model, process many rows with an agent
+ai-agents.context.compact-tabular-data | Compact tables | Send many similar records as a table instead of JSON that repeats every field name. | json too large for prompt, csv or json for ai
+ai-agents.context.concise-output | Shorten the answer, not the question | Ask for brief answers, but keep your own instructions complete. | ai answers are too long, caveman prompt, save output tokens
+ai-agents.context.effort-and-model-routing | Effort and model routing | Use lower effort or a smaller model for easy work, and choose before the session starts. | which model for simple tasks, use cheaper model, reasoning effort setting
+ai-agents.context.fresh-session | One task per session | Start a new session for each task and carry over a short note. | ai gets worse in long chat, when to start a new chat, long conversation slow
+ai-agents.context.observation-masking | Observation masking | Replace old tool results with a short note and keep the decisions. | old tool results fill context, remove old file contents from history
+ai-agents.context.on-demand-tool-loading | On-demand tool loading | Let the agent search for a tool instead of describing all tools in every request. | too many mcp servers, mcp uses too much context, agent picks the wrong tool
 ai-agents.context.progressive-disclosure | Progressive disclosure | Show an agent a short index first and details only on request. | too many instructions, large claude.md, skill too long
+ai-agents.context.short-instruction-files | Short instruction files | Keep AGENTS.md or CLAUDE.md to rules that the agent cannot find out itself. | agents.md too long, claude.md best practice, agent ignores my rules
+ai-agents.context.stable-prompt-prefix | Stable prompt prefix | Keep the start of every request identical so that the provider can reuse it at a lower price. | prompt cache not working, cache hit rate low, cached tokens zero
+ai-agents.context.subagent-isolation | Isolated helpers | Send reading and searching to a helper that returns only a short finding. | research fills main conversation, split work between agents
+ai-agents.context.symbol-level-retrieval | Symbol-level retrieval | Ask for one function and its callers instead of reading whole files. | agent reads whole files, find function without reading everything
 ai-agents.context.token-budgeting | Token budgeting | Give the assistant only what the current step needs. | my ai agent consumes too many tokens, reduce token usage, context window full, ai cost too high
+ai-agents.context.tool-output-filtering | Filter tool output | Cut logs and command output down to the useful lines before the model reads them. | long log fills context, test output too long, terminal output too many tokens
 ai-agents.evaluation.prompt-regression-evaluation | Prompt regression evaluation | A fixed example set helps isolate behavior changes. | model changed prompt quality benchmark
+ai-agents.evaluation.whole-session-cost | Measure whole sessions | Compare the cost per finished task, not the size of one answer. | does this token saver work, compare agent cost, measure token savings
 ai-agents.hugging-face.dataset-discovery | Dataset discovery | Dataset cards describe provenance and intended use. | hf datasets, find a dataset, huggingface datasets hf corpus training
 ai-agents.hugging-face.hugging-face-skills | Hugging Face skills | A collection of agent instructions for Hub workflows. | huggingface agent skills hf integration
 ai-agents.hugging-face.model-discovery | Model discovery | A model card describes intended use, requirements and limits. | huggingface models hf inference local weights
@@ -14,6 +28,7 @@ ai-agents.local.quantization | Quantization | Store model weights with fewer bit
 ai-agents.retrieval.retrieval-augmented-generation | Retrieval-augmented generation | Find relevant passages first, then answer from them. | rag, chat with my documents, chatbot knows my data, ai hallucinates
 ai-agents.safety.prompt-injection-isolation | Prompt injection isolation | Treat text from outside as data and limit what the agent can do after reading it. | prompt injection, agent tricked by website, secure ai agent, llm security
 business.finance.unit-economics | Unit economics | Per-unit contribution reveals key cost drivers. | startup pricing margin cost
+creative.animation.code-made-animation | Animation made with code | Let an agent write a scene as code, so that a change edits one line instead of generating a new video. | make animation without ai video credits, deterministic video, three.js video
 creative.animation.limited-animation | Limited animation | Selected parts move while other layers hold. | held poses anime timing smear
 creative.architecture.two-point-perspective | Two-point perspective | A level view keeps vertical edges parallel. | building verticals lean interior render
 creative.audio.dialogue-ducking | Dialogue ducking | Background level drops while speech is present. | music too loud voice podcast

@@ -1038,3 +1038,33 @@
   sources:
     - url: https://ffmpeg.org/
   verification_status: unverified
+
+- id: creative.animation.code-made-animation
+  type: technique
+  name: Animation made with code
+  summary: Let an agent write a scene as code, so that a change edits one line instead of generating a new video.
+  category: creative
+  subcategory: animation
+  aliases:
+    - make animation without ai video credits
+    - deterministic video
+    - three.js video
+  problem: Each correction to a generated video costs another try and changes other things too.
+  why: A program draws the same frame every time. Rendering uses your computer, and tokens are spent only on code.
+  how:
+    - Describe one subject, one movement, the light and the length.
+    - Ask for a still image first and correct the composition.
+    - Set time from the frame number and use fixed random seeds.
+    - Render a small preview, then the final size.
+  checks:
+    - Rendering twice gives the same frames.
+    - The last frame joins the first when it should loop.
+  avoid_when:
+    - You need photorealistic people. A video model is better for that.
+  relations:
+    works_with:
+      - project.3d-animator-lite
+      - project.hyperframes
+      - project.remotion
+  difficulty: intermediate
+  verification_status: unverified

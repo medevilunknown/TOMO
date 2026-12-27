@@ -16,10 +16,14 @@ term.canary-release | Canary release | Giving a new version to a small group fir
 term.chiaroscuro | Chiaroscuro | Strong contrast between light and dark used to shape the subject. | dramatic shadows, half face dark
 term.churn | Churn | The share of customers who stop using or paying. | customers leaving
 term.circuit-breaker | Circuit breaker | Stopping calls to a failing service for a while. | one service breaks everything
+term.code-graph | Code graph | A map of functions, files and the calls between them that tools can search. | graph of my code
 term.codemod | Codemod | A script that rewrites code across many files. | change code everywhere automatically
+term.compaction | Compaction | Replacing the older part of a conversation with a summary. | conversation was compacted, summarize chat history
 term.confidence-interval | Confidence interval | A range that shows how uncertain an estimate is. | is this result real, error bars
 term.confounding-variable | Confounding variable | A hidden factor that affects both things being compared. | correlation not causation
 term.connection-pool | Connection pool | A set of open database connections shared by requests. | too many connections database
+term.context-engineering | Context engineering | Choosing what a model sees at each step: instructions, tools, files and history. | what should be in the prompt
+term.context-rot | Context rot | Answers become less reliable as the input grows, even before the limit is reached. | ai forgets middle of long text, long context worse answers
 term.context-window | Context window | The amount of text a model can consider at once. | ai forgets earlier messages
 term.cross-site-request-forgery | Cross-site request forgery | An attack that makes a signed-in browser send an unwanted request. | csrf token
 term.cross-site-scripting | Cross-site scripting | An attack in which a page runs script supplied by someone else. | xss, user input shows html
@@ -75,6 +79,7 @@ term.metroidvania | Metroidvania | A game of one connected map that opens as abi
 term.minimum-viable-product | Minimum viable product | The smallest version that can test the main assumption. | mvp, what to build first
 term.mixture-of-experts | Mixture of experts | A model that uses only some of its parts for each token. | moe, a3b meaning
 term.model-context-protocol | Model Context Protocol | An open standard for connecting assistants to tools and data. | mcp, connect ai to apps
+term.model-routing | Model routing | Sending each task to the cheapest model that can do it well. | choose model automatically
 term.motion-matching | Motion matching | Choosing the best frame from a large animation database at every moment. | natural movement database
 term.n-1-query | N+1 query | Running one query for a list and another for every item in it. | too many database queries
 term.negative-prompt | Negative prompt | A list of things an image model should avoid. Only some models support it. | remove unwanted things
@@ -96,6 +101,7 @@ term.prompt-caching | Prompt caching | Reusing the processed beginning of a prom
 term.property-based-testing | Property-based testing | Testing rules against many generated inputs. | find edge cases automatically
 term.race-condition | Race condition | A fault that depends on which of two things happens first. | bug happens sometimes, random bug
 term.rate-limiting | Rate limiting | Allowing only a set number of requests in a period. | too many requests, stop api abuse
+term.reasoning-effort | Reasoning effort | A setting for how much a model thinks and checks before it answers. | thinking level
 term.reduced-motion | Reduced motion | A system setting that asks for less animation. | animation makes me sick, motion sickness
 term.reranking | Reranking | Sorting search results again with a more careful model. | search results wrong order
 term.retopology | Retopology | Rebuilding a dense model with fewer, cleaner polygons. | clean up 3d scan
@@ -108,6 +114,7 @@ term.root-motion | Root motion | Character movement that comes from the animatio
 term.safe-area | Safe area | The part of a screen not covered by notches or controls. | content behind notch
 term.sampling-temperature | Sampling temperature | A setting that controls how varied the output is. | ai too random, same answer every time
 term.seed | Seed | The number that starts a random process. The same seed and settings can repeat an image. | repeat same image, same result ai
+term.semantic-cache | Semantic cache | Returning a stored answer when a new question has the same meaning. | reuse old answers
 term.semantic-versioning | Semantic versioning | Version numbers that show whether a change breaks compatibility. | what does major version mean, semver
 term.server-authority | Server authority | Letting only the server decide what really happened. | stop cheating, anti cheat basics
 term.server-side-rendering | Server-side rendering | Producing HTML on the server for each request. | ssr, page blank before js
@@ -120,6 +127,7 @@ term.snapshot-test | Snapshot test | Comparing output with a stored copy. | snap
 term.social-proof | Social proof | Evidence that other people use or trust something. | testimonials
 term.software-bill-of-materials | Software bill of materials | A list of every component in a product. | sbom, what is inside my app
 term.spaced-repetition | Spaced repetition | Reviewing something at growing intervals. | remember longer, flashcards
+term.speculative-decoding | Speculative decoding | A small model guesses the next words and the large model checks them, which speeds up output. | draft model faster
 term.sql-injection | SQL injection | An attack in which input changes a database query. | user input in sql, prepared statements
 term.strangler-pattern | Strangler pattern | Replacing an old system piece by piece while it keeps running. | rewrite legacy system
 term.stylized-rendering | Stylized rendering | Shading that favours a clear art style over realism. | toon shader, cel shading, stylized graphics, cartoon look

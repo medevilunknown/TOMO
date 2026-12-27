@@ -670,3 +670,30 @@
   aliases:
     - glitch effect unity
   repo: keijiro/KinoGlitch
+
+- id: project.ivanmurzak-unity-mcp
+  type: mcp-server
+  name: Unity-MCP by IvanMurzak
+  summary: Connects an agent to the Unity Editor to change scenes, run tests and take pictures.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - ai controls unity
+    - unity mcp
+  repo: IvanMurzak/Unity-MCP
+  limitations:
+    - An agent can change your project. Use version control
+
+- id: project.game-anything
+  type: framework
+  name: Game-Anything
+  summary: Builds learning games with an agent and tests them in Godot, Unity or Unreal.
+  category: gaming
+  subcategory: engines
+  aliases:
+    - turn a lesson into a game
+    - agent makes game
+  repo: HKUDS/Game-Anything
+  limitations:
+    - 'New: created in December 2026'
+    - Asset generation uses your own paid keys

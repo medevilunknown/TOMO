@@ -210,3 +210,148 @@
   relations:
     related_to:
       - ai-agents.context.token-budgeting
+
+- id: term.context-rot
+  type: terminology
+  name: Context rot
+  summary: Answers become less reliable as the input grows, even before the limit is reached.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - ai forgets middle of long text
+    - long context worse answers
+  relations:
+    related_to:
+      - ai-agents.context.fresh-session
+      - ai-agents.context.token-budgeting
+  sources:
+    - url: https://www.trychroma.com/research/context-rot
+      title: Context rot
+      quote: their performance grows increasingly unreliable as input length grows.
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: term.context-engineering
+  type: terminology
+  name: Context engineering
+  summary: 'Choosing what a model sees at each step: instructions, tools, files and history.'
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - what should be in the prompt
+  relations:
+    related_to:
+      - ai-agents.context.token-budgeting
+      - ai-agents.context.progressive-disclosure
+  sources:
+    - url: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+      title: Effective context engineering
+      quote: LLMs have an “attention budget” that they draw on when parsing large volumes of context.
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: term.compaction
+  type: terminology
+  name: Compaction
+  summary: Replacing the older part of a conversation with a summary.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - conversation was compacted
+    - summarize chat history
+  relations:
+    related_to:
+      - ai-agents.context.batched-context-edits
+      - term.context-window
+  sources:
+    - url: https://platform.claude.com/docs/en/build-with-claude/compaction
+      title: Compaction
+      quote: Compaction replaces the older turns of a conversation with a summary that Claude writes on the server
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: term.semantic-cache
+  type: terminology
+  name: Semantic cache
+  summary: Returning a stored answer when a new question has the same meaning.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - reuse old answers
+  relations:
+    related_to:
+      - project.gptcache
+  verification_status: unverified
+
+- id: term.speculative-decoding
+  type: terminology
+  name: Speculative decoding
+  summary: A small model guesses the next words and the large model checks them, which speeds up output.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - draft model faster
+  relations:
+    related_to:
+      - term.kv-cache
+  sources:
+    - url: https://docs.vllm.ai/en/latest/features/speculative_decoding/
+      title: Speculative decoding
+      quote: vLLM supports a variety of methods of speculative decoding.
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: term.reasoning-effort
+  type: terminology
+  name: Reasoning effort
+  summary: A setting for how much a model thinks and checks before it answers.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - thinking level
+  relations:
+    related_to:
+      - ai-agents.context.effort-and-model-routing
+  sources:
+    - url: https://platform.claude.com/docs/en/build-with-claude/effort
+      title: Effort
+      quote: At low , the model uses fewer tokens but checks its work less.
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: term.model-routing
+  type: terminology
+  name: Model routing
+  summary: Sending each task to the cheapest model that can do it well.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - choose model automatically
+  relations:
+    related_to:
+      - ai-agents.context.effort-and-model-routing
+  sources:
+    - url: https://arxiv.org/abs/2406.18665
+      title: RouteLLM
+      quote: significantly reduces costs-by over 2 times in certain cases-without compromising the quality of responses
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: term.code-graph
+  type: terminology
+  name: Code graph
+  summary: A map of functions, files and the calls between them that tools can search.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - graph of my code
+  relations:
+    related_to:
+      - ai-agents.context.symbol-level-retrieval
+  verification_status: unverified

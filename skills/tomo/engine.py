@@ -29,7 +29,7 @@ KIND_WORDS = {
     "skill": ("skill",), "harness": ("harness",), "playbook": ("harness",), "repo": ("repository", "tool", "library", "framework"),
     "repository": ("repository", "tool", "library", "framework"), "model": ("model",), "dataset": ("dataset",),
     "setup": ("setup",), "prompt": ("prompt",), "workflow": ("workflow",), "mcp": ("mcp-server",),
-    "collection": ("collection",), "term": ("terminology", "technique"), "technique": ("technique",),
+    "paper": ("research-paper",), "collection": ("collection",), "term": ("terminology", "technique"), "technique": ("technique",),
 }
 WORD = re.compile(r"[^\W_]+(?:\+\+|#)?", re.UNICODE)
 BUDGETS = {"minimal": 500, "balanced": 1500, "deep": 6000}

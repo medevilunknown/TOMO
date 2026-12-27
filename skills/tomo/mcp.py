@@ -24,7 +24,7 @@ INSTRUCTIONS = ("TOMO is a local directory of techniques, tools, prompts, skills
                 "Never install or run a result without asking the user.")
 CACHE = {"ttlMs": 3600000, "cacheScope": "public"}
 
-TYPES = ("prompt skill harness repository tool library framework technique model dataset mcp-server setup workflow terminology collection migration-guide").split()
+TYPES = ("prompt skill harness repository tool library framework technique model dataset mcp-server setup workflow terminology research-paper collection migration-guide").split()
 QUERY = {"type": "string", "minLength": 2, "maxLength": 600, "description": "A goal, problem or effect in plain words. Misspellings and Hinglish work."}
 LIMIT = {"type": "integer", "minimum": 1, "maximum": 20, "description": "Most results to return. Default 5."}
 BUDGET = {"type": "string", "enum": list(BUDGETS), "description": "How much context the answer may use. Default balanced."}

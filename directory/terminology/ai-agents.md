@@ -4,7 +4,7 @@
 
 [Terminology](README.md) · [All sections](../README.md)
 
-[Agents](#agents) · [Models](#models)
+[Agents](#agents) · [Context](#context) · [Models](#models)
 
 <a id="agents"></a>
 
@@ -23,6 +23,26 @@
 <a id="term-subagent"></a>**Subagent**: A second agent that handles part of the work with its own context. See [Agent harness](../techniques/ai-agents.md#ai-agents-agents-agent-harness).
 
 <a id="term-tool-calling"></a>**Tool calling**: A model asking the program to run a defined function. See [Agent harness](../techniques/ai-agents.md#ai-agents-agents-agent-harness).
+
+<a id="context"></a>
+
+## Context
+
+<a id="term-code-graph"></a>**Code graph**: A map of functions, files and the calls between them that tools can search. See [Symbol-level retrieval](../techniques/ai-agents.md#ai-agents-context-symbol-level-retrieval).
+
+<a id="term-compaction"></a>**Compaction**: Replacing the older part of a conversation with a summary. See [Batched context edits](../techniques/ai-agents.md#ai-agents-context-batched-context-edits), [Context window](ai-agents.md#term-context-window).
+
+<a id="term-context-engineering"></a>**Context engineering**: Choosing what a model sees at each step: instructions, tools, files and history. See [Token budgeting](../techniques/ai-agents.md#ai-agents-context-token-budgeting), [Progressive disclosure](../techniques/ai-agents.md#ai-agents-context-progressive-disclosure).
+
+<a id="term-context-rot"></a>**Context rot**: Answers become less reliable as the input grows, even before the limit is reached. See [One task per session](../techniques/ai-agents.md#ai-agents-context-fresh-session), [Token budgeting](../techniques/ai-agents.md#ai-agents-context-token-budgeting).
+
+<a id="term-model-routing"></a>**Model routing**: Sending each task to the cheapest model that can do it well. See [Effort and model routing](../techniques/ai-agents.md#ai-agents-context-effort-and-model-routing).
+
+<a id="term-reasoning-effort"></a>**Reasoning effort**: A setting for how much a model thinks and checks before it answers. See [Effort and model routing](../techniques/ai-agents.md#ai-agents-context-effort-and-model-routing).
+
+<a id="term-semantic-cache"></a>**Semantic cache**: Returning a stored answer when a new question has the same meaning. See [GPTCache](../projects/ai-agents.md#project-gptcache).
+
+<a id="term-speculative-decoding"></a>**Speculative decoding**: A small model guesses the next words and the large model checks them, which speeds up output. See [KV cache](ai-agents.md#term-kv-cache).
 
 <a id="models"></a>
 

@@ -10,6 +10,36 @@
 
 ## Animation
 
+<a id="creative-animation-code-made-animation"></a>
+
+### Animation made with code
+
+Let an agent write a scene as code, so that a change edits one line instead of generating a new video.
+
+**Problem:** Each correction to a generated video costs another try and changes other things too.
+
+**Why it works:** A program draws the same frame every time. Rendering uses your computer, and tokens are spent only on code.
+
+**Avoid when**
+
+- You need photorealistic people. A video model is better for that.
+
+**How**
+
+1. Describe one subject, one movement, the light and the length.
+2. Ask for a still image first and correct the composition.
+3. Set time from the frame number and use fixed random seeds.
+4. Render a small preview, then the final size.
+
+**Quality checks**
+
+- Rendering twice gives the same frames.
+- The last frame joins the first when it should loop.
+
+Works with: [3D Animator Lite](../projects/creative.md#project-3d-animator-lite), [HyperFrames](../projects/creative.md#project-hyperframes), [Remotion](../projects/creative.md#project-remotion)
+
+<sub>`creative.animation.code-made-animation` · Unverified</sub>
+
 <a id="creative-animation-limited-animation"></a>
 
 ### Limited animation

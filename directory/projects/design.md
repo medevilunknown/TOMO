@@ -74,6 +74,7 @@
 |---|---|---|---|---|
 | <a id="project-anime-js"></a>[Anime.js](https://github.com/juliangarnier/anime) | Lightweight JavaScript animation engine. | Library | MIT | 2026-12 |
 | <a id="project-auto-animate"></a>[auto-animate](https://github.com/formkit/auto-animate) | Adds transitions to lists and layout changes with one line. | Library | MIT | 2026-11 |
+| <a id="project-emil-skills"></a>[Emil Kowalski skills](https://github.com/emilkowalski/skills) | Skills that help an agent choose good interface animations and details. Reflects one designer's taste | Repository | MIT | 2026-12 |
 | <a id="project-gsap"></a>[GSAP](https://github.com/greensock/GSAP) | Timeline animation for the web with scroll plugins. | Library | unknown | 2026-11 |
 | <a id="project-lenis"></a>[lenis](https://github.com/darkroomengineering/lenis) | Smooth scrolling for the web. | Library | MIT | 2026-12 |
 | <a id="project-motion"></a>[Motion](https://github.com/motiondivision/motion) | Animation library for React, JavaScript and Vue, formerly Framer Motion. | Library | MIT | 2026-12 |

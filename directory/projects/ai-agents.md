@@ -42,9 +42,27 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-caveman"></a>[caveman](https://github.com/JuliusBrussee/caveman) | Skill that makes an agent answer in very few words. The project's own test found little gain over simply asking for concise answers Very short answers can drop explanations that you need | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-claude-context"></a>[Claude Context](https://github.com/zilliztech/claude-context) | MCP plugin that searches a whole codebase by meaning. Needs a vector database and an embedding model. Cloud versions receive your code | MCP server | MIT | 2026-11 |
+| <a id="project-code-review-graph"></a>[code-review-graph](https://github.com/tirth8205/code-review-graph) | Maps code locally so that a review reads only the files a change touches. Savings are reported by the author. Measure on your own work | Tool | MIT | 2026-12 |
+| <a id="project-code2prompt"></a>[code2prompt](https://github.com/mufeedvh/code2prompt) | Turns a folder of code into one prompt with filters and a token count. Sends whole files, so choose the folders with care | Tool | MIT | 2026-12 |
+| <a id="project-codebase-memory-mcp"></a>[codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | MCP server that keeps a searchable map of code, documents and settings. Runs a background process while it is in use | MCP server | MIT | 2026-12 |
+| <a id="project-codegraph"></a>[CodeGraph](https://github.com/colbymchenry/codegraph) | Local index of functions and calls that returns the code an agent asks about. Savings are reported by the author. Measure on your own work The index must be updated when code changes | Tool | MIT | 2026-12 |
+| <a id="project-context-mode"></a>[context-mode](https://github.com/mksglu/context-mode) | Plugin that keeps large tool output outside the context and lets the agent search it. Elastic License 2.0: you may not offer it to others as a hosted service Savings are reported by the author. Measure on your own work | Tool | other | 2026-12 |
 | <a id="project-gitingest"></a>[gitingest](https://github.com/coderamp-labs/gitingest) | Turns a Git repository into a text digest for prompts. | Tool | MIT | 2026-12 |
+| <a id="project-gitnexus"></a>[GitNexus](https://github.com/abhigyanpatwari/GitNexus) | Indexes code into a graph of symbols, calls and flows for coding agents. PolyForm Noncommercial license: commercial use needs another agreement | Tool | other | 2026-12 |
+| <a id="project-graphify"></a>[Graphify](https://github.com/Graphify-Labs/graphify) | Turns code and documents into a graph that agents can ask instead of reading files. Savings are reported by the author. Measure on your own work | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-headroom"></a>[Headroom](https://github.com/headroomlabs-ai/headroom) | Compresses tool output, logs, files and history before they reach the model. Savings are reported by the author. Measure on your own work | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-lean-ctx"></a>[LeanCTX](https://github.com/yvgude/lean-ctx) | Local layer that shortens file reads, command output and code searches for agents. The npm package runs install scripts Its author describes the main claim as a stance until a cost study exists | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-llmlingua"></a>[LLMLingua](https://github.com/microsoft/LLMLingua) | Compresses prompts to reduce token use. | Library | MIT | 2026-11 |
 | <a id="project-repomix"></a>[repomix](https://github.com/yamadashy/repomix) | Packs a repository into one model-friendly file with token counts and secret checks. | Tool | MIT | 2026-12 |
+| <a id="project-ripwire"></a>[ripwire](https://github.com/redhat-et/ripwire) | Prints a ranked map of the code that matters for a task, without a server. Output is dense and made for agents | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-rtk"></a>[rtk](https://github.com/rtk-ai/rtk) | Shortens command output before a coding agent reads it. The author notes that 90% less command output is not a 90% smaller bill Some commands pass through unchanged Read its privacy page about collected data before use | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-semble"></a>[Semble](https://github.com/MinishLab/semble) | Code search for agents that returns matching pieces instead of whole files. Downloads a 16 MB model on first use Savings are reported by the author. Measure on your own work | Tool | MIT | 2026-12 |
+| <a id="project-sqz"></a>[sqz](https://github.com/ojuschugh1/sqz) | Compresses command output and repeated file reads, and keeps the original for later. Savings are reported by the author. Measure on your own work The npm package runs an install script. Release files are available without one | Tool | Apache-2.0 | 2026-11 |
+| <a id="project-token-economizer"></a>[TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | Research plugin that learns from past sessions to lower the cost of coding agents. Needs interfaces that agents do not officially support, so updates can break it Reports 18 to 31% lower mean cost in its own tests | Tool | MIT | 2026-12 |
+| <a id="project-tokenwise"></a>[TokenWise](https://github.com/HKUDS/TokenWise) | Trims repeated tool output for coding agents and can bring back the full original. Savings are reported by the author. Measure on your own work | Tool | MIT | 2026-12 |
+| <a id="project-toon"></a>[TOON](https://github.com/toon-format/toon) | Compact text format for sending tables and lists of records to a model. Best for many records with the same fields. Deeply nested data can become larger than compact JSON | Library | MIT | 2026-12 |
 
 <a id="evaluation"></a>
 
@@ -64,18 +82,22 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-eagle"></a>[EAGLE](https://github.com/SafeAILab/EAGLE) | Speculative decoding method that speeds up text generation on your own hardware. Needs a matching draft model Little recent activity | Library | other | 2026-02 |
 | <a id="project-exo"></a>[exo](https://github.com/exo-explore/exo) | Runs models across several everyday devices. | Tool | Apache-2.0 | 2026-11 |
 | <a id="project-gpt4all"></a>[gpt4all](https://github.com/nomic-ai/gpt4all) | Desktop app for running models locally on ordinary computers. Little recent activity | Tool | MIT | 2025-05 |
 | <a id="project-jan"></a>[jan](https://github.com/janhq/jan) | Offline desktop chat app for local models. | Tool | other | 2026-11 |
 | <a id="project-koboldcpp"></a>[koboldcpp](https://github.com/LostRuins/koboldcpp) | Single-file local runner for GGUF models with a story-writing interface. | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-kvpress"></a>[KVPress](https://github.com/NVIDIA/kvpress) | Research toolkit for shrinking the memory that long prompts need. Compression can lower answer quality | Library | Apache-2.0 | 2026-12 |
 | <a id="project-llama-cpp"></a>[llama.cpp](https://github.com/ggml-org/llama.cpp) | C and C++ inference for GGUF models on CPUs, Apple Silicon and GPUs. | Tool | MIT | 2026-12 |
 | <a id="project-llamafile"></a>[llamafile](https://github.com/mozilla-ai/llamafile) | Packages a model and its runtime into one executable file. | Tool | other | 2026-12 |
 | <a id="project-llmfit"></a>[llmfit](https://github.com/AlexsJones/llmfit) | Terminal tool that estimates which models fit the current hardware. | Tool | MIT | 2026-12 |
+| <a id="project-lmcache"></a>[LMCache](https://github.com/LMCache/LMCache) | Stores and shares processed prompts between model servers for faster answers. For people who run their own model servers | Library | Apache-2.0 | 2026-12 |
 | <a id="project-mlx"></a>[mlx](https://github.com/ml-explore/mlx) | Array framework for machine learning on Apple Silicon. | Library | MIT | 2026-12 |
 | <a id="project-mlx-lm"></a>[mlx-lm](https://github.com/ml-explore/mlx-lm) | Runs and fine-tunes language models on Apple Silicon with MLX. | Tool | MIT | 2026-12 |
 | <a id="project-ollama"></a>[Ollama](https://github.com/ollama/ollama) | Downloads and runs open models locally with a simple command and API. | Tool | MIT | 2026-12 |
 | <a id="project-open-webui"></a>[open-webui](https://github.com/open-webui/open-webui) | Self-hosted chat interface for Ollama and OpenAI-compatible servers. | Tool | other | 2026-12 |
 | <a id="project-sglang"></a>[sglang](https://github.com/sgl-project/sglang) | Serving framework for language and vision models with fast structured output. | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-splash"></a>[Splash](https://github.com/incoai/splash) | Model server for Apple silicon that works with coding agents. Apple silicon only New: created in September 2026 Speed claims come from the author | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-vllm"></a>[vLLM](https://github.com/vllm-project/vllm) | High-throughput model serving engine for GPUs. | Tool | Apache-2.0 | 2026-12 |
 
 <a id="mcp"></a>
@@ -88,6 +110,7 @@
 | <a id="project-aws-mcp-servers"></a>[AWS MCP servers](https://github.com/awslabs/mcp) | Collection of MCP servers for AWS services and documentation. | MCP server | Apache-2.0 | 2026-12 |
 | <a id="project-chrome-devtools-mcp"></a>[Chrome DevTools MCP server](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP server that exposes Chrome DevTools for debugging and performance traces. | MCP server | BSD-3-Clause | 2026-12 |
 | <a id="project-context7"></a>[Context7](https://github.com/upstash/context7) | MCP server that returns version-specific library documentation to a coding agent. | MCP server | MIT | 2026-12 |
+| <a id="project-dbhub"></a>[DBHub](https://github.com/bytebase/dbhub) | Small MCP server for several databases that offers two tools by default. Use a read-only database account Needs Node.js 22.5 or newer | MCP server | MIT | 2026-12 |
 | <a id="project-exa-mcp-server"></a>[exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | MCP server for Exa web and code search. | MCP server | MIT | 2026-12 |
 | <a id="project-fastmcp"></a>[fastmcp](https://github.com/PrefectHQ/fastmcp) | Python framework that turns functions into MCP tools with little boilerplate. | Framework | Apache-2.0 | 2026-12 |
 | <a id="project-figma-context-mcp"></a>[Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | MCP server that passes simplified Figma layout data to coding agents. | MCP server | MIT | 2026-12 |
@@ -102,8 +125,10 @@
 | <a id="project-mcp-grafana"></a>[mcp-grafana](https://github.com/grafana/mcp-grafana) | MCP server for Grafana dashboards, data sources and incidents. | MCP server | Apache-2.0 | 2026-12 |
 | <a id="project-mcp-server-cloudflare"></a>[mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | MCP servers for Cloudflare products. | MCP server | Apache-2.0 | 2026-12 |
 | <a id="project-mcp-server-qdrant"></a>[mcp-server-qdrant](https://github.com/qdrant/mcp-server-qdrant) | MCP server that stores and retrieves memories in Qdrant. | MCP server | Apache-2.0 | 2026-12 |
+| <a id="project-mcpfs"></a>[mcpfs](https://github.com/openai/mcpfs) | Shows MCP servers as files, so an agent reads tools and resources with normal commands. A developer demo. Its authors say it is not ready for production Needs Linux to mount locally | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-mongodb-mcp-server"></a>[mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | MCP server for MongoDB databases and Atlas. | MCP server | Apache-2.0 | 2026-12 |
 | <a id="project-notion-mcp-server"></a>[notion-mcp-server](https://github.com/makenotion/notion-mcp-server) | Official Notion MCP server. | MCP server | MIT | 2026-12 |
+| <a id="project-pi-mcp-adapter"></a>[Pi MCP adapter](https://github.com/nicobailon/pi-mcp-adapter) | Lets the Pi agent use MCP servers without loading every tool description. Made for the Pi coding agent | Tool | MIT | 2026-11 |
 | <a id="project-playwright-mcp"></a>[Playwright MCP server](https://github.com/microsoft/playwright-mcp) | MCP server that lets an agent drive a browser through accessibility snapshots. | MCP server | Apache-2.0 | 2026-12 |
 | <a id="project-postgres-mcp"></a>[postgres-mcp](https://github.com/crystaldba/postgres-mcp) | MCP server for PostgreSQL with health checks, index advice and configurable access. | MCP server | MIT | 2026-12 |
 | <a id="project-sentry-mcp-server-and-cli"></a>[Sentry MCP server and CLI](https://github.com/getsentry/toolkit) | MCP server for looking up Sentry errors from an assistant. | MCP server | other | 2026-12 |
@@ -118,10 +143,12 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-claude-mem"></a>[Claude-Mem](https://github.com/thedotmack/claude-mem) | Takes notes during a session and starts the next one with a short index. Usage analytics are on by default A second agent writes the notes and uses tokens too | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-cognee"></a>[cognee](https://github.com/topoteretes/cognee) | Turns documents and conversations into a queryable memory graph. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-graphiti"></a>[graphiti](https://github.com/getzep/graphiti) | Builds temporal knowledge graphs for agent memory. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-letta"></a>[letta](https://github.com/letta-ai/letta) | Platform for stateful agents that manage their own memory, formerly MemGPT. | Framework | Apache-2.0 | 2026-10 |
 | <a id="project-mem0"></a>[mem0](https://github.com/mem0ai/mem0) | Memory layer that stores and recalls facts across agent sessions. | Library | Apache-2.0 | 2026-12 |
+| <a id="project-mirabase"></a>[Mirabase](https://github.com/mirabase/mirabase) | Self-hosted context system that packs cited passages into a token budget. New: created in December 2026 Savings are reported by the author. Measure on your own work | Tool | Apache-2.0 | 2026-12 |
 
 <a id="observability"></a>
 
@@ -129,10 +156,16 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-abtop"></a>[abtop](https://github.com/graykode/abtop) | Live terminal view of running coding agents, their context and limits. Little recent activity | Tool | MIT | 2026-09 |
+| <a id="project-ccusage"></a>[ccusage](https://github.com/ccusage/ccusage) | Shows how many tokens coding agents used per day, session or month from local logs. Costs are calculated from list prices. They are not your bill | Tool | MIT | 2026-12 |
+| <a id="project-claude-devtools"></a>[claude-devtools](https://github.com/matt1398/claude-devtools) | Desktop viewer for Claude Code sessions, tool calls and context use. Works with Claude Code logs only | Tool | MIT | 2026-12 |
+| <a id="project-codeburn"></a>[CodeBurn](https://github.com/getagentseal/codeburn) | Breaks coding agent spending down by project, model and task from local files. Amounts are what the tokens would cost at API prices, not an invoice | Tool | MIT | 2026-12 |
+| <a id="project-cost-xray"></a>[cost-xray](https://github.com/tigerless-labs/cost-xray) | Local proxy that shows what each part of a request costs, including cache use. It sees complete requests, so run it only on your own computer Token counts for Claude are estimates | Tool | MIT | 2026-12 |
 | <a id="project-helicone"></a>[helicone](https://github.com/Helicone/helicone) | Observability and gateway for model requests. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-langfuse"></a>[langfuse](https://github.com/langfuse/langfuse) | Self-hostable tracing, prompt management and evaluation for model apps. | Tool | other | 2026-12 |
 | <a id="project-openllmetry"></a>[openllmetry](https://github.com/traceloop/openllmetry) | OpenTelemetry instrumentation for model providers and vector databases. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-phoenix"></a>[phoenix](https://github.com/Arize-ai/phoenix) | Tracing and evaluation for language model apps, built on OpenTelemetry. | Tool | other | 2026-12 |
+| <a id="project-tokscale"></a>[Tokscale](https://github.com/junhoyeo/tokscale) | Fast token and cost report across many coding agents. Its public leaderboard is optional. Submitting shares your usage numbers | Tool | MIT | 2026-12 |
 
 <a id="orchestration"></a>
 
@@ -142,14 +175,19 @@
 |---|---|---|---|---|
 | <a id="project-adk-python"></a>[Agent Development Kit for Python](https://github.com/google/adk-python) | Google's code-first Python toolkit for building, evaluating and deploying agents. | Framework | Apache-2.0 | 2026-12 |
 | <a id="project-agent-framework"></a>[agent-framework](https://github.com/microsoft/agent-framework) | Microsoft framework for building and orchestrating agents in Python and .NET. | Framework | MIT | 2026-12 |
+| <a id="project-bifrost"></a>[Bifrost](https://github.com/maximhq/bifrost) | Gateway for many model providers with fallback, balancing and caching. Some features belong to a paid edition | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-claude-code-router"></a>[Claude Code Router](https://github.com/musistudio/claude-code-router) | Local gateway that sends coding agent requests to the models you choose. Switching models in a session loses the prompt cache Check that each provider allows this use Many open issues | Tool | MIT | 2026-12 |
 | <a id="project-crewai"></a>[crewAI](https://github.com/crewAIInc/crewAI) | Python framework for role-based groups of agents and event-driven flows. | Framework | MIT | 2026-12 |
 | <a id="project-deepagents"></a>[deepagents](https://github.com/langchain-ai/deepagents) | Agent harness with planning, subagents and a file system built on LangGraph. | Framework | MIT | 2026-12 |
+| <a id="project-gptcache"></a>[GPTCache](https://github.com/zilliztech/GPTCache) | Reuses an earlier answer when a new question means the same. A near match can return a wrong answer Last release was in 2024 | Library | MIT | 2026-12 |
 | <a id="project-haystack"></a>[haystack](https://github.com/deepset-ai/haystack) | Python framework for search, retrieval and agent pipelines. | Framework | Apache-2.0 | 2026-12 |
 | <a id="project-langgraph"></a>[langgraph](https://github.com/langchain-ai/langgraph) | Library for building stateful agents as graphs with persistence and human approval steps. | Framework | MIT | 2026-12 |
 | <a id="project-llama-index"></a>[llama_index](https://github.com/run-llama/llama_index) | Framework for connecting documents and data to language model applications. | Framework | MIT | 2026-12 |
 | <a id="project-mastra"></a>[mastra](https://github.com/mastra-ai/mastra) | TypeScript framework for agents, workflows and evaluation. | Framework | other | 2026-12 |
 | <a id="project-openai-agents-python"></a>[OpenAI Agents SDK for Python](https://github.com/openai/openai-agents-python) | Lightweight Python SDK for multi-agent workflows with handoffs, guardrails and tracing. | Framework | MIT | 2026-12 |
 | <a id="project-pydantic-ai"></a>[pydantic-ai](https://github.com/pydantic/pydantic-ai) | Python agent framework with typed, validated outputs. | Framework | MIT | 2026-12 |
+| <a id="project-routellm"></a>[RouteLLM](https://github.com/lm-sys/RouteLLM) | Research framework that sends easy questions to a cheaper model. No package release for a long time Results are for single questions, not long agent sessions | Framework | Apache-2.0 | 2024-08 |
+| <a id="project-semantic-router"></a>[Semantic Router](https://github.com/aurelio-labs/semantic-router) | Chooses a route by meaning in milliseconds instead of asking a large model. Needs example sentences and testing for each route | Library | MIT | 2026-12 |
 | <a id="project-semantic-kernel"></a>[semantic-kernel](https://github.com/microsoft/semantic-kernel) | SDK for adding model calls and plugins to C#, Python and Java apps. | Framework | MIT | 2026-12 |
 | <a id="project-smolagents"></a>[smolagents](https://github.com/huggingface/smolagents) | Small library for agents that write their actions as code. | Framework | Apache-2.0 | 2026-12 |
 | <a id="project-vercel-ai-sdk"></a>[Vercel AI SDK](https://github.com/vercel/ai) | TypeScript toolkit for streaming model output, tool calls and chat interfaces. | Library | other | 2026-12 |
@@ -162,6 +200,8 @@
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
 | <a id="project-dspy"></a>[dspy](https://github.com/stanfordnlp/dspy) | Programs language models with typed modules and optimizes prompts against a metric. | Framework | MIT | 2026-12 |
+| <a id="project-gepa"></a>[GEPA](https://github.com/gepa-ai/gepa) | Improves prompts and other text by testing versions and learning from failures. Needs a way to score results, and each round uses tokens | Library | MIT | 2026-12 |
+| <a id="project-skillopt"></a>[SkillOpt](https://github.com/microsoft/SkillOpt) | Improves agent skills through repeated trials and keeps only changes that score better. Each round uses tokens Needs tasks with checkable results | Framework | MIT | 2026-12 |
 
 <a id="prompts"></a>
 
@@ -191,8 +231,11 @@
 |---|---|---|---|---|
 | <a id="project-agentskills"></a>[Agent Skills specification](https://github.com/agentskills/agentskills) | Specification and documentation for the open Agent Skills format. | Repository | Apache-2.0 | 2026-11 |
 | <a id="project-anthropic-skills"></a>[Anthropic skills](https://github.com/anthropics/skills) | Example agent skills published by Anthropic, useful for studying how instructions, scripts and references are packaged. | Repository | unknown | 2026-12 |
+| <a id="project-book-to-skill"></a>[book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turns a book or documents into a skill that loads one chapter at a time. Use only books that you may copy for this purpose | Tool | MIT | 2026-12 |
+| <a id="project-claude-code-best-practice"></a>[Claude Code best practice](https://github.com/shanraisshan/claude-code-best-practice) | Collected examples and tips for commands, agents, skills and rules in Claude Code. Tips age quickly. Check them against the official documentation | Repository | MIT | 2026-12 |
 | <a id="project-hugging-face-skills"></a>[Hugging Face skills](https://github.com/huggingface/skills) | Agent skills for Hugging Face Hub workflows such as datasets, training and evaluation. | Repository | Apache-2.0 | 2026-12 |
 | <a id="project-openai-skills"></a>[OpenAI skills](https://github.com/openai/skills) | Skill catalog for OpenAI Codex. | Repository | unknown | 2026-10 |
+| <a id="project-planning-with-files"></a>[Planning with files](https://github.com/OthmanAdi/planning-with-files) | Skill that keeps the goal, decisions and test results in three Markdown files. The files are read again, so keep them short | Tool | MIT | 2026-12 |
 | <a id="project-skills-cli"></a>[Skills CLI](https://github.com/vercel-labs/skills) | Command line tool for finding and installing agent skills from Git repositories. | Tool | MIT | 2026-12 |
 | <a id="project-superpowers"></a>[superpowers](https://github.com/obra/superpowers) | Skill collection that gives coding agents a plan, test and review process. | Repository | MIT | 2026-12 |
 
