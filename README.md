@@ -1,66 +1,191 @@
-![Tomo tiger and mammoth](assets/tomo.jpg)
+<p align="center"><img src="assets/tomo.jpg" alt="TOMO, a tiger and a mammoth exploring together" width="100%"></p>
 
-# TOMO
+<h1 align="center">TOMO</h1>
 
-A community directory of GitHub projects, AI skills, tools and techniques. Start with what you want to make. Follow a link to the original project or let your assistant find a relevant workflow.
+<p align="center"><b>One repo. A world of knowledge.</b><br>
+Connect TOMO once. Discover what your AI needs, when it needs it.</p>
 
-[Directory](#directory) · [Connect your AI](#connect-your-ai) · [65 recipes and setups](skills/tomo/catalog.json) · [8 playbooks](skills/tomo/harnesses.json) · [Contribute](CONTRIBUTING.md)
+<p align="center">
+<a href="https://github.com/medevilunknown/TOMO/actions/workflows/ci.yml"><img src="https://github.com/medevilunknown/TOMO/actions/workflows/ci.yml/badge.svg" alt="Test status"></a>
+<img src="https://img.shields.io/badge/python-3.9%2B-3b6fb6" alt="Python 3.9 or newer">
+<img src="https://img.shields.io/badge/runtime_packages-none-2f7d4f" alt="No runtime packages">
+</p>
 
-## Directory
+<p align="center">
+<a href="#quick-start">Quick start</a> ·
+<a href="#connect-your-ai">Connect your AI</a> ·
+<a href="directory/README.md">Browse everything</a> ·
+<a href="CONTRIBUTING.md">Contribute</a>
+</p>
 
-### Skills and agents
+You know what you want, but not what it is called. "My hammer attack looks weak" is a problem with **hit stop**, and an assistant that never hears that name gives you generic advice.
 
-- [anthropics/skills](https://github.com/anthropics/skills) — Study reusable agent instructions
-- [openai/skills](https://github.com/openai/skills) — Find Codex skills
-- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Discover MCP integrations
-- [upstash/context7](https://github.com/upstash/context7) — Look up library documentation
+TOMO is a free, open directory that connects plain descriptions to the right technique, project, prompt, skill, model or setup. People can read it on GitHub. AI agents can search it from your computer, without an account or a network connection.
 
-### Development and research
+```console
+$ tomo find "my hammer attack looks weak"
+TECHNIQUES
+  Hit stop: A brief pause emphasizes contact.
+    gaming.game-feel.hit-stop
+  Combat game feel: Compare the same 10-damage strike with feedback layers switched on individually.
+    gaming.game-feel.combat-game-feel
 
-- [medevilunknown/revim](https://github.com/medevilunknown/revim) — Explore a codebase visually
-- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — Extract structured information from permitted web pages
-- [sindresorhus/awesome](https://github.com/sindresorhus/awesome) — Find specialist resource lists
-- [ossf/scorecard](https://github.com/ossf/scorecard) — Review open source project security practices
+PROMPTS
+  Combat feel pass: Improve one attack with the smallest set of changes and prove it.
+    prompt.gaming.combat-feel-pass
+```
 
-### Games and interfaces
+There are <!--total-->964<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-27<!--/-->. Every entry shows how far it has been checked.
 
-- [godotengine/godot](https://github.com/godotengine/godot) — Build 2D and 3D games
-- [mrdoob/three.js](https://github.com/mrdoob/three.js) — Render 3D scenes in a browser
-- [motiondivision/motion](https://github.com/motiondivision/motion) — Animate interface transitions
-- [greensock/GSAP](https://github.com/greensock/GSAP) — Sequence complex web animations
+## Quick start
 
-### Models and creative tools
+**Just reading?** Open the [directory](directory/README.md). Nothing to install.
 
-- [huggingface/transformers](https://github.com/huggingface/transformers) — Work with pretrained models
-- [huggingface/diffusers](https://github.com/huggingface/diffusers) — Explore image and video diffusion pipelines
-- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) — Build visual generation workflows
-- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) — Compose videos with React
+**On your computer**, with Git and Python 3.9 or newer:
 
-Explore Hugging Face [Models](https://huggingface.co/models), [Datasets](https://huggingface.co/datasets) and [Spaces](https://huggingface.co/spaces).
+```sh
+git clone https://github.com/medevilunknown/TOMO.git
+cd TOMO
+python3 skills/tomo/tomo.py search "hits feel weak"
+```
 
-These are discovery links. Check current upstream licenses, requirements and permissions before installing anything.
+**The full `tomo` command**, from the same folder:
+
+```sh
+python3 -m pip install .
+tomo find "my landing page looks generic"
+tomo export --format explorer   # writes Explorer.html, a searchable page that works offline
+```
+
+TOMO is not on PyPI yet. If your system refuses `pip install`, use `pipx install .` or a virtual environment.
 
 ## Connect your AI
 
-Clone the repository and point a file-aware assistant at [SKILL.md](skills/tomo/SKILL.md). For hosts supporting local skills, import the entire skills/tomo folder. One entry point gives the assistant access to the [repository index](skills/tomo/repos.json), recipes and playbooks. External projects remain separate.
+Choose one way. Both are local and read-only.
 
-> Use Tomo to improve a weak hammer strike in Godot. Find the relevant project and explain how to compare two versions with the same damage.
+**As a skill**, for Claude Code or Codex. The first command shows what would be copied. The second does it.
 
-From a terminal with Git and Python 3.9+ installed, try these commands.
+```sh
+tomo sync claude          # or: tomo sync codex
+tomo sync claude --yes
+```
 
-~~~sh
-git clone https://github.com/medevilunknown/TOMO.git
-cd TOMO
-python3 skills/tomo/tomo.py repos "3D browser"
-python3 skills/tomo/tomo.py search "hits feel weak"
-python3 skills/tomo/tomo.py harnesses
-python3 skills/tomo/tomo.py draft my-skill
-~~~
+**As an MCP server**, for Claude Code, Codex, Cursor or VS Code. This prints the exact command or settings for your computer:
 
-For the optional offline recipe browser run `python3 export.py` and open Explorer.html locally.
+```sh
+tomo mcp config --host claude-code   # codex, cursor, vscode or json
+```
 
-## Share a discovery
+**Any other assistant** that can open files: point it at [skills/tomo/SKILL.md](skills/tomo/SKILL.md).
 
-[Suggest a resource](https://github.com/medevilunknown/TOMO/issues/new) or [submit a change](CONTRIBUTING.md). Include a task someone would actually search for. A reel showing a better hammer strike can become a recipe for hit stop, with a controlled comparison and creator credit.
+Then ask in your own words:
 
-This personal project is in development. The project license is pending. Live indexing and automated imports are planned.
+- "My game attacks feel like they have no weight."
+- "This page looks like every other AI website."
+- "Which speech model understands Hindi and runs on my laptop?"
+- "Is this React code out of date?"
+- "I want to build a multiplayer mobile game. What do I need?"
+
+More about [the MCP server](docs/mcp.md).
+
+## Browse
+
+<img align="right" src="assets/characters/tiger-book.webp" alt="" width="150">
+
+| By type | Entries |
+|---|---:|
+| [Projects](directory/projects/README.md): tools, libraries, frameworks | <!--n-projects-->449<!--/--> |
+| [Techniques](directory/techniques/README.md): creative and development | <!--n-techniques-->142<!--/--> |
+| [Terminology](directory/terminology/README.md): plain words to proper names | <!--n-terminology-->140<!--/--> |
+| [Models](directory/models/README.md) from Hugging Face | <!--n-models-->51<!--/--> |
+| [Datasets](directory/datasets/README.md) | <!--n-datasets-->31<!--/--> |
+| [Prompts](directory/prompts/README.md) with variables and checks | <!--n-prompts-->36<!--/--> |
+| [Skills](directory/skills/README.md) for assistants | <!--n-skills-->25<!--/--> |
+| [Migration guides](directory/guides/README.md): old pattern to current one | <!--n-guides-->25<!--/--> |
+| [Harnesses](directory/harnesses/README.md): plans with stop rules | <!--n-harnesses-->22<!--/--> |
+| [AI setups](directory/setups/README.md): complete working environments | <!--n-setups-->21<!--/--> |
+| [Workflows](directory/workflows/README.md) | <!--n-workflows-->8<!--/--> |
+
+| By category | Entries | Start with |
+|---|---:|---|
+| Development | <!--c-development-->222<!--/--> | [Projects](directory/projects/development.md), [techniques](directory/techniques/development.md) |
+| AI and agents | <!--c-ai-agents-->184<!--/--> | [Projects](directory/projects/ai-agents.md), [techniques](directory/techniques/ai-agents.md) |
+| Gaming | <!--c-gaming-->141<!--/--> | [Projects](directory/projects/gaming.md), [techniques](directory/techniques/gaming.md) |
+| Creative | <!--c-creative-->171<!--/--> | [Projects](directory/projects/creative.md), [techniques](directory/techniques/creative.md) |
+| Design | <!--c-design-->76<!--/--> | [Projects](directory/projects/design.md), [techniques](directory/techniques/design.md) |
+| Data and research | <!--c-data-research-->105<!--/--> | [Projects](directory/projects/data-research.md), [techniques](directory/techniques/data-research.md) |
+| Security | <!--c-security-->30<!--/--> | [Projects](directory/projects/security.md), [techniques](directory/techniques/security.md) |
+| Business | <!--c-business-->16<!--/--> | [Projects](directory/projects/business.md), [prompts](directory/prompts/business.md) |
+| Productivity | <!--c-productivity-->10<!--/--> | [Projects](directory/projects/productivity.md), [prompts](directory/prompts/productivity.md) |
+| Marketing | <!--c-marketing-->5<!--/--> | [Techniques](directory/techniques/marketing.md), [prompts](directory/prompts/marketing.md) |
+| Education | <!--c-education-->4<!--/--> | [Techniques](directory/techniques/education.md), [prompts](directory/prompts/education.md) |
+
+| If you are a | Start here |
+|---|---|
+| Game developer | [Game feel](directory/collections/README.md#collection-game-feel), [multiplayer](directory/collections/README.md#collection-multiplayer-games), [mobile performance](directory/collections/README.md#collection-mobile-game-performance) |
+| Filmmaker or video creator | [AI filmmaking](directory/collections/README.md#collection-ai-filmmaking), [image realism](directory/collections/README.md#collection-image-realism) |
+| Web or product designer | [Distinctive interfaces](directory/collections/README.md#collection-distinctive-interfaces), [web motion](directory/collections/README.md#collection-web-motion) |
+| Software developer | [Current code](directory/collections/README.md#collection-current-code), [safer code](directory/collections/README.md#collection-safer-code), [shipping](directory/collections/README.md#collection-ship-with-confidence) |
+| Agent builder | [Agent foundations](directory/collections/README.md#collection-agent-foundations), [fewer tokens](directory/collections/README.md#collection-fewer-tokens) |
+| Working in Hindi or another Indian language | [Speech, voice and translation](directory/collections/README.md#collection-hindi-and-indian-languages) |
+| Running AI on your own computer | [Local AI](directory/collections/README.md#collection-local-ai), [setups](directory/setups/README.md) |
+
+## What you can do with it
+
+| Command | Result |
+|---|---|
+| `tomo find "multiplayer mobile game"` | The parts of a big goal, with something for each |
+| `tomo explain "hit stop"` | A term in plain words, how to do it and when not to |
+| `tomo prompt prompt.gaming.combat-feel-pass` | A prompt ready to fill in |
+| `tomo current "forwardRef"` | The current pattern, the version it needs and its official source |
+| `tomo inspect .` | Old patterns and known packages in your project |
+| `tomo setup recommend` | AI setups that fit this computer |
+| `tomo model search "hindi speech"` | Matching models. Add `--live` to search all of Hugging Face |
+| `tomo skill create my-skill` | Your own private skill |
+| `tomo scout <link>` | A draft entry from a page, project, paper, video link or file |
+
+Commands that change your assistant, your project or this repository show a preview until you add `--yes`. The full list is in the [command guide](docs/cli.md).
+
+## Works with Revim
+
+[Revim](https://github.com/medevilunknown/revim) draws a codebase as a map that you and your assistant can both read. TOMO reads that map to suggest techniques for the parts you actually have, and can write its suggestions back as notes.
+
+```sh
+tomo inspect . --revim-edits notes.json
+```
+
+Revim is a separate project and optional. See [how they fit together](docs/revim.md).
+
+## How it works
+
+```mermaid
+flowchart LR
+  R[registry/<br>YAML written by people] --> B[tomo build]
+  E[evidence/<br>facts read from GitHub<br>and Hugging Face] --> B
+  B --> D[directory/<br>pages you read]
+  B --> I[search index]
+  I --> S[Skill]
+  I --> C[Command]
+  I --> M[MCP server]
+  I --> X[Offline explorer]
+```
+
+Everything comes from one registry, so the pages, the command and the assistants never disagree. Search returns a few short results first and loads full entries only when asked, which keeps the cost in tokens low.
+
+**How good is search?** On 30 everyday questions written before tuning and kept out of it, a useful entry came first 70% of the time and appeared in the first five 77% of the time. The [misses are listed](docs/search.md), and new phrases from you are the best way to fix them.
+
+**What TOMO does not do.** It does not retrain or change your AI model. It gives the model better information at the right moment. A listing is not an endorsement, and TOMO never installs a listed project for you. Read [the safety model](SECURITY.md).
+
+## Contribute
+
+<img align="right" src="assets/characters/duo-map.webp" alt="" width="210">
+
+You do not need to write code. If you ever searched for something and only later learned its name, that is a contribution.
+
+- [Suggest something](https://github.com/medevilunknown/TOMO/issues/new/choose) with a short form
+- [Read the contributor guide](CONTRIBUTING.md), with a worked example
+- [See what is planned](ROADMAP.md) and [what works today](docs/progress.md)
+
+## License and credits
+
+The project license is not decided yet. Until the owner chooses one, normal copyright applies. The [recommendation](LICENSING.md) explains the options. Every project, model and dataset listed here keeps its own license and belongs to its creators.
