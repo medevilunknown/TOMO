@@ -9,7 +9,7 @@ python3 evals/coding/run.py report DIR/results.json    summary of a finished run
 Needs macOS or Linux. `run` needs Claude Code. The AI works in a sandbox: it cannot read this
 repository, write outside its own folder, or see your settings, skills and connected services.
 """
-import argparse, concurrent.futures as cf, hashlib, json, os, pathlib, random, shutil, signal, statistics, subprocess, sys, tempfile, time
+import argparse, concurrent.futures as cf, hashlib, json, os, pathlib, random, shutil, signal, statistics, subprocess, sys, tempfile, threading, time
 
 HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parents[1]
@@ -64,15 +64,25 @@ def execute(cmd, cwd, timeout, env, stdin=None):
         stop_group(p)
 
 
+ONE_AT_A_TIME = threading.Lock()  # some hidden tests measure time
+
+
 def grade(case, work):
+    with ONE_AT_A_TIME:
+        return _grade(case, work)
+
+
+def _grade(case, work):
     """Score a copy of the finished work. A grader that dies scores zero and is marked."""
     with tempfile.TemporaryDirectory(prefix="tomo-grade-") as t:
         t = pathlib.Path(t).resolve()
         shutil.copytree(work, t / "work", symlinks=True, ignore=shutil.ignore_patterns(".git", ".claude"))
-        shutil.copy(CASES / case / "check.py", t / "check.py")
+        (t / "case").mkdir()
+        shutil.copy(CASES / case / "check.py", t / "case" / "check.py")
+        shutil.copytree(CASES / case / "files", t / "case" / "files", ignore=SKIP)  # some checks compare with the start
         (t / "tmp").mkdir()
         env = {"PATH": os.environ.get("PATH", ""), "HOME": str(t), "TMPDIR": str(t / "tmp"), "LANG": "en_US.UTF-8", "PYTHONDONTWRITEBYTECODE": "1"}
-        cmd = [sys.executable, "-I", str(t / "check.py"), str(t / "work")]
+        cmd = [sys.executable, "-I", str(t / "case" / "check.py"), str(t / "work")]
         if sys.platform == "darwin" and shutil.which("sandbox-exec"):
             rules = ('(version 1)(allow default)(deny file-write*)(allow file-write* (subpath "%s") (literal "/dev/null"))'
                      '(deny network-outbound)(allow network-outbound (remote ip "localhost:*"))' % t)

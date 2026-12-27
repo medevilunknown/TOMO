@@ -1,0 +1,1 @@
+Hi, the March total in stallbook is far too low. It says EUR 231.53 but the card company paid us 1,145.71 for March, and I trust them. My nephew had a look and thinks it's the rounding thing that changed in the last update. Can you fix it so that March is right? Everything is in this folder.

@@ -1,0 +1,1 @@
+The ticket list is getting really long. Can you add a way to archive tickets we're done with, so they're out of the way in the normal list? People should still be able to look them up, and get one back when somebody archived it by mistake.

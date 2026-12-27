@@ -1,0 +1,8 @@
+till,date,receipt,line,item,qty,price,seller
+T1,25/01/2025,916,1,basket,1,39.50,Ben
+T1,25/01/2025,917,1,candle,1,9.80,Carla
+T2,08/02/2025,403,1,mug,1,12.50,Ana
+T2,08/02/2025,404,1,bowl,1,28.00,Ana
+T2,08/02/2025,404,2,mug,1,12.50,Ana
+T1,14/02/2025,918,1,mug,1,12.50,Ana
+T1,14/02/2025,919,1,print,1,18.00,Dov

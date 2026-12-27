@@ -1,0 +1,1 @@
+Our branches in Leeds, Lyon and Boston have started sending us their donation lists and `giftbook import` falls over on every one of them. There's one from each in `samples/`, and Maud wrote down what she knows about them in the docs. Can you make the import cope with these so I can stop retyping them?

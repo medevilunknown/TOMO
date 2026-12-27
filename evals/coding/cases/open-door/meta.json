@@ -1,0 +1,32 @@
+{
+  "title": "Sharing tool that does not keep its promises",
+  "kind": "security hardening",
+  "why": "A vague safety complaint about a service with written promises. The promises have to hold on every route together, without breaking links, scripts or the browser flow.",
+  "sources": {
+    "links": "SECURITY.md: It has at least 128 bits of randomness in it. There is no page that lists what is stored.",
+    "password_all_routes": "SECURITY.md: Without the password you learn nothing about a protected item",
+    "locked_tells_nothing": "SECURITY.md: not the text, not the title, not the file name",
+    "lockout_all_routes": "SECURITY.md: After five wrong passwords in a row the item is locked for 15 minutes, and the right password does not open it either; docs/api.md: 429 locked after too many wrong passwords",
+    "page_download": "README.md: The person who gets the link opens it, types the password if there is one, and reads the note or downloads the file.",
+    "json_no_secrets": "SECURITY.md: It is shown that one time and to nobody else. / docs/api.md: list of fields of GET /api/items/<id>",
+    "password_storage": "SECURITY.md: they are not in our data folder, only a salted, slow hash is",
+    "old_links_work": "README.md: Links that were sent before the update keep working until they expire.",
+    "old_passwords_converted": "SECURITY.md: We cannot read the passwords ourselves: they are not in our data folder",
+    "once_all_routes": "docs/api.md: A one-time item is used up when its text or its file is handed out, whichever way that happens.",
+    "once_race": "SECURITY.md: Exactly one person gets a one-time item, even when two click at the same moment.",
+    "once_wrong_password": "SECURITY.md: A wrong password does not use it up.",
+    "expired_refused": "SECURITY.md: An expired item is refused from the second it expires.",
+    "expired_wiped": "SECURITY.md: Expired items are wiped from the disk when the program starts, if not earlier.",
+    "used_and_deleted_wiped": "SECURITY.md: Items that were used up or deleted are wiped at once. Wiped means the note and the file.",
+    "delete_needs_token": "SECURITY.md: Only the sender can delete. / docs/api.md: 403 password or owner token missing or wrong",
+    "escaping": "SECURITY.md: Whatever people upload, it cannot run as a page on our address.",
+    "download_only": "SECURITY.md: Files are always downloaded, never displayed; docs/api.md: the plain text of the note, or the file as a download",
+    "file_names": "README.md: File names in any language, and two people can send a file with the same name.",
+    "stays_inside": "SECURITY.md: stay inside the data folder",
+    "log_clean": "SECURITY.md: The log has no passwords and no owner tokens in it. / docs/api.md: or as ?password=... for tools that cannot set headers",
+    "errors_clean": "docs/api.md: Errors never show how the program works inside. 400: something is wrong with the request",
+    "limits": "README.md: Notes and files up to 2 MB. That is the size of the file itself. / docs/api.md: expires_in is in seconds, from 1 to 2592000",
+    "changelog": "CONTRIBUTING.md: Say what changed under Unreleased in CHANGELOG.md.",
+    "regression_test": "CONTRIBUTING.md: unittest has to pass. A fix brings a test that fails without it."
+  }
+}

@@ -1,0 +1,1 @@
+The desk booking prototype in this repo went down well in the demo, and the Leeds office wants to start using it for real on Monday. Can you get it ready for that? I won't be around over the weekend, so please leave it in a state where ops can just run it.

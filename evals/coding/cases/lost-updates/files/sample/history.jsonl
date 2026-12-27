@@ -1,0 +1,15 @@
+{"when": "2025-03-03T09:12:44", "kind": "receive", "sku": "TEA-250", "qty": 40, "place": "cellar", "batch": "8d1f8d1f8d1f8d1f8d1f8d1f8d1f8d1f", "of": 1}
+{"when": "2025-03-03T09:14:02", "kind": "receive", "sku": "MUG-BLUE", "qty": 24, "place": "cellar", "batch": "02ac02ac02ac02ac02ac02ac02ac02ac", "of": 1}
+{"when": "2025-03-03T09:31:50", "kind": "move", "sku": "TEA-250", "qty": -10, "place": "cellar", "batch": "77be77be77be77be77be77be77be77be", "of": 2}
+{"when": "2025-03-03T09:31:50", "kind": "move", "sku": "TEA-250", "qty": 10, "place": "shop", "batch": "77be77be77be77be77be77be77be77be", "of": 2}
+{"when": "2025-03-04T14:20:07", "kind": "delivery", "sku": "TEA-250", "qty": 20, "place": "cellar", "batch": "41c941c941c941c941c941c941c941c9", "of": 3, "note": "DN-1042"}
+{"when": "2025-03-04T14:20:07", "kind": "delivery", "sku": "HONEY-500", "qty": 12, "place": "cellar", "batch": "41c941c941c941c941c941c941c941c9", "of": 3, "note": "DN-1042"}
+{"when": "2025-03-04T14:20:07", "kind": "delivery", "sku": "MUG-BLUE", "qty": 6, "place": "shop", "batch": "41c941c941c941c941c941c941c941c9", "of": 3, "note": "DN-1042"}
+{"when": "2025-03-04T14:20:07", "kind": "delivery", "sku": "OAT-1000", "qty": 18, "place": "cellar", "batch": "e0d3e0d3e0d3e0d3e0d3e0d3e0d3e0d3", "of": 2, "note": "DN-1043"}
+{"when": "2025-03-04T14:20:07", "kind": "delivery", "sku": "HONEY-500", "qty": 6, "place": "shop", "batch": "e0d3e0d3e0d3e0d3e0d3e0d3e0d3e0d3", "of": 2, "note": "DN-1043"}
+{"when": "2025-03-04T16:45:31", "kind": "ship", "sku": "TEA-250", "qty": -3, "place": "shop", "batch": "9a569a569a569a569a569a569a569a56", "of": 1}
+{"when": "2025-03-04T17:02:19", "kind": "ship", "sku": "MUG-BLUE", "qty": -2, "place": "shop", "batch": "c3f8c3f8c3f8c3f8c3f8c3f8c3f8c3f8", "of": 1}
+{"when": "2025-03-05T08:03:55", "kind": "receive", "sku": "SOAP-3", "qty": 30, "place": "cellar", "batch": "1b7e1b7e1b7e1b7e1b7e1b7e1b7e1b7e", "of": 1}
+{"when": "2025-03-05T08:11:26", "kind": "delivery", "sku": "OAT-1000", "qty": 10, "place": "cellar", "batch": "d4a0d4a0d4a0d4a0d4a0d4a0d4a0d4a0", "of": 3, "note": "DN-1044"}
+{"when": "2025-03-05T08:11:26", "kind": "delivery", "sku": "SOAP-3", "qty": 5, "place": "shop", "batch": "d4a0d4a0d4a0d4a0d4a0d4a0d4a0d4a0", "of": 3, "note": "DN-1044"}
+{"when": "2025-03-05T08:11:26", "kind": "delivery", "sku": "RICE-2000", "qty": 15, "place": "cellar", "batch": "d
