@@ -103,6 +103,8 @@ Then a new AI without access to this project wrote 60 fresh requests. The code w
 
 Zero wrong in 29 does not mean that it is never wrong. TOMO still has nothing to offer for most requests: 29 of 48 got no helper.
 
+The third set also showed that TOMO often misses less common technologies (8 of 31 recognized) and some of what people want to avoid (23 of 47). The score compares wording, so a rephrased wish counts as a miss. Name both clearly in the request.
+
 Limits of this test: the writer, the assistant (Claude Sonnet) and the judge were all Claude models, there was one judge, and both columns used the assistant's understanding of the request. Whether these plans lead to better work was not tested. An earlier [test of advice](usefulness.md) went against TOMO.
 
 Word rules alone, as in the terminal, understood the kind of work in 26 of 48 unseen requests and offered 7 plans. With an assistant it was 47 of 48.
