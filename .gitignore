@@ -9,3 +9,4 @@ skills/tomo/personal/*
 /dist/
 *.egg-info/
 .venv/
+/architecture.revim
