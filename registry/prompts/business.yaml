@@ -1,0 +1,78 @@
+- id: prompt.business.pricing-scenarios
+  type: prompt
+  name: Pricing scenarios
+  summary: Compare prices using real costs and clear assumptions.
+  category: business
+  subcategory: finance
+  aliases:
+    - how to price my product
+    - pricing prompt
+  objective: Compare prices using real costs and clear assumptions.
+  use_when:
+    - You are setting or changing a price
+  variables:
+    product: What is sold and to whom
+    costs: Cost per customer and fixed costs, with sources
+    signals: What customers pay today and said about price
+  prompt: |
+    Product: {{product}}. Costs: {{costs}}. Signals: {{signals}}.
+    Separate facts, estimates and guesses in a table.
+    Work out margin per customer at three prices for light, normal and heavy use. Show the formula.
+    Say at which use a customer loses money.
+    Give two pricing structures and how customers could misunderstand each.
+    Name the assumption that changes the answer most and a cheap way to test it.
+    Do not invent market data.
+  output: A margin table, two structures and one test.
+  checks:
+    - Units are consistent.
+    - Heavy users are included.
+  failure_cases:
+    - Averages hide heavy users.
+  follow_ups:
+    - Update it after the test.
+  example:
+    product: AI transcription for clinics
+    costs: 0.30 USD per hour of audio, 400 USD fixed
+    signals: three clinics pay 40 USD a month elsewhere
+  relations:
+    related_to:
+      - business.finance.unit-economics
+  verification_status: unverified
+
+- id: prompt.business.interview-guide
+  type: prompt
+  name: Customer interview guide
+  summary: Learn what people really do, not what they politely say.
+  category: business
+  subcategory: research
+  aliases:
+    - user interview questions
+    - validate idea
+  objective: Learn what people really do, not what they politely say.
+  use_when:
+    - You need to understand a problem before building
+  variables:
+    assumption: What you believe about the problem
+    people: Whom you will talk to
+  prompt: |
+    I believe: {{assumption}}. I will talk to: {{people}}.
+    Write an interview of 25 minutes with at most eight questions about past behaviour. Start with "Tell me about the last time".
+    Do not mention my idea, and do not ask what they would pay or use.
+    For each question give one follow-up and what answer would weaken my belief.
+    Add a consent sentence and a note sheet with columns for facts, quotes and guesses.
+    Say how many interviews should change my mind.
+  output: A guide, a consent line and a note sheet.
+  checks:
+    - No question suggests its answer.
+    - Each question can weaken the belief.
+  failure_cases:
+    - Friends are polite. Talk to strangers with the problem.
+  follow_ups:
+    - Group the notes with skill.review-mining.
+  example:
+    assumption: cafe owners waste food because they guess demand
+    people: five owners of small cafes
+  relations:
+    works_with:
+      - skill.review-mining
+  verification_status: unverified

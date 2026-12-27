@@ -1,0 +1,624 @@
+# License, archive state and last push come from registry/evidence/github.json. Do not add them here.
+- id: project.dagster
+  type: tool
+  name: dagster
+  summary: Orchestrates data pipelines.
+  category: data-research
+  subcategory: data-management
+  aliases:
+    - data pipeline scheduler
+  repo: dagster-io/dagster
+
+- id: project.dbt
+  type: tool
+  name: dbt
+  summary: Transforms data in warehouses with tested SQL.
+  category: data-research
+  subcategory: data-management
+  aliases:
+    - sql transformations
+  repo: dbt-labs/dbt
+
+- id: project.dvc
+  type: tool
+  name: dvc
+  summary: Versions data and models alongside Git.
+  category: data-research
+  subcategory: data-management
+  aliases:
+    - version datasets
+  repo: treeverse/dvc
+
+- id: project.great-expectations
+  type: tool
+  name: great_expectations
+  summary: Tests data against stated expectations.
+  category: data-research
+  subcategory: data-management
+  aliases:
+    - data quality checks
+  repo: fivetran/great_expectations
+
+- id: project.gradio
+  type: framework
+  name: gradio
+  summary: Builds demos and interfaces for models in Python.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - model demo ui
+  repo: gradio-app/gradio
+
+- id: project.jupyterlab
+  type: tool
+  name: jupyterlab
+  summary: Interactive notebook environment.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - jupyter
+  repo: jupyterlab/jupyterlab
+
+- id: project.marimo
+  type: tool
+  name: marimo
+  summary: Reactive Python notebooks stored as plain Python.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - jupyter alternative
+    - reproducible notebook
+  repo: marimo-team/marimo
+
+- id: project.mlflow
+  type: tool
+  name: mlflow
+  summary: Tracks experiments, models and evaluations.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - experiment tracking
+  repo: mlflow/mlflow
+
+- id: project.pandas
+  type: library
+  name: pandas
+  summary: Tables and data analysis in Python.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - clean csv python
+  repo: pandas-dev/pandas
+
+- id: project.polars
+  type: library
+  name: polars
+  summary: Fast DataFrame library written in Rust.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - pandas slow
+    - large csv
+  repo: pola-rs/polars
+  relations:
+    alternative_to:
+      - project.pandas
+
+- id: project.streamlit
+  type: framework
+  name: streamlit
+  summary: Turns Python scripts into data apps.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - python dashboard
+  repo: streamlit/streamlit
+
+- id: project.argilla
+  type: tool
+  name: argilla
+  summary: Human feedback and annotation for AI datasets.
+  category: data-research
+  subcategory: datasets
+  aliases:
+    - collect feedback data
+  repo: argilla-io/argilla
+
+- id: project.cleanlab
+  type: library
+  name: cleanlab
+  summary: Finds label errors in datasets.
+  category: data-research
+  subcategory: datasets
+  aliases:
+    - bad labels
+  repo: cleanlab/cleanlab
+
+- id: project.hugging-face-datasets
+  type: library
+  name: Hugging Face Datasets
+  summary: Loads and processes datasets from the Hugging Face Hub.
+  category: data-research
+  subcategory: datasets
+  aliases:
+    - load dataset python
+  repo: huggingface/datasets
+
+- id: project.label-studio
+  type: tool
+  name: label-studio
+  summary: Labels text, images, audio and video.
+  category: data-research
+  subcategory: datasets
+  aliases:
+    - annotate data
+  repo: HumanSignal/label-studio
+
+- id: project.docling
+  type: tool
+  name: docling
+  summary: Converts PDFs and office files to structured text.
+  category: data-research
+  subcategory: document-processing
+  aliases:
+    - pdf to markdown
+    - parse pdf tables
+  repo: docling-project/docling
+
+- id: project.marker
+  type: tool
+  name: marker
+  summary: Converts PDFs to Markdown and JSON.
+  category: data-research
+  subcategory: document-processing
+  aliases:
+    - pdf conversion
+  repo: datalab-to/marker
+
+- id: project.markitdown
+  type: tool
+  name: markitdown
+  summary: Converts many file types to Markdown.
+  category: data-research
+  subcategory: document-processing
+  aliases:
+    - word to markdown
+  repo: microsoft/markitdown
+
+- id: project.mineru
+  type: tool
+  name: MinerU
+  summary: Extracts structured content from complex documents.
+  category: data-research
+  subcategory: document-processing
+  aliases:
+    - scientific pdf extraction
+  repo: opendatalab/MinerU
+
+- id: project.paddleocr
+  type: tool
+  name: PaddleOCR
+  summary: Multilingual OCR and document parsing.
+  category: data-research
+  subcategory: document-processing
+  aliases:
+    - ocr multilingual
+  repo: PaddlePaddle/PaddleOCR
+
+- id: project.pandoc
+  type: tool
+  name: pandoc
+  summary: Converts between markup and document formats.
+  category: data-research
+  subcategory: document-processing
+  aliases:
+    - convert documents
+  repo: jgm/pandoc
+
+- id: project.tesseract
+  type: tool
+  name: tesseract
+  summary: Optical character recognition engine.
+  category: data-research
+  subcategory: document-processing
+  aliases:
+    - ocr
+    - text from image
+  repo: tesseract-ocr/tesseract
+
+- id: project.graphrag
+  type: tool
+  name: graphrag
+  summary: Retrieval that builds a graph from documents.
+  category: data-research
+  subcategory: knowledge-graphs
+  aliases:
+    - graph rag
+  repo: microsoft/graphrag
+
+- id: project.lightrag
+  type: library
+  name: LightRAG
+  summary: Lightweight graph-based retrieval.
+  category: data-research
+  subcategory: knowledge-graphs
+  aliases:
+    - light rag
+  repo: HKUDS/LightRAG
+
+- id: project.neo4j
+  type: tool
+  name: neo4j
+  summary: Graph database.
+  category: data-research
+  subcategory: knowledge-graphs
+  aliases:
+    - graph database
+  repo: neo4j/neo4j
+
+- id: project.networkx
+  type: library
+  name: networkx
+  summary: Graph analysis in Python.
+  category: data-research
+  subcategory: knowledge-graphs
+  aliases:
+    - graph algorithms python
+  repo: networkx/networkx
+
+- id: project.axolotl
+  type: tool
+  name: axolotl
+  summary: Configurable fine-tuning for language models.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - fine tuning yaml
+  repo: axolotl-ai-cloud/axolotl
+
+- id: project.jax
+  type: library
+  name: jax
+  summary: Differentiable array computing with compilation to accelerators.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - jax numpy gpu
+  repo: jax-ml/jax
+
+- id: project.onnx
+  type: repository
+  name: onnx
+  summary: Open format for exchanging models.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - convert model
+  repo: onnx/onnx
+
+- id: project.onnxruntime
+  type: library
+  name: onnxruntime
+  summary: Cross-platform inference for ONNX models.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - run model on device
+  repo: microsoft/onnxruntime
+
+- id: project.peft
+  type: library
+  name: peft
+  summary: Parameter-efficient fine-tuning such as LoRA.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - lora fine tuning
+  repo: huggingface/peft
+
+- id: project.pytorch
+  type: framework
+  name: pytorch
+  summary: Tensor and deep learning framework for Python.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - train neural network
+  repo: pytorch/pytorch
+
+- id: project.scikit-learn
+  type: library
+  name: scikit-learn
+  summary: Classic machine learning in Python.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - classification
+    - regression
+    - clustering
+  repo: scikit-learn/scikit-learn
+
+- id: project.sentence-transformers
+  type: library
+  name: sentence-transformers
+  summary: Embedding and reranking models for search.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - text embeddings
+    - semantic search
+  repo: huggingface/sentence-transformers
+
+- id: project.tensorflow
+  type: framework
+  name: tensorflow
+  summary: End-to-end machine learning platform.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - tensorflow
+  repo: tensorflow/tensorflow
+
+- id: project.transformers
+  type: library
+  name: Transformers
+  summary: Model definitions for text, vision, audio and multimodal work.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - pretrained models python
+  repo: huggingface/transformers
+
+- id: project.trl
+  type: library
+  name: trl
+  summary: Post-training of language models with SFT, DPO and related methods.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - rlhf
+    - dpo
+  repo: huggingface/trl
+
+- id: project.ultralytics
+  type: library
+  name: ultralytics
+  summary: YOLO models for detection, segmentation and tracking. AGPL licensed.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - object detection
+    - yolo
+  repo: ultralytics/ultralytics
+  limitations:
+    - AGPL or a paid licence
+
+- id: project.unsloth
+  type: tool
+  name: unsloth
+  summary: Fine-tunes open models with lower memory use.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - fine tune on one gpu
+  repo: unslothai/unsloth
+
+- id: project.xgboost
+  type: library
+  name: xgboost
+  summary: Gradient boosting for tabular data.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - tabular prediction
+  repo: dmlc/xgboost
+
+- id: project.gpt-researcher
+  type: tool
+  name: gpt-researcher
+  summary: Agent that searches sources and writes reports.
+  category: data-research
+  subcategory: research-discovery
+  aliases:
+    - deep research agent
+  repo: assafelovic/gpt-researcher
+
+- id: project.jabref
+  type: tool
+  name: jabref
+  summary: BibTeX reference manager.
+  category: data-research
+  subcategory: research-discovery
+  aliases:
+    - bibtex
+  repo: JabRef/jabref
+
+- id: project.storm
+  type: tool
+  name: storm
+  summary: Researches a topic and drafts a cited article.
+  category: data-research
+  subcategory: research-discovery
+  aliases:
+    - write report with citations
+  repo: stanford-oval/storm
+
+- id: project.zotero
+  type: tool
+  name: zotero
+  summary: Collects, organizes and cites research.
+  category: data-research
+  subcategory: research-discovery
+  aliases:
+    - reference manager
+    - citations
+  repo: zotero/zotero
+
+- id: project.julia
+  type: tool
+  name: julia
+  summary: Language for numerical computing.
+  category: data-research
+  subcategory: scientific-computing
+  aliases:
+    - julia language
+  repo: JuliaLang/julia
+
+- id: project.numpy
+  type: library
+  name: numpy
+  summary: Array computing for Python.
+  category: data-research
+  subcategory: scientific-computing
+  aliases:
+    - numpy arrays
+  repo: numpy/numpy
+
+- id: project.scipy
+  type: library
+  name: scipy
+  summary: Scientific algorithms for Python.
+  category: data-research
+  subcategory: scientific-computing
+  aliases:
+    - optimization
+    - statistics
+  repo: scipy/scipy
+
+- id: project.sympy
+  type: library
+  name: sympy
+  summary: Symbolic mathematics in Python.
+  category: data-research
+  subcategory: scientific-computing
+  aliases:
+    - solve equations python
+  repo: sympy/sympy
+
+- id: project.cytoscape-js
+  type: library
+  name: cytoscape.js
+  summary: Graph visualization and analysis.
+  category: data-research
+  subcategory: visualization
+  aliases:
+    - network graph
+  repo: cytoscape/cytoscape.js
+
+- id: project.d3
+  type: library
+  name: d3
+  summary: Low-level toolkit for custom visualizations.
+  category: data-research
+  subcategory: visualization
+  aliases:
+    - custom chart
+  repo: d3/d3
+
+- id: project.echarts
+  type: library
+  name: echarts
+  summary: Interactive charts for the browser.
+  category: data-research
+  subcategory: visualization
+  aliases:
+    - chart library
+  repo: apache/echarts
+
+- id: project.observable-plot
+  type: library
+  name: plot
+  summary: Concise JavaScript charts for exploring data.
+  category: data-research
+  subcategory: visualization
+  aliases:
+    - quick charts
+  repo: observablehq/plot
+
+- id: project.plotly-py
+  type: library
+  name: plotly.py
+  summary: Interactive charts in Python.
+  category: data-research
+  subcategory: visualization
+  aliases:
+    - python interactive chart
+  repo: plotly/plotly.py
+
+- id: project.recharts
+  type: library
+  name: recharts
+  summary: Chart components for React.
+  category: data-research
+  subcategory: visualization
+  aliases:
+    - react chart
+  repo: recharts/recharts
+
+- id: project.crawl4ai
+  type: tool
+  name: crawl4ai
+  summary: Open source crawler that produces model-friendly Markdown.
+  category: data-research
+  subcategory: web-extraction
+  aliases:
+    - crawl website for llm
+  repo: unclecode/crawl4ai
+
+- id: project.firecrawl
+  type: tool
+  name: firecrawl
+  summary: Turns websites into clean Markdown or structured data for models.
+  category: data-research
+  subcategory: web-extraction
+  aliases:
+    - website to markdown
+    - crawl site for ai
+  repo: firecrawl/firecrawl
+  relations:
+    alternative_to:
+      - project.crawl4ai
+      - project.scrapling
+
+- id: project.readability
+  type: library
+  name: readability
+  summary: The reader-view extractor used by Firefox.
+  category: data-research
+  subcategory: web-extraction
+  aliases:
+    - reader mode
+  repo: mozilla/readability
+
+- id: project.scrapling
+  type: library
+  name: Scrapling
+  summary: Python scraping library with adaptive selectors. Use only on sites that permit it.
+  category: data-research
+  subcategory: web-extraction
+  aliases:
+    - extract data from website
+    - web scraping python
+  repo: D4Vinci/Scrapling
+  limitations:
+    - Includes features that get around bot protection. Use only where you have permission
+
+- id: project.scrapy
+  type: framework
+  name: scrapy
+  summary: Framework for large crawling projects in Python.
+  category: data-research
+  subcategory: web-extraction
+  aliases:
+    - crawler framework
+  repo: scrapy/scrapy
+
+- id: project.trafilatura
+  type: library
+  name: trafilatura
+  summary: Extracts main text and metadata from web pages.
+  category: data-research
+  subcategory: web-extraction
+  aliases:
+    - article text extraction
+  repo: adbar/trafilatura

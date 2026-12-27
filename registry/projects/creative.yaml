@@ -1,0 +1,600 @@
+# License, archive state and last push come from registry/evidence/github.json. Do not add them here.
+- id: project.blender
+  type: tool
+  name: Blender
+  summary: Mirror of the Blender 3D creation suite.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - 3d modeling free
+  repo: blender/blender
+
+- id: project.drei
+  type: library
+  name: drei
+  summary: Ready-made helpers for React Three Fiber.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - r3f helpers
+  repo: pmndrs/drei
+  relations:
+    requires:
+      - project.react-three-fiber
+
+- id: project.hunyuan3d-2
+  type: model
+  name: Hunyuan3D-2
+  summary: Model that generates textured 3D assets from images.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - image to 3d
+  repo: Tencent-Hunyuan/Hunyuan3D-2
+
+- id: project.meshroom
+  type: tool
+  name: Meshroom
+  summary: Photogrammetry software for building 3D models from photos.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - photos to 3d model
+  repo: alicevision/Meshroom
+
+- id: project.nerfstudio
+  type: framework
+  name: nerfstudio
+  summary: Toolkit for creating and viewing neural radiance fields and splats.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - 3d scan from photos
+  repo: nerfstudio-project/nerfstudio
+
+- id: project.postprocessing
+  type: library
+  name: postprocessing
+  summary: Post-processing effects for Three.js.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - bloom effect web
+  repo: pmndrs/postprocessing
+  relations:
+    requires:
+      - project.three-js
+
+- id: project.react-three-fiber
+  type: library
+  name: React Three Fiber
+  summary: React renderer for Three.js.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - 3d react
+  repo: pmndrs/react-three-fiber
+  relations:
+    requires:
+      - project.react
+      - project.three-js
+
+- id: project.supersplat
+  type: tool
+  name: supersplat
+  summary: Browser editor for 3D Gaussian splats.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - gaussian splat editor
+  repo: playcanvas/supersplat
+
+- id: project.three-js
+  type: library
+  name: Three.js
+  summary: 3D graphics library for the browser.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - 3d website
+    - webgl
+    - 3d in browser
+  repo: mrdoob/three.js
+  relations:
+    alternative_to:
+      - project.babylon-js
+      - project.playcanvas-engine
+
+- id: project.trellis
+  type: model
+  name: TRELLIS
+  summary: Model for generating 3D assets from text or images.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - text to 3d
+  repo: microsoft/TRELLIS
+
+- id: project.opentoonz
+  type: tool
+  name: opentoonz
+  summary: 2D animation production software.
+  category: creative
+  subcategory: animation
+  aliases:
+    - frame by frame animation
+  repo: opentoonz/opentoonz
+
+- id: project.synfig
+  type: tool
+  name: synfig
+  summary: Vector 2D animation software.
+  category: creative
+  subcategory: animation
+  aliases:
+    - free 2d animation
+  repo: synfig/synfig
+
+- id: project.audacity
+  type: tool
+  name: audacity
+  summary: Audio editor and recorder.
+  category: creative
+  subcategory: audio
+  aliases:
+    - edit podcast
+  repo: audacity/audacity
+
+- id: project.audiocraft
+  type: library
+  name: audiocraft
+  summary: Research library for audio and music generation.
+  category: creative
+  subcategory: audio
+  aliases:
+    - generate music
+  repo: facebookresearch/audiocraft
+
+- id: project.chatterbox
+  type: model
+  name: chatterbox
+  summary: Open text-to-speech model with emotion control.
+  category: creative
+  subcategory: audio
+  aliases:
+    - expressive voice
+  repo: resemble-ai/chatterbox
+
+- id: project.demucs
+  type: model
+  name: Demucs
+  summary: Separates music into vocals, drums, bass and other parts.
+  category: creative
+  subcategory: audio
+  aliases:
+    - remove vocals
+    - stem separation
+  repo: facebookresearch/demucs
+  limitations:
+    - No longer maintained by its author
+
+- id: project.faster-whisper
+  type: library
+  name: faster-whisper
+  summary: Faster Whisper transcription using CTranslate2.
+  category: creative
+  subcategory: audio
+  aliases:
+    - quick transcription
+  repo: SYSTRAN/faster-whisper
+  relations:
+    alternative_to:
+      - project.whisper
+      - project.whisper-cpp
+
+- id: project.kokoro
+  type: model
+  name: kokoro
+  summary: Small open text-to-speech model.
+  category: creative
+  subcategory: audio
+  aliases:
+    - local voice
+    - text to speech
+  repo: hexgrad/kokoro
+
+- id: project.piper1-gpl
+  type: tool
+  name: piper1-gpl
+  summary: Fast local neural text to speech.
+  category: creative
+  subcategory: audio
+  aliases:
+    - offline tts
+  repo: OHF-Voice/piper1-gpl
+
+- id: project.tone-js
+  type: library
+  name: Tone.js
+  summary: Framework for interactive music in the browser.
+  category: creative
+  subcategory: audio
+  aliases:
+    - web synth
+  repo: Tonejs/Tone.js
+
+- id: project.whisper
+  type: model
+  name: Whisper
+  summary: Speech recognition model with multilingual transcription.
+  category: creative
+  subcategory: audio
+  aliases:
+    - transcribe video
+    - subtitles
+  repo: openai/whisper
+
+- id: project.whisper-cpp
+  type: tool
+  name: whisper.cpp
+  summary: Runs Whisper speech recognition locally in C++.
+  category: creative
+  subcategory: audio
+  aliases:
+    - offline transcription
+  repo: ggml-org/whisper.cpp
+
+- id: project.whisperx
+  type: tool
+  name: whisperX
+  summary: Transcription with word timestamps and speaker labels.
+  category: creative
+  subcategory: audio
+  aliases:
+    - caption timing
+    - word level captions
+  repo: m-bain/whisperX
+
+- id: project.p5-js
+  type: library
+  name: p5.js
+  summary: Creative coding for artists and beginners.
+  category: creative
+  subcategory: creative-coding
+  aliases:
+    - p5
+    - generative art
+  repo: processing/p5.js
+
+- id: project.processing4
+  type: tool
+  name: processing4
+  summary: Environment for learning to code through visual art.
+  category: creative
+  subcategory: creative-coding
+  aliases:
+    - processing sketch
+  repo: processing/processing4
+
+- id: project.graphite
+  type: tool
+  name: Graphite
+  summary: Procedural 2D graphics editor.
+  category: creative
+  subcategory: graphic-design
+  aliases:
+    - vector editor open source
+  repo: GraphiteEditor/Graphite
+
+- id: project.krita
+  type: tool
+  name: Krita
+  summary: Mirror of the Krita digital painting application.
+  category: creative
+  subcategory: graphic-design
+  aliases:
+    - free painting app
+    - digital art
+  repo: KDE/krita
+
+- id: project.penpot
+  type: tool
+  name: penpot
+  summary: Open source design and prototyping platform.
+  category: creative
+  subcategory: graphic-design
+  aliases:
+    - figma alternative
+  repo: penpot/penpot
+
+- id: project.ai-toolkit
+  type: tool
+  name: ai-toolkit
+  summary: Training toolkit for diffusion model fine-tuning.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - train lora
+  repo: ostris/ai-toolkit
+
+- id: project.comfyui
+  type: tool
+  name: ComfyUI
+  summary: Node-based interface for image, video and audio generation models.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - node based stable diffusion
+    - local image generation
+  repo: Comfy-Org/ComfyUI
+
+- id: project.controlnet
+  type: model
+  name: ControlNet
+  summary: Adds pose, edge and depth control to diffusion models.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - control pose in ai image
+  repo: lllyasviel/ControlNet
+
+- id: project.diffusers
+  type: library
+  name: Diffusers
+  summary: Python library for diffusion models that make images, video and audio.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - stable diffusion python
+  repo: huggingface/diffusers
+
+- id: project.flux
+  type: model
+  name: FLUX
+  summary: Reference inference code for FLUX.1 image models.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - flux image model
+  repo: black-forest-labs/flux
+
+- id: project.invokeai
+  type: tool
+  name: InvokeAI
+  summary: Creative studio for image models with canvas and workflows.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - image generation canvas
+  repo: invoke-ai/InvokeAI
+
+- id: project.ip-adapter
+  type: model
+  name: IP-Adapter
+  summary: Lets an image act as a prompt for diffusion models.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - reference image style
+    - keep character same
+  repo: tencent-ailab/IP-Adapter
+
+- id: project.real-esrgan
+  type: tool
+  name: Real-ESRGAN
+  summary: Restores and upscales images.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - upscale image
+    - blurry image
+  repo: xinntao/Real-ESRGAN
+
+- id: project.rembg
+  type: tool
+  name: rembg
+  summary: Removes image backgrounds.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - remove background
+  repo: danielgatis/rembg
+
+- id: project.sd-scripts
+  type: tool
+  name: sd-scripts
+  summary: Training scripts for LoRA and other fine-tuning methods.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - train my own style
+  repo: kohya-ss/sd-scripts
+
+- id: project.stable-diffusion-webui
+  type: tool
+  name: stable-diffusion-webui
+  summary: Browser interface for Stable Diffusion.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - a1111
+  repo: AUTOMATIC1111/stable-diffusion-webui
+
+- id: project.lottie-web
+  type: library
+  name: Lottie for web
+  summary: Plays After Effects animations on the web.
+  category: creative
+  subcategory: motion-graphics
+  aliases:
+    - lottie
+    - after effects web
+  repo: airbnb/lottie-web
+
+- id: project.manim
+  type: library
+  name: manim
+  summary: Python library for mathematical animations.
+  category: creative
+  subcategory: motion-graphics
+  aliases:
+    - math animation
+    - educational video
+  repo: ManimCommunity/manim
+
+- id: project.motion-canvas
+  type: tool
+  name: motion-canvas
+  summary: Creates explanatory animations in TypeScript.
+  category: creative
+  subcategory: motion-graphics
+  aliases:
+    - animated explainer code
+  repo: motion-canvas/motion-canvas
+
+- id: project.rive-runtime
+  type: library
+  name: Rive runtime
+  summary: Low-level C++ runtime for Rive interactive graphics.
+  category: creative
+  subcategory: motion-graphics
+  aliases:
+    - rive animation
+  repo: rive-app/rive-runtime
+
+- id: project.theatre
+  type: library
+  name: theatre
+  summary: Timeline editor for animating web scenes.
+  category: creative
+  subcategory: motion-graphics
+  aliases:
+    - animate threejs timeline
+  repo: theatre-js/theatre
+  limitations:
+    - Little recent activity
+
+- id: project.auto-editor
+  type: tool
+  name: auto-editor
+  summary: Cuts silence and dead space from recordings automatically.
+  category: creative
+  subcategory: video-editing
+  aliases:
+    - remove silence from video
+  repo: WyattBlue/auto-editor
+
+- id: project.ffmpeg
+  type: tool
+  name: FFmpeg
+  summary: Mirror of the standard tool for converting and processing media.
+  category: creative
+  subcategory: video-editing
+  aliases:
+    - convert video
+    - trim video
+  repo: FFmpeg/FFmpeg
+
+- id: project.kdenlive
+  type: tool
+  name: Kdenlive
+  summary: Free video editor from KDE.
+  category: creative
+  subcategory: video-editing
+  aliases:
+    - linux video editor
+  repo: KDE/kdenlive
+
+- id: project.moviepy
+  type: library
+  name: moviepy
+  summary: Video editing in Python.
+  category: creative
+  subcategory: video-editing
+  aliases:
+    - python video edit
+  repo: Zulko/moviepy
+
+- id: project.obs-studio
+  type: tool
+  name: obs-studio
+  summary: Records and streams video.
+  category: creative
+  subcategory: video-editing
+  aliases:
+    - record screen
+    - stream
+  repo: obsproject/obs-studio
+
+- id: project.pyscenedetect
+  type: tool
+  name: PySceneDetect
+  summary: Detects cuts and splits videos into scenes.
+  category: creative
+  subcategory: video-editing
+  aliases:
+    - split video by scene
+  repo: Breakthrough/PySceneDetect
+
+- id: project.remotion
+  type: framework
+  name: Remotion
+  summary: Makes videos with React code. Check its company licence terms.
+  category: creative
+  subcategory: video-editing
+  aliases:
+    - programmatic video
+    - video with code
+  repo: remotion-dev/remotion
+  limitations:
+    - Companies may need a paid licence
+
+- id: project.shotcut
+  type: tool
+  name: shotcut
+  summary: Free cross-platform video editor.
+  category: creative
+  subcategory: video-editing
+  aliases:
+    - free video editor
+  repo: mltframework/shotcut
+
+- id: project.cogvideo
+  type: model
+  name: CogVideo
+  summary: Text-to-video and image-to-video models.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - cogvideox
+  repo: zai-org/CogVideo
+
+- id: project.hunyuanvideo
+  type: model
+  name: HunyuanVideo
+  summary: Large open video generation model.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - hunyuan video
+  repo: Tencent-Hunyuan/HunyuanVideo
+
+- id: project.ltx-video
+  type: model
+  name: LTX-Video
+  summary: Video generation model focused on speed.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - fast video generation
+  repo: Lightricks/LTX-Video
+
+- id: project.wan2-2
+  type: model
+  name: Wan2.2
+  summary: Open video generation models with inference code.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - text to video open source
+  repo: Wan-Video/Wan2.2

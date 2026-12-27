@@ -1,0 +1,291 @@
+- id: collection.game-feel
+  type: collection
+  name: Game Feel
+  summary: Twenty-five techniques that make actions feel responsive and heavy.
+  category: gaming
+  subcategory: collection
+  aliases:
+    - game feel pack
+    - make game satisfying
+  items:
+    - gaming.game-feel.animation-blending
+    - gaming.game-feel.animation-cancellation
+    - gaming.game-feel.anticipation
+    - gaming.game-feel.camera-framing
+    - gaming.game-feel.camera-lag
+    - gaming.game-feel.combat-game-feel
+    - gaming.game-feel.controller-feedback
+    - gaming.game-feel.coyote-time
+    - gaming.game-feel.dynamic-field-of-view
+    - gaming.game-feel.environmental-feedback
+    - gaming.game-feel.finishing-slow-motion
+    - gaming.game-feel.foot-planting
+    - gaming.game-feel.hit-stop
+    - gaming.game-feel.hud-damage-trail
+    - gaming.game-feel.impact-particles
+    - gaming.game-feel.input-buffering
+    - gaming.game-feel.inverse-kinematics
+    - gaming.game-feel.knockback
+    - gaming.game-feel.layered-sound
+    - gaming.game-feel.momentum
+    - gaming.game-feel.motion-trail
+    - gaming.game-feel.motion-warping
+    - gaming.game-feel.recoil
+    - gaming.game-feel.screen-shake
+    - gaming.game-feel.secondary-motion
+    - gaming.game-feel.squash-and-stretch
+  verification_status: unverified
+
+- id: collection.multiplayer-games
+  type: collection
+  name: Multiplayer games
+  summary: Engines, networking and techniques for playing together.
+  category: gaming
+  subcategory: collection
+  aliases:
+    - online game tools
+  items:
+    - gaming.multiplayer.client-side-prediction
+    - gaming.multiplayer.interest-management
+    - gaming.multiplayer.skill-based-matchmaking
+    - project.nakama
+    - project.colyseus
+    - project.agones
+    - project.open-match
+    - project.mirror
+    - project.ggpo
+    - workflow.multiplayer-mobile-game
+  verification_status: unverified
+
+- id: collection.mobile-game-performance
+  type: collection
+  name: Mobile game performance
+  summary: Hold a steady frame rate on weak phones.
+  category: gaming
+  subcategory: collection
+  aliases:
+    - game lag on phone
+  items:
+    - gaming.optimization.frame-budget
+    - gaming.optimization.draw-call-batching
+    - gaming.optimization.object-pooling
+    - gaming.optimization.level-of-detail
+    - project.meshoptimizer
+    - project.basis-universal
+    - project.gltf-transform
+    - project.tracy
+  verification_status: unverified
+
+- id: collection.image-realism
+  type: collection
+  name: Image realism
+  summary: Make generated images look photographed.
+  category: creative
+  subcategory: collection
+  aliases:
+    - realistic ai images
+  items:
+    - creative.image-generation.skin-microtexture
+    - creative.image-generation.material-roughness
+    - creative.image-generation.motivated-lighting
+    - creative.image-generation.lens-choice
+    - creative.product.realistic-product-image
+    - prompt.creative.natural-portrait
+    - prompt.creative.product-key-frame
+  verification_status: unverified
+
+- id: collection.ai-filmmaking
+  type: collection
+  name: AI filmmaking
+  summary: Direct generated video with the language of cinema.
+  category: creative
+  subcategory: collection
+  aliases:
+    - make ai film
+  items:
+    - creative.cinematography.storyboarding
+    - creative.video-generation.camera-movement-language
+    - creative.video-generation.image-to-video
+    - creative.video-generation.temporal-consistency
+    - creative.cinematography.screen-direction
+    - creative.cinematography.color-grading
+    - skill.video-direction
+    - workflow.product-commercial
+    - setup.ai-filmmaker
+  verification_status: unverified
+
+- id: collection.web-motion
+  type: collection
+  name: Web motion
+  summary: Libraries and techniques for animated interfaces and landing pages.
+  category: design
+  subcategory: collection
+  aliases:
+    - website animation tools
+    - libraries for an animated landing page
+  items:
+    - project.motion
+    - project.gsap
+    - project.anime-js
+    - project.react-spring
+    - project.auto-animate
+    - project.lenis
+    - project.lottie-web
+    - project.rive-runtime
+    - design.motion.easing
+    - design.motion.scroll-driven-animation
+    - design.interaction.microinteractions
+  verification_status: unverified
+
+- id: collection.distinctive-interfaces
+  type: collection
+  name: Distinctive interfaces
+  summary: Move away from the default template look.
+  category: design
+  subcategory: collection
+  aliases:
+    - ui looks generic
+  items:
+    - design.systems.distinctive-visual-direction
+    - design.systems.type-scale
+    - design.systems.color-roles
+    - design.systems.spacing-scale
+    - design.interaction.microinteractions
+    - harness.design
+    - skill.design-consistency
+  verification_status: unverified
+
+- id: collection.local-ai
+  type: collection
+  name: Local AI
+  summary: Run models on your own computer.
+  category: ai-agents
+  subcategory: collection
+  aliases:
+    - offline ai tools
+  items:
+    - project.ollama
+    - project.llama-cpp
+    - project.mlx-lm
+    - project.open-webui
+    - project.jan
+    - project.llmfit
+    - ai-agents.local.quantization
+    - setup.low-memory-laptop
+    - setup.privacy-first
+    - workflow.local-ai-from-zero
+  verification_status: unverified
+
+- id: collection.fewer-tokens
+  type: collection
+  name: Fewer tokens
+  summary: Reduce what agents read and what they cost.
+  category: ai-agents
+  subcategory: collection
+  aliases:
+    - my ai agent consumes too many tokens
+    - save tokens
+  items:
+    - ai-agents.context.token-budgeting
+    - ai-agents.context.progressive-disclosure
+    - project.serena
+    - project.repomix
+    - project.llmlingua
+    - project.litellm
+    - term.prompt-caching
+  verification_status: unverified
+
+- id: collection.agent-foundations
+  type: collection
+  name: Agent foundations
+  summary: Build agents that can be tested, watched and stopped.
+  category: ai-agents
+  subcategory: collection
+  aliases:
+    - build ai agent
+  items:
+    - ai-agents.agents.agent-harness
+    - ai-agents.agents.human-approval-gate
+    - ai-agents.safety.prompt-injection-isolation
+    - project.langgraph
+    - project.openai-agents-python
+    - project.pydantic-ai
+    - project.promptfoo
+    - project.langfuse
+    - project.mcp-python-sdk
+  verification_status: unverified
+
+- id: collection.safer-code
+  type: collection
+  name: Safer code
+  summary: Defensive habits for people who ship software.
+  category: security
+  subcategory: collection
+  aliases:
+    - secure my app
+  items:
+    - security.practice.object-level-authorization
+    - security.practice.secret-management
+    - security.practice.password-and-session-handling
+    - security.practice.dependency-hygiene
+    - security.practice.least-privilege
+    - security.practice.backup-and-restore
+    - project.cheatsheetseries
+    - project.gitleaks
+    - project.osv-scanner
+    - skill.security-basics-review
+  verification_status: unverified
+
+- id: collection.current-code
+  type: collection
+  name: Current code
+  summary: Stop assistants from writing outdated code.
+  category: development
+  subcategory: collection
+  aliases:
+    - outdated code fixes
+  items:
+    - development.practice.version-aware-coding
+    - skill.current-practice
+    - harness.modernize
+    - project.context7
+    - project.jscodeshift
+    - project.pyupgrade
+    - project.openrewrite
+    - project.renovate
+  verification_status: unverified
+
+- id: collection.ship-with-confidence
+  type: collection
+  name: Ship with confidence
+  summary: Test, release and recover.
+  category: development
+  subcategory: collection
+  aliases:
+    - release tools
+  items:
+    - skill.launch-readiness
+    - skill.test-suite-cleanup
+    - harness.launch-readiness
+    - development.observability.structured-logging
+    - development.reliability.retry-with-backoff
+    - project.playwright
+    - project.k6
+    - project.sentry
+  verification_status: unverified
+
+- id: collection.hindi-and-indian-languages
+  type: collection
+  name: Hindi and Indian languages
+  summary: Speech, voice and translation resources for Indian languages.
+  category: data-research
+  subcategory: collection
+  aliases:
+    - hindi ai
+    - indian language models
+  items:
+    - model.indic-parler-tts
+    - model.indictrans2-en-indic-dist-200m
+    - dataset.indicvoices
+    - dataset.fleurs
+  verification_status: unverified

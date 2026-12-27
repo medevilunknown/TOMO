@@ -1,0 +1,988 @@
+- id: creative.animation.limited-animation
+  type: technique
+  name: Limited animation
+  summary: Selected parts move while other layers hold.
+  category: creative
+  subcategory: animation
+  aliases:
+    - held poses anime timing smear
+  tags:
+    - anime
+  problem: 'People describe this as: held poses anime timing smear.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Break {{project}} into anticipation, one decisive action and recovery. Assign holds to distinct silhouettes
+    and animate loose fabric after the torso settles.
+  checks:
+    - Read the action with effects layers disabled.
+  sources:
+    - url: https://opentoonz.github.io/e/
+  verification_status: unverified
+
+- id: creative.architecture.two-point-perspective
+  type: technique
+  name: Two-point perspective
+  summary: A level view keeps vertical edges parallel.
+  category: creative
+  subcategory: architecture
+  aliases:
+    - building verticals lean interior render
+  tags:
+    - architecture
+  problem: 'People describe this as: building verticals lean interior render.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Frame {{project}} with a level camera and lens shift for headroom. Include human-scale furniture and consistent
+    daylight direction.
+  checks:
+    - Inspect verticals and door proportions.
+  sources:
+    - url: https://www.blender.org/
+  verification_status: unverified
+
+- id: creative.audio.dialogue-ducking
+  type: technique
+  name: Dialogue ducking
+  summary: Background level drops while speech is present.
+  category: creative
+  subcategory: audio
+  aliases:
+    - music too loud voice podcast
+  tags:
+    - audio
+  problem: 'People describe this as: music too loud voice podcast.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Mix {{project}} using speech-triggered attenuation. Compare gentle and moderate reduction with smooth
+    recovery after pauses.
+  checks:
+    - Listen on phone speakers for lost words or pumping.
+  sources:
+    - url: https://www.audacityteam.org/
+  verification_status: unverified
+
+- id: creative.audio.sound-design-layers
+  type: technique
+  name: Sound design layers
+  summary: Build a scene from ambience, specific effects and music, in that order.
+  category: creative
+  subcategory: audio
+  aliases:
+    - video needs sound
+    - sfx for video
+    - add ambience
+  problem: A video feels unfinished although the picture is good.
+  use_when:
+    - A video feels unfinished although the picture is good
+  how:
+    - Record or choose a room tone that never stops.
+    - Add sounds for visible contact first.
+    - Bring in music last and lower it under speech.
+    - Leave one moment nearly silent.
+  checks:
+    - The scene still makes sense without music.
+    - No effect is louder than the voice.
+  relations:
+    works_with:
+      - project.audacity
+    related_to:
+      - creative.audio.dialogue-ducking
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.cinematography.blocking
+  type: technique
+  name: Blocking
+  summary: Plan where people stand and move in relation to the camera.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - actors positions
+    - scene feels static
+    - where should characters stand
+  problem: People stand in a line and talk, so scenes feel static.
+  use_when:
+    - People stand in a line and talk, so scenes feel static
+  how:
+    - Write what each person wants in the scene.
+    - Move someone when the balance between them changes.
+    - 'Use depth: one person near, one far.'
+    - Mark start and end positions on a simple plan.
+  checks:
+    - The relationship is clear with the sound off.
+  relations:
+    related_to:
+      - creative.cinematography.screen-direction
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.cinematography.color-grading
+  type: technique
+  name: Color grading
+  summary: Correct shots to match first, then add one overall look.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - color correction
+    - film look
+    - teal and orange
+    - video colors look different
+  problem: Shots from the same scene do not match.
+  use_when:
+    - Shots from the same scene do not match
+  how:
+    - Set exposure and white balance on every shot.
+    - Match shots to one reference shot.
+    - Protect skin tones, then add the look.
+    - Check on a phone and on a calibrated screen.
+  checks:
+    - Skin looks consistent across cuts.
+    - Shadows keep some detail.
+  relations:
+    works_with:
+      - project.kdenlive
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: creative.cinematography.dolly-zoom
+  type: technique
+  name: Dolly zoom
+  summary: Camera travel and opposing focal length changes preserve subject size while perspective shifts.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - background moves while the subject stays the same size
+    - zolly
+    - vertigo shot
+    - jaws shot
+    - background moves while subject stays the same size
+    - vertigo effect
+    - background stretches face stays same camera zoom
+  tags:
+    - cinema
+  problem: You want the background to stretch or squeeze while the subject stays the same size.
+  why: Moving the camera changes perspective, and zooming in the other direction cancels the change in subject size.
+  use_when:
+    - A character realizes something
+    - A place should feel wrong
+  avoid_when:
+    - The background is flat and has no depth to distort
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Design a 6 s shot for {{project}}. Move away while zooming in. Lock focus on the eyes. Keep face height
+    stable and use distinct near and far planes.
+  checks:
+    - Compare face height and background scale at start, midpoint and end.
+  sources:
+    - url: https://docs.blender.org/manual/en/latest/
+  verification_status: unverified
+
+- id: creative.cinematography.rack-focus
+  type: technique
+  name: Rack focus
+  summary: Focus moves between subjects within one shot.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - blur shift foreground background focus change
+  tags:
+    - cinema
+  problem: 'People describe this as: blur shift foreground background focus change.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Stage {{project}} with two depth planes. Hold foreground for 2 s, pull focus over 1 s and settle on the
+    distant subject for 2 s. Keep framing fixed.
+  checks:
+    - Check that sharpness transfers without a camera cut.
+  sources:
+    - url: https://www.blackmagicdesign.com/products/davinciresolve
+  verification_status: unverified
+
+- id: creative.cinematography.screen-direction
+  type: technique
+  name: Screen direction
+  summary: Keep movement and eye lines on a consistent side of the frame.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - 180 degree rule
+    - people look the wrong way
+    - confusing cuts
+    - crossing the line
+  problem: Viewers lose track of who is where after a cut.
+  use_when:
+    - Viewers lose track of who is where after a cut
+  avoid_when:
+    - Disorientation is the goal
+  how:
+    - Draw a line between the two subjects and keep the camera on one side.
+    - Keep left-to-right movement going the same way in the next shot.
+    - Cross the line only with a visible camera move or a neutral shot.
+  checks:
+    - Each person looks towards the other across the cut.
+  relations:
+    related_to:
+      - creative.cinematography.shot-reverse-shot
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.cinematography.shot-reverse-shot
+  type: technique
+  name: Shot reverse shot
+  summary: Cut between two people in matching frames during a conversation.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - film a conversation
+    - dialogue scene
+    - over the shoulder
+  problem: A dialogue scene feels unbalanced or flat.
+  use_when:
+    - A dialogue scene feels unbalanced or flat
+  how:
+    - Match lens, height and distance for both sides.
+    - Keep eye lines crossing correctly.
+    - Hold on the listener when the reaction matters more than the words.
+  checks:
+    - Faces are the same size on both sides unless power shifts.
+  relations:
+    related_to:
+      - creative.cinematography.blocking
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.cinematography.storyboarding
+  type: technique
+  name: Storyboarding
+  summary: Draw or generate one frame per shot before producing anything.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - shot list
+    - plan a video
+    - storyboard for ad
+    - create a cinematic product commercial
+  problem: Shots do not cut together, or money is spent on clips nobody needs.
+  use_when:
+    - Shots do not cut together, or money is spent on clips nobody needs
+  how:
+    - 'Write one sentence for each shot: subject, action, camera, purpose.'
+    - Sketch each frame at the final aspect ratio.
+    - Mark screen direction, light direction and length.
+    - Remove any shot that repeats information.
+  checks:
+    - The story is clear from the frames alone.
+    - The lengths add up to the target.
+  relations:
+    related_to:
+      - creative.cinematography.screen-direction
+      - creative.video-generation.image-to-video
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.cinematography.tracking-shot
+  type: technique
+  name: Tracking shot
+  summary: Move the camera with the subject.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - follow character
+    - camera follows person
+    - gimbal shot
+  problem: Walking or chase scenes feel distant.
+  use_when:
+    - Walking or chase scenes feel distant
+  how:
+    - Match the subject's speed, then let the gap change on purpose.
+    - Put objects in the foreground to show speed.
+    - Plan the end frame before you start.
+  checks:
+    - The subject stays in the planned part of the frame.
+  relations:
+    related_to:
+      - creative.video-generation.camera-movement-language
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: creative.fashion.garment-continuity
+  type: technique
+  name: Garment continuity
+  summary: Seams and construction landmarks stay stable across views.
+  category: creative
+  subcategory: fashion
+  aliases:
+    - clothes outfit consistent folds
+  tags:
+    - fashion
+  problem: 'People describe this as: clothes outfit consistent folds.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Create a front, side and back breakdown for {{project}}. Mark closure, seams, pocket count, fabric weight
+    and hem length.
+  checks:
+    - Compare seam endpoints and pocket placement across poses.
+  sources:
+    - url: https://www.clo3d.com/
+  verification_status: unverified
+
+- id: creative.illustration.gouache
+  type: technique
+  name: Gouache
+  summary: Opaque paint forms broad shapes with visible dry edges.
+  category: creative
+  subcategory: illustration
+  aliases:
+    - matte paint storybook handmade cozy art style
+  tags:
+    - illustration
+  problem: 'People describe this as: matte paint storybook handmade cozy art style.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Illustrate {{project}} using five muted pigments, a single warm accent, opaque overlapping shapes and
+    dry-brush edges. Reserve paper grain for midtones.
+  checks:
+    - Confirm the silhouette reads at thumbnail size.
+  sources:
+    - url: https://krita.org/
+  verification_status: unverified
+
+- id: creative.illustration.manga-panel-flow
+  type: technique
+  name: Manga panel flow
+  summary: Guide the eye through panels with size, gaps and direction of movement.
+  category: creative
+  subcategory: illustration
+  aliases:
+    - manga layout
+    - comic panels
+    - storyboard manga
+  problem: Readers lose their place or the action has no rhythm.
+  use_when:
+    - Readers lose their place or the action has no rhythm
+  how:
+    - Decide the reading direction first.
+    - Give the key moment the largest panel and the most empty space.
+    - Point movement and gaze towards the next panel.
+    - Keep text balloons in reading order.
+  checks:
+    - Someone can follow the page without words.
+    - The turning point is at the end of a page.
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: creative.illustration.watercolor
+  type: technique
+  name: Watercolor
+  summary: Describe how water, pigment and paper behave instead of only naming the style.
+  category: creative
+  subcategory: illustration
+  aliases:
+    - watercolour
+    - paint wash style
+    - soft painted look
+  problem: A watercolor image looks like a digital filter.
+  use_when:
+    - A watercolor image looks like a digital filter
+  avoid_when:
+    - Crisp product detail is needed
+  how:
+    - Ask for transparent layers, pigment gathering at edges and visible paper.
+    - Leave white paper for highlights.
+    - Limit the palette to three or four pigments.
+  checks:
+    - White areas are paper, not paint.
+    - Some edges are soft and some are hard.
+  relations:
+    related_to:
+      - creative.illustration.gouache
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.image-generation.character-consistency
+  type: technique
+  name: Character consistency
+  summary: Keep the same person or character across many images.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - keep same character
+    - same face every image
+    - consistent character
+    - reference based generation
+  problem: The face, hair or clothes change in every image.
+  use_when:
+    - The face, hair or clothes change in every image
+  avoid_when:
+    - You do not have permission to use the person's likeness
+  how:
+    - Write a fixed description of face, hair, build and clothes and never reword it.
+    - Make one approved reference sheet with front, side and back views.
+    - Use the model's own reference or adapter feature when it has one.
+    - Change only one thing per image, such as pose or place.
+  checks:
+    - Compare eyes, hairline and three clothing details with the reference.
+    - Reject drift at once instead of building on it.
+  relations:
+    works_with:
+      - project.ip-adapter
+      - project.comfyui
+    related_to:
+      - creative.fashion.garment-continuity
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: creative.image-generation.composition-control
+  type: technique
+  name: Composition control
+  summary: Decide subject size, position and empty space before style.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - image is messy
+    - where to put subject
+    - space for text
+    - rule of thirds
+    - framing
+  problem: The image is pretty but unfocused, or there is no room for text.
+  use_when:
+    - The image is pretty but unfocused, or there is no room for text
+  avoid_when:
+    - Exploring ideas freely
+  how:
+    - State the aspect ratio and how much of the frame the subject fills.
+    - Place the subject and say which area must stay empty.
+    - Name what is in front, in the middle and behind.
+  checks:
+    - The subject is obvious in a thumbnail.
+    - Planned text fits without covering anything.
+  relations:
+    related_to:
+      - creative.product.product-hero-shot
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.image-generation.lens-choice
+  type: technique
+  name: Lens choice
+  summary: Use focal length and distance to control perspective and background.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - which lens
+    - portrait looks distorted
+    - focal length
+    - blurry background
+    - depth of field
+  problem: Faces look distorted, or products look flat and far away.
+  use_when:
+    - Faces look distorted, or products look flat and far away
+  avoid_when:
+    - The model ignores camera terms. Describe the result instead
+  how:
+    - Use about 85 mm for calm portraits, 35 mm for context and 24 mm for space.
+    - State the camera distance and height, not only the lens.
+    - State what is in focus and how quickly focus falls off.
+  checks:
+    - Straight edges bend only when a wide lens was asked for.
+    - The background blur fits the stated distance.
+  relations:
+    related_to:
+      - creative.cinematography.dolly-zoom
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.image-generation.material-roughness
+  type: technique
+  name: Material roughness
+  summary: Describe how rough or polished each surface is so light behaves believably.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - everything looks like plastic
+    - surfaces look fake
+    - make this product image look realistic
+    - realistic materials
+  problem: Everything in the image has the same soft plastic shine.
+  use_when:
+    - Everything in the image has the same soft plastic shine
+  avoid_when:
+    - A flat graphic style is intended
+  how:
+    - Name the material and its finish, such as brushed aluminium or uncoated paper.
+    - Say how sharp the reflections are on each main surface.
+    - Add one sign of use, such as a fingerprint or a worn edge.
+  checks:
+    - Reflections differ between two materials in the same image.
+    - Highlights match the position of the light.
+  relations:
+    related_to:
+      - creative.image-generation.motivated-lighting
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: creative.image-generation.motivated-lighting
+  type: technique
+  name: Motivated lighting
+  summary: Give every light a visible or believable source.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - lighting looks fake
+    - natural light
+    - where should light come from
+    - ai photo looks fake
+  problem: The image looks artificial because light comes from everywhere.
+  use_when:
+    - The image looks artificial because light comes from everywhere
+  avoid_when:
+    - An abstract or shadowless look is intended
+  how:
+    - Name one main source, its direction and its size.
+    - Say what fills the shadows and how dark they are.
+    - Leave out words that contradict each other, such as harsh and diffuse.
+  checks:
+    - Shadows fall in one direction.
+    - Catchlights in the eyes match the source.
+  relations:
+    related_to:
+      - creative.vfx.volumetric-lighting
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.image-generation.pose-and-structure-control
+  type: technique
+  name: Pose and structure control
+  summary: Guide an image with a pose, edge or depth map instead of words.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - control pose in ai image
+    - sketch to image
+    - depth map guide
+    - exact layout
+  problem: Words cannot describe the exact pose or layout.
+  use_when:
+    - Words cannot describe the exact pose or layout
+  avoid_when:
+    - A loose composition would be better
+  how:
+    - Make a clean control image with the same shape as the output.
+    - Start with moderate strength and lower it if the result looks stiff.
+    - Use a control model made for the same base model.
+  checks:
+    - Joints and main edges match the control image.
+    - Style still comes from the prompt.
+  relations:
+    works_with:
+      - project.controlnet
+      - project.comfyui
+    related_to:
+      - creative.image-generation.character-consistency
+  difficulty: advanced
+  verification_status: unverified
+
+- id: creative.image-generation.skin-microtexture
+  type: technique
+  name: Skin microtexture
+  summary: Fine detail and coherent light help skin look believable.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - my ai image looks plastic
+    - waxy skin
+    - airbrushed portrait
+    - realistic skin
+    - plastic face
+    - ai image looks plastic
+    - real portrait plastic face smooth ai natural
+  tags:
+    - photography
+  problem: Portraits look plastic, waxy or airbrushed.
+  why: Real skin has uneven tone, pores and small highlights that break up reflections.
+  use_when:
+    - An AI portrait looks artificial
+  avoid_when:
+    - A stylized or illustrated look is intended
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Photograph {{project}} in diffuse window light. Preserve subtle local tone changes and fine texture. Use
+    gentle contrast and restrained sharpening. Keep catchlights aligned with the window.
+  checks:
+    - Compare cheeks and eyes at native resolution for repeated texture and halos.
+  relations:
+    related_to:
+      - creative.image-generation.material-roughness
+      - creative.image-generation.motivated-lighting
+  sources:
+    - url: https://www.darktable.org/
+  verification_status: unverified
+
+- id: creative.product.food-photography
+  type: technique
+  name: Food photography
+  summary: Show freshness with side or back light, texture and one clear hero.
+  category: creative
+  subcategory: product
+  aliases:
+    - make food look good
+    - restaurant menu photo
+    - recipe photo
+  problem: Food looks flat, greasy or unappetising.
+  use_when:
+    - Food looks flat, greasy or unappetising
+  how:
+    - Light from behind or from the side to show steam and texture.
+    - 'Choose one angle: overhead for flat dishes, low for tall ones.'
+    - Add only props that belong to the recipe.
+  checks:
+    - The dish matches what customers get.
+    - The texture is visible at phone size.
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.product.product-hero-shot
+  type: technique
+  name: Product hero shot
+  summary: Lighting isolates product shape and label.
+  category: creative
+  subcategory: product
+  aliases:
+    - ad bottle premium glossy product
+  tags:
+    - advertising
+  problem: 'People describe this as: ad bottle premium glossy product.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Storyboard {{project}} with a rim strip, broad soft key and clean label exposure. Preserve approved artwork
+    using a supplied overlay.
+  checks:
+    - Check typography against the master and exclude unverified claims.
+  sources:
+    - url: https://www.blender.org/
+  verification_status: unverified
+
+- id: creative.product.realistic-product-image
+  type: technique
+  name: Realistic product image
+  summary: Combine real scale, material, contact shadow and one light plan.
+  category: creative
+  subcategory: product
+  aliases:
+    - make this product image look realistic
+    - product looks fake
+    - product photo for shop
+    - product mockup
+  problem: The product looks pasted onto the background.
+  use_when:
+    - The product looks pasted onto the background
+  avoid_when:
+    - The image would mislead buyers about the product
+  how:
+    - Start from a real photo or approved artwork so the label stays correct.
+    - Match the camera height and light direction of the background.
+    - Add a contact shadow and a faint reflection on the surface.
+    - Describe the finish of each material.
+    - Put the real label back as a separate layer.
+  checks:
+    - The logo and text match the original exactly.
+    - The shadow touches the product.
+    - The size is right beside a known object.
+  relations:
+    works_with:
+      - project.comfyui
+      - project.rembg
+    related_to:
+      - creative.image-generation.material-roughness
+      - creative.product.product-hero-shot
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: creative.short-form-video.caption-timing
+  type: technique
+  name: Caption timing
+  summary: Show short captions with the speech and keep them on screen long enough to read.
+  category: creative
+  subcategory: short-form-video
+  aliases:
+    - subtitles for reels
+    - captions not synced
+    - auto captions
+  problem: Captions are late, too long or covered by app buttons.
+  use_when:
+    - Captions are late, too long or covered by app buttons
+  how:
+    - Transcribe with word timestamps and correct names.
+    - Break lines at natural pauses, with one or two lines at a time.
+    - Keep captions out of the areas covered by app controls.
+    - Provide a normal subtitle file as well.
+  checks:
+    - Readable with the sound off on a small phone.
+    - Contrast holds over the brightest frame.
+  relations:
+    works_with:
+      - project.whisperx
+      - project.whisper
+    related_to:
+      - creative.short-form-video.kinetic-typography
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.short-form-video.hook-and-payoff
+  type: technique
+  name: Hook and payoff
+  summary: The opening sets a promise the ending delivers.
+  category: creative
+  subcategory: short-form-video
+  aliases:
+    - youtube creator intro retention
+  tags:
+    - content
+  problem: 'People describe this as: youtube creator intro retention.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Draft three openings for {{project}} using a question, demonstration and contrast. Pair each with concrete
+    evidence and a closing payoff.
+  checks:
+    - Remove promises unsupported by the actual footage.
+  sources:
+    - url: https://www.blackmagicdesign.com/products/davinciresolve
+  verification_status: unverified
+
+- id: creative.short-form-video.kinetic-typography
+  type: technique
+  name: Kinetic typography
+  summary: Text motion controls emphasis and reading rhythm.
+  category: creative
+  subcategory: short-form-video
+  aliases:
+    - words pop captions beat lyrics text
+  tags:
+    - shorts
+  problem: 'People describe this as: words pop captions beat lyrics text.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Time {{project}} to phrase boundaries. Highlight one keyword per beat, keep line breaks stable and prepare
+    a static caption track.
+  checks:
+    - Watch muted at phone size and check every phrase.
+  relations:
+    works_with:
+      - project.motion-canvas
+      - project.remotion
+  sources:
+    - url: https://motioncanvas.io/
+  verification_status: unverified
+
+- id: creative.short-form-video.match-on-action
+  type: technique
+  name: Match on action
+  summary: A cut continues a movement across shots.
+  category: creative
+  subcategory: short-form-video
+  aliases:
+    - cooking reel cut transition bhindi
+  tags:
+    - shorts
+  problem: 'People describe this as: cooking reel cut transition bhindi.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Plan {{project}} as a 15 s vertical silent reel. Open on the finished result. Match hand motion across
+    overhead and side shots. Reserve a clean final hold and caption safe area.
+  checks:
+    - Scrub both sides of each cut for direction and prop position.
+  sources:
+    - url: https://www.remotion.dev/
+  verification_status: unverified
+
+- id: creative.short-form-video.seamless-loop
+  type: technique
+  name: Seamless loop
+  summary: End a clip where it began so it can repeat unnoticed.
+  category: creative
+  subcategory: short-form-video
+  aliases:
+    - loop video
+    - endless reel
+    - perfect loop
+  problem: Viewers notice the restart and leave.
+  use_when:
+    - Viewers notice the restart and leave
+  how:
+    - Choose an action that returns to its start, or cut on matching movement.
+    - Let the last words lead into the first.
+    - Fade the sound across the join.
+  checks:
+    - Three plays in a row show no jump.
+  relations:
+    related_to:
+      - creative.short-form-video.match-on-action
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.short-form-video.visual-pacing
+  type: technique
+  name: Visual pacing
+  summary: Change something meaningful before attention drops.
+  category: creative
+  subcategory: short-form-video
+  aliases:
+    - reel retention
+    - people scroll away
+    - video is boring
+    - gaming edit
+  problem: The video feels slow, although the content is good.
+  use_when:
+    - The video feels slow, although the content is good
+  how:
+    - Mark every moment where new information appears.
+    - Cut pauses and repeated points.
+    - Change shot size, angle or text when an idea changes, not on a fixed timer.
+    - Leave one longer shot where viewers should look closely.
+  checks:
+    - Every cut adds information.
+    - The retention graph improves at the edited point.
+  relations:
+    related_to:
+      - creative.short-form-video.hook-and-payoff
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.vfx.volumetric-lighting
+  type: technique
+  name: Volumetric lighting
+  summary: Light scattering makes beams visible in a medium.
+  category: creative
+  subcategory: vfx
+  aliases:
+    - god rays fog sun light forest
+  tags:
+    - vfx
+  problem: 'People describe this as: god rays fog sun light forest.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Stage {{project}} with one directional source, broken occlusion and sparse haze. Compare a baked effect
+    against real-time scattering.
+  checks:
+    - Check silhouettes and cost at the intended output size.
+  sources:
+    - url: https://docs.blender.org/manual/en/latest/
+  verification_status: unverified
+
+- id: creative.video-generation.believable-physics
+  type: technique
+  name: Believable physics
+  summary: Describe weight, contact and consequence instead of only the action.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - ai video looks weird
+    - objects float
+    - unnatural motion
+    - natural motion
+  problem: Objects float, pass through each other or move without weight.
+  use_when:
+    - Objects float, pass through each other or move without weight
+  avoid_when:
+    - A dreamlike look is intended
+  how:
+    - Name what touches what, and when.
+    - Give weight through speed, sound and reaction.
+    - Show cause and effect in one clip, not two events.
+    - Avoid complex hand actions, or hide them with a cut.
+  checks:
+    - Contact is visible on the frame where something reacts.
+    - Speed changes gradually.
+  relations:
+    related_to:
+      - creative.video-generation.temporal-consistency
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: creative.video-generation.camera-movement-language
+  type: technique
+  name: Camera movement language
+  summary: Name one camera move, its speed and its reason.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - cinematic camera movement
+    - camera moves
+    - pan tilt dolly orbit
+    - how to describe camera
+  problem: The camera drifts at random in generated video.
+  use_when:
+    - The camera drifts at random in generated video
+  how:
+    - 'Choose one: static, pan, tilt, push in, pull out, track, orbit, crane or handheld.'
+    - Give a start framing and an end framing.
+    - Say what the move reveals.
+    - Ask for a static camera when the subject moves a lot.
+  checks:
+    - The move has a clear start and end.
+    - The subject stays readable throughout.
+  relations:
+    related_to:
+      - creative.cinematography.dolly-zoom
+      - creative.cinematography.tracking-shot
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.video-generation.image-to-video
+  type: technique
+  name: Image to video
+  summary: Approve a still image first, then animate it with one described movement.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - animate a photo
+    - make picture move
+    - video from image
+  problem: Text-to-video gives a different scene every time.
+  use_when:
+    - Text-to-video gives a different scene every time
+  avoid_when:
+    - You have no rights to the image
+  how:
+    - Approve the first frame for composition, light and character.
+    - 'Describe only motion: what moves, how fast and in which direction.'
+    - Keep one camera move and one subject action per clip.
+    - Generate short clips and join them in an editor.
+  checks:
+    - The first frame matches the approved image.
+    - Hands and objects keep their shape until the end.
+  relations:
+    works_with:
+      - model.wan2-2-i2v-a14b
+      - model.ltx-2-5
+    related_to:
+      - creative.video-generation.temporal-consistency
+  difficulty: beginner
+  verification_status: unverified
+
+- id: creative.video-generation.temporal-consistency
+  type: technique
+  name: Temporal consistency
+  summary: Objects retain identity, shape and position over time.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - face changes between frames
+    - video flickers
+    - objects disappear in ai video
+    - video fake flicker morph face changes identity drift
+  tags:
+    - video
+  problem: 'People describe this as: video fake flicker morph face changes identity drift.'
+  use_when:
+    - Faces
+    - clothes or props change during a generated shot
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Turn {{project}} into one 5 s shot. Fix wardrobe, key light, hand occupancy and background landmarks.
+    Describe one action with physical contact. Use a reference frame only if supported.
+  checks:
+    - Compare first, middle, last and occlusion frames for disappearing props.
+  sources:
+    - url: https://ffmpeg.org/
+  verification_status: unverified

@@ -1,0 +1,1169 @@
+# License, archive state and last push come from registry/evidence/github.json. Do not add them here.
+- id: project.axe-core
+  type: library
+  name: axe-core
+  summary: Automated accessibility checks for web interfaces.
+  category: development
+  subcategory: accessibility
+  aliases:
+    - a11y test
+    - accessibility checker
+  repo: dequelabs/axe-core
+
+- id: project.pa11y
+  type: tool
+  name: pa11y
+  summary: Command line accessibility tester.
+  category: development
+  subcategory: accessibility
+  aliases:
+    - check website accessibility
+  repo: pa11y/pa11y
+
+- id: project.better-auth
+  type: library
+  name: better-auth
+  summary: Authentication framework for TypeScript applications.
+  category: development
+  subcategory: authentication
+  aliases:
+    - login system
+    - sign in typescript
+  repo: better-auth/better-auth
+
+- id: project.keycloak
+  type: tool
+  name: keycloak
+  summary: Self-hosted identity and access management server.
+  category: development
+  subcategory: authentication
+  aliases:
+    - single sign on
+    - sso server
+  repo: keycloak/keycloak
+
+- id: project.kratos
+  type: tool
+  name: kratos
+  summary: Headless identity server for login and account management.
+  category: development
+  subcategory: authentication
+  aliases:
+    - self hosted auth api
+  repo: ory/kratos
+
+- id: project.next-auth
+  type: library
+  name: next-auth
+  summary: Authentication for web frameworks, known as Auth.js.
+  category: development
+  subcategory: authentication
+  aliases:
+    - nextjs login
+  repo: nextauthjs/next-auth
+
+- id: project.appwrite
+  type: tool
+  name: appwrite
+  summary: Self-hostable backend platform for web and mobile apps.
+  category: development
+  subcategory: backend
+  aliases:
+    - backend as a service
+  repo: appwrite/appwrite
+
+- id: project.axum
+  type: framework
+  name: axum
+  summary: Rust web framework built on Tokio and Tower.
+  category: development
+  subcategory: backend
+  aliases:
+    - rust api
+  repo: tokio-rs/axum
+
+- id: project.django
+  type: framework
+  name: django
+  summary: Full-featured Python web framework.
+  category: development
+  subcategory: backend
+  aliases:
+    - python website
+    - admin panel
+  repo: django/django
+
+- id: project.express
+  type: framework
+  name: express
+  summary: Minimal web framework for Node.js.
+  category: development
+  subcategory: backend
+  aliases:
+    - node api
+  repo: expressjs/express
+
+- id: project.fastapi
+  type: framework
+  name: FastAPI
+  summary: Python web framework for APIs based on type hints.
+  category: development
+  subcategory: backend
+  aliases:
+    - python api
+    - rest api
+  repo: fastapi/fastapi
+
+- id: project.fastify
+  type: framework
+  name: fastify
+  summary: Node.js web framework focused on low overhead and schemas.
+  category: development
+  subcategory: backend
+  aliases:
+    - fast node server
+  repo: fastify/fastify
+
+- id: project.flask
+  type: framework
+  name: flask
+  summary: Lightweight Python web framework.
+  category: development
+  subcategory: backend
+  aliases:
+    - small python web app
+  repo: pallets/flask
+
+- id: project.gin
+  type: framework
+  name: gin
+  summary: Popular HTTP framework for Go.
+  category: development
+  subcategory: backend
+  aliases:
+    - go api
+    - golang web
+  repo: gin-gonic/gin
+
+- id: project.hono
+  type: framework
+  name: hono
+  summary: Small web framework that runs on many JavaScript runtimes.
+  category: development
+  subcategory: backend
+  aliases:
+    - edge api
+    - cloudflare workers api
+  repo: honojs/hono
+
+- id: project.laravel
+  type: framework
+  name: laravel
+  summary: Application starter for the Laravel PHP framework.
+  category: development
+  subcategory: backend
+  aliases:
+    - php framework
+  repo: laravel/laravel
+
+- id: project.nest
+  type: framework
+  name: nest
+  summary: Structured Node.js framework for server applications.
+  category: development
+  subcategory: backend
+  aliases:
+    - nestjs
+    - enterprise node
+  repo: nestjs/nest
+
+- id: project.phoenix-elixir
+  type: framework
+  name: phoenix
+  summary: Elixir web framework with real-time features.
+  category: development
+  subcategory: backend
+  aliases:
+    - elixir web
+    - live view
+  repo: phoenixframework/phoenix
+
+- id: project.pocketbase
+  type: tool
+  name: pocketbase
+  summary: Single-file backend with SQLite, authentication and an admin panel.
+  category: development
+  subcategory: backend
+  aliases:
+    - simple backend
+    - firebase alternative self hosted
+  repo: pocketbase/pocketbase
+  limitations:
+    - The GitHub copy is archived. The project moved to its own host, linked from the readme
+
+- id: project.rails
+  type: framework
+  name: Ruby on Rails
+  summary: Full-stack Ruby web framework.
+  category: development
+  subcategory: backend
+  aliases:
+    - ruby on rails
+  repo: rails/rails
+
+- id: project.spring-boot
+  type: framework
+  name: spring-boot
+  summary: Framework for standalone Java applications.
+  category: development
+  subcategory: backend
+  aliases:
+    - java backend
+  repo: spring-projects/spring-boot
+
+- id: project.supabase
+  type: tool
+  name: supabase
+  summary: Postgres platform with authentication, storage and real-time features.
+  category: development
+  subcategory: backend
+  aliases:
+    - firebase alternative
+    - hosted postgres
+  repo: supabase/supabase
+
+- id: project.dependency-cruiser
+  type: tool
+  name: dependency-cruiser
+  summary: Validates and visualizes dependencies in JavaScript projects.
+  category: development
+  subcategory: code-visualization
+  aliases:
+    - enforce architecture
+    - dependency graph
+  repo: sverweij/dependency-cruiser
+
+- id: project.joern
+  type: tool
+  name: joern
+  summary: Analyzes code as a queryable graph.
+  category: development
+  subcategory: code-visualization
+  aliases:
+    - code property graph
+  repo: joernio/joern
+
+- id: project.madge
+  type: tool
+  name: madge
+  summary: Draws JavaScript module dependency graphs and finds circular imports.
+  category: development
+  subcategory: code-visualization
+  aliases:
+    - circular dependency
+    - module graph
+  repo: pahen/madge
+
+- id: project.revim
+  type: tool
+  name: Revim
+  summary: Draws a codebase as a live map in VS Code and shows what is missing or unchecked.
+  category: development
+  subcategory: code-visualization
+  aliases:
+    - visualize my codebase
+    - understand codebase
+    - architecture map
+  repo: medevilunknown/revim
+  relations:
+    alternative_to:
+      - project.dependency-cruiser
+
+- id: project.tree-sitter
+  type: library
+  name: tree-sitter
+  summary: Incremental parsing library with grammars for many languages.
+  category: development
+  subcategory: code-visualization
+  aliases:
+    - parse code
+    - syntax tree
+  repo: tree-sitter/tree-sitter
+
+- id: project.chroma
+  type: tool
+  name: chroma
+  summary: Embedding database for prototypes and applications.
+  category: development
+  subcategory: databases
+  aliases:
+    - simple vector store
+  repo: chroma-core/chroma
+
+- id: project.drizzle-orm
+  type: library
+  name: drizzle-orm
+  summary: TypeScript ORM with SQL-like queries.
+  category: development
+  subcategory: databases
+  aliases:
+    - typescript orm
+  repo: drizzle-team/drizzle-orm
+  relations:
+    alternative_to:
+      - project.prisma-orm
+
+- id: project.duckdb
+  type: tool
+  name: duckdb
+  summary: In-process analytical database that queries files such as Parquet and CSV.
+  category: development
+  subcategory: databases
+  aliases:
+    - query csv with sql
+    - fast analytics local
+  repo: duckdb/duckdb
+
+- id: project.pgvector
+  type: library
+  name: pgvector
+  summary: Vector similarity search inside PostgreSQL.
+  category: development
+  subcategory: databases
+  aliases:
+    - vector search postgres
+    - embeddings database
+  repo: pgvector/pgvector
+
+- id: project.postgres
+  type: tool
+  name: PostgreSQL
+  summary: Mirror of the PostgreSQL database source.
+  category: development
+  subcategory: databases
+  aliases:
+    - postgresql
+    - relational database
+  repo: postgres/postgres
+
+- id: project.prisma-orm
+  type: library
+  name: Prisma ORM
+  summary: Type-safe database toolkit for Node.js.
+  category: development
+  subcategory: databases
+  aliases:
+    - node orm
+    - database schema
+  repo: prisma/orm
+
+- id: project.qdrant
+  type: tool
+  name: qdrant
+  summary: Vector database with filtering, written in Rust.
+  category: development
+  subcategory: databases
+  aliases:
+    - vector database
+  repo: qdrant/qdrant
+  relations:
+    alternative_to:
+      - project.pgvector
+      - project.chroma
+
+- id: project.sqlalchemy
+  type: library
+  name: sqlalchemy
+  summary: Python SQL toolkit and object mapper.
+  category: development
+  subcategory: databases
+  aliases:
+    - python orm
+  repo: sqlalchemy/sqlalchemy
+
+- id: project.sqlite-vec
+  type: library
+  name: sqlite-vec
+  summary: Vector search extension for SQLite.
+  category: development
+  subcategory: databases
+  aliases:
+    - vector search sqlite
+    - embedded vector search
+  repo: asg017/sqlite-vec
+
+- id: project.valkey
+  type: tool
+  name: valkey
+  summary: Open source in-memory data store forked from Redis.
+  category: development
+  subcategory: databases
+  aliases:
+    - redis alternative
+    - cache server
+  repo: valkey-io/valkey
+
+- id: project.electron
+  type: framework
+  name: electron
+  summary: Builds desktop apps with web technology.
+  category: development
+  subcategory: desktop
+  aliases:
+    - desktop app javascript
+  repo: electron/electron
+
+- id: project.tauri
+  type: framework
+  name: tauri
+  summary: Builds small desktop and mobile apps with a web interface and Rust core.
+  category: development
+  subcategory: desktop
+  aliases:
+    - electron alternative
+    - desktop app web
+  repo: tauri-apps/tauri
+  relations:
+    alternative_to:
+      - project.electron
+
+- id: project.act
+  type: tool
+  name: act
+  summary: Runs GitHub Actions workflows on a local machine.
+  category: development
+  subcategory: devops
+  aliases:
+    - test github actions locally
+  repo: nektos/act
+
+- id: project.coolify
+  type: tool
+  name: coolify
+  summary: Self-hosted platform for deploying apps and databases.
+  category: development
+  subcategory: devops
+  aliases:
+    - heroku alternative
+    - vercel alternative self hosted
+  repo: coollabsio/coolify
+
+- id: project.docker-compose
+  type: tool
+  name: Docker Compose
+  summary: Defines and runs multi-container applications.
+  category: development
+  subcategory: devops
+  aliases:
+    - docker compose
+    - run services locally
+  repo: docker/compose
+
+- id: project.grafana
+  type: tool
+  name: grafana
+  summary: Dashboards and alerts for metrics, logs and traces.
+  category: development
+  subcategory: devops
+  aliases:
+    - monitoring dashboard
+  repo: grafana/grafana
+
+- id: project.kubernetes
+  type: tool
+  name: kubernetes
+  summary: Schedules and manages containers across machines.
+  category: development
+  subcategory: devops
+  aliases:
+    - k8s
+    - container orchestration
+  repo: kubernetes/kubernetes
+
+- id: project.opentelemetry-collector
+  type: tool
+  name: opentelemetry-collector
+  summary: Receives, processes and exports telemetry data.
+  category: development
+  subcategory: devops
+  aliases:
+    - otel
+    - tracing pipeline
+  repo: open-telemetry/opentelemetry-collector
+
+- id: project.opentofu
+  type: tool
+  name: opentofu
+  summary: Open source infrastructure as code tool forked from Terraform.
+  category: development
+  subcategory: devops
+  aliases:
+    - terraform alternative
+  repo: opentofu/opentofu
+
+- id: project.prometheus
+  type: tool
+  name: prometheus
+  summary: Monitoring system and time series database.
+  category: development
+  subcategory: devops
+  aliases:
+    - metrics
+    - alerting
+  repo: prometheus/prometheus
+
+- id: project.sentry
+  type: tool
+  name: sentry
+  summary: Error tracking and performance monitoring. Check its licence for self-hosting.
+  category: development
+  subcategory: devops
+  aliases:
+    - crash reporting
+    - app errors
+  repo: getsentry/sentry
+
+- id: project.d2
+  type: tool
+  name: d2
+  summary: Declarative diagram language.
+  category: development
+  subcategory: documentation
+  aliases:
+    - text to diagram
+  repo: d2lang/d2
+
+- id: project.docusaurus
+  type: tool
+  name: docusaurus
+  summary: Documentation site generator based on React.
+  category: development
+  subcategory: documentation
+  aliases:
+    - docs website
+  repo: meta/docusaurus
+
+- id: project.excalidraw
+  type: tool
+  name: excalidraw
+  summary: Whiteboard with a hand-drawn look.
+  category: development
+  subcategory: documentation
+  aliases:
+    - sketch diagram
+    - whiteboard
+  repo: excalidraw/excalidraw
+
+- id: project.mermaid
+  type: tool
+  name: mermaid
+  summary: Creates diagrams from text, rendered natively on GitHub.
+  category: development
+  subcategory: documentation
+  aliases:
+    - diagram as code
+    - flowchart markdown
+  repo: mermaid-js/mermaid
+
+- id: project.mkdocs-material
+  type: tool
+  name: mkdocs-material
+  summary: Theme and features for MkDocs documentation sites.
+  category: development
+  subcategory: documentation
+  aliases:
+    - python docs site
+  repo: squidfunk/mkdocs-material
+
+- id: project.vitepress
+  type: tool
+  name: vitepress
+  summary: Static documentation site generator built on Vite.
+  category: development
+  subcategory: documentation
+  aliases:
+    - docs vue
+  repo: vuejs/vitepress
+
+- id: project.angular
+  type: framework
+  name: angular
+  summary: Full framework for web applications, maintained by Google.
+  category: development
+  subcategory: frontend
+  aliases:
+    - angular
+  repo: angular/angular
+
+- id: project.astro
+  type: framework
+  name: astro
+  summary: Framework for content-heavy sites that sends little JavaScript by default.
+  category: development
+  subcategory: frontend
+  aliases:
+    - fast website
+    - blog framework
+    - static site
+  repo: withastro/astro
+
+- id: project.bun
+  type: tool
+  name: bun
+  summary: JavaScript runtime, bundler, test runner and package manager.
+  category: development
+  subcategory: frontend
+  aliases:
+    - fast node alternative
+  repo: oven-sh/bun
+
+- id: project.react
+  type: library
+  name: React
+  summary: Component library for building user interfaces on the web and native platforms.
+  category: development
+  subcategory: frontend
+  aliases:
+    - react js
+    - ui components
+  repo: react/react
+
+- id: project.solid
+  type: library
+  name: SolidJS
+  summary: Fine-grained reactive library for user interfaces.
+  category: development
+  subcategory: frontend
+  aliases:
+    - solidjs signals
+  repo: solidjs/solid
+
+- id: project.svelte
+  type: framework
+  name: svelte
+  summary: Compiler-based framework that ships little runtime code.
+  category: development
+  subcategory: frontend
+  aliases:
+    - svelte 5
+  repo: sveltejs/svelte
+
+- id: project.tailwindcss
+  type: framework
+  name: tailwindcss
+  summary: Utility-first CSS framework.
+  category: development
+  subcategory: frontend
+  aliases:
+    - tailwind
+    - css utility classes
+  repo: tailwindlabs/tailwindcss
+
+- id: project.tanstack-query
+  type: library
+  name: TanStack Query
+  summary: Fetches, caches and refreshes server data in web apps.
+  category: development
+  subcategory: frontend
+  aliases:
+    - react query
+    - api caching
+    - loading state
+  repo: TanStack/query
+
+- id: project.tanstack-table
+  type: library
+  name: TanStack Table
+  summary: Headless logic for tables and data grids.
+  category: development
+  subcategory: frontend
+  aliases:
+    - sortable table
+    - data grid
+  repo: TanStack/table
+
+- id: project.vite
+  type: tool
+  name: vite
+  summary: Development server and build tool for web projects.
+  category: development
+  subcategory: frontend
+  aliases:
+    - fast web build
+    - replace webpack
+  repo: vitejs/vite
+
+- id: project.vue
+  type: framework
+  name: Vue
+  summary: Progressive framework for building web interfaces.
+  category: development
+  subcategory: frontend
+  aliases:
+    - vue 3
+  repo: vuejs/core
+
+- id: project.zustand
+  type: library
+  name: zustand
+  summary: Small state management library for React.
+  category: development
+  subcategory: frontend
+  aliases:
+    - global state react
+    - simple redux
+  repo: pmndrs/zustand
+
+- id: project.next-js
+  type: framework
+  name: Next.js
+  summary: React framework with routing, server rendering and server components.
+  category: development
+  subcategory: fullstack
+  aliases:
+    - nextjs
+    - react ssr
+  repo: vercel/next.js
+
+- id: project.react-router
+  type: framework
+  name: react-router
+  summary: Router for React that can also act as a full-stack framework.
+  category: development
+  subcategory: fullstack
+  aliases:
+    - remix
+    - react routes
+  repo: remix-run/react-router
+
+- id: project.awesome
+  type: repository
+  name: Awesome lists
+  summary: Index of curated topic lists across software and beyond.
+  category: development
+  subcategory: lists
+  aliases:
+    - find resource lists
+    - awesome list
+  repo: sindresorhus/awesome
+
+- id: project.build-your-own-x
+  type: repository
+  name: build-your-own-x
+  summary: Tutorials for rebuilding well-known technologies from scratch.
+  category: development
+  subcategory: lists
+  aliases:
+    - learn by building
+  repo: codecrafters-io/build-your-own-x
+
+- id: project.developer-roadmap
+  type: repository
+  name: developer-roadmap
+  summary: Roadmaps and guides for developer roles and skills.
+  category: development
+  subcategory: lists
+  aliases:
+    - what to learn next developer
+  repo: nilbuild/developer-roadmap
+
+- id: project.public-apis
+  type: repository
+  name: public-apis
+  summary: Community list of free and public APIs.
+  category: development
+  subcategory: lists
+  aliases:
+    - free api
+    - find an api
+  repo: public-apis/public-apis
+
+- id: project.system-design-primer
+  type: repository
+  name: system-design-primer
+  summary: Study guide for designing large systems, with diagrams and exercises.
+  category: development
+  subcategory: lists
+  aliases:
+    - learn system design
+    - scale application
+  repo: donnemartin/system-design-primer
+
+- id: project.bloc
+  type: library
+  name: bloc
+  summary: Predictable state management for Dart and Flutter.
+  category: development
+  subcategory: mobile
+  aliases:
+    - flutter bloc
+  repo: felangel/bloc
+  relations:
+    requires:
+      - project.flutter
+
+- id: project.capacitor
+  type: framework
+  name: capacitor
+  summary: Runs web apps as native mobile apps.
+  category: development
+  subcategory: mobile
+  aliases:
+    - web app to mobile
+  repo: ionic-team/capacitor
+
+- id: project.compose-multiplatform
+  type: framework
+  name: compose-multiplatform
+  summary: Shares Kotlin user interfaces across Android, iOS, desktop and web.
+  category: development
+  subcategory: mobile
+  aliases:
+    - kotlin multiplatform ui
+  repo: JetBrains/compose-multiplatform
+
+- id: project.expo
+  type: framework
+  name: expo
+  summary: Tooling and services for React Native apps.
+  category: development
+  subcategory: mobile
+  aliases:
+    - expo go
+    - mobile app react
+  repo: expo/expo
+  relations:
+    requires:
+      - project.react-native
+
+- id: project.flutter
+  type: framework
+  name: Flutter
+  summary: Google's toolkit for building mobile, web and desktop apps from one codebase.
+  category: development
+  subcategory: mobile
+  aliases:
+    - flutter app
+    - dart ui
+    - cross platform app
+  repo: flutter/flutter
+
+- id: project.react-native
+  type: framework
+  name: React Native
+  summary: Builds native mobile apps with React.
+  category: development
+  subcategory: mobile
+  aliases:
+    - react native app
+  repo: react/react-native
+
+- id: project.riverpod
+  type: library
+  name: riverpod
+  summary: Reactive state and data caching for Flutter.
+  category: development
+  subcategory: mobile
+  aliases:
+    - flutter state management
+  repo: rrousselGit/riverpod
+  relations:
+    requires:
+      - project.flutter
+    alternative_to:
+      - project.bloc
+
+- id: project.jscodeshift
+  type: tool
+  name: jscodeshift
+  summary: Runs codemods over many JavaScript files.
+  category: development
+  subcategory: modernization
+  aliases:
+    - javascript codemod
+  repo: meta/jscodeshift
+
+- id: project.openrewrite
+  type: tool
+  name: OpenRewrite
+  summary: Automated source refactoring and migrations, mainly for Java.
+  category: development
+  subcategory: modernization
+  aliases:
+    - upgrade java
+    - legacy java
+  repo: openrewrite/rewrite
+
+- id: project.pyupgrade
+  type: tool
+  name: pyupgrade
+  summary: Rewrites Python code to newer syntax.
+  category: development
+  subcategory: modernization
+  aliases:
+    - modernize python syntax
+  repo: asottile/pyupgrade
+
+- id: project.flash-list
+  type: library
+  name: flash-list
+  summary: Fast list component for React Native.
+  category: development
+  subcategory: performance
+  aliases:
+    - react native list lag
+    - flatlist slow
+  repo: Shopify/flash-list
+  relations:
+    requires:
+      - project.react-native
+
+- id: project.google-benchmark
+  type: library
+  name: Google Benchmark
+  summary: Microbenchmark library for C++.
+  category: development
+  subcategory: performance
+  aliases:
+    - measure c++ speed
+  repo: google/benchmark
+
+- id: project.hyperfine
+  type: tool
+  name: hyperfine
+  summary: Command line benchmarking with statistics and warm-up runs.
+  category: development
+  subcategory: performance
+  aliases:
+    - compare command speed
+    - time command
+  repo: sharkdp/hyperfine
+
+- id: project.lighthouse
+  type: tool
+  name: lighthouse
+  summary: Audits web pages for performance, accessibility and best practices.
+  category: development
+  subcategory: performance
+  aliases:
+    - website slow
+    - page speed
+  repo: GoogleChrome/lighthouse
+
+- id: project.py-spy
+  type: tool
+  name: py-spy
+  summary: Sampling profiler for running Python programs.
+  category: development
+  subcategory: performance
+  aliases:
+    - python slow
+    - profile python
+  repo: benfred/py-spy
+
+- id: project.tanstack-virtual
+  type: library
+  name: TanStack Virtual
+  summary: Headless virtualization for long lists and tables.
+  category: development
+  subcategory: performance
+  aliases:
+    - long list slow
+    - virtual scroll
+    - app lags when scrolling list
+  repo: TanStack/virtual
+
+- id: project.web-vitals
+  type: library
+  name: web-vitals
+  summary: Measures Core Web Vitals on real page visits.
+  category: development
+  subcategory: performance
+  aliases:
+    - lcp inp cls
+  repo: GoogleChrome/web-vitals
+
+- id: project.ast-grep
+  type: tool
+  name: ast-grep
+  summary: Searches, lints and rewrites code by syntax structure.
+  category: development
+  subcategory: productivity
+  aliases:
+    - codemod
+    - structural search replace
+  repo: ast-grep/ast-grep
+
+- id: project.biome
+  type: tool
+  name: biome
+  summary: Formatter and linter for web languages in one tool.
+  category: development
+  subcategory: productivity
+  aliases:
+    - replace eslint prettier
+  repo: biomejs/biome
+
+- id: project.jj
+  type: tool
+  name: jj
+  summary: Git-compatible version control system.
+  category: development
+  subcategory: productivity
+  aliases:
+    - jujutsu
+    - easier git
+  repo: jj-vcs/jj
+
+- id: project.mise
+  type: tool
+  name: mise
+  summary: Manages tool versions, environment variables and tasks per project.
+  category: development
+  subcategory: productivity
+  aliases:
+    - asdf alternative
+    - node version manager
+  repo: jdx/mise
+
+- id: project.renovate
+  type: tool
+  name: renovate
+  summary: Opens pull requests that update dependencies.
+  category: development
+  subcategory: productivity
+  aliases:
+    - outdated dependencies
+    - automate updates
+  repo: renovatebot/renovate
+
+- id: project.ripgrep
+  type: tool
+  name: ripgrep
+  summary: Fast recursive text search that respects gitignore.
+  category: development
+  subcategory: productivity
+  aliases:
+    - search code fast
+    - grep
+  repo: BurntSushi/ripgrep
+
+- id: project.ruff
+  type: tool
+  name: ruff
+  summary: Fast Python linter and formatter.
+  category: development
+  subcategory: productivity
+  aliases:
+    - replace flake8 black
+  repo: astral-sh/ruff
+
+- id: project.uv
+  type: tool
+  name: uv
+  summary: Fast Python package and project manager.
+  category: development
+  subcategory: productivity
+  aliases:
+    - replace pip
+    - python virtual environment
+  repo: astral-sh/uv
+
+- id: project.hypothesis
+  type: library
+  name: hypothesis
+  summary: Property-based testing that searches for failing inputs.
+  category: development
+  subcategory: testing
+  aliases:
+    - find edge cases
+    - generate test cases
+  repo: HypothesisWorks/hypothesis
+
+- id: project.k6
+  type: tool
+  name: k6
+  summary: Load testing scripted in JavaScript.
+  category: development
+  subcategory: testing
+  aliases:
+    - load test
+    - how many users can my app handle
+  repo: grafana/k6
+
+- id: project.msw
+  type: library
+  name: msw
+  summary: Mocks network requests in browsers and Node.js.
+  category: development
+  subcategory: testing
+  aliases:
+    - fake api in tests
+  repo: mswjs/msw
+
+- id: project.playwright
+  type: framework
+  name: Playwright
+  summary: Browser testing and automation for Chromium, Firefox and WebKit.
+  category: development
+  subcategory: testing
+  aliases:
+    - end to end test
+    - e2e test website
+  repo: microsoft/playwright
+
+- id: project.puppeteer
+  type: library
+  name: puppeteer
+  summary: JavaScript API for controlling Chrome and Firefox.
+  category: development
+  subcategory: testing
+  aliases:
+    - headless chrome
+    - screenshot website
+  repo: puppeteer/puppeteer
+  relations:
+    alternative_to:
+      - project.playwright
+
+- id: project.pytest
+  type: framework
+  name: pytest
+  summary: Python testing framework with fixtures and plugins.
+  category: development
+  subcategory: testing
+  aliases:
+    - python tests
+  repo: pytest-dev/pytest
+
+- id: project.react-testing-library
+  type: library
+  name: react-testing-library
+  summary: Tests React components through what users see.
+  category: development
+  subcategory: testing
+  aliases:
+    - test react component
+  repo: testing-library/react-testing-library
+
+- id: project.stryker-js
+  type: tool
+  name: stryker-js
+  summary: Mutation testing for JavaScript, which shows whether tests catch faults.
+  category: development
+  subcategory: testing
+  aliases:
+    - are my tests good
+    - mutation testing
+  repo: stryker-mutator/stryker-js
+
+- id: project.vitest
+  type: framework
+  name: vitest
+  summary: Test runner that shares configuration with Vite.
+  category: development
+  subcategory: testing
+  aliases:
+    - unit test javascript
+    - jest alternative
+  repo: vitest-dev/vitest

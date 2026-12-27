@@ -1,0 +1,47 @@
+- id: marketing.analytics.cohort-retention
+  type: technique
+  name: Cohort retention
+  summary: Compare groups at equal time since joining.
+  category: marketing
+  subcategory: analytics
+  aliases:
+    - campus ambassador growth signup
+  tags:
+    - marketing
+  problem: 'People describe this as: campus ambassador growth signup.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Plan {{project}} by recruitment channel. Define activation and week-one return. Keep incomplete cohorts
+    separate and report denominators.
+  checks:
+    - Check duplicate accounts and cohort maturity.
+  sources:
+    - url: https://posthog.com/
+  verification_status: unverified
+
+- id: marketing.launch.positioning-statement
+  type: technique
+  name: Positioning statement
+  summary: Say who the product is for, what it replaces and why it is better, in one sentence.
+  category: marketing
+  subcategory: launch
+  aliases:
+    - landing page headline
+    - explain my product
+    - product messaging
+  problem: People do not understand what the product does.
+  use_when:
+    - People do not understand what the product does
+  how:
+    - Name one kind of customer and their situation.
+    - Name what they use today.
+    - State one difference you can prove.
+    - Test the sentence with five people from that group.
+  checks:
+    - People can repeat it in their own words.
+    - Every claim has evidence.
+  relations:
+    related_to:
+      - development.quality.review-mining
+  difficulty: beginner
+  verification_status: unverified

@@ -1,0 +1,582 @@
+# License, size, gating and revision come from registry/evidence/huggingface.json.
+- id: model.hunyuan3d-2-1
+  type: model
+  name: Hunyuan3D-2.1
+  summary: Generates 3D assets from images.
+  category: creative
+  subcategory: 3d-generation
+  aliases:
+    - image to 3d asset
+  creator: tencent
+  hub_id: tencent/Hunyuan3D-2.1
+
+- id: model.trellis-2-4b
+  type: model
+  name: TRELLIS.2-4B
+  summary: Generates 3D assets from images.
+  category: creative
+  subcategory: 3d-generation
+  aliases:
+    - 3d model from picture
+  creator: microsoft
+  hub_id: microsoft/TRELLIS.2-4B
+
+- id: model.stable-audio-open-1-0
+  type: model
+  name: stable-audio-open-1.0
+  summary: Generates short sound effects and samples from text.
+  category: creative
+  subcategory: audio-generation
+  aliases:
+    - sound effect generator
+    - game sfx
+  creator: stabilityai
+  hub_id: stabilityai/stable-audio-open-1.0
+
+- id: model.devstral-small-2-24b-instruct-2512
+  type: model
+  name: Devstral-Small-2-24B-Instruct-2512
+  summary: Mistral model tuned for software engineering agents.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - coding agent local
+  creator: mistralai
+  hub_id: mistralai/Devstral-Small-2-24B-Instruct-2512
+
+- id: model.qwen2-5-coder-1-5b-instruct
+  type: model
+  name: Qwen2.5-Coder-1.5B-Instruct
+  summary: Small code model that TOMO's first MacBook Air setup was written around.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - small coding model
+    - code completion laptop
+    - macbook coding model
+  creator: Qwen
+  hub_id: Qwen/Qwen2.5-Coder-1.5B-Instruct
+
+- id: model.qwen2-5-coder-7b-instruct
+  type: model
+  name: Qwen2.5-Coder-7B-Instruct
+  summary: Code model for completion, explanation and repair.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - local coding model
+    - offline coding model
+  creator: Qwen
+  hub_id: Qwen/Qwen2.5-Coder-7B-Instruct
+
+- id: model.qwen3-coder-30b-a3b-instruct
+  type: model
+  name: Qwen3-Coder-30B-A3B-Instruct
+  summary: Mixture-of-experts code model aimed at agent-style coding.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - local coding agent model
+  creator: Qwen
+  hub_id: Qwen/Qwen3-Coder-30B-A3B-Instruct
+
+- id: model.smoldocling-256m-preview
+  type: model
+  name: SmolDocling-256M-preview
+  summary: Small model that converts document images to structured text.
+  category: ai-agents
+  subcategory: document-processing
+  aliases:
+    - pdf layout
+    - ocr model
+  creator: docling-project
+  hub_id: docling-project/SmolDocling-256M-preview
+
+- id: model.flux-1-dev
+  type: model
+  name: FLUX.1-dev
+  summary: FLUX.1 image model for higher quality. Check the licence before commercial use.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - realistic image model
+  creator: black-forest-labs
+  hub_id: black-forest-labs/FLUX.1-dev
+
+- id: model.flux-1-schnell
+  type: model
+  name: FLUX.1-schnell
+  summary: Few-step FLUX.1 image model.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - fast image generation
+  creator: black-forest-labs
+  hub_id: black-forest-labs/FLUX.1-schnell
+
+- id: model.flux-2-klein-9b
+  type: model
+  name: FLUX.2-klein-9B
+  summary: FLUX.2 model for generating and editing images.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - edit image
+    - reference image
+  creator: black-forest-labs
+  hub_id: black-forest-labs/FLUX.2-klein-9B
+
+- id: model.qwen-image-2-1
+  type: model
+  name: Qwen-Image-2.1
+  summary: Text-to-image model from the Qwen team.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - generate image with text in it
+  creator: Qwen
+  hub_id: Qwen/Qwen-Image-2.1
+
+- id: model.stable-diffusion-xl-base-1-0
+  type: model
+  name: stable-diffusion-xl-base-1.0
+  summary: Widely supported open image model with many community extensions.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - sdxl
+  creator: stabilityai
+  hub_id: stabilityai/stable-diffusion-xl-base-1.0
+
+- id: model.z-image-turbo
+  type: model
+  name: Z-Image-Turbo
+  summary: Few-step text-to-image model.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - quick photorealistic image
+  creator: Tongyi-MAI
+  hub_id: Tongyi-MAI/Z-Image-Turbo
+
+- id: model.gemma-4-12b-it
+  type: model
+  name: gemma-4-12B-it
+  summary: Mid-size Gemma 4 instruction model.
+  category: ai-agents
+  subcategory: multimodal
+  aliases:
+    - local multimodal model
+  creator: google
+  hub_id: google/gemma-4-12B-it
+
+- id: model.gemma-4-e2b-it
+  type: model
+  name: gemma-4-E2B-it
+  summary: Small Gemma 4 model intended for constrained devices.
+  category: ai-agents
+  subcategory: multimodal
+  aliases:
+    - on device model
+    - phone ai
+  creator: google
+  hub_id: google/gemma-4-E2B-it
+
+- id: model.gemma-4-e4b-it
+  type: model
+  name: gemma-4-E4B-it
+  summary: Compact Gemma 4 model for text and other inputs.
+  category: ai-agents
+  subcategory: multimodal
+  aliases:
+    - laptop multimodal
+  creator: google
+  hub_id: google/gemma-4-E4B-it
+
+- id: model.qwen3-omni-30b-a3b-instruct
+  type: model
+  name: Qwen3-Omni-30B-A3B-Instruct
+  summary: Model that accepts text, images, audio and video.
+  category: ai-agents
+  subcategory: multimodal
+  aliases:
+    - omni model
+  creator: Qwen
+  hub_id: Qwen/Qwen3-Omni-30B-A3B-Instruct
+
+- id: model.deepseek-r1
+  type: model
+  name: DeepSeek-R1
+  summary: Large reasoning model from DeepSeek. Far beyond ordinary computers.
+  category: ai-agents
+  subcategory: reasoning
+  aliases:
+    - r1 reasoning
+  creator: deepseek-ai
+  hub_id: deepseek-ai/DeepSeek-R1
+
+- id: model.gpt-oss-120b
+  type: model
+  name: gpt-oss-120b
+  summary: Larger open-weight reasoning model from OpenAI.
+  category: ai-agents
+  subcategory: reasoning
+  aliases:
+    - large open reasoning
+  creator: openai
+  hub_id: openai/gpt-oss-120b
+
+- id: model.gpt-oss-20b
+  type: model
+  name: gpt-oss-20b
+  summary: Open-weight reasoning model from OpenAI.
+  category: ai-agents
+  subcategory: reasoning
+  aliases:
+    - openai open model
+    - local reasoning
+  creator: openai
+  hub_id: openai/gpt-oss-20b
+
+- id: model.parakeet-tdt-0-6b-v3
+  type: model
+  name: parakeet-tdt-0.6b-v3
+  summary: Speech recognition model from NVIDIA.
+  category: creative
+  subcategory: speech-recognition
+  aliases:
+    - fast transcription
+  creator: nvidia
+  hub_id: nvidia/parakeet-tdt-0.6b-v3
+
+- id: model.qwen3-asr-1-7b
+  type: model
+  name: Qwen3-ASR-1.7B
+  summary: Speech recognition model from the Qwen team.
+  category: creative
+  subcategory: speech-recognition
+  aliases:
+    - speech to text
+  creator: Qwen
+  hub_id: Qwen/Qwen3-ASR-1.7B
+
+- id: model.speaker-diarization-community-1
+  type: model
+  name: speaker-diarization-community-1
+  summary: Pipeline that finds who spoke when.
+  category: creative
+  subcategory: speech-recognition
+  aliases:
+    - separate speakers
+  creator: pyannote
+  hub_id: pyannote/speaker-diarization-community-1
+
+- id: model.whisper-large-v3-turbo
+  type: model
+  name: whisper-large-v3-turbo
+  summary: Faster variant of Whisper large for transcription.
+  category: creative
+  subcategory: speech-recognition
+  aliases:
+    - transcribe audio
+    - subtitles
+  creator: openai
+  hub_id: openai/whisper-large-v3-turbo
+
+- id: model.whisper-small
+  type: model
+  name: whisper-small
+  summary: Small multilingual Whisper model.
+  category: creative
+  subcategory: speech-recognition
+  aliases:
+    - transcribe on laptop
+  creator: openai
+  hub_id: openai/whisper-small
+
+- id: model.indic-parler-tts
+  type: model
+  name: indic-parler-tts
+  summary: Text to speech for Indian languages.
+  category: creative
+  subcategory: speech-synthesis
+  aliases:
+    - hindi voice
+    - hindi tts
+  creator: ai4bharat
+  hub_id: ai4bharat/indic-parler-tts
+
+- id: model.kokoro-82m
+  type: model
+  name: Kokoro-82M
+  summary: Small text-to-speech model.
+  category: creative
+  subcategory: speech-synthesis
+  aliases:
+    - voiceover
+    - local tts
+  creator: hexgrad
+  hub_id: hexgrad/Kokoro-82M
+
+- id: model.all-minilm-l6-v2
+  type: model
+  name: all-MiniLM-L6-v2
+  summary: Small, widely used sentence embedding model.
+  category: ai-agents
+  subcategory: text-embedding
+  aliases:
+    - semantic search small
+    - embeddings cpu
+  creator: sentence-transformers
+  hub_id: sentence-transformers/all-MiniLM-L6-v2
+
+- id: model.bge-m3
+  type: model
+  name: bge-m3
+  summary: Multilingual embedding model with dense and sparse output.
+  category: ai-agents
+  subcategory: text-embedding
+  aliases:
+    - multilingual embeddings
+  creator: BAAI
+  hub_id: BAAI/bge-m3
+
+- id: model.embeddinggemma-300m
+  type: model
+  name: embeddinggemma-300m
+  summary: Compact embedding model from Google.
+  category: ai-agents
+  subcategory: text-embedding
+  aliases:
+    - on device embeddings
+  creator: google
+  hub_id: google/embeddinggemma-300m
+
+- id: model.qwen3-embedding-0-6b
+  type: model
+  name: Qwen3-Embedding-0.6B
+  summary: Small multilingual embedding model.
+  category: ai-agents
+  subcategory: text-embedding
+  aliases:
+    - rag embeddings
+  creator: Qwen
+  hub_id: Qwen/Qwen3-Embedding-0.6B
+
+- id: model.qwen3-reranker-0-6b
+  type: model
+  name: Qwen3-Reranker-0.6B
+  summary: Reranker that reorders search results.
+  category: ai-agents
+  subcategory: text-embedding
+  aliases:
+    - improve search ranking
+  creator: Qwen
+  hub_id: Qwen/Qwen3-Reranker-0.6B
+
+- id: model.deepseek-v3-2
+  type: model
+  name: DeepSeek-V3.2
+  summary: Very large mixture-of-experts model for server use.
+  category: ai-agents
+  subcategory: text-generation
+  aliases:
+    - frontier open model
+  creator: deepseek-ai
+  hub_id: deepseek-ai/DeepSeek-V3.2
+
+- id: model.glm-5-4
+  type: model
+  name: GLM-5.4
+  summary: Very large open model from Z.ai for server use.
+  category: ai-agents
+  subcategory: text-generation
+  aliases:
+    - glm
+  creator: zai-org
+  hub_id: zai-org/GLM-5.4
+
+- id: model.qwen3-0-6b
+  type: model
+  name: Qwen3-0.6B
+  summary: Very small Qwen3 chat model for tests and constrained devices.
+  category: ai-agents
+  subcategory: text-generation
+  aliases:
+    - tiny llm
+    - low memory laptop
+  creator: Qwen
+  hub_id: Qwen/Qwen3-0.6B
+
+- id: model.qwen3-14b
+  type: model
+  name: Qwen3-14B
+  summary: Larger Qwen3 chat model for machines with more memory.
+  category: ai-agents
+  subcategory: text-generation
+  aliases:
+    - local model 24gb
+  creator: Qwen
+  hub_id: Qwen/Qwen3-14B
+
+- id: model.qwen3-4b
+  type: model
+  name: Qwen3-4B
+  summary: Small Qwen3 chat model for everyday local use.
+  category: ai-agents
+  subcategory: text-generation
+  aliases:
+    - small local model
+    - 8gb laptop
+  creator: Qwen
+  hub_id: Qwen/Qwen3-4B
+
+- id: model.qwen3-8b
+  type: model
+  name: Qwen3-8B
+  summary: Mid-size Qwen3 chat model.
+  category: ai-agents
+  subcategory: text-generation
+  aliases:
+    - local model 16gb
+  creator: Qwen
+  hub_id: Qwen/Qwen3-8B
+
+- id: model.qwen4-35b-a3b
+  type: model
+  name: Qwen4-35B-A3B
+  summary: Multimodal mixture-of-experts model from the Qwen team with a small active parameter count.
+  category: ai-agents
+  subcategory: text-generation
+  aliases:
+    - local coding model
+    - offline coding
+    - reasoning
+  creator: Qwen
+  hub_id: Qwen/Qwen4-35B-A3B
+
+- id: model.indictrans2-en-indic-dist-200m
+  type: model
+  name: indictrans2-en-indic-dist-200M
+  summary: Translates English into Indian languages.
+  category: ai-agents
+  subcategory: translation
+  aliases:
+    - translate to hindi
+  creator: ai4bharat
+  hub_id: ai4bharat/indictrans2-en-indic-dist-200M
+
+- id: model.nllb-200-distilled-600m
+  type: model
+  name: nllb-200-distilled-600M
+  summary: Translation across many languages, including lower-resource ones.
+  category: ai-agents
+  subcategory: translation
+  aliases:
+    - translate many languages
+  creator: facebook
+  hub_id: facebook/nllb-200-distilled-600M
+
+- id: model.hunyuanvideo-1-5
+  type: model
+  name: HunyuanVideo-1.5
+  summary: Video generation model from Tencent.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - text to video
+  creator: tencent
+  hub_id: tencent/HunyuanVideo-1.5
+
+- id: model.ltx-2-5
+  type: model
+  name: LTX-2.5
+  summary: Video generation model from Lightricks.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - video generation
+    - product commercial video
+  creator: Lightricks
+  hub_id: Lightricks/LTX-2.5
+
+- id: model.wan2-2-i2v-a14b
+  type: model
+  name: Wan2.2-I2V-A14B
+  summary: Image-to-video mixture-of-experts model.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - image to video quality
+  creator: Wan-AI
+  hub_id: Wan-AI/Wan2.2-I2V-A14B
+
+- id: model.wan2-2-ti2v-5b
+  type: model
+  name: Wan2.2-TI2V-5B
+  summary: Text-and-image-to-video model in a smaller size.
+  category: creative
+  subcategory: video-generation
+  aliases:
+    - image to video local
+    - animate photo
+  creator: Wan-AI
+  hub_id: Wan-AI/Wan2.2-TI2V-5B
+
+- id: model.birefnet
+  type: model
+  name: BiRefNet
+  summary: Separates foreground from background at high resolution.
+  category: ai-agents
+  subcategory: vision
+  aliases:
+    - remove background model
+  creator: ZhengPeng7
+  hub_id: ZhengPeng7/BiRefNet
+
+- id: model.depth-anything-v2-small
+  type: model
+  name: Depth-Anything-V2-Small
+  summary: Estimates depth from a single image.
+  category: ai-agents
+  subcategory: vision
+  aliases:
+    - depth map
+    - parallax photo
+  creator: depth-anything
+  hub_id: depth-anything/Depth-Anything-V2-Small
+
+- id: model.florence-2-large
+  type: model
+  name: Florence-2-large
+  summary: Vision model for captioning, detection and segmentation.
+  category: ai-agents
+  subcategory: vision
+  aliases:
+    - caption images
+  creator: microsoft
+  hub_id: microsoft/Florence-2-large
+
+- id: model.qwen3-vl-8b-instruct
+  type: model
+  name: Qwen3-VL-8B-Instruct
+  summary: Vision-language model for images, documents and screenshots.
+  category: ai-agents
+  subcategory: vision
+  aliases:
+    - describe image
+    - read screenshot
+  creator: Qwen
+  hub_id: Qwen/Qwen3-VL-8B-Instruct
+
+- id: model.sam2-1-hiera-large
+  type: model
+  name: sam2.1-hiera-large
+  summary: Segments objects in images and video from prompts.
+  category: ai-agents
+  subcategory: vision
+  aliases:
+    - segment object
+    - cut out subject
+  creator: facebook
+  hub_id: facebook/sam2.1-hiera-large

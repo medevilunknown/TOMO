@@ -1,0 +1,411 @@
+- id: term.cache-invalidation
+  type: terminology
+  name: Cache invalidation
+  summary: Deciding when stored results are no longer valid.
+  category: development
+  subcategory: backend
+  aliases:
+    - old data shown
+    - cache not updating
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.reliability.idempotency
+
+- id: term.circuit-breaker
+  type: terminology
+  name: Circuit breaker
+  summary: Stopping calls to a failing service for a while.
+  category: development
+  subcategory: backend
+  aliases:
+    - one service breaks everything
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.reliability.retry-with-backoff
+
+- id: term.connection-pool
+  type: terminology
+  name: Connection pool
+  summary: A set of open database connections shared by requests.
+  category: development
+  subcategory: backend
+  aliases:
+    - too many connections database
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.data.query-plan-review
+
+- id: term.message-queue
+  type: terminology
+  name: Message queue
+  summary: A buffer that holds work until a worker is ready.
+  category: development
+  subcategory: backend
+  aliases:
+    - background jobs
+    - slow task in request
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.reliability.idempotency
+
+- id: term.rate-limiting
+  type: terminology
+  name: Rate limiting
+  summary: Allowing only a set number of requests in a period.
+  category: development
+  subcategory: backend
+  aliases:
+    - too many requests
+    - stop api abuse
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.reliability.retry-with-backoff
+
+- id: term.webhook
+  type: terminology
+  name: Webhook
+  summary: A request that one service sends to another when something happens.
+  category: development
+  subcategory: backend
+  aliases:
+    - notify my server
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.reliability.idempotency
+
+- id: term.database-migration
+  type: terminology
+  name: Database migration
+  summary: A versioned change to the structure of a database.
+  category: development
+  subcategory: databases
+  aliases:
+    - change table safely
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.practice.small-reversible-changes
+
+- id: term.database-transaction
+  type: terminology
+  name: Database transaction
+  summary: A group of changes that all happen or none do.
+  category: development
+  subcategory: databases
+  aliases:
+    - half saved data
+    - acid
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.reliability.idempotency
+
+- id: term.n-1-query
+  type: terminology
+  name: N+1 query
+  summary: Running one query for a list and another for every item in it.
+  category: development
+  subcategory: databases
+  aliases:
+    - too many database queries
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.data.query-plan-review
+
+- id: term.vector-database
+  type: terminology
+  name: Vector database
+  summary: A store that finds items by similarity of meaning.
+  category: development
+  subcategory: databases
+  aliases:
+    - search by meaning
+  verification_status: unverified
+  relations:
+    related_to:
+      - ai-agents.retrieval.retrieval-augmented-generation
+
+- id: term.blue-green-deployment
+  type: terminology
+  name: Blue-green deployment
+  summary: Running two versions and switching traffic between them.
+  category: development
+  subcategory: devops
+  aliases:
+    - deploy without downtime
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.launch-rehearsal
+
+- id: term.canary-release
+  type: terminology
+  name: Canary release
+  summary: Giving a new version to a small group first.
+  category: development
+  subcategory: devops
+  aliases:
+    - release to few users first
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.launch-rehearsal
+
+- id: term.feature-flag
+  type: terminology
+  name: Feature flag
+  summary: A switch that turns a feature on or off without a new release.
+  category: development
+  subcategory: devops
+  aliases:
+    - hide unfinished feature
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.practice.small-reversible-changes
+
+- id: term.infrastructure-as-code
+  type: terminology
+  name: Infrastructure as code
+  summary: Describing servers and services in versioned files.
+  category: development
+  subcategory: devops
+  aliases:
+    - automate server setup
+  verification_status: unverified
+
+- id: term.service-level-objective
+  type: terminology
+  name: Service level objective
+  summary: A target for how reliable a service should be.
+  category: development
+  subcategory: devops
+  aliases:
+    - slo
+    - how reliable should app be
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.launch-rehearsal
+
+- id: term.hydration
+  type: terminology
+  name: Hydration
+  summary: Attaching scripts to HTML that the server already produced.
+  category: development
+  subcategory: frontend
+  aliases:
+    - hydration mismatch error
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.frontend.interaction-performance
+
+- id: term.lazy-loading
+  type: terminology
+  name: Lazy loading
+  summary: Loading something only when it is needed.
+  category: development
+  subcategory: frontend
+  aliases:
+    - load images later
+    - slow first load
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.performance.list-virtualization
+
+- id: term.memoization
+  type: terminology
+  name: Memoization
+  summary: Storing a result so the same work is not repeated.
+  category: development
+  subcategory: frontend
+  aliases:
+    - avoid recalculating
+    - usememo
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.runtime-profiling
+
+- id: term.server-side-rendering
+  type: terminology
+  name: Server-side rendering
+  summary: Producing HTML on the server for each request.
+  category: development
+  subcategory: frontend
+  aliases:
+    - ssr
+    - page blank before js
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.frontend.interaction-performance
+
+- id: term.tree-shaking
+  type: terminology
+  name: Tree shaking
+  summary: Leaving unused code out of the final bundle.
+  category: development
+  subcategory: frontend
+  aliases:
+    - bundle too big
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.runtime-profiling
+
+- id: term.codemod
+  type: terminology
+  name: Codemod
+  summary: A script that rewrites code across many files.
+  category: development
+  subcategory: practice
+  aliases:
+    - change code everywhere automatically
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.practice.version-aware-coding
+
+- id: term.dependency-injection
+  type: terminology
+  name: Dependency injection
+  summary: Passing in what a component needs instead of creating it inside.
+  category: development
+  subcategory: practice
+  aliases:
+    - hard to test class
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.practice.small-reversible-changes
+
+- id: term.lockfile
+  type: terminology
+  name: Lockfile
+  summary: A file that records the exact versions installed.
+  category: development
+  subcategory: practice
+  aliases:
+    - package-lock
+    - works on my machine
+  verification_status: unverified
+  relations:
+    related_to:
+      - security.practice.dependency-hygiene
+
+- id: term.race-condition
+  type: terminology
+  name: Race condition
+  summary: A fault that depends on which of two things happens first.
+  category: development
+  subcategory: practice
+  aliases:
+    - bug happens sometimes
+    - random bug
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.reliability.idempotency
+
+- id: term.semantic-versioning
+  type: terminology
+  name: Semantic versioning
+  summary: Version numbers that show whether a change breaks compatibility.
+  category: development
+  subcategory: practice
+  aliases:
+    - what does major version mean
+    - semver
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.practice.version-aware-coding
+
+- id: term.strangler-pattern
+  type: terminology
+  name: Strangler pattern
+  summary: Replacing an old system piece by piece while it keeps running.
+  category: development
+  subcategory: practice
+  aliases:
+    - rewrite legacy system
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.practice.small-reversible-changes
+
+- id: term.technical-debt
+  type: terminology
+  name: Technical debt
+  summary: Extra future work caused by quick choices today.
+  category: development
+  subcategory: practice
+  aliases:
+    - messy code
+    - code hard to change
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.practice.small-reversible-changes
+
+- id: term.property-based-testing
+  type: terminology
+  name: Property-based testing
+  summary: Testing rules against many generated inputs.
+  category: development
+  subcategory: testing
+  aliases:
+    - find edge cases automatically
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.test-suite-triage
+
+- id: term.smoke-test
+  type: terminology
+  name: Smoke test
+  summary: A quick check that the main functions work at all.
+  category: development
+  subcategory: testing
+  aliases:
+    - quick test after deploy
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.launch-rehearsal
+
+- id: term.snapshot-test
+  type: terminology
+  name: Snapshot test
+  summary: Comparing output with a stored copy.
+  category: development
+  subcategory: testing
+  aliases:
+    - snapshot keeps failing
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.test-suite-triage
+
+- id: term.test-double
+  type: terminology
+  name: Test double
+  summary: A stand-in for a real part during a test, such as a mock or a stub.
+  category: development
+  subcategory: testing
+  aliases:
+    - mock api
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.test-suite-triage

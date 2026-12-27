@@ -1,0 +1,52 @@
+- id: term.activation
+  type: terminology
+  name: Activation
+  summary: The moment a new user first gets real value.
+  category: business
+  subcategory: product
+  aliases:
+    - users sign up but do nothing
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.first-session-checklist
+
+- id: term.churn
+  type: terminology
+  name: Churn
+  summary: The share of customers who stop using or paying.
+  category: business
+  subcategory: product
+  aliases:
+    - customers leaving
+  verification_status: unverified
+  relations:
+    related_to:
+      - marketing.analytics.cohort-retention
+
+- id: term.minimum-viable-product
+  type: terminology
+  name: Minimum viable product
+  summary: The smallest version that can test the main assumption.
+  category: business
+  subcategory: product
+  aliases:
+    - mvp
+    - what to build first
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.design.core-loop
+
+- id: term.product-market-fit
+  type: terminology
+  name: Product-market fit
+  summary: Clear signs that a group of customers strongly wants the product.
+  category: business
+  subcategory: product
+  aliases:
+    - do people want my product
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.review-mining

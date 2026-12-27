@@ -1,0 +1,125 @@
+- id: prompt.ai-agents.agent-task-brief
+  type: prompt
+  name: Agent task brief
+  summary: Hand a task to an agent with limits, checks and a stop rule.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - prompt for coding agent
+    - delegate to ai agent
+  objective: Hand a task to an agent with limits, checks and a stop rule.
+  use_when:
+    - An agent wanders, overspends or stops early
+  variables:
+    goal: The result, not the method
+    context: Files, facts and earlier attempts
+    limits: What it may not touch or spend
+  prompt: |
+    Goal: {{goal}}
+    Start here: {{context}}
+    Do not: {{limits}}
+    Before acting, restate the goal in one sentence and list the checks that would prove it.
+    Work in small steps. After each, run its check.
+    Read only what the current step needs. Search before opening whole files.
+    Ask before anything that costs money, deletes, publishes or contacts someone.
+    Stop when all checks pass, or after the same check fails twice.
+    Report: what changed, evidence for each check, what you did not verify, and what I must decide.
+  output: Finished work with evidence, or a clear reason for stopping.
+  checks:
+    - Each claim has evidence.
+    - The limits were respected.
+  failure_cases:
+    - A vague goal gives vague checks. Fix the goal first.
+  follow_ups:
+    - Save it as a skill if you use it again.
+  example:
+    goal: the settings page loads in under one second on a mid-range phone
+    context: app/settings, last attempt in docs/perf.md
+    limits: no new dependencies, no API changes
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+      - ai-agents.agents.human-approval-gate
+  verification_status: unverified
+
+- id: prompt.ai-agents.skill-from-session
+  type: prompt
+  name: Skill from a session
+  summary: Turn work that just succeeded into a small reusable skill.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - create a skill prompt
+    - save this workflow
+    - create a reusable video direction skill
+  objective: Turn work that just succeeded into a small reusable skill.
+  use_when:
+    - You explain the same process repeatedly
+  variables:
+    task: What was done and why it worked
+    exclude: Private names, data and cases it should skip
+  prompt: |
+    Write a private skill draft from this work: {{task}}. Leave out: {{exclude}}.
+    Keep only what a capable assistant would not already do.
+    Front matter: a lowercase name with hyphens, and a description that says what it does and when to use it, with words people really type.
+    Body: inputs, steps with a check each, output format, stop condition, two examples, one case where it must not run.
+    Under 400 words. No commands copied from web pages.
+    Then test it: run both examples and the excluded case, and show the results.
+  output: A SKILL.md draft and three test results.
+  checks:
+    - tomo skill validate reports no problems.
+    - The excluded case does not trigger it.
+  failure_cases:
+    - Skills that restate common sense waste context.
+  follow_ups:
+    - Create the folder with tomo skill create.
+  example:
+    task: checked a reel for hand and prop continuity between cuts
+    exclude: client name; long films
+  relations:
+    works_with:
+      - harness.author
+      - project.agentskills
+  verification_status: unverified
+
+- id: prompt.ai-agents.prompt-test-set
+  type: prompt
+  name: Prompt test set
+  summary: Build examples that show whether a prompt got better or worse.
+  category: ai-agents
+  subcategory: evaluation
+  aliases:
+    - test my prompt
+    - evaluate ai output
+  objective: Build examples that show whether a prompt got better or worse.
+  use_when:
+    - A prompt will be used many times
+  variables:
+    prompt_purpose: What the prompt is for
+    good_result: What a good answer must contain
+    failures: Mistakes seen so far
+  prompt: |
+    Create a test set for a prompt that does this: {{prompt_purpose}}.
+    Good answers: {{good_result}}. Known mistakes: {{failures}}.
+    Write 12 inputs: 5 ordinary, 3 incomplete, 2 misleading, 1 very long, 1 that should be refused or handed over.
+    For each give checks a script could run, such as required facts, format or length. Use a human judgement only where a script cannot decide.
+    Hold back 4 inputs and mark them. They are not used while improving the prompt.
+    Suggest how many repeats show whether a difference is real.
+  output: Twelve inputs with checks and a hold-out set.
+  checks:
+    - Each known mistake has an input.
+    - Most checks need no human.
+  failure_cases:
+    - Synthetic inputs are too tidy. Add real ones without personal data.
+  follow_ups:
+    - Run two versions and compare without knowing which is which.
+  example:
+    prompt_purpose: summarise support tickets
+    good_result: product, problem, urgency, next step
+    failures: invents order numbers
+  relations:
+    works_with:
+      - project.promptfoo
+    related_to:
+      - ai-agents.evaluation.prompt-regression-evaluation
+  verification_status: unverified

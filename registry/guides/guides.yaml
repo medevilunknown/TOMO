@@ -1,0 +1,744 @@
+- id: guide.flutter-withopacity
+  type: migration-guide
+  name: Flutter withOpacity to withValues
+  summary: Replace the deprecated opacity method on Color without losing precision.
+  category: development
+  subcategory: modernization
+  aliases:
+    - withopacity deprecated
+    - withopacity warning
+    - deprecated flutter
+  technology: Flutter
+  detect:
+    - \.withOpacity\(
+  previous: color.withOpacity(0.5)
+  current: 'color.withValues(alpha: 0.5)'
+  introduced: Flutter 3.27
+  deprecated: Flutter 3.27
+  requires_version: Flutter 3.27 or newer. Older projects keep withOpacity.
+  risks:
+    - Colours become more precise, so golden image tests may change slightly.
+  rollback: Restore withOpacity. It still works while it is only deprecated.
+  sources:
+    - url: https://docs.flutter.dev/release/breaking-changes/wide-gamut-framework
+      title: Migration guide for wide gamut Color
+      quote: .withOpacity() and .opacity have been deprecated
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.flutter-popscope
+  type: migration-guide
+  name: Flutter WillPopScope to PopScope
+  summary: Support predictive back by saying in advance whether a page can close.
+  category: development
+  subcategory: modernization
+  aliases:
+    - willpopscope deprecated
+    - back button flutter
+    - predictive back
+    - deprecated flutter
+  technology: Flutter
+  detect:
+    - \bWillPopScope\b
+  previous: 'WillPopScope(onWillPop: () async => false, child: page)'
+  current: 'PopScope(canPop: false, onPopInvokedWithResult: (didPop, result) { /* react here */ }, child: page)'
+  requires_version: A Flutter version that contains PopScope. onPopInvokedWithResult is newer than PopScope itself,
+    so check your SDK.
+  risks:
+    - The decision must be known before the gesture starts. An async question inside the callback no longer blocks
+      the pop.
+    - Predictive back animations change what users see.
+  rollback: Restore WillPopScope if the installed SDK still contains it.
+  sources:
+    - url: https://docs.flutter.dev/release/breaking-changes/android-predictive-back
+      title: Android predictive back
+      quote: Migrating from WillPopScope to PopScope
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.react-ref-as-prop
+  type: migration-guide
+  name: React forwardRef to ref as a prop
+  summary: Remove a wrapper that React 19 no longer needs.
+  category: development
+  subcategory: modernization
+  aliases:
+    - forwardref react 19
+    - deprecated react
+  technology: React
+  detect:
+    - \bforwardRef\s*[(<]
+  previous: const Input = forwardRef((props, ref) => <input ref={ref} {...props} />)
+  current: function Input({ ref, ...props }) { return <input ref={ref} {...props} /> }
+  introduced: React 19
+  requires_version: React 19. Libraries that still support React 18 must keep forwardRef.
+  risks:
+    - Class components do not receive ref this way.
+    - Types for props need a ref field.
+  rollback: Wrap the component in forwardRef again.
+  sources:
+    - url: https://react.dev/reference/react/forwardRef
+      title: forwardRef
+      quote: In React 19, forwardRef is no longer necessary. Pass ref as a prop instead.
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.react-create-root
+  type: migration-guide
+  name: ReactDOM.render to createRoot
+  summary: Start a React app with the root API that version 19 requires.
+  category: development
+  subcategory: modernization
+  aliases:
+    - reactdom.render is not a function
+    - deprecated react
+  technology: React
+  detect:
+    - \bReactDOM\.render\(
+  previous: ReactDOM.render(<App />, document.getElementById('root'))
+  current: |-
+    import { createRoot } from 'react-dom/client';
+    createRoot(document.getElementById('root')).render(<App />)
+  introduced: React 18
+  deprecated: React 18, removed in React 19
+  requires_version: React 18 or newer.
+  risks:
+    - Updates are batched in more places, so code that reads state directly after setting it may behave differently.
+    - Strict Mode runs effects twice in development.
+  rollback: Return to ReactDOM.render only on React 18 or older.
+  sources:
+    - url: https://react.dev/blog/2024/04/25/react-19-upgrade-guide
+      title: React 19 upgrade guide
+      quote: In React 19, we’re removing ReactDOM.render
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.next-async-params
+  type: migration-guide
+  name: Next.js request data becomes asynchronous
+  summary: Await params, searchParams, cookies and headers.
+  category: development
+  subcategory: modernization
+  aliases:
+    - params should be awaited
+    - cookies should be awaited
+    - next 15 params promise
+    - deprecated next.js
+  technology: Next.js
+  previous: export default function Page({ params }) { const { slug } = params }
+  current: export default async function Page({ params }) { const { slug } = await params }
+  introduced: Next.js 15
+  requires_version: Next.js 15 or newer.
+  risks:
+    - Client components need React use() instead of await.
+    - Reading request data makes a route dynamic.
+  rollback: Restore the synchronous form when you return to Next.js 14.
+  sources:
+    - url: https://nextjs.org/docs/app/guides/upgrading/version-15
+      title: Upgrading to version 15
+      quote: Previously synchronous Request-time APIs that rely on request information are now asynchronous
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.next-proxy
+  type: migration-guide
+  name: Next.js middleware to proxy
+  summary: Rename the request layer and check its runtime.
+  category: development
+  subcategory: modernization
+  aliases:
+    - middleware deprecated next
+    - next 16 middleware
+    - deprecated next.js
+  technology: Next.js
+  detect:
+    - export\s+(async\s+)?function\s+middleware\b
+  previous: middleware.ts with export function middleware(request) {}
+  current: proxy.ts with export function proxy(request) {}
+  introduced: Next.js 16
+  deprecated: Next.js 16
+  requires_version: Next.js 16 or newer.
+  risks:
+    - The edge runtime is not supported in proxy.
+    - Never rely on this layer alone for access control.
+  rollback: Rename the file and function back to middleware.
+  sources:
+    - url: https://nextjs.org/docs/app/guides/upgrading/version-16
+      title: Upgrading to version 16
+      quote: The middleware filename is deprecated, and has been renamed to proxy
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.python-utcnow
+  type: migration-guide
+  name: Python utcnow to an aware datetime
+  summary: Use a UTC time that knows its time zone.
+  category: development
+  subcategory: modernization
+  aliases:
+    - utcnow deprecated
+    - datetime utc warning
+    - deprecated python
+  technology: Python
+  detect:
+    - \.utcnow\(
+  previous: datetime.utcnow()
+  current: datetime.now(timezone.utc)
+  deprecated: Python 3.12
+  requires_version: Works in Python 3.2 and newer with timezone.utc.
+  risks:
+    - The new value carries a time zone. Comparing it with a naive value raises TypeError.
+    - Stored text may gain +00:00.
+  rollback: Use datetime.now(timezone.utc).replace(tzinfo=None) where a naive value is still required.
+  sources:
+    - url: https://docs.python.org/3/library/datetime.html
+      title: datetime
+      quote: 'Deprecated since version 3.12: Use datetime.now() with UTC instead.'
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.python-pkg-resources
+  type: migration-guide
+  name: Python pkg_resources to importlib
+  summary: Read package versions and files with the standard library.
+  category: development
+  subcategory: modernization
+  aliases:
+    - no module named pkg_resources
+    - pkg_resources deprecated
+    - deprecated python
+  technology: Python
+  detect:
+    - \bimport pkg_resources\b
+    - \bfrom pkg_resources\b
+  previous: |-
+    pkg_resources.get_distribution('demo').version
+    pkg_resources.resource_string('demo', 'data.txt')
+  current: |-
+    importlib.metadata.version('demo')
+    importlib.resources.files('demo').joinpath('data.txt').read_bytes()
+  deprecated: setuptools 67.5.0, removed in setuptools 82.0.0
+  requires_version: importlib.metadata needs Python 3.8 and importlib.resources.files needs Python 3.9.
+  risks:
+    - Entry point selection has a different interface.
+    - Some older packages import pkg_resources themselves.
+  rollback: Pin setuptools below 82 while other packages catch up.
+  sources:
+    - url: https://setuptools.pypa.io/en/latest/deprecated/pkg_resources.html
+      title: pkg_resources
+      quote: Removed in version v82.0.0
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.python-distutils
+  type: migration-guide
+  name: Python distutils removal
+  summary: Replace a module that no longer ships with Python.
+  category: development
+  subcategory: modernization
+  aliases:
+    - no module named distutils
+    - deprecated python
+  technology: Python
+  detect:
+    - \b(import|from) distutils\b
+  previous: from distutils.core import setup
+  current: from setuptools import setup
+  deprecated: Removed in Python 3.12
+  requires_version: Setuptools must be installed. For new projects describe the package in pyproject.toml.
+  risks:
+    - Virtual environments no longer install setuptools by default from Python 3.12.
+    - distutils.version has no direct replacement. Use the packaging library.
+  rollback: Stay on Python 3.11 while the build is changed.
+  sources:
+    - url: https://docs.python.org/3/whatsnew/3.12.html
+      title: What is new in Python 3.12
+      quote: the distutils package has been removed from the standard library
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.go-ioutil
+  type: migration-guide
+  name: Go ioutil to io and os
+  summary: Use the current homes of the file helpers.
+  category: development
+  subcategory: modernization
+  aliases:
+    - ioutil deprecated
+    - deprecated go
+  technology: Go
+  detect:
+    - '"io/ioutil"'
+  previous: |-
+    ioutil.ReadFile(name)
+    ioutil.ReadAll(r)
+    ioutil.ReadDir(dir)
+  current: |-
+    os.ReadFile(name)
+    io.ReadAll(r)
+    os.ReadDir(dir)
+  introduced: Go 1.16
+  deprecated: Go 1.16
+  requires_version: Go 1.16 or newer.
+  risks:
+    - os.ReadDir returns directory entries, not file information. Call Info() where size or time is needed.
+  rollback: The old functions still exist. Restore the import.
+  sources:
+    - url: https://pkg.go.dev/io/ioutil
+      title: Package ioutil
+      quote: As of Go 1.16, the same functionality is now provided by package io or package os
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.rust-static-mut
+  type: migration-guide
+  name: Rust static mut references
+  summary: Replace shared mutable globals with safe types.
+  category: development
+  subcategory: modernization
+  aliases:
+    - static_mut_refs
+    - creating a reference to mutable static
+    - deprecated rust
+  technology: Rust
+  detect:
+    - \bstatic\s+mut\b
+  previous: |-
+    static mut COUNT: u32 = 0;
+    unsafe { COUNT += 1; }
+  current: |-
+    use std::sync::atomic::{AtomicU32, Ordering};
+    static COUNT: AtomicU32 = AtomicU32::new(0);
+    COUNT.fetch_add(1, Ordering::Relaxed);
+  requires_version: Atomics work in every edition. The lint denies references by default in the 2024 edition.
+  risks:
+    - Choose a stronger ordering when other data depends on the counter.
+    - Larger data needs a Mutex or OnceLock.
+  rollback: Allow the lint for one narrow item and record why it is safe.
+  sources:
+    - url: https://doc.rust-lang.org/edition-guide/rust-2024/static-mut-references.html
+      title: 'Rust 2024: disallow references to static mut'
+      quote: The static_mut_refs lint level is now deny by default.
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.godot-tilemap-layer
+  type: migration-guide
+  name: Godot TileMap to TileMapLayer
+  summary: Give every tile layer its own node.
+  category: development
+  subcategory: modernization
+  aliases:
+    - tilemap deprecated godot
+    - godot tilemap
+    - deprecated godot
+  technology: Godot
+  detect:
+    - \bextends TileMap\b
+  previous: One TileMap node with several layers and calls such as set_cell(layer, coords, ...)
+  current: One TileMapLayer node per layer and calls such as set_cell(coords, ...)
+  requires_version: A Godot version that has TileMapLayer. Check the class list of your exact version.
+  risks:
+    - The layer number disappears from every call.
+    - Scripts that refer to the old node path must change.
+  rollback: Restore the scene and scripts from version control. Do not convert the only copy.
+  sources:
+    - url: https://raw.githubusercontent.com/godotengine/godot-docs/stable/classes/class_tilemap.rst
+      title: TileMap class reference (source)
+      quote: nodes instead. To convert a TileMap to a set of TileMapLayer nodes
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.godot-instantiate
+  type: migration-guide
+  name: Godot instance() to instantiate()
+  summary: Create scenes with the Godot 4 method name.
+  category: development
+  subcategory: modernization
+  aliases:
+    - invalid call nonexistent function instance
+    - godot 3 to 4
+    - old godot code
+    - deprecated godot
+  technology: Godot
+  detect:
+    - \.instance\(\)
+  previous: var enemy = enemy_scene.instance()
+  current: var enemy = enemy_scene.instantiate()
+  introduced: Godot 4.0
+  requires_version: Godot 4. Keep instance() in Godot 3 projects.
+  risks:
+    - The project converter does not find every call.
+  rollback: Return to instance() only in a Godot 3 project.
+  sources:
+    - url: https://raw.githubusercontent.com/godotengine/godot-docs/stable/tutorials/migrating/upgrading_to_godot_4.rst
+      title: Upgrading from Godot 3 to Godot 4 (source)
+      quote: You may have to replace some ``instance()`` calls with ``instantiate()``
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.unity-find-object
+  type: migration-guide
+  name: Unity FindObjectOfType replacement
+  summary: Prefer a direct reference to a scene search.
+  category: development
+  subcategory: modernization
+  aliases:
+    - findobjectoftype obsolete
+    - deprecated unity
+  technology: Unity
+  detect:
+    - \bFindObjectOfType\s*[<(]
+  previous: var player = FindObjectOfType<Player>();
+  current: |-
+    [SerializeField] Player player; // assign in the Inspector
+    // or, once at start: player = FindAnyObjectByType<Player>();
+  requires_version: A Unity version that contains FindAnyObjectByType. A serialized reference works in every version.
+  risks:
+    - FindAnyObjectByType does not promise which object it returns.
+    - Any search is slow when it runs every frame.
+  rollback: Restore the old call. It gives a warning until it is removed.
+  sources:
+    - url: https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html
+      title: Object.FindObjectOfType
+      quote: Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.dotnet-binaryformatter
+  type: migration-guide
+  name: .NET BinaryFormatter removal
+  summary: Move to a safe data format. The old one can run hostile data.
+  category: development
+  subcategory: modernization
+  aliases:
+    - binaryformatter obsolete
+    - platformnotsupportedexception binaryformatter
+    - deprecated c#
+  technology: C#
+  detect:
+    - \bBinaryFormatter\b
+  previous: new BinaryFormatter().Deserialize(stream)
+  current: JsonSerializer.Deserialize<Settings>(stream)
+  deprecated: Removed from the runtime in .NET 9
+  requires_version: System.Text.Json is part of .NET Core 3.0 and newer.
+  risks:
+    - Old files must be converted once, in a trusted environment.
+    - JSON does not keep private fields or exact types by default.
+  rollback: Keep the old reader in a separate conversion tool, never in the main program.
+  sources:
+    - url: https://learn.microsoft.com/en-us/dotnet/standard/serialization/binaryformatter-migration-guide/
+      title: BinaryFormatter migration guide
+      quote: Starting with .NET 9, we no longer include an implementation of BinaryFormatter in the runtime.
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.php-dynamic-properties
+  type: migration-guide
+  name: PHP dynamic properties
+  summary: Declare the properties a class uses.
+  category: development
+  subcategory: modernization
+  aliases:
+    - creation of dynamic property is deprecated
+    - deprecated php
+  technology: PHP
+  previous: |-
+    class User {}
+    $u = new User();
+    $u->name = "Asha";
+  current: |-
+    class User { public ?string $name = null; }
+    $u = new User();
+    $u->name = "Asha";
+  deprecated: PHP 8.2
+  requires_version: Typed properties need PHP 7.4 or newer.
+  risks:
+    - Magic methods __get and __set are not affected.
+    - Libraries may still create properties on your classes.
+  rollback: 'Add the #[\AllowDynamicProperties] attribute to the class for a while.'
+  sources:
+    - url: https://www.php.net/manual/en/migration82.deprecated.php
+      title: PHP 8.2 deprecated features
+      quote: The creation of dynamic properties is deprecated, unless the class opts in
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.js-substr
+  type: migration-guide
+  name: JavaScript substr to slice
+  summary: Cut text with a method that is part of the main standard.
+  category: development
+  subcategory: modernization
+  aliases:
+    - substr deprecated
+    - deprecated javascript
+  technology: JavaScript
+  detect:
+    - \.substr\(
+  previous: text.substr(2, 5)
+  current: text.slice(2, 2 + 5)
+  deprecated: Marked as deprecated on MDN
+  requires_version: Works in every browser and in Node.js.
+  risks:
+    - The second argument changes from a length to an end position.
+    - With a negative start, work out the end carefully.
+  rollback: Restore substr. Browsers still support it.
+  sources:
+    - url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/substr
+      title: String.prototype.substr()
+      quote: Avoid using this feature in new projects.
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.js-clipboard
+  type: migration-guide
+  name: JavaScript execCommand copy to the Clipboard API
+  summary: Copy text with a promise-based browser API.
+  category: development
+  subcategory: modernization
+  aliases:
+    - copy to clipboard deprecated
+    - execcommand deprecated
+    - deprecated javascript
+  technology: JavaScript
+  detect:
+    - execCommand\(\s*['\"]copy
+  previous: input.select(); document.execCommand('copy')
+  current: await navigator.clipboard.writeText(text)
+  deprecated: Marked as deprecated on MDN
+  requires_version: Needs a secure page (HTTPS or localhost) and usually a click.
+  risks:
+    - The call can be refused. Show the text so people can copy it by hand.
+  rollback: Keep the old method as a fallback for pages without HTTPS.
+  sources:
+    - url: https://developer.mozilla.org/en-US/docs/Web/API/Document/execCommand
+      title: 'Document: execCommand()'
+      quote: not implemented consistently or fully by user agents
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.js-keycode
+  type: migration-guide
+  name: JavaScript keyCode to key
+  summary: Read keys by name instead of number.
+  category: development
+  subcategory: modernization
+  aliases:
+    - keycode deprecated
+    - event.which deprecated
+    - deprecated javascript
+  technology: JavaScript
+  detect:
+    - \.keyCode\b
+  previous: if (event.keyCode === 13) send()
+  current: if (event.key === 'Enter' && !event.isComposing) send()
+  deprecated: Marked as deprecated on MDN
+  requires_version: Works in all current browsers.
+  risks:
+    - Use event.code for positions, such as WASD in games, and event.key for characters.
+    - Without the isComposing check, Enter can send text while someone types Japanese or Chinese.
+  rollback: Restore the numeric comparison.
+  sources:
+    - url: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/keyCode
+      title: 'KeyboardEvent: keyCode'
+      quote: you should use KeyboardEvent.code (for the physical key pressed) or KeyboardEvent.key
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.sass-use
+  type: migration-guide
+  name: Sass @import to @use
+  summary: Load Sass files as modules with clear names.
+  category: development
+  subcategory: modernization
+  aliases:
+    - sass import deprecated
+    - deprecated sass
+  technology: Sass
+  previous: |-
+    @import 'colors';
+    a { color: $brand; }
+  current: |-
+    @use 'colors';
+    a { color: colors.$brand; }
+  deprecated: Dart Sass 1.80.0
+  requires_version: Dart Sass 1.23 or newer.
+  risks:
+    - Names now need a prefix.
+    - Files are loaded once, so order-dependent overrides may stop working. Configure them with "with".
+  rollback: Restore @import and silence the warning for a limited time.
+  sources:
+    - url: https://sass-lang.com/documentation/breaking-changes/import/
+      title: 'Breaking change: @import and global built-in functions'
+      quote: '@import is now deprecated as of Dart Sass 1.80.0'
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.actions-output
+  type: migration-guide
+  name: GitHub Actions set-output to GITHUB_OUTPUT
+  summary: Pass values between workflow steps through a file.
+  category: development
+  subcategory: modernization
+  aliases:
+    - set-output deprecated
+    - deprecated github actions
+  technology: GitHub Actions
+  detect:
+    - ::set-output
+  previous: echo "::set-output name=version::$V"
+  current: echo "version=$V" >> "$GITHUB_OUTPUT"
+  introduced: '2022'
+  requires_version: Self-hosted runners must support environment files.
+  risks:
+    - Values with several lines need a delimiter.
+    - Never write untrusted text without checking for line breaks.
+  rollback: Restore the old line in the workflow. Check first whether your runner still accepts it.
+  sources:
+    - url: https://github.blog/changelog/2022-10-11-github-actions-deprecating-save-state-and-set-output-commands/
+      title: Deprecating save-state and set-output commands
+      quote: should be updated to write to the new GITHUB_STATE and GITHUB_OUTPUT environment files
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.mcp-deprecated-features
+  type: migration-guide
+  name: MCP roots, sampling and logging
+  summary: Build new MCP servers without features that are scheduled for removal.
+  category: development
+  subcategory: modernization
+  aliases:
+    - mcp sampling deprecated
+    - mcp roots deprecated
+    - latest mcp specification
+    - deprecated model context protocol
+  technology: Model Context Protocol
+  previous: A server that asks the client for roots or for model sampling
+  current: Pass folders as tool parameters or server settings. Call a model provider directly when a server needs
+    a model.
+  introduced: Specification 2026-07-28
+  deprecated: Specification 2026-07-28
+  requires_version: Clients and servers that use the 2026-07-28 revision.
+  risks:
+    - Older clients may still offer these features. Keep support for them during the transition.
+  rollback: Continue to serve the earlier protocol revision for older clients.
+  sources:
+    - url: https://modelcontextprotocol.io/specification/2026-07-28/changelog.md
+      title: MCP 2026-07-28 changelog
+      quote: Deprecate the Roots, Sampling, and Logging features
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.sqlalchemy-select
+  type: migration-guide
+  name: SQLAlchemy Query to select()
+  summary: Write database queries in the unified 2.0 style.
+  category: development
+  subcategory: modernization
+  aliases:
+    - session.query legacy
+    - sqlalchemy 2 migration
+    - deprecated sqlalchemy
+  technology: SQLAlchemy
+  detect:
+    - \bsession\.query\(
+  previous: session.query(User).filter(User.active).all()
+  current: session.scalars(select(User).where(User.active)).all()
+  introduced: SQLAlchemy 1.4 style, standard in 2.0
+  requires_version: SQLAlchemy 1.4 or newer. session.scalars also needs a recent 1.4 release.
+  risks:
+    - Joined eager loading of collections needs unique().
+    - Results are rows unless you use scalars().
+  rollback: Query still works in 2.0, so files can move one at a time.
+  sources:
+    - url: https://docs.sqlalchemy.org/en/20/changelog/migration_20.html
+      title: SQLAlchemy 2.0 migration guide
+      quote: ORM Query Unified with Core Select
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.tailwind-v4
+  type: migration-guide
+  name: Tailwind CSS 3 to 4
+  summary: Upgrade the setup and review visual differences.
+  category: development
+  subcategory: modernization
+  aliases:
+    - tailwind v4 migration
+    - tailwind not working after upgrade
+    - deprecated tailwind css
+  technology: Tailwind CSS
+  detect:
+    - '@tailwind\s+(base|components|utilities)'
+  previous: |-
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+  current: '@import "tailwindcss";'
+  introduced: Tailwind CSS 4
+  requires_version: Tailwind CSS 4 and modern browsers. Read the browser list before upgrading.
+  risks:
+    - Default border colour, ring width and several names changed.
+    - The PostCSS plugin moved to its own package.
+  rollback: Return to the previous lockfile and configuration in version control.
+  sources:
+    - url: https://tailwindcss.com/docs/upgrade-guide
+      title: Upgrade guide
+      quote: in v4 the PostCSS plugin lives in a dedicated @tailwindcss/postcss package
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: guide.eslint-flat-config
+  type: migration-guide
+  name: ESLint eslintrc to flat config
+  summary: Move lint rules to one JavaScript configuration file.
+  category: development
+  subcategory: modernization
+  aliases:
+    - eslintrc deprecated
+    - eslint couldn't find config
+    - deprecated eslint
+  technology: ESLint
+  previous: '.eslintrc.json with "extends": ["eslint:recommended"]'
+  current: |-
+    // eslint.config.js
+    import js from '@eslint/js';
+    export default [js.configs.recommended];
+  requires_version: 'An ESLint version that supports flat config. ES module syntax needs "type": "module" or an
+    .mjs file.'
+  risks:
+    - Ignore files and the env setting work differently.
+    - Some plugins need a newer version.
+  rollback: Restore the old file and the previous ESLint version.
+  sources:
+    - url: https://eslint.org/docs/latest/use/configure/migration-guide
+      title: Configuration migration guide
+      quote: migrate your ESLint configuration file from the eslintrc format
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'

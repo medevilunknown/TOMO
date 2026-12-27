@@ -1,0 +1,392 @@
+# License, archive state and last push come from registry/evidence/github.json. Do not add them here.
+- id: project.chroma-js
+  type: library
+  name: chroma.js
+  summary: JavaScript color conversion and scales.
+  category: design
+  subcategory: color
+  aliases:
+    - color scale
+  repo: gka/chroma.js
+
+- id: project.oklch-picker
+  type: tool
+  name: oklch-picker
+  summary: Color picker and converter for OKLCH.
+  category: design
+  subcategory: color
+  aliases:
+    - oklch
+    - color palette
+  repo: evilmartians/oklch-picker
+
+- id: project.sapc-apca
+  type: repository
+  name: SAPC-APCA
+  summary: Research and code for the APCA contrast method.
+  category: design
+  subcategory: color
+  aliases:
+    - text contrast
+  repo: Myndex/SAPC-APCA
+
+- id: project.ant-design
+  type: library
+  name: ant-design
+  summary: Enterprise component library for React.
+  category: design
+  subcategory: components
+  aliases:
+    - antd
+    - admin dashboard components
+  repo: ant-design/ant-design
+
+- id: project.base-ui
+  type: library
+  name: base-ui
+  summary: Unstyled accessible React components from the MUI team.
+  category: design
+  subcategory: components
+  aliases:
+    - base ui
+    - headless components
+  repo: mui/base-ui
+  relations:
+    alternative_to:
+      - project.radix-primitives
+
+- id: project.chakra-ui
+  type: library
+  name: chakra-ui
+  summary: Component system for React.
+  category: design
+  subcategory: components
+  aliases:
+    - chakra
+  repo: chakra-ui/chakra-ui
+
+- id: project.daisyui
+  type: library
+  name: daisyui
+  summary: Component classes for Tailwind CSS.
+  category: design
+  subcategory: components
+  aliases:
+    - tailwind components
+  repo: saadeghi/daisyui
+
+- id: project.magicui
+  type: repository
+  name: magicui
+  summary: Animated components and effects for landing pages.
+  category: design
+  subcategory: components
+  aliases:
+    - animated components
+    - landing page effects
+  repo: magicuidesign/magicui
+  relations:
+    works_with:
+      - project.shadcn-ui
+      - project.motion
+
+- id: project.material-ui
+  type: library
+  name: material-ui
+  summary: React components following Material Design.
+  category: design
+  subcategory: components
+  aliases:
+    - material design react
+  repo: mui/material-ui
+
+- id: project.radix-primitives
+  type: library
+  name: primitives
+  summary: Unstyled accessible React components.
+  category: design
+  subcategory: components
+  aliases:
+    - accessible dialog
+    - headless ui
+  repo: radix-ui/primitives
+
+- id: project.react-bits
+  type: repository
+  name: react-bits
+  summary: Animated React components for text, backgrounds and interfaces.
+  category: design
+  subcategory: components
+  aliases:
+    - text animation react
+    - cool ui effects
+  repo: DavidHDev/react-bits
+
+- id: project.react-spectrum
+  type: library
+  name: react-spectrum
+  summary: Accessible components and hooks, including React Aria.
+  category: design
+  subcategory: components
+  aliases:
+    - react aria
+  repo: adobe/react-spectrum
+
+- id: project.shadcn-ui
+  type: repository
+  name: shadcn/ui
+  summary: Accessible components you copy into your project and own.
+  category: design
+  subcategory: components
+  aliases:
+    - shadcn
+    - ui looks generic
+    - component library react
+  repo: shadcn-ui/ui
+
+- id: project.xyflow
+  type: library
+  name: React Flow (xyflow)
+  summary: Node-based editors and diagrams for React and Svelte.
+  category: design
+  subcategory: components
+  aliases:
+    - react flow
+    - node editor
+  repo: xyflow/xyflow
+
+- id: project.carbon
+  type: repository
+  name: Carbon Design System
+  summary: IBM's open design system.
+  category: design
+  subcategory: design-systems
+  aliases:
+    - ibm carbon
+  repo: carbon-design-system/carbon
+
+- id: project.govuk-frontend
+  type: repository
+  name: govuk-frontend
+  summary: Accessible components used on GOV.UK.
+  category: design
+  subcategory: design-systems
+  aliases:
+    - government design system
+    - accessible forms
+  repo: alphagov/govuk-frontend
+
+- id: project.primer-css
+  type: repository
+  name: Primer CSS
+  summary: CSS implementation of GitHub's design system.
+  category: design
+  subcategory: design-systems
+  aliases:
+    - github design
+  repo: primer/css
+
+- id: project.storybook
+  type: tool
+  name: storybook
+  summary: Workshop for building and testing interface components.
+  category: design
+  subcategory: design-systems
+  aliases:
+    - component docs
+    - design system
+  repo: storybookjs/storybook
+
+- id: project.style-dictionary
+  type: tool
+  name: style-dictionary
+  summary: Turns design tokens into platform-specific files.
+  category: design
+  subcategory: design-systems
+  aliases:
+    - design tokens
+  repo: style-dictionary/style-dictionary
+
+- id: project.lucide
+  type: repository
+  name: lucide
+  summary: Consistent open source icon set.
+  category: design
+  subcategory: icons
+  aliases:
+    - icons
+    - svg icons
+  repo: lucide-icons/lucide
+
+- id: project.phosphor-icons
+  type: repository
+  name: Phosphor Icons
+  summary: Icon family in several weights.
+  category: design
+  subcategory: icons
+  aliases:
+    - icon family
+  repo: phosphor-icons/core
+
+- id: project.tabler-icons
+  type: repository
+  name: tabler-icons
+  summary: Large set of stroke icons.
+  category: design
+  subcategory: icons
+  aliases:
+    - free icons
+  repo: tabler/tabler-icons
+
+- id: project.awesome-design-systems
+  type: repository
+  name: awesome-design-systems
+  summary: List of public design systems.
+  category: design
+  subcategory: lists
+  aliases:
+    - design system examples
+  repo: alexpate/awesome-design-systems
+
+- id: project.awesome-design-tools
+  type: repository
+  name: Awesome-Design-Tools
+  summary: List of design tools.
+  category: design
+  subcategory: lists
+  aliases:
+    - design tools
+  repo: goabstract/Awesome-Design-Tools
+
+- id: project.design-resources-for-developers
+  type: repository
+  name: design-resources-for-developers
+  summary: List of design resources for developers.
+  category: design
+  subcategory: lists
+  aliases:
+    - free design assets
+    - stock photos
+  repo: bradtraversy/design-resources-for-developers
+
+- id: project.anime-js
+  type: library
+  name: Anime.js
+  summary: Lightweight JavaScript animation engine.
+  category: design
+  subcategory: motion
+  aliases:
+    - animejs
+  repo: juliangarnier/anime
+
+- id: project.auto-animate
+  type: library
+  name: auto-animate
+  summary: Adds transitions to lists and layout changes with one line.
+  category: design
+  subcategory: motion
+  aliases:
+    - easy animation
+    - list animation
+  repo: formkit/auto-animate
+
+- id: project.gsap
+  type: library
+  name: GSAP
+  summary: Timeline animation for the web with scroll plugins.
+  category: design
+  subcategory: motion
+  aliases:
+    - scroll animation
+    - animate website
+    - animated landing page
+  repo: greensock/GSAP
+  relations:
+    works_with:
+      - project.three-js
+
+- id: project.lenis
+  type: library
+  name: lenis
+  summary: Smooth scrolling for the web.
+  category: design
+  subcategory: motion
+  aliases:
+    - smooth scroll
+  repo: darkroomengineering/lenis
+
+- id: project.motion
+  type: library
+  name: Motion
+  summary: Animation library for React, JavaScript and Vue, formerly Framer Motion.
+  category: design
+  subcategory: motion
+  aliases:
+    - framer motion
+    - react animation
+    - animated landing page
+    - spring animation
+  repo: motiondivision/motion
+  relations:
+    alternative_to:
+      - project.gsap
+      - project.react-spring
+    works_with:
+      - project.react
+
+- id: project.react-native-gesture-handler
+  type: library
+  name: react-native-gesture-handler
+  summary: Native touch and gesture handling for React Native.
+  category: design
+  subcategory: motion
+  aliases:
+    - swipe gesture react native
+  repo: software-mansion/react-native-gesture-handler
+  relations:
+    requires:
+      - project.react-native
+
+- id: project.react-native-reanimated
+  type: library
+  name: React Native Reanimated
+  summary: Animations that run on the native UI thread in React Native.
+  category: design
+  subcategory: motion
+  aliases:
+    - smooth react native animation
+  repo: software-mansion/react-native-reanimated
+  relations:
+    requires:
+      - project.react-native
+
+- id: project.react-spring
+  type: library
+  name: react-spring
+  summary: Spring-physics animation for React.
+  category: design
+  subcategory: motion
+  aliases:
+    - spring physics ui
+    - natural ui motion
+  repo: pmndrs/react-spring
+
+- id: project.google-fonts
+  type: repository
+  name: Google Fonts
+  summary: Font files served by Google Fonts.
+  category: design
+  subcategory: typography
+  aliases:
+    - free fonts
+  repo: google/fonts
+
+- id: project.inter
+  type: repository
+  name: Inter
+  summary: Typeface designed for screens.
+  category: design
+  subcategory: typography
+  aliases:
+    - ui font
+  repo: rsms/inter

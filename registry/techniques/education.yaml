@@ -1,0 +1,20 @@
+- id: education.learning.retrieval-practice
+  type: technique
+  name: Retrieval practice
+  summary: Learners recall before seeing a solution.
+  category: education
+  subcategory: learning
+  aliases:
+    - study revision exam recall
+  tags:
+    - education
+  problem: 'People describe this as: study revision exam recall.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Turn {{project}} into one worked example, two independent attempts and a delayed mixed quiz. Put answers
+    after the questions.
+  checks:
+    - Include one transfer problem with changed assumptions.
+  sources:
+    - url: https://apps.ankiweb.net/
+  verification_status: unverified

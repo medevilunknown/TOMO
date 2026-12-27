@@ -1,0 +1,20 @@
+- id: business.finance.unit-economics
+  type: technique
+  name: Unit economics
+  summary: Per-unit contribution reveals key cost drivers.
+  category: business
+  subcategory: finance
+  aliases:
+    - startup pricing margin cost
+  tags:
+    - business
+  problem: 'People describe this as: startup pricing margin cost.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} separate observed values from assumptions. Show revenue less variable cost per unit and
+    a low, base and high usage scenario.
+  checks:
+    - Reconcile units and flag missing costs.
+  sources:
+    - url: https://www.libreoffice.org/
+  verification_status: unverified

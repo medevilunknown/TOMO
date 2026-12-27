@@ -1,0 +1,469 @@
+- id: term.gaussian-splatting
+  type: terminology
+  name: Gaussian splatting
+  summary: Showing a captured scene as many soft coloured blobs.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - 3d scan from video
+  verification_status: unverified
+
+- id: term.photogrammetry
+  type: terminology
+  name: Photogrammetry
+  summary: Building a 3D model from many photographs.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - photos to 3d
+  verification_status: unverified
+
+- id: term.retopology
+  type: terminology
+  name: Retopology
+  summary: Rebuilding a dense model with fewer, cleaner polygons.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - clean up 3d scan
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.optimization.level-of-detail
+
+- id: term.uv-unwrapping
+  type: terminology
+  name: UV unwrapping
+  summary: Flattening a 3D surface so a picture can be placed on it.
+  category: creative
+  subcategory: 3d
+  aliases:
+    - texture stretched on model
+  verification_status: unverified
+
+- id: term.animating-on-twos
+  type: terminology
+  name: Animating on twos
+  summary: Holding each drawing for two frames.
+  category: creative
+  subcategory: animation
+  aliases:
+    - spiderverse style
+    - choppy animation style
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.animation.limited-animation
+
+- id: term.easing-in-animation
+  type: terminology
+  name: Easing in animation
+  summary: Gradual change of speed at the start or end of a movement, also called slow in and slow out.
+  category: creative
+  subcategory: animation
+  aliases:
+    - slow in slow out
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.motion.easing
+
+- id: term.onion-skinning
+  type: terminology
+  name: Onion skinning
+  summary: Seeing nearby frames faintly while drawing the current one.
+  category: creative
+  subcategory: animation
+  aliases:
+    - see previous frame
+  verification_status: unverified
+
+- id: term.smear-frame
+  type: terminology
+  name: Smear frame
+  summary: A stretched drawing that stands in for very fast movement.
+  category: creative
+  subcategory: animation
+  aliases:
+    - blurred cartoon motion
+  verification_status: unverified
+  relations:
+    related_to:
+      - gaming.game-feel.motion-trail
+
+- id: term.foley
+  type: terminology
+  name: Foley
+  summary: Everyday sounds recorded to match the picture.
+  category: creative
+  subcategory: audio
+  aliases:
+    - footstep sounds
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.audio.sound-design-layers
+
+- id: term.loudness-normalization
+  type: terminology
+  name: Loudness normalization
+  summary: Adjusting sound to a target average loudness.
+  category: creative
+  subcategory: audio
+  aliases:
+    - video too quiet
+    - lufs
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.audio.dialogue-ducking
+
+- id: term.room-tone
+  type: terminology
+  name: Room tone
+  summary: The quiet sound of an empty place, recorded to smooth edits.
+  category: creative
+  subcategory: audio
+  aliases:
+    - silence sounds wrong
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.audio.sound-design-layers
+
+- id: term.b-roll
+  type: terminology
+  name: B-roll
+  summary: Extra footage used to illustrate or cover cuts.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - cutaway clips
+    - filler footage
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.short-form-video.visual-pacing
+
+- id: term.chiaroscuro
+  type: terminology
+  name: Chiaroscuro
+  summary: Strong contrast between light and dark used to shape the subject.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - dramatic shadows
+    - half face dark
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.motivated-lighting
+
+- id: term.diegetic-sound
+  type: terminology
+  name: Diegetic sound
+  summary: Sound that the characters could hear.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - sound inside the story
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.audio.sound-design-layers
+
+- id: term.dutch-angle
+  type: terminology
+  name: Dutch angle
+  summary: A tilted camera that makes a scene feel unstable.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - tilted camera
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.video-generation.camera-movement-language
+
+- id: term.establishing-shot
+  type: terminology
+  name: Establishing shot
+  summary: A wide shot that shows where a scene takes place.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - show location first
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.cinematography.storyboarding
+
+- id: term.golden-hour
+  type: terminology
+  name: Golden hour
+  summary: The time near sunrise and sunset with low, warm light.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - sunset light
+    - warm soft light
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.motivated-lighting
+
+- id: term.j-cut
+  type: terminology
+  name: J-cut
+  summary: The sound of the next shot begins before its picture.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - hear before see
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.audio.sound-design-layers
+
+- id: term.l-cut
+  type: terminology
+  name: L-cut
+  summary: The sound of a shot continues over the next picture.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - audio continues over next clip
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.audio.sound-design-layers
+
+- id: term.leading-lines
+  type: terminology
+  name: Leading lines
+  summary: Lines in the picture that guide the eye to the subject.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - lines point to subject
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.composition-control
+
+- id: term.match-cut
+  type: terminology
+  name: Match cut
+  summary: A cut that links two shots by a similar shape, movement or sound.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - shape transition
+    - clever transition
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.short-form-video.match-on-action
+
+- id: term.negative-space
+  type: terminology
+  name: Negative space
+  summary: Empty area left on purpose around the subject.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - empty space in picture
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.composition-control
+
+- id: term.production-design
+  type: terminology
+  name: Production design
+  summary: The planned look of sets, props, costumes and colour.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - set design
+    - world look
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.cinematography.storyboarding
+
+- id: term.rim-light
+  type: terminology
+  name: Rim light
+  summary: Light from behind that outlines the subject.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - glowing outline
+    - edge light
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.product.product-hero-shot
+
+- id: term.three-point-lighting
+  type: terminology
+  name: Three-point lighting
+  summary: A main light, a softer fill and a light from behind.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - basic light setup
+    - key fill rim
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.motivated-lighting
+
+- id: term.whip-pan
+  type: terminology
+  name: Whip pan
+  summary: A very fast pan that blurs the image and can hide a cut.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - fast blur transition
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.video-generation.camera-movement-language
+
+- id: term.kerning
+  type: terminology
+  name: Kerning
+  summary: Adjusting the space between two letters.
+  category: creative
+  subcategory: graphic-design
+  aliases:
+    - letters spacing looks wrong
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.short-form-video.kinetic-typography
+
+- id: term.vector-graphic
+  type: terminology
+  name: Vector graphic
+  summary: An image made of shapes that stays sharp at any size.
+  category: creative
+  subcategory: graphic-design
+  aliases:
+    - logo blurry when bigger
+    - svg
+  verification_status: unverified
+
+- id: term.ambient-occlusion
+  type: terminology
+  name: Ambient occlusion
+  summary: Soft darkening where surfaces meet.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - contact shadow
+    - object looks floating
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.product.realistic-product-image
+
+- id: term.guidance-scale
+  type: terminology
+  name: Guidance scale
+  summary: How strongly an image model follows the prompt.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - cfg
+    - image too saturated
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.composition-control
+
+- id: term.inpainting
+  type: terminology
+  name: Inpainting
+  summary: Regenerating only a selected part of an image.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - fix hand in ai image
+    - change part of photo
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.character-consistency
+
+- id: term.lora
+  type: terminology
+  name: LoRA
+  summary: A small add-on that teaches a model a style or subject.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - train style
+    - custom character model
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.character-consistency
+
+- id: term.negative-prompt
+  type: terminology
+  name: Negative prompt
+  summary: A list of things an image model should avoid. Only some models support it.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - remove unwanted things
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.composition-control
+
+- id: term.outpainting
+  type: terminology
+  name: Outpainting
+  summary: Extending an image beyond its edges.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - expand image
+    - make image wider
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.composition-control
+
+- id: term.seed
+  type: terminology
+  name: Seed
+  summary: The number that starts a random process. The same seed and settings can repeat an image.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - repeat same image
+    - same result ai
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.character-consistency
+
+- id: term.subsurface-scattering
+  type: terminology
+  name: Subsurface scattering
+  summary: Light entering skin, wax or leaves and coming out softly.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - glowing ears
+    - realistic skin light
+  verification_status: unverified
+  relations:
+    related_to:
+      - creative.image-generation.skin-microtexture

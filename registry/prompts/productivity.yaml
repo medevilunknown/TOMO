@@ -1,0 +1,40 @@
+- id: prompt.productivity.meeting-to-decisions
+  type: prompt
+  name: Meeting to decisions
+  summary: Turn notes into decisions, owners and open questions.
+  category: productivity
+  subcategory: notes
+  aliases:
+    - summarize meeting
+    - meeting notes prompt
+    - action items
+  objective: Turn notes into decisions, owners and open questions.
+  use_when:
+    - Notes exist but nobody knows what was agreed
+  variables:
+    notes: Notes or a transcript you may share
+    people: Who attended and their roles
+  prompt: |
+    Notes: {{notes}}. People: {{people}}.
+    Write four lists.
+    Decisions: what was agreed, with the words that show it.
+    Actions: task, owner, date. Write "open" when no owner or date was said.
+    Questions: what was raised but not settled, and who could settle it.
+    Changes: anything that contradicts an earlier decision in the notes.
+    Do not turn suggestions into decisions. Leave out side remarks about people.
+    End with a message of at most 80 words for those who were absent.
+  output: Four lists and a short message.
+  checks:
+    - Each decision is supported by the notes.
+    - Missing owners stay open.
+  failure_cases:
+    - Polite agreement is not a decision. Check with the group.
+  follow_ups:
+    - Send the open questions to their owners.
+  example:
+    notes: pasted transcript
+    people: Asha (design), Ben (backend), Lee (lead)
+  relations:
+    related_to:
+      - productivity.notes.decision-log
+  verification_status: unverified

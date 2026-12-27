@@ -1,0 +1,52 @@
+- id: term.confidence-interval
+  type: terminology
+  name: Confidence interval
+  summary: A range that shows how uncertain an estimate is.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - is this result real
+    - error bars
+  verification_status: unverified
+  relations:
+    related_to:
+      - data-research.visualization.chart-choice
+
+- id: term.confounding-variable
+  type: terminology
+  name: Confounding variable
+  summary: A hidden factor that affects both things being compared.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - correlation not causation
+  verification_status: unverified
+  relations:
+    related_to:
+      - data-research.research-discovery.evidence-matrix
+
+- id: term.data-drift
+  type: terminology
+  name: Data drift
+  summary: A change in real data that makes a model less accurate over time.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - model got worse
+  verification_status: unverified
+  relations:
+    related_to:
+      - data-research.data-science.group-leakage
+
+- id: term.overfitting
+  type: terminology
+  name: Overfitting
+  summary: A model that memorizes its training data and fails on new data.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - works in training not in real life
+  verification_status: unverified
+  relations:
+    related_to:
+      - data-research.data-science.group-leakage

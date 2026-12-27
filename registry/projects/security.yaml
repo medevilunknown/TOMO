@@ -1,0 +1,133 @@
+# License, archive state and last push come from registry/evidence/github.json. Do not add them here.
+- id: project.garak
+  type: tool
+  name: garak
+  summary: Scanner for weaknesses in language models.
+  category: security
+  subcategory: ai-safety
+  aliases:
+    - test llm for prompt injection
+  repo: NVIDIA/garak
+
+- id: project.guardrails
+  type: library
+  name: Guardrails
+  summary: Adds programmable guardrails to model conversations.
+  category: security
+  subcategory: ai-safety
+  aliases:
+    - stop chatbot off topic
+  repo: NVIDIA-NeMo/Guardrails
+
+- id: project.osv-scanner
+  type: tool
+  name: osv-scanner
+  summary: Checks dependencies against the OSV vulnerability database.
+  category: security
+  subcategory: dependencies
+  aliases:
+    - vulnerable packages
+  repo: google/osv-scanner
+
+- id: project.trivy
+  type: tool
+  name: trivy
+  summary: Scans containers, files and repositories for known vulnerabilities.
+  category: security
+  subcategory: dependencies
+  aliases:
+    - docker image scan
+  repo: aquasecurity/trivy
+
+- id: project.asvs
+  type: repository
+  name: OWASP ASVS
+  summary: Verification standard for application security requirements.
+  category: security
+  subcategory: guidance
+  aliases:
+    - security checklist app
+  repo: OWASP/ASVS
+
+- id: project.cheatsheetseries
+  type: repository
+  name: OWASP Cheat Sheet Series
+  summary: Short, practical guides for secure application development.
+  category: security
+  subcategory: guidance
+  aliases:
+    - secure coding guide
+    - password storage
+  repo: OWASP/CheatSheetSeries
+
+- id: project.gitleaks
+  type: tool
+  name: gitleaks
+  summary: Finds secrets committed to Git repositories.
+  category: security
+  subcategory: secrets
+  aliases:
+    - leaked api key
+    - scan secrets
+  repo: gitleaks/gitleaks
+
+- id: project.trufflehog
+  type: tool
+  name: trufflehog
+  summary: Finds and verifies leaked credentials.
+  category: security
+  subcategory: secrets
+  aliases:
+    - credential leak
+  repo: trufflesecurity/trufflehog
+
+- id: project.codeql
+  type: repository
+  name: codeql
+  summary: Queries and libraries for semantic code analysis with CodeQL.
+  category: security
+  subcategory: static-analysis
+  aliases:
+    - code scanning
+  repo: github/codeql
+
+- id: project.semgrep
+  type: tool
+  name: semgrep
+  summary: Static analysis with readable rules for many languages.
+  category: security
+  subcategory: static-analysis
+  aliases:
+    - find security bugs in code
+  repo: semgrep/semgrep
+
+- id: project.cosign
+  type: tool
+  name: cosign
+  summary: Signs and verifies containers and other artifacts.
+  category: security
+  subcategory: supply-chain
+  aliases:
+    - sign release
+  repo: sigstore/cosign
+
+- id: project.scorecard
+  type: tool
+  name: OpenSSF Scorecard
+  summary: Checks the security practices of open source projects.
+  category: security
+  subcategory: supply-chain
+  aliases:
+    - is this repo safe
+    - project health
+  repo: ossf/scorecard
+
+- id: project.zizmor
+  type: tool
+  name: zizmor
+  summary: Static analysis for GitHub Actions workflows.
+  category: security
+  subcategory: supply-chain
+  aliases:
+    - secure github actions
+  repo: zizmorcore/zizmor

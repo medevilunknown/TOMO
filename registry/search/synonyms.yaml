@@ -1,0 +1,102 @@
+# Words people type -> words used in the registry. One entry per phrase, up to three words.
+# The original word is still searched when the registry knows it.
+hitstop: hit stop
+hitlag: hit stop
+rag: retrieval augmented
+ik: inverse kinematics
+fov: field of view
+fps: frame rate performance
+a11y: accessibility
+i18n: translation
+auth: authentication login
+k8s: kubernetes
+db: database
+repo: repository
+repos: repository
+llm: language model
+llms: language model
+ai agent: agent
+gfx: graphics
+sfx: sound effect
+vfx: visual effect
+stt: speech recognition
+tts: text to speech
+ocr: optical character recognition
+laggy: lag slow
+sluggish: slow
+jank: lag slow
+janky: lag slow
+cheap: low cost free
+low-cost: low cost free
+budget: low cost
+phone: mobile
+smartphone: mobile
+notebook pc: laptop
+macbook: macbook mac apple silicon
+mac: mac apple
+nvidia: nvidia gpu
+offline: offline local
+self hosted: self hosted local
+movie: film cinematic
+advert: commercial product ad
+advertisement: commercial product ad
+commercial: commercial product
+ad: commercial product
+reel: reel short video
+reels: reel short video
+shorts: reel short video
+tiktok: reel short video
+cutscene: cinematic
+website: website web
+webpage: website web
+site: website web
+weightless: weak weight
+punchy: impact
+juicy: juice impact
+stylised: stylized
+colour: color
+grey: gray
+visualise: visualize
+optimise: optimize
+# Hinglish
+dheema: slow
+dheere: slow
+slow hai: slow
+kamzor: weak
+bhaari: heavy weight
+halka: weak light
+sasta: cheap low cost
+muft: free
+purana: outdated old
+naya: current modern
+galat: wrong
+kharab: broken bad
+pair: foot feet
+paer: foot feet
+phisal: sliding
+fisal: sliding
+hamla: attack
+khel: game
+awaaz: sound voice
+awaz: sound voice
+chehra: face
+nakli: fake plastic
+asli: realistic real
+tasveer: image photo
+photo: photo image
+rangon: color
+likhna: write
+seekhna: learn
+samajhna: understand
+yaad: memory recall
+# Spanish, French, German: a small start. Native speakers are welcome to extend it.
+juego: game
+lento: slow
+debil: weak
+gratis: free
+jeu: game
+gratuit: free
+lent: slow
+spiel: game
+langsam: slow
+kostenlos: free

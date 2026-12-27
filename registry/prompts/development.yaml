@@ -1,0 +1,254 @@
+- id: prompt.development.bug-cause
+  type: prompt
+  name: Bug cause analysis
+  summary: Find why a bug happens before changing code.
+  category: development
+  subcategory: debugging
+  aliases:
+    - debug prompt
+    - fix this error
+    - find root cause
+  objective: Find why a bug happens before changing code.
+  use_when:
+    - A bug has survived a quick fix
+  variables:
+    symptom: What happens and what should happen
+    steps: How to cause it, and how often it occurs
+    context: Versions, logs and recent changes
+  prompt: |
+    Find the cause of this fault. Do not change code yet.
+    Symptom: {{symptom}}. Steps: {{steps}}. Context: {{context}}.
+    1. Reproduce it, or tell me what is missing.
+    2. List up to four possible causes. For each give the evidence for it, the evidence against it, and the cheapest test that would rule it out.
+    3. Run the tests that separate the causes best. Show the results.
+    4. State the cause in one sentence that explains every symptom, including why it does not always happen.
+    5. Only then propose the smallest fix and a test that fails without it.
+    If three rounds do not settle it, report what was ruled out.
+  output: A proven cause, a small fix and a failing test.
+  checks:
+    - The cause explains when it does not happen.
+    - The test fails before the fix.
+  failure_cases:
+    - Assistants jump to a fix. Send them back to step 2.
+  follow_ups:
+    - Search for the same mistake elsewhere.
+  example:
+    symptom: the cart sometimes shows an old total
+    steps: add two items quickly, about one time in ten
+    context: React 19, API log shows both requests succeed
+  relations:
+    works_with:
+      - harness.debug
+  verification_status: unverified
+
+- id: prompt.development.feature-plan
+  type: prompt
+  name: Feature plan
+  summary: Plan a feature that fits the existing code.
+  category: development
+  subcategory: planning
+  aliases:
+    - plan a feature
+    - ai coding plan
+    - spec prompt
+  objective: Plan a feature that fits the existing code.
+  use_when:
+    - A feature touches several files
+  variables:
+    feature: What people will be able to do
+    acceptance: How you will know it works
+    constraints: Deadline, versions and parts that must not change
+  prompt: |
+    Plan this feature. Do not write code yet.
+    Feature: {{feature}}. Accepted when: {{acceptance}}. Constraints: {{constraints}}.
+    Read the relevant code first and name the files you read.
+    Describe how similar features are built here and follow that unless you explain why not.
+    List what is unclear. Ask at most three questions that would change the plan, and state your assumption for the rest.
+    Give steps that each leave the project working. For each: files, change, check, and how to undo it.
+    Include data changes, errors, empty states and access rules.
+    Say what you deliberately left out.
+  output: A plan of small, checked steps.
+  checks:
+    - Every step has a check.
+    - New dependencies are justified.
+  failure_cases:
+    - Plans written without reading the code sound general. Ask for file names.
+  follow_ups:
+    - Approve it and run harness.plan-and-implement.
+  example:
+    feature: export invoices as PDF
+    acceptance: a customer can download the last 12 months
+    constraints: no new paid services
+  relations:
+    works_with:
+      - harness.plan-and-implement
+      - project.spec-kit
+  verification_status: unverified
+
+- id: prompt.development.legacy-migration-step
+  type: prompt
+  name: Legacy migration step
+  summary: Move one outdated pattern to a supported one without changing behaviour.
+  category: development
+  subcategory: modernization
+  aliases:
+    - upgrade old code prompt
+    - ai writes outdated code
+    - modernize legacy code
+  objective: Move one outdated pattern to a supported one without changing behaviour.
+  use_when:
+    - Code uses a deprecated API
+  variables:
+    code: The file or snippet
+    versions: Exact installed versions from the lockfile
+    target: Platforms and versions you must support
+  prompt: |
+    Modernize only this code: {{code}}
+    Installed: {{versions}}. Must keep working on: {{target}}.
+    1. Name each outdated pattern and quote the official page that says so, with its address. Without a source, call it a preference.
+    2. Say whether the replacement exists in the installed version. If it needs an upgrade, stop and list what the upgrade changes.
+    3. Add a test for current behaviour if none exists.
+    4. Change one pattern. Keep names and public behaviour.
+    5. Run the checks and show the result.
+    6. Describe how to undo it.
+    Leave unrelated code alone.
+  output: A small change with a source, a test and a way back.
+  checks:
+    - The replacement exists in the installed version.
+    - Only the named pattern changed.
+  failure_cases:
+    - Models cite pages from memory. Open every address.
+  follow_ups:
+    - Search for the same pattern and count what is left.
+  example:
+    code: lib/theme.dart uses color.withOpacity(0.5)
+    versions: Flutter 3.35, Dart 3.9
+    target: Android and iOS
+  relations:
+    works_with:
+      - skill.current-practice
+      - harness.modernize
+    related_to:
+      - development.practice.version-aware-coding
+  verification_status: unverified
+
+- id: prompt.development.test-gap-finder
+  type: prompt
+  name: Test gap finder
+  summary: Find the serious failure that no test would notice.
+  category: development
+  subcategory: testing
+  aliases:
+    - what tests am i missing
+    - improve test coverage
+  objective: Find the serious failure that no test would notice.
+  use_when:
+    - Coverage looks fine but bugs reach users
+  variables:
+    area: Module or user journey
+    incidents: Past bugs or worries
+  prompt: |
+    Look at {{area}}. Known problems: {{incidents}}.
+    List the ten most harmful things that could go wrong for a user, most harmful first.
+    For each say which existing test would fail, by name. If none, mark a gap.
+    Prove two of the "covered" claims by breaking the code on purpose in a scratch copy and running the test.
+    Write tests for the top three gaps at the lowest level that can catch them.
+    Name existing tests that repeat each other. Do not delete them.
+  output: A risk table and three new tests.
+  checks:
+    - Each new test was seen failing.
+    - Test names describe behaviour.
+  failure_cases:
+    - Coverage percentages hide missing assertions.
+  follow_ups:
+    - Repeat for the next journey.
+  example:
+    area: checkout
+    incidents: double charge after a slow response
+  relations:
+    works_with:
+      - harness.test
+      - project.stryker-js
+  verification_status: unverified
+
+- id: prompt.development.readme-from-code
+  type: prompt
+  name: README from code
+  summary: Write a README whose commands really work.
+  category: development
+  subcategory: documentation
+  aliases:
+    - write readme prompt
+    - document my project
+  objective: Write a README whose commands really work.
+  use_when:
+    - A project has no usable introduction
+  variables:
+    reader: Who arrives and what they want
+    project: What the project is
+  prompt: |
+    Write a README for {{project}}. Reader: {{reader}}.
+    Read manifests, scripts and entry points first. Do not describe features you cannot find.
+    Order: one sentence on what it does and for whom, a picture or example of the result, the shortest path to a first result, common tasks, limits, help, licence.
+    Run every command in a clean copy. Mark any command you could not run.
+    Use plain words. Leave out badges and claims without evidence.
+    List differences between the old documentation and the code separately.
+  output: A short README and a list of mismatches.
+  checks:
+    - A newcomer reaches the first result with the text alone.
+    - No planned feature is described as finished.
+  failure_cases:
+    - Invented options. Compare with the help output.
+  follow_ups:
+    - Ask someone new to follow it and note where they stop.
+  example:
+    reader: a developer who wants to try it in five minutes
+    project: this repository
+  relations:
+    works_with:
+      - harness.document
+      - skill.documentation-writer
+  verification_status: unverified
+
+- id: prompt.development.slow-query-review
+  type: prompt
+  name: Slow query review
+  summary: Speed up one query using its plan.
+  category: development
+  subcategory: databases
+  aliases:
+    - optimize sql prompt
+    - postgres slow query
+  objective: Speed up one query using its plan.
+  use_when:
+    - One query is slow
+  variables:
+    query: The SQL text
+    plan: Output of EXPLAIN with timing from a safe copy
+    workload: How often it runs, and writes to the same tables
+  prompt: |
+    Review this query: {{query}}
+    Plan: {{plan}}
+    Workload: {{workload}}.
+    Read the plan from the slowest step outward. Quote the lines where estimated and real row counts differ by more than ten times.
+    Explain the cause in one sentence.
+    Offer at most two changes, a rewrite and an index. For each give the exact statement, expected plan change, cost for writes, and how to undo it.
+    Do not run anything on production. If the plan is missing, tell me how to get it safely.
+  output: A cause and at most two changes.
+  checks:
+    - Results are identical before and after.
+    - Write cost is mentioned.
+  failure_cases:
+    - Plans from tiny test data mislead.
+  follow_ups:
+    - Send the new plan after one change.
+  example:
+    query: select * from orders where lower(email) = $1
+    plan: Seq Scan on orders, 2.1 s
+    workload: 50 per second, few writes
+  relations:
+    related_to:
+      - development.data.query-plan-review
+    works_with:
+      - skill.database-performance
+  verification_status: unverified

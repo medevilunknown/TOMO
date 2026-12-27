@@ -1,0 +1,39 @@
+- id: prompt.marketing.landing-copy
+  type: prompt
+  name: Landing page copy
+  summary: Explain a product so that the right people understand it at once.
+  category: marketing
+  subcategory: copy
+  aliases:
+    - landing page prompt
+    - headline ideas
+    - website copy
+  objective: Explain a product so that the right people understand it at once.
+  use_when:
+    - Visitors do not understand the product
+  variables:
+    product: What it does today
+    customer: One kind of person and their situation
+    evidence: Numbers, quotes or demos you may publish
+  prompt: |
+    Write copy for {{product}}. Reader: {{customer}}. Evidence: {{evidence}}.
+    Give five headlines that name the result, not the technology. Mark the clearest.
+    Then write: one supporting sentence, three benefits each tied to evidence, one honest limit, answers to the three most likely doubts, one call to action.
+    Use words the reader uses. No superlatives, no invented numbers or quotes, no false urgency.
+    Mark every sentence that still needs proof.
+  output: Five headlines and one page of copy.
+  checks:
+    - A stranger can repeat what it does.
+    - Every claim has evidence or a mark.
+  failure_cases:
+    - Buzzwords return in revision. Read it aloud.
+  follow_ups:
+    - Test the two best headlines with five people.
+  example:
+    product: a planner that turns a fridge photo into dinners
+    customer: parents who cook after work
+    evidence: 12 test families, two quotes with permission
+  relations:
+    related_to:
+      - marketing.launch.positioning-statement
+  verification_status: unverified

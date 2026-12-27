@@ -1,0 +1,173 @@
+- id: term.alternative-text
+  type: terminology
+  name: Alternative text
+  summary: A short description of an image for people who cannot see it.
+  category: design
+  subcategory: accessibility
+  aliases:
+    - alt text
+    - describe image for blind
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.accessibility.keyboard-and-focus
+
+- id: term.reduced-motion
+  type: terminology
+  name: Reduced motion
+  summary: A system setting that asks for less animation.
+  category: design
+  subcategory: accessibility
+  aliases:
+    - animation makes me sick
+    - motion sickness
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.motion.easing
+
+- id: term.affordance
+  type: terminology
+  name: Affordance
+  summary: A visible hint about what can be done with something.
+  category: design
+  subcategory: interaction
+  aliases:
+    - does not look clickable
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.interaction.microinteractions
+
+- id: term.debounce
+  type: terminology
+  name: Debounce
+  summary: Waiting for a pause before reacting to repeated input.
+  category: design
+  subcategory: interaction
+  aliases:
+    - search fires every key
+    - too many requests typing
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.frontend.interaction-performance
+
+- id: term.optimistic-update
+  type: terminology
+  name: Optimistic update
+  summary: Showing the expected result before the server confirms it.
+  category: design
+  subcategory: interaction
+  aliases:
+    - like button instantly
+    - app feels instant
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.states.loading-states
+
+- id: term.progressive-onboarding
+  type: terminology
+  name: Progressive onboarding
+  summary: Teaching features when they are first needed.
+  category: design
+  subcategory: interaction
+  aliases:
+    - too long tutorial
+  verification_status: unverified
+  relations:
+    related_to:
+      - development.quality.first-session-checklist
+
+- id: term.bento-grid
+  type: terminology
+  name: Bento grid
+  summary: A layout of boxes in different sizes.
+  category: design
+  subcategory: layout
+  aliases:
+    - apple style boxes
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.systems.distinctive-visual-direction
+
+- id: term.safe-area
+  type: terminology
+  name: Safe area
+  summary: The part of a screen not covered by notches or controls.
+  category: design
+  subcategory: layout
+  aliases:
+    - content behind notch
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.layout.responsive-content
+
+- id: term.skeleton-screen
+  type: terminology
+  name: Skeleton screen
+  summary: Grey shapes that hold the place of content while it loads.
+  category: design
+  subcategory: layout
+  aliases:
+    - grey loading boxes
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.states.loading-states
+
+- id: term.visual-hierarchy
+  type: terminology
+  name: Visual hierarchy
+  summary: Using size, contrast and position to show what matters first.
+  category: design
+  subcategory: layout
+  aliases:
+    - nothing stands out
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.systems.type-scale
+
+- id: term.design-token
+  type: terminology
+  name: Design token
+  summary: A named design value, such as a colour or distance, shared by many products.
+  category: design
+  subcategory: systems
+  aliases:
+    - css variables colors
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.systems.color-roles
+
+- id: term.glassmorphism
+  type: terminology
+  name: Glassmorphism
+  summary: Translucent blurred panels over a colourful background.
+  category: design
+  subcategory: systems
+  aliases:
+    - frosted glass ui
+    - blurry transparent card
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.accessibility.contrast
+
+- id: term.skeuomorphism
+  type: terminology
+  name: Skeuomorphism
+  summary: Interfaces that imitate real materials and objects.
+  category: design
+  subcategory: systems
+  aliases:
+    - ui looks like real object
+  verification_status: unverified
+  relations:
+    related_to:
+      - design.systems.distinctive-visual-direction

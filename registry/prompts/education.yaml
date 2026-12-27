@@ -1,0 +1,41 @@
+- id: prompt.education.practice-set
+  type: prompt
+  name: Practice set
+  summary: Turn material into practice that builds memory and transfer.
+  category: education
+  subcategory: learning
+  aliases:
+    - make a quiz from notes
+    - study prompt
+    - exam practice
+  objective: Turn material into practice that builds memory and transfer.
+  use_when:
+    - Reading again does not help you remember
+  variables:
+    material: Notes or text you may use
+    level: What the learner already knows
+    goal: What they must be able to do
+  prompt: |
+    Material: {{material}}. Level: {{level}}. Goal: {{goal}}.
+    Find the five ideas that matter most for the goal.
+    Write one worked example with reasons for each step.
+    Write eight questions that need recall, mixed in order, from easy to hard. Two apply an idea in a new situation.
+    Put answers in a separate section. For each add the most common mistake and what it reveals.
+    Give a review plan for days 1, 3, 7 and 14.
+    Say where the material is unclear or may be wrong.
+  output: An example, eight questions, answers and a review plan.
+  checks:
+    - Answers follow from the material.
+    - At least two questions test transfer.
+  failure_cases:
+    - Questions that can be guessed from their wording.
+  follow_ups:
+    - Send the learner’s answers and ask only for hints.
+  example:
+    material: notes on Ohm’s law
+    level: first year, knows algebra
+    goal: solve simple circuits without notes
+  relations:
+    related_to:
+      - education.learning.retrieval-practice
+  verification_status: unverified

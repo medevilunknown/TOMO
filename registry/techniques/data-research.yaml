@@ -1,0 +1,102 @@
+- id: data-research.data-science.group-leakage
+  type: technique
+  name: Group leakage
+  summary: Related observations can leak across splits.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - ml high accuracy same animal train test
+  tags:
+    - data-science
+  problem: 'People describe this as: ml high accuracy same animal train test.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} identify repeated entities and label windows. Compare grouped and chronological validation.
+    Fit preprocessing on training only.
+  checks:
+    - Assert no prohibited entity overlap or future features.
+  sources:
+    - url: https://scikit-learn.org/
+  verification_status: unverified
+
+- id: data-research.extraction.permitted-web-extraction
+  type: technique
+  name: Permitted web extraction
+  summary: Collect public web data politely and only where it is allowed.
+  category: data-research
+  subcategory: extraction
+  aliases:
+    - scrape website
+    - collect data from web
+    - web scraping legal
+  problem: You need data from a site and do not know how to collect it properly.
+  use_when:
+    - You need data from a site and do not know how to collect it properly
+  avoid_when:
+    - The data is private, behind a login or personal
+  how:
+    - Look for an API, a feed or a download first.
+    - Read the terms and robots.txt.
+    - Identify your client, cache pages and keep requests slow.
+    - Store the source and date with every record.
+  checks:
+    - Every record has a source.
+    - A refusal by the site stops the job.
+  relations:
+    works_with:
+      - project.trafilatura
+      - project.scrapy
+  sources:
+    - url: https://www.rfc-editor.org/rfc/rfc9309.html
+      title: RFC 9309, robots.txt
+      quote: Robots Exclusion Protocol
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: data-research.research-discovery.evidence-matrix
+  type: technique
+  name: Evidence matrix
+  summary: Map each claim to evidence and limitations.
+  category: data-research
+  subcategory: research-discovery
+  aliases:
+    - papers research compare sources
+  tags:
+    - research
+  problem: 'People describe this as: papers research compare sources.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} record population, method, result, uncertainty and source link. Flag inaccessible sources
+    and contradictory results.
+  checks:
+    - Verify each central claim against the original work.
+  sources:
+    - url: https://www.zotero.org/
+  verification_status: unverified
+
+- id: data-research.visualization.chart-choice
+  type: technique
+  name: Chart choice
+  summary: Choose the chart from the question, not from the look.
+  category: data-research
+  subcategory: visualization
+  aliases:
+    - which chart to use
+    - data visualization
+    - graph for report
+  problem: The chart is attractive but does not answer anything.
+  use_when:
+    - The chart is attractive but does not answer anything
+  how:
+    - Write the sentence the chart should prove.
+    - Use lines for change over time, bars for comparison and dots for relationships.
+    - Start bar axes at zero and label directly.
+    - Use colour only for meaning.
+  checks:
+    - A reader can repeat the main point after five seconds.
+  relations:
+    works_with:
+      - project.observable-plot
+      - project.echarts
+  difficulty: beginner
+  verification_status: unverified

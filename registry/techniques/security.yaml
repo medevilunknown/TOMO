@@ -1,0 +1,219 @@
+- id: security.practice.backup-and-restore
+  type: technique
+  name: Backup and restore
+  summary: Prove that data can be restored before you need it.
+  category: security
+  subcategory: practice
+  aliases:
+    - lost database
+    - disaster recovery
+    - backup database
+  problem: Backups exist, but nobody has tried them.
+  use_when:
+    - Backups exist, but nobody has tried them
+  how:
+    - Decide how much data and time you can afford to lose.
+    - Keep one copy that the main account cannot delete.
+    - Restore into an empty environment on a schedule and time it.
+  checks:
+    - A recent restore test has a date and a duration.
+  relations:
+    related_to:
+      - development.quality.launch-rehearsal
+  difficulty: beginner
+  verification_status: unverified
+
+- id: security.practice.dependency-hygiene
+  type: technique
+  name: Dependency hygiene
+  summary: Use few dependencies, pin them, and watch them for known problems.
+  category: security
+  subcategory: practice
+  aliases:
+    - vulnerable packages
+    - npm audit
+    - supply chain
+    - outdated dependencies
+  problem: Nobody knows what is installed or whether it is safe.
+  use_when:
+    - Nobody knows what is installed or whether it is safe
+  how:
+    - Commit the lockfile.
+    - Check new packages for maintenance, licence and look-alike names.
+    - Scan on every change.
+    - Update regularly in small steps.
+  checks:
+    - A clean install gives the same versions.
+    - Known serious problems have an owner and a date.
+  relations:
+    works_with:
+      - project.osv-scanner
+      - project.renovate
+      - project.scorecard
+    related_to:
+      - development.practice.version-aware-coding
+  sources:
+    - url: https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html
+      title: OWASP vulnerable dependencies
+      quote: Vulnerable Dependency
+  difficulty: beginner
+  verification_status: unverified
+
+- id: security.practice.least-privilege
+  type: technique
+  name: Least privilege
+  summary: Give each person, service and tool only the access it needs.
+  category: security
+  subcategory: practice
+  aliases:
+    - too many permissions
+    - limit access
+    - iam roles
+    - agent has access to everything
+  problem: One stolen key or mistaken command could reach everything.
+  use_when:
+    - One stolen key or mistaken command could reach everything
+  how:
+    - List what each part really does.
+    - Start with no access and add what is needed.
+    - Use separate accounts for reading, writing and administration.
+    - Review access on a schedule.
+  checks:
+    - A task outside the role fails.
+    - No shared administrator account is used daily.
+  relations:
+    related_to:
+      - security.practice.secret-management
+  sources:
+    - url: https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
+      title: OWASP authorization
+      quote: Least Privileges
+  difficulty: beginner
+  verification_status: unverified
+
+- id: security.practice.object-level-authorization
+  type: technique
+  name: Object-level authorization
+  summary: Check on the server that this user may access this exact record.
+  category: security
+  subcategory: practice
+  aliases:
+    - users can see other users data
+    - idor
+    - row level security
+    - supabase rls
+    - access control
+  problem: Changing an ID in a request could show someone else's data.
+  use_when:
+    - Changing an ID in a request could show someone else's data
+  how:
+    - Check ownership in the query itself, not only in the interface.
+    - Refuse by default.
+    - Test with two ordinary accounts and an anonymous one.
+    - Apply the same rule to files, exports and search.
+  checks:
+    - Every endpoint has a test in which another user is refused.
+  relations:
+    works_with:
+      - project.cheatsheetseries
+    related_to:
+      - security.practice.least-privilege
+  sources:
+    - url: https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
+      title: OWASP authorization
+      quote: Deny by Default
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: security.practice.password-and-session-handling
+  type: technique
+  name: Password and session handling
+  summary: Use a maintained library and safe settings instead of writing sign-in yourself.
+  category: security
+  subcategory: practice
+  aliases:
+    - login system
+    - store passwords
+    - jwt or session
+    - authentication implementation
+  problem: You are about to build login from scratch.
+  use_when:
+    - You are about to build login from scratch
+  how:
+    - Prefer a maintained library or identity provider.
+    - Hash passwords with a slow algorithm made for passwords.
+    - Keep sessions in secure, HTTP-only cookies and renew them at sign-in.
+    - Limit attempts and support a second factor.
+  checks:
+    - Signing out ends the session on the server.
+    - Reset links work once and expire.
+  relations:
+    works_with:
+      - project.better-auth
+      - project.keycloak
+      - project.cheatsheetseries
+    related_to:
+      - security.practice.object-level-authorization
+  sources:
+    - url: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+      title: OWASP password storage
+      quote: Argon2id
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: security.practice.secret-management
+  type: technique
+  name: Secret management
+  summary: Keep keys out of code, logs and prompts, and make them easy to replace.
+  category: security
+  subcategory: practice
+  aliases:
+    - api key in github
+    - leaked key
+    - store passwords in code
+    - env file
+  problem: An API key was committed or shared.
+  use_when:
+    - An API key was committed or shared
+  how:
+    - Replace a leaked key first, then clean up.
+    - Load secrets from the environment or a secret store.
+    - Block commits that contain secrets.
+    - Use short-lived, narrow keys.
+  checks:
+    - A scan of the full history is clean.
+    - Replacing a key takes minutes and is written down.
+  relations:
+    works_with:
+      - project.gitleaks
+      - project.trufflehog
+    related_to:
+      - security.practice.least-privilege
+  sources:
+    - url: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+      title: OWASP secrets management
+      quote: Secrets Management Cheat Sheet
+  difficulty: beginner
+  verification_status: unverified
+
+- id: security.review.pre-release-review
+  type: technique
+  name: Pre-release review
+  summary: A defensive review checks configuration and existing safeguards.
+  category: security
+  subcategory: review
+  aliases:
+    - safe project vulnerabilities secrets supabase rls deploy
+  tags:
+    - security
+  problem: 'People describe this as: safe project vulnerabilities secrets supabase rls deploy.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Review authorized settings and tests for {{project}}. Check secret handling, dependency advisories, access
+    policies, backup readiness and CI permissions. Redact sensitive values. Report evidence, owner, remediation
+    and regression checks. Do not probe live systems.
+  checks:
+    - Separate confirmed configuration issues from unknowns and unrun tests.
+  sources:
+    - url: https://owasp.org/www-project-application-security-verification-standard/
+  verification_status: unverified

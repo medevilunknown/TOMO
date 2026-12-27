@@ -1,0 +1,80 @@
+- id: prompt.data-research.paper-to-matrix
+  type: prompt
+  name: Paper to evidence matrix
+  summary: Compare studies without losing their limits.
+  category: data-research
+  subcategory: research
+  aliases:
+    - summarize papers prompt
+    - literature review prompt
+  objective: Compare studies without losing their limits.
+  use_when:
+    - Several papers seem to disagree
+  variables:
+    question: The question to answer
+    papers: Text or files you are allowed to use
+  prompt: |
+    Question: {{question}}. Sources: {{papers}}.
+    For each source fill a row: design, who or what was studied, sample size, comparison, main result with numbers and uncertainty, limits stated by the authors, limits you notice, page.
+    Quote no more than ten words per source, and only to anchor a number.
+    Then state what the sources agree on, where they differ and the most likely reason.
+    Separate what was measured from what was concluded.
+    Write "not reported" when something is missing. Do not add sources from memory.
+  output: A table with page numbers and a short synthesis.
+  checks:
+    - Every number was found on the named page.
+    - Disagreements are explained, not averaged.
+  failure_cases:
+    - Tables in PDFs are misread. Check numbers by hand.
+  follow_ups:
+    - Ask what single study would settle the question.
+  example:
+    question: does spaced practice help beginners in programming?
+    papers: four attached PDFs
+  relations:
+    related_to:
+      - data-research.research-discovery.evidence-matrix
+    works_with:
+      - skill.research-brief
+      - project.docling
+  verification_status: unverified
+
+- id: prompt.data-research.chart-brief
+  type: prompt
+  name: Chart brief
+  summary: Design one chart that proves one sentence.
+  category: data-research
+  subcategory: visualization
+  aliases:
+    - make a chart prompt
+    - visualize data prompt
+  objective: Design one chart that proves one sentence.
+  use_when:
+    - You have data and a point to make
+  variables:
+    data: Columns, units, time range and source
+    statement: What you believe the data shows
+    reader: Who decides something with it
+  prompt: |
+    Data: {{data}}. Statement: {{statement}}. Reader: {{reader}}.
+    First test the statement against the data. If it is wrong or weak, say so and offer a true one.
+    Choose one chart and explain why two others would be worse.
+    Specify axes with units, sorting, baseline, direct labels, the one highlighted item and a title that states the finding.
+    Say what is missing or uncertain and how to show it.
+    Give a text version for people who cannot see the chart.
+  output: A tested statement and a chart specification.
+  checks:
+    - The title matches the data.
+    - Meaning does not depend on colour alone.
+  failure_cases:
+    - Two scales on one chart suggest links that are not there.
+  follow_ups:
+    - Remove one element and see whether anything is lost.
+  example:
+    data: weekly active users, Jan to Jun, by country
+    statement: growth comes from India
+    reader: the product lead
+  relations:
+    related_to:
+      - data-research.visualization.chart-choice
+  verification_status: unverified

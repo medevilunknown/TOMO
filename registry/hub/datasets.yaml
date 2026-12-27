@@ -1,0 +1,346 @@
+# License, size, gating and revision come from registry/evidence/huggingface.json.
+- id: dataset.objaverse
+  type: dataset
+  name: objaverse
+  summary: Large collection of 3D objects with per-object licences.
+  category: data-research
+  subcategory: 3d
+  aliases:
+    - 3d models dataset
+  creator: allenai
+  hub_id: allenai/objaverse
+
+- id: dataset.musiccaps
+  type: dataset
+  name: MusicCaps
+  summary: Music clips described by musicians.
+  category: data-research
+  subcategory: audio
+  aliases:
+    - music captions
+  creator: google
+  hub_id: google/MusicCaps
+
+- id: dataset.ag-news
+  type: dataset
+  name: ag_news
+  summary: News articles in four topics.
+  category: data-research
+  subcategory: classification
+  aliases:
+    - text classification data
+  creator: fancyzhx
+  hub_id: fancyzhx/ag_news
+
+- id: dataset.imdb
+  type: dataset
+  name: imdb
+  summary: Movie reviews labelled by sentiment.
+  category: data-research
+  subcategory: classification
+  aliases:
+    - sentiment analysis data
+  creator: stanfordnlp
+  hub_id: stanfordnlp/imdb
+
+- id: dataset.mbpp
+  type: dataset
+  name: mbpp
+  summary: Basic Python tasks with tests.
+  category: data-research
+  subcategory: coding
+  aliases:
+    - python benchmark
+  creator: google-research-datasets
+  hub_id: google-research-datasets/mbpp
+
+- id: dataset.openai-humaneval
+  type: dataset
+  name: openai_humaneval
+  summary: Python programming problems with tests.
+  category: data-research
+  subcategory: coding
+  aliases:
+    - coding benchmark
+  creator: openai
+  hub_id: openai/openai_humaneval
+
+- id: dataset.swe-bench-verified
+  type: dataset
+  name: SWE-bench_Verified
+  summary: Real GitHub issues checked by human reviewers.
+  category: data-research
+  subcategory: coding
+  aliases:
+    - coding agent benchmark
+  creator: princeton-nlp
+  hub_id: princeton-nlp/SWE-bench_Verified
+
+- id: dataset.the-stack-v2
+  type: dataset
+  name: the-stack-v2
+  summary: Index of permissively licensed source code. Read its terms before use.
+  category: data-research
+  subcategory: coding
+  aliases:
+    - code training data
+  creator: bigcode
+  hub_id: bigcode/the-stack-v2
+
+- id: dataset.gpqa
+  type: dataset
+  name: gpqa
+  summary: Graduate-level science questions.
+  category: data-research
+  subcategory: evaluation
+  aliases:
+    - science benchmark
+  creator: Idavidrein
+  hub_id: Idavidrein/gpqa
+
+- id: dataset.hle
+  type: dataset
+  name: hle
+  summary: Expert-written questions intended to be very difficult.
+  category: data-research
+  subcategory: evaluation
+  aliases:
+    - hard benchmark
+  creator: cais
+  hub_id: cais/hle
+
+- id: dataset.mmlu
+  type: dataset
+  name: mmlu
+  summary: Multiple-choice questions across many subjects.
+  category: data-research
+  subcategory: evaluation
+  aliases:
+    - knowledge benchmark
+  creator: cais
+  hub_id: cais/mmlu
+
+- id: dataset.diffusiondb
+  type: dataset
+  name: diffusiondb
+  summary: Prompts and images made with Stable Diffusion.
+  category: creative
+  subcategory: image-generation
+  aliases:
+    - prompt examples
+    - image prompts data
+  creator: poloclub
+  hub_id: poloclub/diffusiondb
+
+- id: dataset.helpsteer3
+  type: dataset
+  name: HelpSteer3
+  summary: Preference and feedback data for assistants.
+  category: data-research
+  subcategory: instruction
+  aliases:
+    - preference data
+    - dpo data
+  creator: nvidia
+  hub_id: nvidia/HelpSteer3
+
+- id: dataset.oasst2
+  type: dataset
+  name: oasst2
+  summary: Human-written assistant conversations.
+  category: data-research
+  subcategory: instruction
+  aliases:
+    - chat training data
+  creator: OpenAssistant
+  hub_id: OpenAssistant/oasst2
+
+- id: dataset.ultrachat-200k
+  type: dataset
+  name: ultrachat_200k
+  summary: Filtered assistant dialogues for fine-tuning.
+  category: data-research
+  subcategory: instruction
+  aliases:
+    - instruction tuning
+  creator: HuggingFaceH4
+  hub_id: HuggingFaceH4/ultrachat_200k
+
+- id: dataset.squad
+  type: dataset
+  name: squad
+  summary: Reading comprehension questions about Wikipedia passages.
+  category: data-research
+  subcategory: question-answering
+  aliases:
+    - qa dataset
+  creator: rajpurkar
+  hub_id: rajpurkar/squad
+
+- id: dataset.gsm8k
+  type: dataset
+  name: gsm8k
+  summary: Grade-school maths word problems with worked answers.
+  category: data-research
+  subcategory: reasoning
+  aliases:
+    - math benchmark
+  creator: openai
+  hub_id: openai/gsm8k
+
+- id: dataset.common-voice-17-0
+  type: dataset
+  name: common_voice_17_0
+  summary: Volunteer voice recordings in many languages.
+  category: data-research
+  subcategory: speech
+  aliases:
+    - speech dataset
+    - hindi speech
+  creator: mozilla-foundation
+  hub_id: mozilla-foundation/common_voice_17_0
+
+- id: dataset.fleurs
+  type: dataset
+  name: fleurs
+  summary: Speech in many languages for recognition tests.
+  category: data-research
+  subcategory: speech
+  aliases:
+    - multilingual speech
+  creator: google
+  hub_id: google/fleurs
+
+- id: dataset.indicvoices
+  type: dataset
+  name: IndicVoices
+  summary: Natural speech in Indian languages.
+  category: data-research
+  subcategory: speech
+  aliases:
+    - indian languages speech
+  creator: ai4bharat
+  hub_id: ai4bharat/IndicVoices
+
+- id: dataset.librispeech-asr
+  type: dataset
+  name: librispeech_asr
+  summary: Read English speech from audiobooks.
+  category: data-research
+  subcategory: speech
+  aliases:
+    - speech recognition data
+  creator: openslr
+  hub_id: openslr/librispeech_asr
+
+- id: dataset.c4
+  type: dataset
+  name: c4
+  summary: Cleaned Common Crawl text.
+  category: data-research
+  subcategory: text
+  aliases:
+    - c4 corpus
+  creator: allenai
+  hub_id: allenai/c4
+
+- id: dataset.fineweb
+  type: dataset
+  name: fineweb
+  summary: Cleaned web text for pretraining.
+  category: data-research
+  subcategory: text
+  aliases:
+    - web corpus
+    - pretraining data
+  creator: HuggingFaceFW
+  hub_id: HuggingFaceFW/fineweb
+
+- id: dataset.fineweb-edu
+  type: dataset
+  name: fineweb-edu
+  summary: Subset of FineWeb selected for educational value.
+  category: data-research
+  subcategory: text
+  aliases:
+    - educational text
+  creator: HuggingFaceFW
+  hub_id: HuggingFaceFW/fineweb-edu
+
+- id: dataset.wikipedia
+  type: dataset
+  name: wikipedia
+  summary: Cleaned Wikipedia articles in many languages.
+  category: data-research
+  subcategory: text
+  aliases:
+    - wikipedia dump
+  creator: wikimedia
+  hub_id: wikimedia/wikipedia
+
+- id: dataset.wikitext
+  type: dataset
+  name: wikitext
+  summary: Wikipedia articles for language modeling.
+  category: data-research
+  subcategory: text
+  aliases:
+    - small language model data
+  creator: Salesforce
+  hub_id: Salesforce/wikitext
+
+- id: dataset.giftevalpretrain
+  type: dataset
+  name: GiftEvalPretrain
+  summary: Time series collection for forecasting models.
+  category: data-research
+  subcategory: time-series
+  aliases:
+    - forecasting data
+  creator: Salesforce
+  hub_id: Salesforce/GiftEvalPretrain
+
+- id: dataset.cifar10
+  type: dataset
+  name: cifar10
+  summary: Small images in ten classes.
+  category: data-research
+  subcategory: vision
+  aliases:
+    - image classification beginner
+  creator: uoft-cs
+  hub_id: uoft-cs/cifar10
+
+- id: dataset.coco
+  type: dataset
+  name: coco
+  summary: Object detection images with boxes.
+  category: data-research
+  subcategory: vision
+  aliases:
+    - object detection data
+  creator: detection-datasets
+  hub_id: detection-datasets/coco
+
+- id: dataset.imagenet-1k
+  type: dataset
+  name: imagenet-1k
+  summary: Large labelled image collection with gated access.
+  category: data-research
+  subcategory: vision
+  aliases:
+    - image classification large
+  creator: ILSVRC
+  hub_id: ILSVRC/imagenet-1k
+
+- id: dataset.mnist
+  type: dataset
+  name: mnist
+  summary: Handwritten digits.
+  category: data-research
+  subcategory: vision
+  aliases:
+    - digit recognition
+    - beginner vision
+  creator: ylecun
+  hub_id: ylecun/mnist

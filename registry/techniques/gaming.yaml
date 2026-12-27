@@ -1,0 +1,1963 @@
+- id: gaming.accessibility.game-accessibility-options
+  type: technique
+  name: Game accessibility options
+  summary: Offer remapping, readable text, motion controls and assists from the start.
+  category: gaming
+  subcategory: accessibility
+  aliases:
+    - colorblind mode
+    - make game accessible
+    - subtitles in game
+    - remap controls
+  tags:
+    - accessibility
+    - interface
+  problem: People cannot play because of controls, text size, colour or motion.
+  why: Many barriers are cheap to remove early and expensive to remove late.
+  use_when:
+    - Planning menus and input
+  how:
+    - Let every action be remapped, and replace holding with toggles where possible.
+    - Provide text size, subtitle background and speaker names.
+    - Never use colour alone. Add shape or text.
+    - Give shake, flashes and motion their own settings, available before the first scene.
+  evaluate: Play the first ten minutes with sound off, with one hand and in greyscale.
+  checks:
+    - Settings can be reached before gameplay.
+    - Each assist can be changed at any time.
+  relations:
+    related_to:
+      - gaming.game-feel.screen-shake
+  sources:
+    - url: https://gameaccessibilityguidelines.com/
+      title: Game accessibility guidelines
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.design.core-loop
+  type: technique
+  name: Core loop
+  summary: Describe the short cycle of action, reward and choice that players repeat.
+  category: gaming
+  subcategory: design
+  aliases:
+    - game is boring
+    - what should my game be
+    - game idea
+    - players get bored
+  tags:
+    - design
+    - prototyping
+  problem: There are many features, but playing for five minutes is not fun.
+  why: Players repeat the loop hundreds of times. If it is weak, more content does not help.
+  use_when:
+    - Starting a prototype
+    - Players stop early
+  avoid_when:
+    - Purely narrative experiences
+  how:
+    - Write the loop in one line, such as explore, fight, collect, upgrade.
+    - Build only that with grey boxes.
+    - Watch five people play without helping them.
+    - Change one part of the loop at a time.
+  evaluate: Ask whether people start another round without being asked.
+  checks:
+    - The loop fits in one sentence.
+    - It is enjoyable without final art.
+  relations:
+    related_to:
+      - gaming.design.playtesting
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.design.playtesting
+  type: technique
+  name: Playtesting
+  summary: Watch people play in silence and record what they do.
+  category: gaming
+  subcategory: design
+  aliases:
+    - test my game with players
+    - get feedback on game
+    - players do not understand
+  tags:
+    - design
+    - research
+  problem: The team knows the game too well to see what confuses newcomers.
+  why: What people do is more reliable than what they say they would do.
+  use_when:
+    - Before adding content
+    - After every large change
+  avoid_when:
+    - You already know the build is broken
+  how:
+    - Write down the one question the session should answer.
+    - Invite about five people who have not seen the game.
+    - Do not explain or help. Note the time of each confusion.
+    - Ask open questions afterwards, then fix the most common problem.
+  evaluate: Compare how many people pass the same point without help before and after the change.
+  checks:
+    - Notes separate what happened from opinions.
+    - Players agreed to any recording.
+  relations:
+    related_to:
+      - gaming.design.core-loop
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.design.vertical-slice
+  type: technique
+  name: Vertical slice
+  summary: Finish one small part of the game to final quality before making the rest.
+  category: gaming
+  subcategory: design
+  aliases:
+    - how to plan my game
+    - game production
+    - prototype vs final
+  tags:
+    - design
+    - planning
+  problem: Nobody knows how long the full game will take or how it will look.
+  why: One finished piece shows the real cost of every other piece.
+  use_when:
+    - The prototype is fun and production is about to start
+  avoid_when:
+    - The core loop is still changing
+  how:
+    - Choose two to five minutes that use the main mechanics.
+    - Include final art, sound, interface and performance on the target device.
+    - Record how long each part took and use that to plan.
+  evaluate: Compare the estimate for the next section with the time it really takes.
+  checks:
+    - It runs on the weakest target device.
+    - Someone outside the team can finish it alone.
+  relations:
+    related_to:
+      - gaming.design.core-loop
+      - gaming.optimization.frame-budget
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.ai.behavior-tree
+  type: technique
+  name: Behavior tree
+  summary: Organize enemy decisions as a tree of conditions and actions.
+  category: gaming
+  subcategory: game-ai
+  aliases:
+    - enemy ai
+    - npc behavior
+    - enemies are dumb
+    - state machine is a mess
+  tags:
+    - game-ai
+  problem: Enemy code has grown into a tangle of states and flags.
+  why: Small parts can be reused and priorities are visible.
+  use_when:
+    - Enemies have more than a handful of behaviours
+  avoid_when:
+    - Two or three states are enough. A state machine is simpler
+  how:
+    - Order branches from most to least urgent.
+    - Keep checks cheap and share facts in one place.
+    - Make actions interruptible and draw the active branch on screen.
+  engines:
+    Godot: LimboAI adds behavior trees and state machines.
+    Unity: Use the Behavior package or an asset you have reviewed.
+    Unreal Engine: Behavior trees and State Tree are built in.
+  performance: Update distant enemies less often.
+  evaluate: Record why each decision was made during a fight and look for rapid switching.
+  checks:
+    - Enemies do not flip between two actions every frame.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+  relations:
+    works_with:
+      - project.limboai
+      - project.behaviortree-cpp
+      - project.recastnavigation
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.animation-blending
+  type: technique
+  name: Animation blending
+  summary: Mix two or more clips over a short time so changes between them do not pop.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - animation snaps
+    - animation pops
+    - jerky animation transition
+    - walk to run transition
+  tags:
+    - animation
+  problem: Characters jump from one pose to another when their state changes.
+  why: Bodies cannot change pose instantly. A short mix restores continuity.
+  use_when:
+    - Clips snap at transitions
+    - Walk and run need values in between
+  avoid_when:
+    - An attack or dodge must start at once
+  how:
+    - Use short blends for responsive actions and longer ones for idle changes.
+    - Line up walk and run cycles so the same foot is down.
+    - Drive locomotion blends from real speed, not from the stick.
+  engines:
+    Godot: Use AnimationTree with a blend space and state machine.
+    Unity: Use blend trees and transition durations, or Playables.
+    Unreal Engine: Use blend spaces and inertialization.
+    Bevy: Use the animation graph with weighted nodes.
+    Three.js: Use crossFadeTo between actions and synchronize their time.
+  performance: Each active clip costs evaluation. Limit layers on crowds.
+  accessibility: None specific.
+  evaluate: Step through each transition frame by frame and look for foot swaps.
+  checks:
+    - No transition shows both feet in the air by accident.
+    - Combat actions start on the frame they are pressed.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.foot-planting
+      - gaming.game-feel.motion-warping
+  sources:
+    - url: https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html
+      title: Godot AnimationTree
+    - url: https://threejs.org/docs/#api/en/animation/AnimationAction
+      title: Three.js AnimationAction
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.animation-cancellation
+  type: technique
+  name: Animation cancellation
+  summary: Let chosen actions interrupt the end of an animation.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - stuck in animation
+    - cannot dodge while attacking
+    - combat feels slow and locked
+    - animation cancel
+  tags:
+    - combat
+    - input
+  problem: Players are locked in long recovery frames and feel out of control.
+  why: Control returns as soon as the meaningful part is over, while the full clip still plays if nothing is pressed.
+  use_when:
+    - Players feel stuck after attacking
+  avoid_when:
+    - Commitment is the point of the move
+  how:
+    - Split each action into start-up, active and recovery.
+    - List which actions may interrupt recovery, and from which frame.
+    - Clean up hit areas, trails and sounds when interrupted.
+  engines:
+    Godot: Open a cancel flag from a method track.
+    Unity: Open it with an animation event and check it in the state machine.
+    Unreal Engine: Use notify states with gameplay tags inside montages.
+    Bevy: Keep the action phase in a component.
+    Three.js: Compare the action's time with a table of cancel frames.
+  performance: None.
+  accessibility: Generous windows help players with slower reactions.
+  evaluate: Count presses during recovery that did nothing, before and after.
+  checks:
+    - An interrupted attack cannot deal damage later.
+    - No interrupt loop beats every other strategy by accident.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.input-buffering
+      - gaming.game-feel.anticipation
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.anticipation
+  type: technique
+  name: Anticipation
+  summary: A readable pose predicts the swing.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - attack comes out of nowhere
+    - cannot see attack coming
+    - wind up before attack
+    - windup telegraph
+  tags:
+    - gaming
+    - combat
+    - animation
+  problem: Attacks appear from nowhere, so they feel random and players cannot react to them.
+  why: A pose against the direction of the strike stores visible energy and tells the viewer where to look.
+  use_when:
+    - Attacks feel weightless or sudden
+    - Enemy attacks feel unfair
+  avoid_when:
+    - Extra frames on a player's own move would add input delay
+  how:
+    - Draw one clear pose opposite to the strike and check it as a black silhouette.
+    - Ease into the pose and leave it fast, so most of the time is spent on the wind-up.
+    - For player attacks, overlap the wind-up with frames that already exist instead of adding delay.
+    - For enemies, scale the wind-up with danger and pair it with a sound.
+  engines:
+    Godot: Author it in AnimationPlayer and enable the hit area from a method track on the contact frame.
+    Unity: Use an animation event on the contact frame to enable the hit collider.
+    Unreal Engine: Use an anim notify state for the active window inside a montage.
+    Bevy: Drive the clip time in a system and send an event at the contact time.
+    Three.js: Compare AnimationAction.time with the contact time each frame.
+  performance: None beyond the animation itself.
+  accessibility: Signal danger with shape and sound as well as colour. Allow longer wind-ups in an assist setting.
+  evaluate: Hide the final frames and ask players to name the direction of the attack.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Pull the weapon opposite the strike within the existing windup. Compare two silhouettes
+    before contact.
+  checks:
+    - Can players predict direction with the final frames hidden?
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.hit-stop
+      - gaming.game-feel.animation-cancellation
+  sources: []
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.game-feel.camera-framing
+  type: technique
+  name: Camera framing
+  summary: Place the camera so the player sees what matters next, not only the character.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - camera shows wrong thing
+    - cannot see enemies
+    - look ahead camera
+    - camera feels bad
+  tags:
+    - camera
+  problem: Threats and goals sit outside the view, so the player reacts late.
+  why: Good framing gives information early, which makes the game feel fair.
+  use_when:
+    - Players are hit from off screen
+    - Platform landings are not visible
+  avoid_when:
+    - Frequent reframing would make aiming harder
+  how:
+    - Shift the view towards movement or aim direction.
+    - Frame a weighted group of the player and nearby threats, with limits.
+    - Avoid walls by pulling in quickly and moving out slowly.
+  engines:
+    Godot: Use drag margins and offset on Camera2D, or SpringArm3D.
+    Unity: Use Cinemachine target groups and deoccluder.
+    Unreal Engine: Use the spring arm and camera modifiers.
+    Bevy: Compute a target from several entities, then smooth towards it.
+    Three.js: Compute a bounding sphere of the targets and fit the camera.
+  performance: Collision rays are cheap for one camera.
+  accessibility: Offer distance and motion options.
+  evaluate: Count hits taken from enemies that were off screen, before and after.
+  checks:
+    - The camera never ends up inside geometry.
+    - Landing spots are visible before the jump.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.camera-lag
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.camera-lag
+  type: technique
+  name: Camera lag
+  summary: Let the camera follow a moment behind the character so changes of direction are visible.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - camera follow feels rigid
+    - smooth camera follow
+    - camera smoothing
+  tags:
+    - camera
+    - movement
+  problem: A camera locked to the character hides acceleration, so movement feels static.
+  why: The changing distance between camera and character shows speed.
+  use_when:
+    - Movement feels flat although the character is fast
+  avoid_when:
+    - Aiming needs a fixed view
+    - The character could leave the screen
+  how:
+    - Move the camera a fraction of the remaining distance each frame, using a formula that does not depend on frame
+      rate, such as 1 - exp(-speed * delta).
+    - Use separate speeds for horizontal and vertical movement.
+    - Cap the distance and snap after teleports.
+  engines:
+    Godot: Use position_smoothing_enabled on Camera2D, or interpolate a Camera3D rig.
+    Unity: Use Cinemachine damping.
+    Unreal Engine: Enable camera lag on the spring arm and set a maximum distance.
+    Bevy: Interpolate the camera after movement systems have run.
+    Three.js: Use MathUtils.damp on the camera rig.
+  performance: Negligible.
+  accessibility: Keep it gentle and provide an option to reduce camera motion.
+  evaluate: Record a run, a stop and a turn at 30 and 120 frames per second. The camera path should match.
+  checks:
+    - The path is the same at two frame rates.
+    - The character stays on screen at top speed.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.camera-framing
+      - gaming.game-feel.dynamic-field-of-view
+  sources:
+    - url: https://threejs.org/docs/#api/en/math/MathUtils
+      title: Three.js MathUtils
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.game-feel.combat-game-feel
+  type: technique
+  name: Combat game feel
+  summary: Compare the same 10-damage strike with feedback layers switched on individually.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - my game feels stiff
+    - attack animation lacks impact
+    - character attacks feel like they have no weight
+    - make combat feel powerful
+    - juicy game
+    - game feel
+    - hits feel weak
+    - combat feels weak
+    - attacks have no weight
+    - hits feel weak weightless juicy combat impact punch
+  tags:
+    - gaming
+    - combat
+    - feedback
+  problem: Attacks work correctly but feel weak, stiff or weightless, and it is unclear which effect to add.
+  why: Weight comes from several small signals agreeing on one moment. Adding them one at a time shows which ones
+    matter.
+  use_when:
+    - Combat feels weak and you do not know where to start
+  avoid_when:
+    - Hit detection or input delay is broken. Fix those first
+  how:
+    - Record one attack and fix any delay between contact and response.
+    - Add anticipation, hit stop and layered sound first. These three usually change the most for the least work.
+    - Add knockback and a motion trail only if the hit is still hard to read.
+    - Use screen shake, particles and slow motion sparingly, for heavy hits.
+    - Remove any layer that testers do not notice.
+  performance: Low if effects are pooled. Check overdraw from particles and trails.
+  accessibility: Provide one feedback strength setting that scales shake, flashes and slow motion.
+  evaluate: Show clips with the same damage and different layers in random order. Keep the layers that change people's
+    answers.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Record identical swings. Add anticipation, motion trail, hit stop, squash and stretch,
+    screen shake, particles, layered sound, cosmetic knockback and finishing slow motion in sequence. Keep only
+    layers that improve recognition. Supply a reduced-motion preset.
+  checks:
+    - Compare blind clips. Health drops exactly 10 once. Input and collision timing match.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.anticipation
+      - gaming.game-feel.hit-stop
+      - gaming.game-feel.layered-sound
+      - gaming.game-feel.knockback
+      - gaming.game-feel.motion-trail
+      - gaming.game-feel.squash-and-stretch
+      - gaming.game-feel.screen-shake
+      - gaming.game-feel.impact-particles
+      - gaming.game-feel.finishing-slow-motion
+  sources: []
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.controller-feedback
+  type: technique
+  name: Controller feedback
+  summary: Use short vibration patterns that match what happens on screen.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - rumble
+    - haptics
+    - vibration
+    - phone vibration in game
+  tags:
+    - input
+    - feedback
+  problem: Events are seen and heard but not felt.
+  why: Touch arrives with sight and sound and confirms the event.
+  use_when:
+    - Impacts and engines should be felt
+  avoid_when:
+    - Constant vibration would tire the hands or drain a phone
+  how:
+    - Define a few patterns such as light, heavy and warning.
+    - Keep hits under about 150 ms and stop vibration on pause.
+    - Match strength to the event and never vibrate for everything.
+  engines:
+    Godot: Use Input.start_joy_vibration, or vibrate_handheld on phones.
+    Unity: Use Gamepad.SetMotorSpeeds and ResetHaptics.
+    Unreal Engine: Use force feedback effect assets.
+    Bevy: Send gamepad rumble requests.
+    Three.js: Use the Gamepad vibrationActuator where the browser supports it.
+  performance: Uses battery on phones and wireless pads.
+  accessibility: Always provide an off switch and never use vibration as the only signal.
+  evaluate: Ask players to tell light from heavy hits with the sound off.
+  checks:
+    - Vibration stops on pause, disconnect and quit.
+    - The game is fully playable with it off.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.layered-sound
+  sources:
+    - url: https://developer.mozilla.org/en-US/docs/Web/API/Gamepad/vibrationActuator
+      title: MDN vibrationActuator
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.game-feel.coyote-time
+  type: technique
+  name: Coyote time
+  summary: A short grace period allows a jump after leaving a ledge.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - jump does not register at edge
+    - missed jump on ledge
+    - game feels unfair
+    - jump ledge missed late platformer
+  tags:
+    - gaming
+    - movement
+    - input
+  problem: Players press jump just after leaving a ledge, and the game ignores them.
+  why: People judge the edge by eye and are often a few frames late. A short grace period matches what they meant.
+  use_when:
+    - Players say jumps are eaten
+    - Platforming feels unfair
+  avoid_when:
+    - The player dropped on purpose or was knocked off
+  how:
+    - Store the last time the character was grounded.
+    - Allow a jump while less than about 80 to 120 ms have passed, and clear the timer when used.
+    - Skip it after a jump, a deliberate drop or a knockback.
+  engines:
+    Godot: Check is_on_floor in _physics_process and count down a variable.
+    Unity: Count down in Update from the grounded check used by your controller.
+    Unreal Engine: Override CanJumpInternal, or use a short timer after walking off a ledge.
+    Bevy: Keep a Timer component and tick it in the fixed schedule.
+    Three.js: Count down with a fixed-step simulation.
+  performance: None.
+  accessibility: Expose a longer window as an assist option.
+  evaluate: Log how many failed jumps were pressed within 150 ms of leaving a ledge, before and after.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} compare a 90 ms grace period with queued jump input before landing. Consume each request
+    once and exclude intentional drops.
+  checks:
+    - Test just inside and outside each window at two frame rates.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.input-buffering
+  sources:
+    - url: https://docs.godotengine.org/en/stable/classes/class_characterbody2d.html
+      title: Godot CharacterBody2D
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.game-feel.dynamic-field-of-view
+  type: technique
+  name: Dynamic field of view
+  summary: Widen the view slightly at high speed and narrow it for focus.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - sprint does not feel fast
+    - sense of speed
+    - fov kick
+    - racing game feels slow
+  tags:
+    - camera
+    - movement
+  problem: Sprinting, driving or dashing does not feel fast.
+  why: A wider view makes objects at the edge move faster across the screen.
+  use_when:
+    - Speed is not felt
+  avoid_when:
+    - It would change aim sensitivity
+    - The player set a fixed field of view
+  how:
+    - Add 5 to 12 degrees at top speed, starting from the player's own setting.
+    - Ease in and out over about a quarter of a second.
+    - Drive it from real speed, not from the button.
+  engines:
+    Godot: Tween Camera3D.fov.
+    Unity: Change the Cinemachine lens field of view.
+    Unreal Engine: Interpolate the camera component's field of view.
+    Bevy: Change the fov of the perspective projection.
+    Three.js: Change camera.fov and call updateProjectionMatrix.
+  performance: A wider view can draw more objects.
+  accessibility: Offer an off switch, since changes in view can cause motion sickness.
+  evaluate: Ask players to rate speed for the same run with and without it.
+  checks:
+    - The value returns to the player's setting.
+    - Aim sensitivity stays the same.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.camera-lag
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.game-feel.environmental-feedback
+  type: technique
+  name: Environmental feedback
+  summary: Make the world react to the player with dust, bending grass, marks and moving props.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - world feels dead
+    - environment does not react
+    - footprints
+    - grass bending
+  tags:
+    - vfx
+    - world
+  problem: The world looks like a painted set because nothing reacts to the player.
+  why: Small reactions prove that the character is really in the place.
+  use_when:
+    - Levels feel lifeless
+  avoid_when:
+    - Reactions could be mistaken for something the player must act on
+  how:
+    - List the ten things players touch most, such as floors, doors, grass and crates.
+    - Give each one a cheap reaction in sound or motion.
+    - Fade marks out and keep them in a fixed pool.
+  engines:
+    Godot: Pass the player position to a shader global for grass, and use Decal nodes for marks.
+    Unity: Use shader globals and decal projectors.
+    Unreal Engine: Use physical materials, decals and render targets for trails.
+    Bevy: Send surface events and spawn pooled entities.
+    Three.js: Pass uniforms for grass and use a ring buffer of decals.
+  performance: Decals and transparency add overdraw. Set a budget per area.
+  accessibility: Do not hide required information in small ambient motion.
+  evaluate: Ask players to describe the place after two minutes and count the reactions they mention.
+  checks:
+    - The number of marks never exceeds the pool.
+    - Frame time holds in the busiest area.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.impact-particles
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.finishing-slow-motion
+  type: technique
+  name: Finishing slow motion
+  summary: A time stretch emphasizes the final strike.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - slow motion kill
+    - final blow effect
+    - last hit finisher slo mo
+  tags:
+    - gaming
+    - combat
+    - camera
+  problem: The decisive hit looks the same as every other hit.
+  why: Slowing one moment tells the player that something ended.
+  use_when:
+    - The end of a fight has no payoff
+  avoid_when:
+    - Multiplayer with a shared clock
+    - It would trigger more than once every few minutes
+  how:
+    - Trigger only after the defeat is confirmed.
+    - Ease down to about a quarter speed for under a second, then ease back.
+    - Drive the timer from real time so the slowdown cannot extend itself.
+    - Restore normal speed on pause, skip and scene change.
+  engines:
+    Godot: Set Engine.time_scale and create the restore timer with ignore_time_scale.
+    Unity: Set Time.timeScale, scale fixedDeltaTime with it and wait with WaitForSecondsRealtime.
+    Unreal Engine: Use global time dilation, or a replay camera in multiplayer.
+    Bevy: Call set_relative_speed on Time<Virtual> and time the restore with Time<Real>.
+    Three.js: Multiply the delta passed to the mixer and simulation.
+  performance: None, though slowed effects stay on screen longer.
+  accessibility: Allow it to be turned off. It can disorient players.
+  evaluate: Interrupt it with pause, skip and quit. Speed must be normal afterwards every time.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Retime a local replay after confirmed defeat. Restore speed on skip and interruption.
+  checks:
+    - Verify live simulation never slows.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.hit-stop
+      - gaming.game-feel.camera-framing
+  sources:
+    - url: https://docs.unity3d.com/ScriptReference/Time-timeScale.html
+      title: Unity Time.timeScale
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.foot-planting
+  type: technique
+  name: Foot planting
+  summary: Feet stay anchored during the contact phase.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - character feet are sliding
+    - foot sliding
+    - ice skating walk
+    - moonwalking animation
+    - feet sliding
+    - feet are sliding
+    - feet sliding walking stiff legs pair phisal
+  tags:
+    - gaming
+    - animation
+    - movement
+  problem: Feet slide across the ground while the character walks, turns or stops.
+  why: A foot that carries weight should not move. Any drift breaks the sense of contact.
+  use_when:
+    - Feet slide while walking
+    - Characters skate when they stop or turn
+  avoid_when:
+    - Distant characters where the cost is not visible
+  how:
+    - First match ground speed to the clip. Speed should equal stride length divided by step time.
+    - Use distance matching or root motion for starts, stops and turns.
+    - Lock the foot with inverse kinematics only while it is meant to be down, then blend out.
+  engines:
+    Godot: Match speed to an AnimationTree blend space, then add a skeleton modifier for the feet.
+    Unity: Use a blend tree driven by real speed, then OnAnimatorIK or Animation Rigging.
+    Unreal Engine: Use stride and distance matching, then a foot placement or Control Rig node.
+    Bevy: Match playback speed first. Foot IK needs custom work or a plugin.
+    Three.js: Set the action's timeScale from speed, then a two-bone solve for close characters.
+  performance: Ground probes per foot add up. Limit IK to characters near the camera.
+  accessibility: None specific.
+  evaluate: Draw a marker at each foot on contact and measure how far the foot moves before release.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Inspect {{project}} frame by frame. Compare root displacement to stride length before adding IK. Mark
+    heel strike and toe release. Blend foot locks only during stance.
+  checks:
+    - Scrub a turn and slope. Check for drift and knee pops.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.inverse-kinematics
+      - gaming.game-feel.animation-blending
+  sources:
+    - url: https://docs.unity3d.com/Manual/InverseKinematics.html
+  difficulty: advanced
+  verification_status: unverified
+
+- id: gaming.game-feel.hit-stop
+  type: technique
+  name: Hit stop
+  summary: A brief pause emphasizes contact.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - attacks feel weak
+    - impact freeze
+    - attack freeze
+    - hitstop
+    - impact punch weak combat attack
+  tags:
+    - gaming
+    - combat
+    - feedback
+  problem: Attacks land but feel weightless, because nothing on screen reacts at the moment of contact.
+  why: Players read a held frame as resistance. The pause also gives the eye time to register who was hit.
+  use_when:
+    - Attacks feel weightless
+    - Impacts are difficult to recognize
+    - Heavy and light attacks look the same
+  avoid_when:
+    - The pause would shift a shared or networked clock
+    - Hits arrive so often that the game would stutter
+  how:
+    - Trigger it from the confirmed hit event, not from the start of the swing.
+    - Hold only the attacker's and target's animation. Start around 40 ms for light hits and 70 ms for heavy ones,
+      then tune by eye.
+    - Keep reading input during the hold and apply it on release.
+    - Add a tiny shake to the target while it is held so the pause does not read as a dropped frame.
+  engines:
+    Godot: Set AnimationPlayer.speed_scale to 0 on both actors. Engine.time_scale also slows timers and physics,
+      so reserve it for single-player.
+    Unity: Set Animator.speed to 0 and restore it with an unscaled timer. Time.timeScale affects everything that
+      uses scaled time.
+    Unreal Engine: Use CustomTimeDilation on the two actors instead of global time dilation.
+    Bevy: Pause the relevant animation players. Time<Virtual> slows every system that reads it.
+    Three.js: Set timeScale on each actor's AnimationMixer action and keep the render loop running.
+  performance: Negligible. It changes a playback rate.
+  accessibility: Offer a feedback strength setting. Do not combine the hold with full-screen flashes.
+  evaluate: Record the same attack with holds of 0, 40 and 70 ms and the same damage. Ask players which hit harder
+    without telling them what changed.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Design impact feedback for {{project}}. Compare 0, 40 and 70 ms local visual holds. Keep network simulation
+    and input sampling active. Offer a low-motion version.
+  checks:
+    - Confirm one damage event and responsive input during the hold.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.anticipation
+      - gaming.game-feel.knockback
+      - gaming.game-feel.motion-trail
+    conflicts_with: []
+  sources:
+    - url: https://docs.godotengine.org/en/stable/classes/class_engine.html
+      title: Godot Engine class
+    - url: https://docs.unity3d.com/ScriptReference/Time-timeScale.html
+      title: Unity Time.timeScale
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.hud-damage-trail
+  type: technique
+  name: HUD damage trail
+  summary: A second fill trails the current health value.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - damage numbers
+    - damage indicators
+    - health bar feedback
+    - player does not notice damage
+    - health bar delayed loss overlay
+  tags:
+    - gaming
+    - interface
+    - feedback
+  problem: Health drops instantly, so players cannot see how much a hit cost.
+  why: The gap between the new value and the trailing bar shows the size of the loss.
+  use_when:
+    - Players miss that they were hit
+  avoid_when:
+    - The delay could be mistaken for remaining health
+  how:
+    - Update the main bar at once. Hold the second bar for about 300 ms, then shrink it.
+    - Merge rapid hits into one trail instead of restarting the wait.
+    - Add a directional marker when the attacker is off screen.
+  engines:
+    Godot: Stack two TextureProgressBar nodes and tween the back one.
+    Unity: Use two filled images, or a UI Toolkit element with a transition.
+    Unreal Engine: Drive two progress bars in a widget blueprint.
+    Three.js: Draw it in HTML over the canvas and animate a transform.
+  performance: Negligible. Avoid rebuilding interface layout every frame.
+  accessibility: Do not rely on red alone. Add a number, a shape or a sound.
+  evaluate: After a fight, ask players to estimate the largest hit they took.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Design {{project}} with immediate numeric updates and a trailing loss layer. Reset the trail on healing
+    and handle rapid hits without restarting a long delay.
+  checks:
+    - Check zero, full, healing and three rapid hits.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.layered-sound
+  sources:
+    - url: https://rive.app/
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.game-feel.impact-particles
+  type: technique
+  name: Impact particles
+  summary: A burst locates contact.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - hit sparks
+    - no visual effect on hit
+    - sparks dust debris
+  tags:
+    - gaming
+    - combat
+    - vfx
+  problem: Players cannot see exactly where a hit landed or what it hit.
+  why: A burst marks the contact point and its material in one glance.
+  use_when:
+    - Hits are hard to locate
+    - Different surfaces react the same way
+  avoid_when:
+    - Particles would cover enemy signals
+  how:
+    - Spawn a burst at the contact point, aimed along the surface normal.
+    - Choose the effect from the surface material, with one plain default.
+    - Reuse a pool and cap the number alive.
+  engines:
+    Godot: Use one-shot GPUParticles2D or 3D, with CPU particles for weak devices.
+    Unity: Use a pooled ParticleSystem and Emit, or VFX Graph for large counts.
+    Unreal Engine: Spawn a Niagara system chosen by physical material, with pooling enabled.
+    Bevy: Use a particle plugin that matches your Bevy version, or a small sprite system.
+    Three.js: Use Points or an InstancedMesh with a fixed maximum.
+  performance: Overdraw is the usual cost. Prefer a few large short-lived particles and profile repeated hits.
+  accessibility: Avoid bright full-screen flashes. Allow effects to be reduced.
+  evaluate: Pause on the contact frame and ask someone to point at the hit location.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Emit a pooled burst at the contact point along the surface normal. Select dust or sparks
+    by material.
+  checks:
+    - Profile repeated hits and keep enemy cues visible.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.hit-stop
+      - gaming.game-feel.environmental-feedback
+  sources: []
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.game-feel.input-buffering
+  type: technique
+  name: Input buffering
+  summary: Remember a button press for a few frames and use it as soon as the action becomes possible.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - controls feel unresponsive
+    - button press ignored
+    - inputs get dropped
+    - combo does not come out
+  tags:
+    - input
+    - movement
+    - combat
+  problem: Presses made slightly too early are thrown away, so the controls feel unresponsive.
+  why: People press ahead of time. Honouring the intent hides the timing gap between the hand and the animation.
+  use_when:
+    - Players say the controls drop inputs
+    - Landing jumps or combo chains feel strict
+  avoid_when:
+    - A late action would hurt the player
+    - such as an attack that fires long after the press
+  how:
+    - Store each press with a timestamp.
+    - When an action becomes available, use the newest press younger than about 100 to 150 ms.
+    - Consume the press once. Clear the buffer on damage, menus and scene changes.
+  engines:
+    Godot: Record presses in _unhandled_input and consume them in _physics_process.
+    Unity: Store the time in the Input System callback and check it in the state machine.
+    Unreal Engine: Store the last input tag and time, then check it in a notify that opens the combo window.
+    Bevy: Keep a small queue resource and drain it in the fixed schedule.
+    Three.js: Push keydown events to a queue read by the fixed-step loop.
+  performance: None.
+  accessibility: Offer a longer buffer as an assist option.
+  evaluate: Log presses that led to no action within 150 ms, before and after.
+  checks:
+    - One press never triggers two actions.
+    - The buffer is empty after a pause or scene change.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.coyote-time
+      - gaming.game-feel.animation-cancellation
+  sources:
+    - url: https://docs.godotengine.org/en/stable/tutorials/inputs/inputevent.html
+      title: Godot InputEvent
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.game-feel.inverse-kinematics
+  type: technique
+  name: Inverse kinematics
+  summary: Work out joint angles from where a hand or foot should end up.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - IK
+    - hand does not touch the object
+    - feet float on stairs
+    - feet go through floor
+  tags:
+    - animation
+  problem: Hands miss objects and feet float above or sink into uneven ground.
+  why: Authored clips cannot know the exact shape of the world. A small correction at run time closes the gap.
+  use_when:
+    - Feet float on slopes or stairs
+    - Hands must hold a moving object
+  avoid_when:
+    - The clip itself is wrong. Fix the animation first
+  how:
+    - Find the target with a ray or a socket on the object.
+    - Solve a two-bone chain for arms and legs, with a hint for the knee or elbow direction.
+    - Blend the weight in and out, and limit reach to avoid snapping.
+  engines:
+    Godot: Use the skeleton modifier nodes available in your 4.x version. Older SkeletonIK3D is deprecated.
+    Unity: Use the Animation Rigging package, or OnAnimatorIK for humanoids.
+    Unreal Engine: Use Two Bone IK or Control Rig nodes.
+    Bevy: Use a community plugin or a small two-bone solver.
+    Three.js: Use the CCDIKSolver add-on or a two-bone solver.
+  performance: Rays cost more than the solve. Update distant characters less often.
+  accessibility: None specific.
+  evaluate: Walk a staircase and a slope with foot targets drawn on screen.
+  checks:
+    - Knees and elbows never flip.
+    - Turning the weight to zero gives the original clip.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.foot-planting
+      - gaming.game-feel.animation-blending
+  sources:
+    - url: https://docs.unity3d.com/Manual/InverseKinematics.html
+      title: Unity inverse kinematics
+    - url: https://docs.godotengine.org/en/stable/classes/class_skeletonik3d.html
+      title: Godot SkeletonIK3D
+  difficulty: advanced
+  verification_status: unverified
+
+- id: gaming.game-feel.knockback
+  type: technique
+  name: Knockback
+  summary: The target visibly recoils away from the blow.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - enemy does not react to hit
+    - push enemy back
+    - recoil pushback
+  tags:
+    - gaming
+    - combat
+    - movement
+  problem: Enemies stand still when hit, so force does not seem to transfer.
+  why: Displacement in the direction of the strike shows that energy moved from one body to another.
+  use_when:
+    - Targets do not react to hits
+  avoid_when:
+    - Moving the target would break combos
+    - balance or level bounds
+  how:
+    - Decide whether it is cosmetic (visual child moves) or real (body moves). Treat real movement as a balance
+      change.
+    - Start fast and slow down quickly instead of moving at a constant speed.
+    - Use the attacker-to-target direction and stop at walls.
+  engines:
+    Godot: Add a decaying velocity to CharacterBody and call move_and_slide.
+    Unity: Use Rigidbody.AddForce in impulse mode, or a decaying velocity for character controllers.
+    Unreal Engine: Use LaunchCharacter, or root motion for authored reactions.
+    Bevy: Add an impulse through your physics plugin, or a decaying velocity component.
+    Three.js: Apply an impulse in the physics library and copy the result to the mesh.
+  performance: Negligible.
+  accessibility: Avoid moving the player's camera abruptly when the player is the one hit.
+  evaluate: Test against walls, ledges and groups. Damage must be applied once.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Prototype a visual offset that returns to the root. Treat actual displacement as a separate
+    balance change.
+  checks:
+    - Verify wall contacts and unchanged hitboxes.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.hit-stop
+      - gaming.game-feel.momentum
+  sources: []
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.game-feel.layered-sound
+  type: technique
+  name: Layered sound
+  summary: Transient, body and tail give a hit texture.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - hit sound is weak
+    - sound effects feel flat
+    - impact audio sfx
+  tags:
+    - gaming
+    - audio
+    - combat
+  problem: Hits sound thin, repetitive or late.
+  why: A sharp start marks timing, a low body gives weight and a tail describes the material.
+  use_when:
+    - Impacts sound thin
+    - The same sample repeats noticeably
+  avoid_when:
+    - Many simultaneous hits would mask speech or warnings
+  how:
+    - Combine three short layers, a transient, a body and a material tail.
+    - Trigger them on the confirmed hit frame and trim silence from the start of each file.
+    - Vary pitch and sample choice slightly on every hit.
+    - Limit how many copies can play together.
+  engines:
+    Godot: Use AudioStreamRandomizer and set max_polyphony on the player.
+    Unity: Use several PlayOneShot calls or an audio random container, with a mixer group limit.
+    Unreal Engine: Build it as a MetaSound or sound cue with a concurrency asset.
+    Bevy: Spawn several audio entities, or use an audio plugin that supports buses.
+    Three.js: Use Web Audio buffers scheduled on the same currentTime.
+  performance: Decode short effects ahead of time and limit voices.
+  accessibility: Pair important sounds with a visual signal. Provide separate volume controls.
+  evaluate: Compare at matched loudness with eyes closed. Listeners should tell a light hit from a heavy one.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Align a sharp attack and low thump to confirmed contact. Add a short material tail.
+    Limit concurrent voices.
+  checks:
+    - Compare at matched loudness and check clipping.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.hit-stop
+      - gaming.game-feel.controller-feedback
+  sources:
+    - url: https://docs.godotengine.org/en/stable/classes/class_audiostreamrandomizer.html
+      title: Godot AudioStreamRandomizer
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.momentum
+  type: technique
+  name: Momentum
+  summary: Give movement acceleration, deceleration and turn rules instead of instant speed.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - movement feels robotic
+    - character stops instantly
+    - movement feels floaty
+    - slippery controls
+  tags:
+    - movement
+  problem: The character starts and stops instantly, or slides as if on ice.
+  why: The time needed to change speed tells the player how heavy the character is.
+  use_when:
+    - Movement feels robotic or floaty
+  avoid_when:
+    - Exact grid or menu movement is wanted
+  how:
+    - Set separate values for speeding up, slowing down and turning around.
+    - Make slowing down and turning stronger than speeding up for a responsive feel.
+    - Use higher gravity while falling than while rising to remove floatiness.
+  engines:
+    Godot: Use move_toward on velocity in _physics_process.
+    Unity: Use Vector3.MoveTowards on velocity, or forces with drag.
+    Unreal Engine: Tune acceleration, braking and ground friction on Character Movement.
+    Bevy: Change a velocity component in the fixed schedule.
+    Three.js: Integrate velocity with a fixed time step.
+  performance: None.
+  accessibility: Offer toggles for holding buttons such as run.
+  evaluate: Measure time to full speed, time to stop and jump time, then compare them with a game you admire.
+  checks:
+    - Values are the same at two frame rates.
+    - The player can stop within one character width when that is the goal.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.squash-and-stretch
+      - gaming.game-feel.coyote-time
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.game-feel.motion-trail
+  type: technique
+  name: Motion trail
+  summary: A fading ribbon traces the weapon path.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - sword trail
+    - swing is hard to see
+    - weapon arc slash smear
+  tags:
+    - gaming
+    - combat
+    - vfx
+  problem: Fast weapons are only visible for one or two frames, so the arc of the swing is lost.
+  why: A fading shape fills the gap between frames and shows direction and speed.
+  use_when:
+    - Swings are too fast to read
+    - Projectiles vanish between frames
+  avoid_when:
+    - The trail would suggest more reach than the weapon has
+  how:
+    - Sample the base and the tip of the weapon each frame during the active part only.
+    - Build a ribbon from the samples and fade the oldest first, over about 80 to 150 ms.
+    - Clear the samples on teleport, scene cut and animation cancel.
+  engines:
+    Godot: Update an ImmediateMesh or ArrayMesh ribbon, or use GPUParticles3D trails.
+    Unity: Use a TrailRenderer for thin trails or a custom mesh for blade-wide ribbons. Call Clear after teleports.
+    Unreal Engine: Use a Niagara ribbon renderer driven by an anim notify state.
+    Bevy: Write a system that rebuilds a small mesh from stored positions.
+    Three.js: Update a BufferGeometry with a fixed vertex count.
+  performance: Cheap for a few actors. Transparent ribbons add overdraw, so cap the length and count.
+  accessibility: Keep contrast moderate and allow effects to be reduced.
+  evaluate: Compare a still from the middle of the swing with and without the trail. The arc should be readable
+    in one image.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Sample base and tip during the active swing. Fade older samples and clear on teleport.
+  checks:
+    - No ribbon bridges cuts or implies extra reach.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.anticipation
+      - gaming.game-feel.hit-stop
+  sources:
+    - url: https://docs.unity3d.com/ScriptReference/TrailRenderer.html
+      title: Unity TrailRenderer
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.motion-warping
+  type: technique
+  name: Motion warping
+  summary: Adjust the root movement of a clip so it ends exactly at a target.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - attack misses because of distance
+    - vault does not line up
+    - character snaps to ledge
+  tags:
+    - animation
+    - movement
+  problem: Vaults, climbs and melee attacks end in the wrong place because distances vary.
+  why: Spreading a small correction over the clip is far less visible than a snap at the end.
+  use_when:
+    - A clip must line up with a ledge or an enemy
+  avoid_when:
+    - The correction would be larger than the original movement
+  how:
+    - Mark the part of the clip in which adjustment is allowed, usually the wind-up.
+    - Work out the difference between the clip's end point and the target.
+    - Spread the difference over the marked frames and cap distance and turn.
+  engines:
+    Godot: Read root motion from AnimationTree and add the correction before moving the body.
+    Unity: Use Animator.MatchTarget for humanoid clips.
+    Unreal Engine: Use the Motion Warping plugin with warp targets.
+    Bevy: Write a system that adjusts root translation while the clip plays.
+    Three.js: Store the clip's root offset and add the scaled correction.
+  performance: Negligible.
+  accessibility: Generous target selection helps players with limited precision.
+  evaluate: Test at the shortest, normal and longest distances. No single frame should move much more than its neighbours.
+  checks:
+    - The character never passes through walls.
+    - The hit still fails when the target is out of range.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.animation-blending
+  sources:
+    - url: https://docs.unity3d.com/ScriptReference/Animator.MatchTarget.html
+      title: Unity Animator.MatchTarget
+  difficulty: advanced
+  verification_status: unverified
+
+- id: gaming.game-feel.recoil
+  type: technique
+  name: Recoil
+  summary: Push the weapon, arms and view back when a shot is fired, then recover.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - gun feels weak
+    - shooting feels bad
+    - weapon kick
+  tags:
+    - combat
+    - camera
+  problem: Shooting has no force because the weapon does not react.
+  why: The kick shows that each shot costs control, and the recovery sets the rhythm of fire.
+  use_when:
+    - Guns feel like laser pointers
+  avoid_when:
+    - The view kick would replace a skill-based aim model by accident
+  how:
+    - Separate the visual kick of the weapon model from the change to aim.
+    - Make the kick fast and the recovery slower.
+    - Use a repeatable pattern with small variation so players can learn it.
+  engines:
+    Godot: Animate the weapon node and add a decaying rotation to the camera rig.
+    Unity: Use a recoil transform between camera and weapon, or Cinemachine Impulse.
+    Unreal Engine: Use a procedural layer in the animation blueprint and add controller pitch for the aim part.
+    Bevy: Store recoil as a component that decays towards zero.
+    Three.js: Offset the weapon group that is a child of the camera.
+  performance: Negligible.
+  accessibility: Let players reduce view kick without changing accuracy.
+  evaluate: Empty a magazine at a wall and compare the shot pattern with the design.
+  checks:
+    - The view returns to the original aim when that is the design.
+    - Fire rate does not depend on frame rate.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.screen-shake
+      - gaming.game-feel.controller-feedback
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.screen-shake
+  type: technique
+  name: Screen shake
+  summary: A short camera impulse marks contact.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - camera shake
+    - explosion has no impact
+    - camera kick
+  tags:
+    - gaming
+    - camera
+    - feedback
+  problem: Large events have no physical effect on the view.
+  why: Moving the camera implies that the force reached the viewer.
+  use_when:
+    - Explosions and heavy landings feel small
+  avoid_when:
+    - Precise aiming is in progress
+    - The event is routine and happens many times a second
+  how:
+    - Keep one value between 0 and 1 for intensity. Events add to it and it decays over time.
+    - Offset the camera by smooth noise multiplied by the square of that value.
+    - Prefer a kick along the direction of the hit over random movement.
+    - Leave the interface and the aim direction unaffected.
+  engines:
+    Godot: Change Camera2D.offset, or h_offset and v_offset on Camera3D, using FastNoiseLite.
+    Unity: Use Cinemachine Impulse, or offset a camera child transform.
+    Unreal Engine: Use a camera shake class with a falloff radius.
+    Bevy: Offset the camera transform after the follow system runs and undo it before the next follow step.
+    Three.js: Add the offset to a parent group of the camera.
+  performance: Negligible.
+  accessibility: Provide a slider that reaches zero. Shake can cause nausea, so rotation should stay small.
+  evaluate: Play for five minutes with several events overlapping. Aim error should not rise compared with shake
+    off.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Apply a damped directional offset to the view only. Cap overlapping impulses and offer
+    zero shake.
+  checks:
+    - HUD stays fixed and aim remains stable.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.camera-lag
+      - gaming.game-feel.controller-feedback
+  sources:
+    - url: https://docs.godotengine.org/en/stable/classes/class_camera2d.html
+      title: Godot Camera2D
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.game-feel.secondary-motion
+  type: technique
+  name: Secondary motion
+  summary: Let hair, cloth, tails and gear follow the body with a small delay.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - character looks stiff
+    - hair does not move
+    - cloth physics
+    - follow through
+  tags:
+    - animation
+  problem: Loose parts move rigidly with the body, so the character looks like a toy.
+  why: Parts that lag and settle later show weight and speed.
+  use_when:
+    - Characters look stiff although the main animation is good
+  avoid_when:
+    - The part must stay readable
+    - such as a weapon tip
+  how:
+    - Attach a spring to each loose bone and let it follow its rest pose.
+    - Limit angles and add simple collision with the body.
+    - Reset the springs after teleports.
+  engines:
+    Godot: Use SpringBoneSimulator3D where your version has it, or a custom modifier.
+    Unity: Use Animation Rigging damped transforms, cloth, or a spring-bone package.
+    Unreal Engine: Use the AnimDynamics or RigidBody node.
+    Bevy: Write a small spring system over bone transforms.
+    Three.js: Update bone rotations with a spring after the mixer runs.
+  performance: Cost grows with the number of chains. Turn it off at a distance.
+  accessibility: None specific.
+  evaluate: Compare a sudden stop with and without it. Loose parts should settle within about half a second.
+  checks:
+    - Nothing explodes after a frame spike.
+    - Parts do not pass through the body in common poses.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.squash-and-stretch
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.game-feel.squash-and-stretch
+  type: technique
+  name: Squash and stretch
+  summary: A brief shape change conveys weight.
+  category: gaming
+  subcategory: game-feel
+  aliases:
+    - stiff character
+    - objects feel rigid
+    - jelly bounce
+    - rubbery deformation
+  tags:
+    - gaming
+    - animation
+    - movement
+  problem: Characters and objects look like rigid props when they jump, land or get hit.
+  why: Changing shape while keeping volume shows weight and flexibility.
+  use_when:
+    - Movement looks stiff
+    - Landings have no weight
+  avoid_when:
+    - Realistic hard materials such as metal or stone
+  how:
+    - Scale along the direction of motion and scale the other axes down so the volume looks constant.
+    - Apply it to the visual node only. Leave colliders alone.
+    - Return with a short damped spring and always reset on interruption.
+  engines:
+    Godot: Tween the scale of the sprite or mesh child, never of the CharacterBody.
+    Unity: Scale a child transform, not the object that holds the collider.
+    Unreal Engine: Use a material offset, a root scale in the animation blueprint, or a morph target.
+    Bevy: Animate Transform.scale on a child entity.
+    Three.js: Animate object.scale on a wrapper group.
+  performance: Negligible.
+  accessibility: Subtle amounts are safe. Avoid constant wobble on interface elements that people need to read.
+  evaluate: Compare landing clips at normal and quarter speed. The shape should recover before the next input.
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: For {{project}} — Compress the visible target along impact, expand across it and settle. Keep colliders
+    unchanged.
+  checks:
+    - Compare silhouette and verify scale resets on interruption.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.game-feel.secondary-motion
+      - gaming.game-feel.momentum
+  sources: []
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.world.greyboxing
+  type: technique
+  name: Greyboxing
+  summary: Build a level from plain blocks to test size, flow and sight lines before art.
+  category: gaming
+  subcategory: level-design
+  aliases:
+    - blockout
+    - level feels empty
+    - level layout
+    - how to design a level
+  tags:
+    - level-design
+  problem: Levels look good but are confusing or the wrong size to play.
+  why: Plain shapes are quick to change, so mistakes are cheap.
+  use_when:
+    - Starting a new level
+  avoid_when:
+    - The art itself is the experience
+  how:
+    - Fix the character's height, jump and speed first and build to those measurements.
+    - Place the goal, landmarks and cover.
+    - Play it at once and move blocks until routes are clear.
+    - Use light and contrast to guide the eye.
+  evaluate: Ask someone to find the exit without help and record the time and wrong turns.
+  checks:
+    - Every gap and height matches the movement values.
+  relations:
+    works_with:
+      - project.ldtk
+      - project.tiled
+    related_to:
+      - gaming.design.playtesting
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.multiplayer.client-side-prediction
+  type: technique
+  name: Client-side prediction
+  summary: Move the local player at once and correct later when the server answers.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - multiplayer input lag
+    - online game feels delayed
+    - rubber banding
+    - player movement delay online
+  tags:
+    - networking
+  problem: Every action waits for the server, so an online game feels slow.
+  why: The client usually guesses right, so the wait disappears. The server stays in charge.
+  use_when:
+    - Players control a character in real time over the internet
+  avoid_when:
+    - Turn-based games
+    - where waiting is acceptable
+  how:
+    - Number each input and send it to the server.
+    - Apply the input locally with the same movement code the server uses.
+    - When the server's state arrives, reset to it and replay inputs it has not seen.
+    - Smooth small corrections visually instead of snapping.
+  engines:
+    Godot: Build it on MultiplayerAPI. Prediction is not built in.
+    Unity: Netcode for Entities has prediction. Netcode for GameObjects offers partial support, so check your version.
+    Unreal Engine: Character Movement predicts by default.
+    Bevy: Lightyear offers prediction and rollback.
+    Three.js: Write it on top of WebSocket or WebRTC messages.
+  performance: Replaying inputs repeats simulation work. Keep movement code cheap.
+  accessibility: Explain connection problems in text, not only with an icon.
+  evaluate: Test with 50, 150 and 300 ms of added delay and 2 percent packet loss. Log the size of corrections.
+  checks:
+    - The server decides health, score and inventory.
+    - A changed client cannot move faster than allowed.
+  compatible_with:
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Godot
+  relations:
+    related_to:
+      - gaming.multiplayer.interest-management
+    works_with:
+      - project.lightyear
+      - project.ggpo
+  sources:
+    - url: https://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html
+      title: Fast-paced multiplayer by Gabriel Gambetta
+  difficulty: advanced
+  verification_status: unverified
+
+- id: gaming.multiplayer.interest-management
+  type: technique
+  name: Interest management
+  summary: Send each player only the objects that matter to them.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - too much network traffic
+    - multiplayer bandwidth
+    - many players lag
+    - wallhack prevention
+  tags:
+    - networking
+    - optimization
+  problem: Traffic grows quickly because every client receives every object.
+  why: Most objects are too far away or hidden to matter. Leaving them out saves data and hides secrets.
+  use_when:
+    - Large maps or many players
+    - Mobile data is limited
+  avoid_when:
+    - A small arena where everyone sees everything
+  how:
+    - Divide the world into cells and subscribe each player to nearby ones.
+    - Update distant objects less often.
+    - Add a margin so objects do not flicker at the border.
+  performance: Trades server work for bandwidth. Measure both.
+  evaluate: Record bytes per second for each client at 10, 50 and 100 players.
+  checks:
+    - Objects appear before they come into view.
+    - Hidden opponents are not sent to the client.
+  compatible_with:
+    - Unity
+    - Unreal Engine
+    - Godot
+  relations:
+    related_to:
+      - gaming.multiplayer.client-side-prediction
+    works_with:
+      - project.mirror
+      - project.colyseus
+  difficulty: advanced
+  verification_status: unverified
+
+- id: gaming.multiplayer.skill-based-matchmaking
+  type: technique
+  name: Skill-based matchmaking
+  summary: Group players of similar strength while keeping waiting time and delay acceptable.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - matches are unfair
+    - matchmaking system
+    - ranked mode
+    - elo
+  tags:
+    - networking
+    - design
+  problem: New players meet experts and leave, or good matches take too long to find.
+  why: Close games keep both sides interested, but only if a match starts soon.
+  use_when:
+    - Competitive modes with enough players
+  avoid_when:
+    - Small populations
+    - where bots or lobbies work better
+  how:
+    - Rate players with a system that also stores uncertainty.
+    - Start with a narrow search and widen it as the wait grows.
+    - Filter by region and measured delay before skill.
+    - Decide how parties are rated.
+  evaluate: Track the share of close matches, the median and 95th percentile wait, and how many players quit after
+    a loss.
+  checks:
+    - Nobody waits forever.
+    - Rating changes are explained to players.
+  relations:
+    works_with:
+      - project.nakama
+      - project.open-match
+  difficulty: advanced
+  verification_status: unverified
+
+- id: gaming.optimization.draw-call-batching
+  type: technique
+  name: Draw call batching
+  summary: Draw many similar objects with few instructions to the graphics card.
+  category: gaming
+  subcategory: optimization
+  aliases:
+    - too many draw calls
+    - many objects slow
+    - gpu instancing
+    - texture atlas
+  tags:
+    - performance
+    - rendering
+  problem: The processor spends the frame telling the graphics card what to draw.
+  why: Each change of mesh or material has a cost. Grouping avoids most of the changes.
+  use_when:
+    - Hundreds of similar objects are visible
+    - The processor limits the frame
+  avoid_when:
+    - The graphics card is the limit. Batching will not help
+  how:
+    - Share materials and combine textures into atlases.
+    - Use instancing for repeated meshes.
+    - Merge static objects by area so hidden areas can still be skipped.
+  engines:
+    Godot: Use MultiMeshInstance.
+    Unity: Use the SRP Batcher and GPU instancing.
+    Unreal Engine: Use instanced static meshes or Nanite where supported.
+    Bevy: Matching meshes and materials are batched automatically.
+    Three.js: Use InstancedMesh or BatchedMesh.
+  evaluate: Compare draw calls and processor frame time from the same camera position.
+  checks:
+    - Frame time fell, not only the draw call count.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.optimization.frame-budget
+  sources:
+    - url: https://threejs.org/docs/#api/en/objects/InstancedMesh
+      title: Three.js InstancedMesh
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.optimization.frame-budget
+  type: technique
+  name: Frame budget
+  summary: Give rendering, physics, scripts and everything else a fixed share of each frame.
+  category: gaming
+  subcategory: optimization
+  aliases:
+    - game is laggy
+    - low fps
+    - fps drops
+    - optimize mobile game
+    - game performance on phone
+  tags:
+    - performance
+    - mobile
+  problem: The game stutters and nobody knows which part is responsible.
+  why: 60 frames per second leaves 16.7 ms and 30 leaves 33.3 ms. A budget turns a vague problem into a number per
+    system.
+  use_when:
+    - Frame rate drops
+    - Work on a mobile version starts
+  avoid_when:
+    - There is nothing to measure yet
+  how:
+    - Pick the weakest device you support and measure there, in a release build.
+    - Record processor time and graphics time separately to see which one limits you.
+    - Set a budget per system and leave about a fifth free on phones for heat.
+    - Fix the largest overrun first and measure again.
+  engines:
+    Godot: Use the profiler, visual profiler and monitors.
+    Unity: Use the Profiler and Frame Debugger on the device.
+    Unreal Engine: Use stat unit and Unreal Insights.
+    Bevy: Enable Tracy tracing.
+    Three.js: Read renderer.info and use the browser's performance panel.
+  evaluate: Report the median and the slowest one percent of frames over the same two-minute route.
+  checks:
+    - Numbers come from a device, not from the editor.
+    - A ten-minute run shows no slowdown from heat.
+  compatible_with:
+    - Godot
+    - Unity
+    - Unreal Engine
+    - Bevy
+    - Three.js
+  relations:
+    related_to:
+      - gaming.optimization.draw-call-batching
+      - gaming.optimization.level-of-detail
+    works_with:
+      - project.tracy
+      - project.renderdoc
+  difficulty: intermediate
+  verification_status: unverified
+
+- id: gaming.optimization.level-of-detail
+  type: technique
+  name: Level of detail
+  summary: Distant objects can use cheaper representations.
+  category: gaming
+  subcategory: optimization
+  aliases:
+    - glb low fps gpu mesh heavy
+  tags:
+    - 3d
+  problem: 'People describe this as: glb low fps gpu mesh heavy.'
+  variables:
+    project: Your task, project or scene in one or two sentences
+  prompt: Profile {{project}} by mesh, textures and draw calls. Compare three detail levels at fixed camera distances.
+    Preserve outline and material boundaries.
+  checks:
+    - Record frame time, memory and visible popping during a camera sweep.
+  relations:
+    works_with:
+      - project.meshoptimizer
+      - project.gltf-transform
+  sources:
+    - url: https://gltf-transform.dev/
+  verification_status: unverified
+
+- id: gaming.optimization.object-pooling
+  type: technique
+  name: Object pooling
+  summary: Reuse bullets, particles and enemies instead of creating and destroying them.
+  category: gaming
+  subcategory: optimization
+  aliases:
+    - game stutters when shooting
+    - garbage collection spikes
+    - spawning causes lag
+  tags:
+    - performance
+  problem: The game hitches when many objects appear or disappear.
+  why: Creating objects costs memory work, and cleaning up can pause the game.
+  use_when:
+    - Many short-lived objects are spawned
+  avoid_when:
+    - Objects are rare. A pool adds state that must be reset
+  how:
+    - Create a fixed number during loading.
+    - Hand out inactive ones and return them when finished.
+    - Reset every field on reuse and decide what happens when the pool is empty.
+  engines:
+    Godot: Often unnecessary in GDScript, which counts references. Measure first.
+    Unity: Use UnityEngine.Pool.ObjectPool.
+    Unreal Engine: Enable pooling for Niagara, and pool actors by hand.
+    Three.js: Reuse meshes and avoid creating vectors in the loop.
+  evaluate: Compare the slowest one percent of frames during heavy fire.
+  checks:
+    - Reused objects carry no old state.
+  compatible_with:
+    - Unity
+    - Unreal Engine
+    - Three.js
+    - Godot
+  relations:
+    related_to:
+      - gaming.optimization.frame-budget
+      - gaming.game-feel.impact-particles
+  difficulty: beginner
+  verification_status: unverified
+
+- id: gaming.world.seeded-generation
+  type: technique
+  name: Seeded generation
+  summary: Generate worlds from a number so that the same number always gives the same world.
+  category: gaming
+  subcategory: procedural
+  aliases:
+    - procedural world
+    - random level generator
+    - infinite terrain
+    - minecraft world generation
+  tags:
+    - procedural
+  problem: Random levels cannot be repeated, shared or debugged.
+  why: A fixed seed makes a random process repeatable.
+  use_when:
+    - Large or replayable worlds
+    - Players share worlds
+  avoid_when:
+    - A few hand-made levels would be better
+  how:
+    - Derive a separate seed for each region and system from the world seed.
+    - Use noise for terrain and rules for places that matter.
+    - Check every result for a path to the goal and retry with a new seed.
+    - Store the seed and generator version in the save file.
+  evaluate: Generate a thousand worlds and report how many fail the checks.
+  checks:
+    - The same seed gives the same world on two devices.
+    - Every world can be completed.
+  relations:
+    works_with:
+      - project.fastnoiselite
+      - project.wavefunctioncollapse
+  difficulty: intermediate
+  verification_status: unverified
