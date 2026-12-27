@@ -20,7 +20,14 @@ gfx: graphics
 sfx: sound effect
 vfx: visual effect
 stt: speech recognition
-tts: text to speech
+tts: speech synthesis
+# The order matters in these. Without them, both directions would give the same results.
+speech to text: speech recognition
+voice to text: speech recognition
+audio to text: speech recognition
+text to speech: speech synthesis
+text to voice: speech synthesis
+text to audio: speech synthesis
 ocr: optical character recognition
 laggy: lag slow
 sluggish: slow
@@ -31,6 +38,8 @@ low-cost: low cost free
 budget: low cost
 phone: mobile
 smartphone: mobile
+iphone: ios mobile
+ipad: ios mobile
 notebook pc: laptop
 macbook: macbook mac apple silicon
 mac: mac apple

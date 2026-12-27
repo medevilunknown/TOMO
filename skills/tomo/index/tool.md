@@ -2,6 +2,7 @@
 
 project.abtop | abtop | Live terminal view of running coding agents, their context and limits. | monitor running agents, top for ai agents
 project.act | act | Runs GitHub Actions workflows on a local machine. | test github actions locally
+project.actionlint | actionlint | Finds mistakes in GitHub Actions workflow files. | check github actions file, github workflow error
 project.activepieces | activepieces | Open source workflow automation. | automation open source
 project.agent-orchestrator | Agent Orchestrator | Plans work, gives each part to an agent and follows it to a pull request. | fleet of coding agents
 project.agones | agones | Runs dedicated game servers on Kubernetes. | host game servers
@@ -29,6 +30,8 @@ project.cal-diy | Cal.diy | Open source scheduling. | calendly alternative
 project.caveman | caveman | Skill that makes an agent answer in very few words. | agent talks too much, shorter answers from ai, terse replies
 project.cc-sdd | cc-sdd | Skills that turn an approved specification into longer independent work with reviews. | spec to implementation agent
 project.ccusage | ccusage | Shows how many tokens coding agents used per day, session or month from local logs. | how much did claude code cost, token usage report
+project.centrifugo | Centrifugo | Separate server that sends live updates to many users from any backend language. | live updates for many users, pusher alternative
+project.changesets | Changesets | Collects notes for each change and updates versions and changelogs. | changelog for monorepo, manage package versions
 project.chroma | chroma | Embedding database for prototypes and applications. | simple vector store
 project.claude-code | Claude Code | Anthropic's agentic coding tool for the terminal, IDE and web. | claude code cli
 project.claude-code-router | Claude Code Router | Local gateway that sends coding agent requests to the models you choose. | use another model with claude code, switch model automatically
@@ -54,6 +57,7 @@ project.crush | Crush | Coding agent with a polished terminal interface and a ch
 project.d2 | d2 | Declarative diagram language. | text to diagram
 project.dagster | dagster | Orchestrates data pipelines. | data pipeline scheduler
 project.dbt | dbt | Transforms data in warehouses with tested SQL. | sql transformations
+project.decap-cms | Decap CMS | Editing page that saves content as files in your Git repository. | cms for static site, edit website content in git, netlify cms
 project.deepcode | DeepCode | Open coding agent that edits, runs tests and continues interrupted tasks. | resume interrupted coding task
 project.deepseek-harness | DeepSeek Harness | Open agent harness from DeepSeek in which every part is a plugin. | dsh, deepseek coding agent
 project.dependency-cruiser | dependency-cruiser | Validates and visualizes dependencies in JavaScript projects. | enforce architecture, dependency graph
@@ -68,6 +72,7 @@ project.effekseer | Effekseer | Particle effect editor with game engine runtimes
 project.emdash | Emdash | Desktop app for running coding agents side by side and reviewing their changes. | parallel agents desktop app
 project.excalidraw | excalidraw | Whiteboard with a hand-drawn look. | sketch diagram, whiteboard
 project.exo | exo | Runs models across several everyday devices. | cluster macs, split model over devices
+project.fastlane | fastlane | Automates building, signing and sending iOS and Android apps to the stores. | publish app to app store, upload to testflight, release app to google play, app store screenshots
 project.fastsh | fastsh | Windows program that makes the many small commands of coding agents start faster. | coding agent slow on windows
 project.ffmpeg | FFmpeg | Mirror of the standard tool for converting and processing media. | convert video, trim video
 project.firecrawl | firecrawl | Turns websites into clean Markdown or structured data for models. | website to markdown, crawl site for ai
@@ -76,11 +81,13 @@ project.freehand | Freehand | Research harness that gives a strong model one she
 project.garak | garak | Scanner for weaknesses in language models. | test llm for prompt injection
 project.gastown | Gas Town | Workspace manager for many agents with lasting records of their work. | manage twenty agents
 project.gemini-cli | Gemini CLI | Google's open source terminal agent for Gemini models. | gemini terminal
+project.ghost | Ghost | Publishing platform for blogs and newsletters with paid members. | start a blog, blog with paid subscribers, substack alternative
 project.gitingest | gitingest | Turns a Git repository into a text digest for prompts. | github repo to prompt
 project.gitleaks | gitleaks | Finds secrets committed to Git repositories. | leaked api key, scan secrets
 project.gitnexus | GitNexus | Indexes code into a graph of symbols, calls and flows for coding agents. | call graph for agents
 project.gltf-transform | glTF-Transform | Optimizes and edits glTF files. | glb too big, compress 3d model
 project.goose | goose | Extensible local agent with desktop and command line versions. | block goose, local agent
+project.gotenberg | Gotenberg | Server that turns web pages and Office files into PDF. | word to pdf, convert office files to pdf, pdf api
 project.gpt-researcher | gpt-researcher | Agent that searches sources and writes reports. | deep research agent
 project.gpt4all | gpt4all | Desktop app for running models locally on ordinary computers. | local chatbot cpu
 project.grafana | grafana | Dashboards and alerts for metrics, logs and traces. | monitoring dashboard
@@ -98,12 +105,14 @@ project.invokeai | InvokeAI | Creative studio for image models with canvas and w
 project.jabref | jabref | BibTeX reference manager. | bibtex
 project.jan | jan | Offline desktop chat app for local models. | offline chatgpt desktop
 project.jcode | jcode | Fast coding agent in Rust for running several agents at the same time. | rust coding agent
+project.jitsi-meet | Jitsi Meet | Complete video meeting app that you can host or place in a page. | zoom alternative, video meeting, embed video conference
 project.jj | jj | Git-compatible version control system. | jujutsu, easier git
 project.joern | joern | Analyzes code as a queryable graph. | code property graph
 project.jscodeshift | jscodeshift | Runs codemods over many JavaScript files. | javascript codemod
 project.julia | julia | Language for numerical computing. | julia language
 project.jupyterlab | jupyterlab | Interactive notebook environment. | jupyter
 project.k6 | k6 | Load testing scripted in JavaScript. | load test, how many users can my app handle
+project.kafka | Apache Kafka | Stores and passes on large streams of events for many readers. | event streaming, process millions of events, kafka
 project.kdenlive | Kdenlive | Free video editor from KDE. | linux video editor
 project.keycloak | keycloak | Self-hosted identity and access management server. | single sign on, sso server
 project.kilo-code | Kilo Code | Open coding agent for editors and the terminal with many model providers. | kilocode, roo code alternative
@@ -113,24 +122,30 @@ project.kratos | kratos | Headless identity server for login and account managem
 project.krita | Krita | Mirror of the Krita digital painting application. | free painting app, digital art
 project.kubernetes | kubernetes | Schedules and manages containers across machines. | k8s, container orchestration
 project.label-studio | label-studio | Labels text, images, audio and video. | annotate data
+project.lago | Lago | Self-hosted billing that measures use and makes invoices from it. | usage based billing, metered billing, invoice customers by usage
 project.langflow | langflow | Visual builder for agents and retrieval flows. | drag and drop ai workflow
 project.langfuse | langfuse | Self-hostable tracing, prompt management and evaluation for model apps. | trace llm calls, see agent steps
 project.ldtk | ldtk | Modern 2D level editor. | 2d level design
 project.lean-ctx | LeanCTX | Local layer that shortens file reads, command output and code searches for agents. | context gateway
 project.letta-code | Letta Code | Agent harness whose agents keep memory and improve their own skills over time. | agent that remembers and learns, stateful coding agent
+project.libretranslate | LibreTranslate | Machine translation server that you can run offline. | google translate alternative, translation api, translate text automatically
 project.lighthouse | lighthouse | Audits web pages for performance, accessibility and best practices. | website slow, page speed
+project.listmonk | listmonk | Self-hosted newsletter and mailing list manager. | send a newsletter, mailchimp alternative, mailing list
 project.litellm | litellm | One interface and proxy for many model providers with cost tracking. | switch llm provider, llm gateway, api cost
+project.livekit | LiveKit | Server for live video, audio and voice agents in your own app. | video calls in my app, voice call app, webrtc server
 project.llama-cpp | llama.cpp | C and C++ inference for GGUF models on CPUs, Apple Silicon and GPUs. | gguf, run model on cpu, quantized model
 project.llamafile | llamafile | Packages a model and its runtime into one executable file. | single file llm
 project.llmfit | llmfit | Terminal tool that estimates which models fit the current hardware. | which model fits my computer, vram check
 project.lm-evaluation-harness | lm-evaluation-harness | Standard harness for running language model benchmarks. | benchmark llm
 project.logseq | logseq | Local-first outliner and knowledge base. | note taking, second brain
 project.madge | madge | Draws JavaScript module dependency graphs and finds circular imports. | circular dependency, module graph
+project.mailpit | Mailpit | Catches test emails on your computer so that nothing reaches real people. | test emails locally, fake smtp server, mailhog alternative
 project.marimo | marimo | Reactive Python notebooks stored as plain Python. | jupyter alternative, reproducible notebook
 project.marker | marker | Converts PDFs to Markdown and JSON. | pdf conversion
 project.markitdown | markitdown | Converts many file types to Markdown. | word to markdown
 project.mcp-inspector | MCP Inspector | Visual tool for testing and debugging MCP servers. | debug mcp server, test mcp
 project.mcpfs | mcpfs | Shows MCP servers as files, so an agent reads tools and resources with normal commands. | mount mcp as files
+project.meilisearch | Meilisearch | Fast search server that forgives typing errors, for sites and apps. | add search to my website, site search, search box with typo tolerance, full text search
 project.memos | memos | Self-hosted quick notes. | simple notes server
 project.mermaid | mermaid | Creates diagrams from text, rendered natively on GitHub. | diagram as code, flowchart markdown
 project.meshroom | Meshroom | Photogrammetry software for building 3D models from photos. | photos to 3d model
@@ -148,6 +163,8 @@ project.nakama | Nakama | Game server with accounts, matchmaking, chat and leade
 project.nanobot | nanobot | Light self-hosted personal agent for browser, terminal and chat apps. | small openclaw alternative
 project.nanoclaw | NanoClaw | Personal assistant that runs each agent in its own container. | personal agent in container, safer openclaw
 project.neo4j | neo4j | Graph database. | graph database
+project.novu | Novu | One system for in-app, push, email, SMS and chat notifications. | notification center, in app notifications, notification inbox
+project.ntfy | ntfy | Sends a notification to your phone from any script with one web request. | notify my phone from a script, phone alert when job finishes
 project.obs-studio | obs-studio | Records and streams video. | record screen, stream
 project.oh-my-claudecode | oh-my-claudecode | Plugin that coordinates teams of agents in Claude Code. | claude code agent team
 project.oh-my-openagent | oh-my-openagent | Ready-made team of agents and commands, first built for OpenCode. | oh my opencode, omo
@@ -163,10 +180,12 @@ project.openhands | OpenHands | Platform for software development agents that ru
 project.openhuman | OpenHuman | Desktop assistant and Rust library that loads features only when needed. | many agents on small server
 project.openmotion | OpenMotion | Motion video studio in which an agent and a person edit the same project. | open source motion studio
 project.openrewrite | OpenRewrite | Automated source refactoring and migrations, mainly for Java. | upgrade java, legacy java
+project.opensearch | OpenSearch | Search and analysis engine for very large collections and logs. | elasticsearch alternative, search millions of documents, log search
 project.openspec | OpenSpec | Agree on a short written specification with the agent before it writes code. | spec driven development, openspec
 project.opentelemetry-collector | opentelemetry-collector | Receives, processes and exports telemetry data. | otel, tracing pipeline
 project.opentofu | opentofu | Open source infrastructure as code tool forked from Terraform. | terraform alternative
 project.opentoonz | opentoonz | 2D animation production software. | frame by frame animation
+project.osrm | OSRM | Finds fast routes by road from OpenStreetMap data. | route planning, driving directions, shortest route between addresses
 project.osv-scanner | osv-scanner | Checks dependencies against the OSV vulnerability database. | vulnerable packages
 project.ouroboros | Ouroboros | Asks questions first, then builds in checked stages with your coding agent. | agent interviews me before coding
 project.pa11y | pa11y | Command line accessibility tester. | check website accessibility
@@ -176,10 +195,11 @@ project.penpot | penpot | Open source design and prototyping platform. | figma a
 project.phoenix | phoenix | Tracing and evaluation for language model apps, built on OpenTelemetry. | llm tracing
 project.pi | Pi | Small coding agent that you extend with your own tools, skills and prompts. | pi coding agent, minimal agent harness
 project.pi-mcp-adapter | Pi MCP adapter | Lets the Pi agent use MCP servers without loading every tool description. | mcp tools fill context
-project.piper1-gpl | piper1-gpl | Fast local neural text to speech. | offline tts
+project.piper1-gpl | piper1-gpl | Fast local neural text to speech. | speech synthesis, offline tts
 project.pixelorama | Pixelorama | Free pixel art editor made with Godot. | free pixel art
 project.planning-with-files | Planning with files | Skill that keeps the goal, decisions and test results in three Markdown files. | agent loses the plan, continue after context reset
 project.plausible-analytics | Plausible Analytics | Lightweight web analytics. | simple website stats
+project.polar-billing | Polar | Payment platform for software that sells as the merchant of record and handles sales tax. | sell software online, merchant of record, sell digital products
 project.postgres | PostgreSQL | Mirror of the PostgreSQL database source. | postgresql, relational database
 project.posthog | posthog | Product analytics, feature flags and session replay. | track users, retention, activation
 project.processing4 | processing4 | Environment for learning to code through visual art. | processing sketch
@@ -191,6 +211,7 @@ project.pyupgrade | pyupgrade | Rewrites Python code to newer syntax. | moderniz
 project.qdrant | qdrant | Vector database with filtering, written in Rust. | vector database
 project.qm | QM | Agent for teams in Slack and the web, with separate memory and files for each channel. | team agent in slack, shared agent for company
 project.qwen-code | qwen-code | Terminal coding agent tuned for Qwen models. | qwen cli
+project.rabbitmq | RabbitMQ | Message broker that passes work between services. | message queue, message broker, services send messages to each other
 project.real-esrgan | Real-ESRGAN | Restores and upscales images. | upscale image, blurry image
 project.rembg | rembg | Removes image backgrounds. | remove background
 project.renderdoc | renderdoc | Captures and inspects graphics frames. | debug shader, gpu debugging
@@ -206,6 +227,7 @@ project.ruflo | ruflo | Adds agent teams, memory and hooks to Claude Code and Co
 project.scorecard | OpenSSF Scorecard | Checks the security practices of open source projects. | is this repo safe, project health
 project.sculta | Sculta | Small 3D modeling engine that agents control with a short text language. | 3d modeling without blender, text to 3d model code
 project.sd-scripts | sd-scripts | Training scripts for LoRA and other fine-tuning methods. | train my own style
+project.semantic-release | semantic-release | Chooses the version, writes notes and publishes a package from commit messages. | automatic releases, automatic version number
 project.semble | Semble | Code search for agents that returns matching pieces instead of whole files. | semantic code search for agents, search code by meaning
 project.semgrep | semgrep | Static analysis with readable rules for many languages. | find security bugs in code
 project.sentry | sentry | Error tracking and performance monitoring. Check its licence for self-hosting. | crash reporting, app errors
@@ -223,8 +245,10 @@ project.style-dictionary | style-dictionary | Turns design tokens into platform-
 project.supabase | supabase | Postgres platform with authentication, storage and real-time features. | firebase alternative, hosted postgres
 project.supersplat | supersplat | Browser editor for 3D Gaussian splats. | gaussian splat editor
 project.swe-agent | SWE-agent | Research agent that tries to fix a GitHub issue by itself. | fix github issue automatically
+project.swiftlint | SwiftLint | Finds style problems in Swift code. | swift code style, lint swift
 project.symphony | Symphony | Specification and sample that turn tickets into separate agent runs with proof of work. | agent works on tickets
 project.synfig | synfig | Vector 2D animation software. | free 2d animation
+project.temporal | Temporal | Runs processes with many steps so that they continue after a crash. | durable workflow, workflow continues after crash, long business process
 project.tesseract | tesseract | Optical character recognition engine. | ocr, text from image
 project.tiled | tiled | Tile map editor for 2D games. | 2d level editor, tilemap
 project.token-economizer | TokenEconomizer | Research plugin that learns from past sessions to lower the cost of coding agents. | learn from past agent sessions
@@ -232,8 +256,11 @@ project.tokenwise | TokenWise | Trims repeated tool output for coding agents and
 project.tokscale | Tokscale | Fast token and cost report across many coding agents. | compare token usage across agents
 project.tracy | tracy | Real-time frame profiler for games. | game fps drops, frame time profiler
 project.trellis-coding | Trellis for coding agents | Keeps specifications, tasks and memory in your repository for any coding agent. | share agent rules with team
+project.trigger-dev | Trigger.dev | Runs long TypeScript jobs and agent work with retries and no time limit. | long running jobs, serverless function times out, jobs longer than function limit
 project.trivy | trivy | Scans containers, files and repositories for known vulnerabilities. | docker image scan
 project.trufflehog | trufflehog | Finds and verifies leaked credentials. | credential leak
+project.typesense | Typesense | Search server for instant results that forgives typing errors. | algolia alternative, instant search, product search
+project.typst | Typst | Writes well-set documents and PDF files from plain text, and is easier than LaTeX. | latex alternative, typeset a report, make a pdf from data
 project.umami | umami | Privacy-focused web analytics. | google analytics alternative
 project.unsloth | unsloth | Fine-tunes open models with lower memory use. | fine tune on one gpu
 project.uv | uv | Fast Python package and project manager. | replace pip, python virtual environment
@@ -241,7 +268,8 @@ project.valkey | valkey | Open source in-memory data store forked from Redis. | 
 project.vite | vite | Development server and build tool for web projects. | fast web build, replace webpack
 project.vitepress | vitepress | Static documentation site generator built on Vite. | docs vue
 project.vllm | vLLM | High-throughput model serving engine for GPUs. | serve llm many users, fast inference server
-project.whisper-cpp | whisper.cpp | Runs Whisper speech recognition locally in C++. | offline transcription
+project.weblate | Weblate | Website where a team translates an app, connected to its Git repository. | manage translations with a team, crowdin alternative
+project.whisper-cpp | whisper.cpp | Runs Whisper speech recognition locally in C++. | speech recognition, offline transcription
 project.whisperx | whisperX | Transcription with word timestamps and speaker labels. | caption timing, word level captions
 project.zed | zed | Fast collaborative code editor written in Rust with agent support. | fast editor
 project.zeroshot | zeroshot | Fixed workflow around coding agents with separate writers, reviewers and tests. | agent checks its own work, independent reviewer agent

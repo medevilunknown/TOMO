@@ -17,12 +17,14 @@
 - 64 projects for saving tokens, searching code and making animation with code
 - 15 techniques, 8 terms and 11 research papers about cost and context
 - 60 agent harnesses and related tools, with collections for coding agents, several agents at once, personal agents and better harnesses
+- 62 projects that most apps need: payments, shops, email, notifications, background jobs, search, live features, editors, forms, content, maps, translation, documents, native apps and releases, with three collections
 - A guide to [fewer tokens](docs/tokens.md) and a check for [bought stars](docs/stars.md)
 
 ### Fixed
 
 - An entry of type research paper, asset or integration no longer breaks `tomo build`
 - Typing the exact name of an entry now shows it first
+- "Speech to text" and "text to speech" no longer give the same results
 
 ### Changed
 

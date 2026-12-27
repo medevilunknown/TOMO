@@ -185,6 +185,7 @@
   category: creative
   subcategory: audio
   aliases:
+    - speech recognition
     - quick transcription
   repo: SYSTRAN/faster-whisper
   relations:
@@ -199,6 +200,7 @@
   category: creative
   subcategory: audio
   aliases:
+    - speech synthesis
     - local voice
     - text to speech
   repo: hexgrad/kokoro
@@ -210,6 +212,7 @@
   category: creative
   subcategory: audio
   aliases:
+    - speech synthesis
     - offline tts
   repo: OHF-Voice/piper1-gpl
 
@@ -230,6 +233,7 @@
   category: creative
   subcategory: audio
   aliases:
+    - speech recognition
     - transcribe video
     - subtitles
   repo: openai/whisper
@@ -241,6 +245,7 @@
   category: creative
   subcategory: audio
   aliases:
+    - speech recognition
     - offline transcription
   repo: ggml-org/whisper.cpp
 

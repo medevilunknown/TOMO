@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Accessibility](#accessibility) · [Authentication](#authentication) · [Backend](#backend) · [Code visualization](#code-visualization) · [Databases](#databases) · [Desktop](#desktop) · [Devops](#devops) · [Documentation](#documentation) · [Frontend](#frontend) · [Fullstack](#fullstack) · [Lists](#lists) · [Mobile](#mobile) · [Modernization](#modernization) · [Performance](#performance) · [Productivity](#productivity) · [Testing](#testing)
+[Accessibility](#accessibility) · [Authentication](#authentication) · [Backend](#backend) · [Background jobs](#background-jobs) · [Code visualization](#code-visualization) · [Content management](#content-management) · [Databases](#databases) · [Desktop](#desktop) · [Devops](#devops) · [Documentation](#documentation) · [Editors](#editors) · [Email](#email) · [Files](#files) · [Forms](#forms) · [Frontend](#frontend) · [Fullstack](#fullstack) · [Lists](#lists) · [Maps](#maps) · [Message queues](#message-queues) · [Mobile](#mobile) · [Modernization](#modernization) · [Notifications](#notifications) · [Office files](#office-files) · [Performance](#performance) · [Productivity](#productivity) · [Realtime](#realtime) · [Releases](#releases) · [Search](#search) · [Testing](#testing) · [Translation](#translation) · [Validation](#validation)
 
 <a id="accessibility"></a>
 
@@ -49,6 +49,17 @@
 | <a id="project-supabase"></a>[supabase](https://github.com/supabase/supabase) | Postgres platform with authentication, storage and real-time features. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-pocketbase"></a>[pocketbase](https://github.com/pocketbase/pocketbase) | Single-file backend with SQLite, authentication and an admin panel. **Archived upstream.** The GitHub copy is archived. The project moved to its own host, linked from the readme | Tool | MIT | 2026-10 |
 
+<a id="background-jobs"></a>
+
+## Background jobs
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-bullmq"></a>[BullMQ](https://github.com/taskforcesh/bullmq) | Job queue on Redis for Node.js and other languages, with retries and schedules. Needs Redis A job can run twice, so make jobs safe to repeat | Library | MIT | 2026-12 |
+| <a id="project-celery"></a>[Celery](https://github.com/celery/celery) | Runs Python work in the background on separate workers. Needs a message broker such as Redis or RabbitMQ The project does not support Windows | Library | other | 2026-12 |
+| <a id="project-temporal"></a>[Temporal](https://github.com/temporalio/temporal) | Runs processes with many steps so that they continue after a crash. Much to learn and run. A simple queue is enough for small jobs | Tool | MIT | 2026-12 |
+| <a id="project-trigger-dev"></a>[Trigger.dev](https://github.com/triggerdotdev/trigger.dev) | Runs long TypeScript jobs and agent work with retries and no time limit. Uses its cloud service unless you host it yourself | Tool | Apache-2.0 | 2026-12 |
+
 <a id="code-visualization"></a>
 
 ## Code visualization
@@ -61,6 +72,17 @@
 | <a id="project-madge"></a>[madge](https://github.com/pahen/madge) | Draws JavaScript module dependency graphs and finds circular imports. | Tool | MIT | 2026-01 |
 | <a id="project-revim"></a>[Revim](https://github.com/medevilunknown/revim) | Draws a codebase as a live map in VS Code and shows what is missing or unchecked. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-tree-sitter"></a>[tree-sitter](https://github.com/tree-sitter/tree-sitter) | Incremental parsing library with grammars for many languages. | Library | MIT | 2026-12 |
+
+<a id="content-management"></a>
+
+## Content management
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-decap-cms"></a>[Decap CMS](https://github.com/decaporg/decap-cms) | Editing page that saves content as files in your Git repository. Best for small sites with few editors | Tool | MIT | 2026-12 |
+| <a id="project-ghost"></a>[Ghost](https://github.com/TryGhost/Ghost) | Publishing platform for blogs and newsletters with paid members. You run and update the server yourself, or pay for hosting | Tool | MIT | 2026-12 |
+| <a id="project-payload-cms"></a>[Payload](https://github.com/payloadcms/payload) | Content management and admin panel that lives inside a Next.js app. Made for Next.js projects | Framework | MIT | 2026-12 |
+| <a id="project-strapi"></a>[Strapi](https://github.com/strapi/strapi) | Content management server with an admin panel and an automatic API. Parts of the code need a commercial license You run and update the server yourself | Framework | other | 2026-12 |
 
 <a id="databases"></a>
 
@@ -117,6 +139,43 @@
 | <a id="project-mkdocs-material"></a>[mkdocs-material](https://github.com/squidfunk/mkdocs-material) | Theme and features for MkDocs documentation sites. | Tool | MIT | 2026-12 |
 | <a id="project-vitepress"></a>[vitepress](https://github.com/vuejs/vitepress) | Static documentation site generator built on Vite. | Tool | MIT | 2026-12 |
 
+<a id="editors"></a>
+
+## Editors
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-lexical"></a>[Lexical](https://github.com/meta/lexical) | Text editor framework from Meta that is quick and accessible. More building work than a ready-made editor | Library | MIT | 2026-12 |
+| <a id="project-monaco-editor"></a>[Monaco Editor](https://github.com/microsoft/monaco-editor) | The code editor of VS Code for web pages. Does not support mobile browsers Large download | Library | MIT | 2026-12 |
+| <a id="project-tiptap"></a>[Tiptap](https://github.com/ueberdosis/tiptap) | Rich text editor without a fixed look, for any web framework. You design the toolbar yourself Some extra services are paid | Library | MIT | 2026-12 |
+
+<a id="email"></a>
+
+## Email
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-mailpit"></a>[Mailpit](https://github.com/axllent/mailpit) | Catches test emails on your computer so that nothing reaches real people. For testing only | Tool | MIT | 2026-12 |
+| <a id="project-nodemailer"></a>[Nodemailer](https://github.com/nodemailer/nodemailer) | Sends email from Node.js through any mail server. You need a mail server or sending service. Set up SPF and DKIM, or messages may land in spam | Library | other | 2026-12 |
+| <a id="project-react-email"></a>[React Email](https://github.com/resend/react-email) | Components for writing emails in React that work in common mail programs. It makes the email. Another service must send it | Library | MIT | 2026-12 |
+
+<a id="files"></a>
+
+## Files
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-sharp"></a>[sharp](https://github.com/lovell/sharp) | Resizes and converts images quickly in Node.js. Limit the size of images from users | Library | Apache-2.0 | 2026-12 |
+| <a id="project-uppy"></a>[Uppy](https://github.com/transloadit/uppy) | File upload for web pages with progress, and it can continue after a lost connection. Check file type and size again on the server | Library | MIT | 2026-12 |
+
+<a id="forms"></a>
+
+## Forms
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-react-hook-form"></a>[React Hook Form](https://github.com/react-hook-form/react-hook-form) | Handles form fields, errors and sending in React with few redraws. Check the data again on the server | Library | MIT | 2026-12 |
+
 <a id="frontend"></a>
 
 ## Frontend
@@ -157,19 +216,43 @@
 | <a id="project-public-apis"></a>[public-apis](https://github.com/public-apis/public-apis) | Community list of free and public APIs. | Repository | MIT | 2026-12 |
 | <a id="project-system-design-primer"></a>[system-design-primer](https://github.com/donnemartin/system-design-primer) | Study guide for designing large systems, with diagrams and exercises. | Repository | other | 2026-09 |
 
+<a id="maps"></a>
+
+## Maps
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-leaflet"></a>[Leaflet](https://github.com/Leaflet/Leaflet) | Small library for interactive maps on web pages. You need a map tile provider. Follow its terms and show its credit | Library | BSD-2-Clause | 2026-12 |
+| <a id="project-maplibre-gl-js"></a>[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js) | Smooth vector maps in the browser, drawn by the graphics card. You need a map tile provider. Follow its terms and show its credit | Library | other | 2026-12 |
+| <a id="project-osrm"></a>[OSRM](https://github.com/Project-OSRM/osrm-backend) | Finds fast routes by road from OpenStreetMap data. Large regions need much memory You run and update the server yourself | Tool | BSD-2-Clause | 2026-12 |
+
+<a id="message-queues"></a>
+
+## Message queues
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-kafka"></a>[Apache Kafka](https://github.com/apache/kafka) | Stores and passes on large streams of events for many readers. Heavy for small projects You run and update the server yourself | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-rabbitmq"></a>[RabbitMQ](https://github.com/rabbitmq/rabbitmq-server) | Message broker that passes work between services. You run and update the server yourself | Tool | other | 2026-12 |
+
 <a id="mobile"></a>
 
 ## Mobile
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-alamofire"></a>[Alamofire](https://github.com/Alamofire/Alamofire) | Web requests for Swift apps. Apple's own URLSession is enough for simple requests | Library | MIT | 2026-12 |
 | <a id="project-bloc"></a>[bloc](https://github.com/felangel/bloc) | Predictable state management for Dart and Flutter. | Library | MIT | 2026-12 |
 | <a id="project-capacitor"></a>[capacitor](https://github.com/ionic-team/capacitor) | Runs web apps as native mobile apps. | Framework | MIT | 2026-12 |
+| <a id="project-coil"></a>[Coil](https://github.com/coil-kt/coil) | Loads and stores images for Android and Compose apps. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-compose-multiplatform"></a>[compose-multiplatform](https://github.com/JetBrains/compose-multiplatform) | Shares Kotlin user interfaces across Android, iOS, desktop and web. | Framework | Apache-2.0 | 2026-12 |
 | <a id="project-expo"></a>[expo](https://github.com/expo/expo) | Tooling and services for React Native apps. | Framework | MIT | 2026-12 |
 | <a id="project-flutter"></a>[Flutter](https://github.com/flutter/flutter) | Google's toolkit for building mobile, web and desktop apps from one codebase. | Framework | BSD-3-Clause | 2026-12 |
 | <a id="project-react-native"></a>[React Native](https://github.com/react/react-native) | Builds native mobile apps with React. | Framework | MIT | 2026-12 |
+| <a id="project-retrofit"></a>[Retrofit](https://github.com/lysine-dev/retrofit) | Turns a web API into typed calls for Android and Java. The repository moved from square/retrofit | Library | Apache-2.0 | 2026-12 |
 | <a id="project-riverpod"></a>[riverpod](https://github.com/rrousselGit/riverpod) | Reactive state and data caching for Flutter. | Library | MIT | 2026-12 |
+| <a id="project-swiftlint"></a>[SwiftLint](https://github.com/realm/SwiftLint) | Finds style problems in Swift code. | Tool | MIT | 2026-12 |
+| <a id="project-composable-architecture"></a>[The Composable Architecture](https://github.com/pointfreeco/swift-composable-architecture) | Structure for Swift apps that makes state and tests clear. Much to learn. Small apps may not need it | Framework | MIT | 2026-12 |
 
 <a id="modernization"></a>
 
@@ -180,6 +263,31 @@
 | <a id="project-jscodeshift"></a>[jscodeshift](https://github.com/meta/jscodeshift) | Runs codemods over many JavaScript files. | Tool | MIT | 2026-12 |
 | <a id="project-openrewrite"></a>[OpenRewrite](https://github.com/openrewrite/rewrite) | Automated source refactoring and migrations, mainly for Java. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-pyupgrade"></a>[pyupgrade](https://github.com/asottile/pyupgrade) | Rewrites Python code to newer syntax. | Tool | MIT | 2026-12 |
+
+<a id="notifications"></a>
+
+## Notifications
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-novu"></a>[Novu](https://github.com/novuhq/novu) | One system for in-app, push, email, SMS and chat notifications. Parts of the code need a commercial license | Tool | other | 2026-12 |
+| <a id="project-ntfy"></a>[ntfy](https://github.com/binwiederhier/ntfy) | Sends a notification to your phone from any script with one web request. On the public server, anyone who guesses a topic name can read it | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-web-push"></a>[web-push](https://github.com/web-push-libs/web-push) | Sends browser push notifications from a Node.js server. People must give permission first On iPhone, a website must be added to the home screen | Library | other | 2026-12 |
+
+<a id="office-files"></a>
+
+## Office files
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-docx-js"></a>[docx](https://github.com/dolanmiu/docx) | Creates Word files in JavaScript, on a server or in the browser. | Library | MIT | 2026-12 |
+| <a id="project-excelize"></a>[Excelize](https://github.com/qax-os/excelize) | Reads and writes Excel files in Go. | Library | BSD-3-Clause | 2026-12 |
+| <a id="project-gotenberg"></a>[Gotenberg](https://github.com/gotenberg/gotenberg) | Server that turns web pages and Office files into PDF. Runs in Docker. Do not open it to the internet | Tool | MIT | 2026-12 |
+| <a id="project-pdf-js"></a>[PDF.js](https://github.com/mozilla/pdf.js) | Shows PDF files inside a web page. It shows files and does not create documents | Library | Apache-2.0 | 2026-12 |
+| <a id="project-react-pdf"></a>[react-pdf](https://github.com/diegomura/react-pdf) | Creates PDF files with React components. It makes PDF files. To show them, use PDF.js | Library | MIT | 2026-12 |
+| <a id="project-typst"></a>[Typst](https://github.com/typst/typst) | Writes well-set documents and PDF files from plain text, and is easier than LaTeX. | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-weasyprint"></a>[WeasyPrint](https://github.com/Kozea/WeasyPrint) | Turns HTML and CSS into PDF files in Python. Does not run JavaScript in the page Never give it untrusted HTML without limits | Library | BSD-3-Clause | 2026-12 |
+| <a id="project-xlsxwriter"></a>[XlsxWriter](https://github.com/jmcnamara/XlsxWriter) | Creates Excel files with formats and charts in Python. It cannot read or change an existing file | Library | BSD-2-Clause | 2026-12 |
 
 <a id="performance"></a>
 
@@ -211,6 +319,39 @@
 | <a id="project-ruff"></a>[ruff](https://github.com/astral-sh/ruff) | Fast Python linter and formatter. | Tool | MIT | 2026-12 |
 | <a id="project-uv"></a>[uv](https://github.com/astral-sh/uv) | Fast Python package and project manager. | Tool | Apache-2.0 | 2026-12 |
 
+<a id="realtime"></a>
+
+## Realtime
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-centrifugo"></a>[Centrifugo](https://github.com/centrifugal/centrifugo) | Separate server that sends live updates to many users from any backend language. You run and update the server yourself | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-jitsi-meet"></a>[Jitsi Meet](https://github.com/jitsi/jitsi-meet) | Complete video meeting app that you can host or place in a page. Hosting video needs much bandwidth | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-livekit"></a>[LiveKit](https://github.com/livekit/livekit) | Server for live video, audio and voice agents in your own app. Hosting video needs much bandwidth | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-socket-io"></a>[Socket.IO](https://github.com/socketio/socket.io) | Sends live messages both ways between browser and server. Client and server must both use Socket.IO Several servers need an adapter such as Redis | Library | MIT | 2026-12 |
+| <a id="project-yjs"></a>[Yjs](https://github.com/yjs/yjs) | Lets several people edit the same data at once and joins changes made offline. You choose how data travels and is stored | Library | other | 2026-12 |
+
+<a id="releases"></a>
+
+## Releases
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-actionlint"></a>[actionlint](https://github.com/rhysd/actionlint) | Finds mistakes in GitHub Actions workflow files. Last change was in April 2026 | Tool | MIT | 2026-07 |
+| <a id="project-changesets"></a>[Changesets](https://github.com/changesets/changesets) | Collects notes for each change and updates versions and changelogs. Made for JavaScript packages | Tool | MIT | 2026-12 |
+| <a id="project-fastlane"></a>[fastlane](https://github.com/fastlane/fastlane) | Automates building, signing and sending iOS and Android apps to the stores. It uses signing keys and store access. Protect them | Tool | MIT | 2026-12 |
+| <a id="project-semantic-release"></a>[semantic-release](https://github.com/semantic-release/semantic-release) | Chooses the version, writes notes and publishes a package from commit messages. Needs a strict style of commit message It publishes without asking. Try its dry run first | Tool | MIT | 2026-12 |
+
+<a id="search"></a>
+
+## Search
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-meilisearch"></a>[Meilisearch](https://github.com/meilisearch/meilisearch) | Fast search server that forgives typing errors, for sites and apps. MIT, except the enterprise parts Sends anonymous usage data unless you turn it off | Tool | other | 2026-12 |
+| <a id="project-opensearch"></a>[OpenSearch](https://github.com/opensearch-project/OpenSearch) | Search and analysis engine for very large collections and logs. Heavy for a small site You run and update the server yourself | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-typesense"></a>[Typesense](https://github.com/typesense/typesense) | Search server for instant results that forgives typing errors. GPL-3.0 license Keeps the index in memory, so large data needs much memory | Tool | GPL-3.0 | 2026-12 |
+
 <a id="testing"></a>
 
 ## Testing
@@ -226,4 +367,24 @@
 | <a id="project-react-testing-library"></a>[react-testing-library](https://github.com/testing-library/react-testing-library) | Tests React components through what users see. | Library | MIT | 2026-08 |
 | <a id="project-stryker-js"></a>[stryker-js](https://github.com/stryker-mutator/stryker-js) | Mutation testing for JavaScript, which shows whether tests catch faults. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-vitest"></a>[vitest](https://github.com/vitest-dev/vitest) | Test runner that shares configuration with Vite. | Framework | MIT | 2026-12 |
+
+<a id="translation"></a>
+
+## Translation
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-i18next"></a>[i18next](https://github.com/i18next/i18next) | Shows an app in several languages, with plurals and formats. It shows translations. It does not write them | Library | MIT | 2026-12 |
+| <a id="project-libretranslate"></a>[LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | Machine translation server that you can run offline. AGPL-3.0 license Have a person check important text | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-next-intl"></a>[next-intl](https://github.com/amannn/next-intl) | Translations, dates and numbers for Next.js apps. Next.js only | Library | MIT | 2026-12 |
+| <a id="project-weblate"></a>[Weblate](https://github.com/WeblateOrg/weblate) | Website where a team translates an app, connected to its Git repository. GPL-3.0 license You run and update the server yourself | Tool | GPL-3.0 | 2026-12 |
+
+<a id="validation"></a>
+
+## Validation
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-pydantic"></a>[Pydantic](https://github.com/pydantic/pydantic) | Checks and converts data in Python with type hints. | Library | MIT | 2026-12 |
+| <a id="project-zod"></a>[Zod](https://github.com/colinhacks/zod) | Checks data against a schema in TypeScript and gives you its types. | Library | MIT | 2026-12 |
 
