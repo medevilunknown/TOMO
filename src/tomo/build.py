@@ -273,7 +273,7 @@ def outputs(root):
     files.update(pages(rows))
     if (root / "README.md").is_file():
         files.update(readme(rows, root))
-    for name in ("engine.py", "mcp.py"):
+    for name in ("engine.py", "harness.py", "mcp.py"):
         files["skills/tomo/" + name] = "# Generated copy of src/tomo/%s. Edit that file and run `tomo build`.\n" % name + (root / "src/tomo" / name).read_text(encoding="utf8")
     return rows, files
 

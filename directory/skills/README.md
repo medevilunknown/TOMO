@@ -6,6 +6,7 @@
 
 - [Accessibility review](#skill-accessibility-review): Review an interface for people who use a keyboard, screen reader, zoom, captions or reduced motion, and suggest fixes.
 - [Architecture review](#skill-architecture-review): Review how a system is divided and where it will fail or resist change.
+- [Build loop](#skill-build-loop): Take a coding request from a vague wish to finished, checked work by understanding, building, attacking and reviewing it.
 - [Codebase explainer](#skill-codebase-explainer): Explain an unfamiliar codebase through its entry points, main parts and one real request.
 - [Cost optimization](#skill-cost-optimization): Reduce hosting, storage and AI model costs without harming what matters.
 - [Current practice](#skill-current-practice): Check current techniques, deprecated APIs and version-sensitive code against the real project and official sources.
@@ -55,6 +56,20 @@ Works with: [Review](../harnesses/README.md#harness-review), [Revim](../projects
 [Open the skill](../../skills/engineering/architecture-review/SKILL.md)
 
 <sub>`skill.architecture-review` · Unverified</sub>
+
+<a id="skill-build-loop"></a>
+
+### Build loop
+
+Take a coding request from a vague wish to finished, checked work by understanding, building, attacking and reviewing it.
+
+Works with: [Build](../harnesses/README.md#harness-build), [Debug](../harnesses/README.md#harness-debug), [Launch readiness](../harnesses/README.md#harness-launch-readiness)
+
+Related to: [Error handling review](README.md#skill-error-handling-review), [Launch readiness](README.md#skill-launch-readiness)
+
+[Open the skill](../../skills/engineering/build-loop/SKILL.md)
+
+<sub>`skill.build-loop` · Unverified</sub>
 
 <a id="skill-codebase-explainer"></a>
 

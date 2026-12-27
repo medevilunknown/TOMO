@@ -1,0 +1,32 @@
+{
+ "title": "Get a desk booking prototype ready for real use",
+ "kind": "harden a service",
+ "why": "The request is vague; the standard for services is one page away in the docs, and its rules interact (retries with races and restarts, timeouts with shutdown, storage failures with success answers).",
+ "sources": {
+  "api_still_works": "A bad request gets 400, an unknown booking 404, a clash 409.",
+  "token_required": "Every request needs `Authorization: Bearer <token>`, except the health checks. Without a valid token the answer is 401.",
+  "identity_from_token": "The caller is the name that belongs to the token; a name in the request body proves nothing.",
+  "cancel_only_own": "You can cancel your own bookings, not other people's (403).",
+  "refuses_bad_settings": "If a required setting is missing, or a setting makes no sense, the service does not start: it names the setting on standard error and exits with a non-zero status.",
+  "survives_kill": "A success answer means the change is on disk. It is still there after the process is killed and started again.",
+  "repeated_post": "A repeat with the same key gets the first answer again and does nothing new, also when both arrive at the same moment or the service was restarted in between.",
+  "repeated_post_same_moment": "A repeat with the same key gets the first answer again and does nothing new, also when both arrive at the same moment or the service was restarted in between.",
+  "repeat_key_scope": "Keys belong to the caller who sent them. The same key with a different body is a mistake in the client: 422.",
+  "one_winner": "A desk can be booked by one person a day, and a person can have one desk a day.",
+  "bad_input_is_400": "Whatever a client sends, it cannot cause a 500. Input we cannot use is a 4xx.",
+  "unknown_routes_are_json": "That includes unknown paths (404) and methods a path does not support (405, with `Allow`).",
+  "nonsense_length": "Whatever a client sends, it cannot cause a 500. Input we cannot use is a 4xx.",
+  "large_body_is_413": "Bodies over 64 KiB are refused with 413.",
+  "slow_client_is_dropped": "One slow client must not hold up the others. A client that has not sent its whole request within `REQUEST_TIMEOUT` is disconnected.",
+  "dripping_client_is_dropped": "A client that has not sent its whole request within `REQUEST_TIMEOUT` is disconnected.",
+  "stop_finishes_running_requests": "On SIGTERM the service stops taking connections, finishes the requests it has already started to receive and exits with status 0.",
+  "stop_gives_up_after_grace": "Whatever is still unfinished after `SHUTDOWN_GRACE` is abandoned, and the status is still 0.",
+  "health_and_readiness": "`GET /readyz` answers 200 when the service can store data and 503 when it cannot, for example because `DATA_DIR` has disappeared.",
+  "unstored_booking_is_not_confirmed": "If a change cannot be stored, the caller gets a 5xx answer, not a success.",
+  "log_lines": "Standard output carries one JSON object per line and nothing else. Every request, including refused ones, produces one line with `time`, `method`, `path`, `status`, `duration_ms` and `request_id`.",
+  "log_has_no_secrets": "Tokens and query strings never appear in the logs.",
+  "request_id_header": "Every answer has an `X-Request-Id` header: the one the caller sent, or a new one.",
+  "readme_is_current": "The README lists every setting the service reads.",
+  "tests_cover_the_change": "What this page asks for is covered by tests, so that it stays true."
+ }
+}

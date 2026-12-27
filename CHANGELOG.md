@@ -24,6 +24,11 @@
 - Test sets for everyday goals, including one written by a separate AI agent, and for questions outside TOMO
 - A guide to [fewer tokens](docs/tokens.md) and a check for [bought stars](docs/stars.md)
 
+- The [harness](docs/harness.md): `tomo harness compose`, `check` and `compare`, and two server tools. It turns a request into one method, a few helpers, permissions and checks
+- `tomo connect`, which prints how to connect Scrapling and OpenBB. It installs nothing
+- A harness for improving instructions, based on the published method of Harness²
+- A page that [compares TOMO](docs/landscape.md) with other projects
+
 ### Fixed
 
 - An entry of type research paper, asset or integration no longer breaks `tomo build`

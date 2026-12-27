@@ -149,7 +149,7 @@ project.riverpod | riverpod | Reactive state and data caching for Flutter. | flu
 project.scanpy | Scanpy | Analyzes gene activity in many single cells. | single cell data, single cell rna analysis
 project.scikit-learn | scikit-learn | Classic machine learning in Python. | classification, regression, clustering
 project.scipy | scipy | Scientific algorithms for Python. | optimization, statistics
-project.scrapling | Scrapling | Python scraping library with adaptive selectors. Use only on sites that permit it. | extract data from website, web scraping python
+project.scrapling | Scrapling | Python scraping library with adaptive selectors. Use only on sites that permit it. | extract data from website, web scraping python, let my ai read websites, web scraping mcp server
 project.sdl | SDL | Cross-platform layer for windows, input, audio and graphics. | sdl3, input and window library
 project.sdl-gpu | sdl-gpu | Hardware-accelerated 2D drawing for SDL. | sdl gpu 2d
 project.semantic-router | Semantic Router | Chooses a route by meaning in milliseconds instead of asking a large model. | route requests without llm, intent routing

@@ -23,11 +23,12 @@ Run this in the folder of this file. Leave out names, keys and private details.
 python3 tomo.py search "my attacks feel weak"      # anything
 python3 tomo.py repos "animate a landing page"     # projects only
 python3 tomo.py plan "multiplayer mobile game"     # broad goal, split into parts
+python3 tomo.py compose "my game hits feel weak"    # one method, helpers and checks
 python3 tomo.py get gaming.game-feel.hit-stop      # one full entry
 python3 tomo.py related gaming.game-feel.hit-stop  # what goes with it
 ```
 
-If the TOMO MCP tools are connected, use them instead. If you cannot run Python, open [index/README.md](index/README.md), then one list, then find the line with the id in `index/resources.jsonl`. Never read that whole file.
+If the TOMO MCP tools are connected, use them instead. For a real piece of work, `tomo_compose_harness` is best: you say what you understood and name the professional terms, and it shows candidates. Keep only those that fit this exact problem, often none, and call it again with their ids to get the plan. At the end, `tomo_check_result` needs evidence for each check. If you cannot run Python, open [index/README.md](index/README.md), then one list, then find the line with the id in `index/resources.jsonl`. Never read that whole file.
 
 ## 3. Load in levels
 

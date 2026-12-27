@@ -152,6 +152,14 @@
     - spec driven development
     - plan before code
   repo: github/spec-kit
+  integration:
+    level: recommendation
+    kind: workflow-system
+    fits: [build, fix]
+    capabilities: [planning, implementation, review]
+    permissions:
+      - Add its files and commands to your project
+    docs: https://github.com/github/spec-kit
 
 - id: project.tabby
   type: tool
@@ -1104,6 +1112,14 @@
     - agent workflow skills
     - tdd skills
   repo: obra/superpowers
+  integration:
+    level: recommendation
+    kind: workflow-system
+    fits: [build, fix]
+    capabilities: [planning, implementation, testing, review]
+    permissions:
+      - Add skills and starting instructions to your assistant
+    docs: https://github.com/obra/superpowers
 
 - id: project.instructor
   type: library
@@ -2536,6 +2552,14 @@
   tags:
     - harness
   repo: affaan-m/ECC
+  integration:
+    level: recommendation
+    kind: workflow-system
+    fits: [review, improve]
+    capabilities: [planning, testing, review, memory, security]
+    permissions:
+      - Add skills, agents and hooks that run by themselves to your assistant
+    docs: https://github.com/affaan-m/ECC
   limitations:
     - Very large. Install only the parts that you need
     - Install from the official sources that it lists
@@ -2555,6 +2579,14 @@
   tags:
     - harness
   repo: Fission-AI/OpenSpec
+  integration:
+    level: recommendation
+    kind: workflow-system
+    fits: [modernize, improve]
+    capabilities: [planning, implementation]
+    permissions:
+      - Add its files and commands to your project
+    docs: https://github.com/Fission-AI/OpenSpec
   limitations:
     - Telemetry is on until you turn it off
   relations:
@@ -2573,6 +2605,14 @@
   tags:
     - harness
   repo: bmad-code-org/BMAD-METHOD
+  integration:
+    level: recommendation
+    kind: workflow-system
+    fits: [build]
+    capabilities: [planning, design, implementation, review]
+    permissions:
+      - Run its installer in your project
+    docs: https://github.com/bmad-code-org/BMAD-METHOD
   limitations:
     - Many documents for small tasks. Use its short path for those
   relations:
@@ -2677,12 +2717,24 @@
   tags:
     - harness
   repo: google-research/harness2
+  integration:
+    level: recommendation
+    kind: research-framework
+    capabilities: [harness-improvement, evaluation]
+    needs:
+      - Linux and Python 3.12
+      - Paid model access for real runs
+    docs: https://github.com/google-research/harness2/blob/main/docs/SETUP.md
+    notes:
+      - It improves harnesses on benchmarks. It is not an add-on for a daily assistant
+      - TOMO uses its idea in the harness harness.improve-instructions, without its code
   limitations:
     - Needs Linux and Python 3.12. Real runs need paid models
     - Gains are the authors' own results on three benchmarks
   relations:
     related_to:
       - paper.harness2
+      - harness.improve-instructions
 
 - id: project.meta-harness
   type: framework

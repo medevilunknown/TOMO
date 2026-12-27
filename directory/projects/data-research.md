@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Biology](#biology) · [Chemistry](#chemistry) · [Data management](#data-management) · [Data science](#data-science) · [Datasets](#datasets) · [Document processing](#document-processing) · [Forecasting](#forecasting) · [Geospatial](#geospatial) · [Knowledge graphs](#knowledge-graphs) · [Machine learning](#machine-learning) · [Medical imaging](#medical-imaging) · [Research discovery](#research-discovery) · [Scientific computing](#scientific-computing) · [Visualization](#visualization) · [Web extraction](#web-extraction)
+[Biology](#biology) · [Chemistry](#chemistry) · [Data management](#data-management) · [Data science](#data-science) · [Datasets](#datasets) · [Document processing](#document-processing) · [Finance](#finance) · [Forecasting](#forecasting) · [Geospatial](#geospatial) · [Knowledge graphs](#knowledge-graphs) · [Machine learning](#machine-learning) · [Medical imaging](#medical-imaging) · [Research discovery](#research-discovery) · [Scientific computing](#scientific-computing) · [Visualization](#visualization) · [Web extraction](#web-extraction)
 
 <a id="biology"></a>
 
@@ -80,6 +80,14 @@
 | <a id="project-paddleocr"></a>[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Multilingual OCR and document parsing. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-pandoc"></a>[pandoc](https://github.com/jgm/pandoc) | Converts between markup and document formats. | Tool | GPL-2.0 | 2026-12 |
 | <a id="project-tesseract"></a>[tesseract](https://github.com/tesseract-ocr/tesseract) | Optical character recognition engine. | Tool | Apache-2.0 | 2026-12 |
+
+<a id="finance"></a>
+
+## Finance
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-openbb"></a>[OpenBB](https://github.com/openbq-org/OpenBB) | Connects many sources of stock, crypto, currency and economic data to Python, spreadsheets and AI assistants. Many sources need their own key, and each has its own terms and delays Numbers for research, not financial advice | Framework | other | 2026-11 |
 
 <a id="forecasting"></a>
 

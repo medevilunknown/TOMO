@@ -27,6 +27,9 @@ Nothing here needs an account. Commands that change files show a preview first a
 | `tomo prompt prompt.gaming.combat-feel-pass --set engine=Godot` | Fills a prompt. `--version short`, `detailed` or `agent` |
 | `tomo current "forwardRef"` | Shows the current pattern with its source. `--file app.jsx` checks one file |
 | `tomo inspect .` | Reads your project's versions, looks for old patterns and reads a Revim map |
+| `tomo harness compose "my game hits feel weak"` | Makes a [small plan](harness.md): method, helpers, permissions and checks. `--project .` reads your project first, `--out plan.json` keeps the plan |
+| `tomo harness check plan.json evidence.json` | Says whether the work is finished. A pass without evidence does not count |
+| `tomo harness compare project.superpowers project.openspec` | Puts outside ways of working side by side |
 | `tomo harness show harness.modernize` | Shows a working plan with permissions and stop rules. Also `list` and `search` |
 | `tomo setup recommend --ram 16 --os macos` | Compares setups with a computer. Without options it reads this one. Also `list`, `show` and `search` |
 | `tomo model search "hindi speech"` | Finds listed models. `--live` searches Hugging Face, `--kind datasets` finds datasets |
@@ -53,6 +56,7 @@ tomo skill disable test-suite-cleanup --to claude --yes
 |---|---|
 | `tomo sync claude --yes` | Copies the TOMO skill to your assistant. `codex` or a folder also work. Undo with `--remove` |
 | `tomo mcp config --host cursor` | Prints connection settings for `claude-code`, `codex`, `cursor`, `vscode` or `json` |
+| `tomo connect scrapling --host cursor` | Prints how to connect an outside tool. It installs nothing. Without a name it lists them |
 | `tomo mcp` | Runs the [MCP server](mcp.md) |
 | `tomo scout <link or file>` | Prepares a [draft entry](scout.md) |
 

@@ -40,6 +40,7 @@ packages = ["src/tomo"]
 "skills/tomo/SKILL.md" = "tomo/_data/skills/tomo/SKILL.md"
 "skills/tomo/tomo.py" = "tomo/_data/skills/tomo/tomo.py"
 "skills/tomo/engine.py" = "tomo/_data/skills/tomo/engine.py"
+"skills/tomo/harness.py" = "tomo/_data/skills/tomo/harness.py"
 "skills/tomo/mcp.py" = "tomo/_data/skills/tomo/mcp.py"
 "skills/tomo/index" = "tomo/_data/skills/tomo/index"
 "skills/tomo/personal/current-practice" = "tomo/_data/skills/tomo/personal/current-practice"

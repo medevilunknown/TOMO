@@ -3,6 +3,7 @@
 python3 tomo.py search "hits feel weak"     find by description
 python3 tomo.py repos "3D browser"          find projects
 python3 tomo.py plan "multiplayer game"     break down a broad goal
+python3 tomo.py compose "fix my login"      one method, a few helpers and checks for a piece of work
 python3 tomo.py get <id>                    one full entry
 python3 tomo.py related <id>                connected entries
 python3 tomo.py harnesses                   list of working plans
@@ -17,6 +18,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import harness  # noqa: E402
 from engine import BUDGETS, Index, fit, link  # noqa: E402
 
 base = HERE
@@ -75,7 +77,7 @@ def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("command", choices=["search", "repos", "plan", "get", "related", "harnesses", "draft", "mcp"])
+    p.add_argument("command", choices=["search", "repos", "plan", "compose", "get", "related", "harnesses", "draft", "mcp"])
     p.add_argument("value", nargs="?", default="")
     p.add_argument("--limit", type=int, default=3)
     p.add_argument("--budget", choices=sorted(BUDGETS), default="balanced")
@@ -88,6 +90,10 @@ def main():
     elif a.command == "plan":
         out = {g: [{"id": h["id"], "name": h["name"], "summary": h["summary"]} for h in hits] for g, hits in index().plan(a.value).items()}
         out = out or {"note": "TOMO has no good match for this goal. Search for its parts, or answer from your own knowledge and say so."}
+    elif a.command == "compose":
+        out = harness.compose(index(), a.value, budget=a.budget)
+        print(out.get("instructions") or out["message"])
+        return 0
     elif a.command == "get":
         out = index().resources.get(a.value)
         if not out:

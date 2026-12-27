@@ -961,3 +961,55 @@
   context_budget: balanced
   cost_note: Cost grows with each agent. Start with one agent by default.
   verification_status: unverified
+
+- id: harness.improve-instructions
+  type: harness
+  name: Improve instructions
+  summary: Make the instructions, skills or tools around an AI better by trying changes on the same tasks.
+  category: ai-agents
+  subcategory: harness
+  aliases:
+    - improve my agent instructions
+    - make my claude.md better
+    - is my skill any good
+    - propose probe compose
+  objective: Keep only the instruction changes that improve real results.
+  context:
+    - The current instructions, skill or tool settings
+    - Three to ten real tasks with a clear right answer
+  allowed:
+    - Read the instructions and earlier results
+    - Run the tasks in a copy of the project
+  approval:
+    - Paid or long test runs
+    - Replacing the instructions that are in use
+  stages:
+    - name: Measure
+      do: Run every task twice with the current instructions and store the scores
+      check: Each task has a score that does not depend on opinion
+    - name: Propose
+      do: Write two to four small changes. Give each one reason, taken from a failure that you saw
+    - name: Probe
+      do: Run the same tasks with each change alone
+      check: Every change has its own scores on the same tasks
+    - name: Compose
+      do: Join only the changes that helped and drop the ones that did nothing
+    - name: Confirm
+      do: Run the joined version on tasks that were not used before
+      check: The new tasks also improve or stay the same
+    - name: Record
+      do: Write down what helped, what did not and what it cost
+  done_when:
+    - The new version beats the old one on tasks that were not used to write it, or the old version stays
+  stop_when:
+    - Stop when two rounds bring no gain or the agreed cost is reached.
+  max_retries: 2
+  context_budget: balanced
+  cost_note: Every round runs all tasks again and uses tokens.
+  sources:
+    - url: https://github.com/google-research/harness2
+      title: The propose, probe and compose steps
+  verification_status: unverified
+  relations:
+    inspired_by:
+      - project.harness2

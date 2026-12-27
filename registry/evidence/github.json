@@ -392,7 +392,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "JavaScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "HKUDS/Game-Anything",
   "release": "v0.1.4"
@@ -455,7 +455,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Python",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "other",
   "name": "HypothesisWorks/hypothesis",
   "release": "v6.178.0"
@@ -569,7 +569,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Python",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "BSD-3-Clause",
   "name": "Kozea/WeasyPrint",
   "release": "v70.0"
@@ -845,7 +845,7 @@
   "last_push": "2026-12-27",
   "license": "AGPL-3.0",
   "name": "OrcaSlicer/OrcaSlicer",
-  "release": "v2.5.4"
+  "release": "v2.5.5"
  },
  "OrchestratorInc/agent-orchestrator": {
   "archived": false,
@@ -863,7 +863,7 @@
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "OthmanAdi/planning-with-files",
-  "release": "v3.36.2"
+  "release": "v3.36.3"
  },
  "PX4/PX4-Autopilot": {
   "archived": false,
@@ -1827,7 +1827,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Go",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "centrifugal/centrifugo",
   "release": "v6.10.6"
@@ -1910,7 +1910,7 @@
   "last_push": "2026-12-27",
   "license": "other",
   "name": "code-yeongyu/oh-my-openagent",
-  "release": "v5.1.196"
+  "release": "v5.1.197"
  },
  "codecrafters-io/build-your-own-x": {
   "archived": false,
@@ -2330,7 +2330,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Markdown",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "emilkowalski/skills"
  },
@@ -2453,7 +2453,7 @@
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "fastapi/fastapi",
-  "release": "0.168.5"
+  "release": "0.169.0"
  },
  "fastify/fastify": {
   "archived": false,
@@ -2513,7 +2513,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Dart",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "flame-engine/flame",
   "release": "flame_vector_rasterizer-v0.1.1"
@@ -2531,7 +2531,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "TypeScript",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-27",
   "license": "other",
   "name": "formbricks/formbricks",
   "release": "6.3.2"
@@ -2754,7 +2754,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "C++",
-  "last_push": "2026-12-22",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "godotengine/godot",
   "release": "4.8-stable"
@@ -2895,7 +2895,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Go",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "AGPL-3.0",
   "name": "grafana/k6",
   "release": "v2.4.0"
@@ -3216,7 +3216,7 @@
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "jdx/mise",
-  "release": "v2026.12.19"
+  "release": "v2026.12.20"
  },
  "jgm/pandoc": {
   "archived": false,
@@ -3606,7 +3606,7 @@
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "medevilunknown/revim",
-  "release": "v0.1.1798374790"
+  "release": "v0.1.1798378044"
  },
  "medusajs/medusa": {
   "archived": false,
@@ -3933,7 +3933,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "TypeScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "molstar/molstar",
   "release": "v5.14.0"
@@ -4083,7 +4083,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Python",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "BSD-3-Clause",
   "name": "napari/napari",
   "release": "v0.10.1"
@@ -4390,6 +4390,15 @@
   "license": "MIT",
   "name": "openai/whisper",
   "release": "v20250625"
+ },
+ "openbq-org/OpenBB": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-11-29",
+  "license": "other",
+  "name": "openbq-org/OpenBB",
+  "release": "ODP"
  },
  "openclaw/openclaw": {
   "archived": false,
@@ -4987,7 +4996,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Rust",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "qdrant/qdrant",
   "release": "v1.21.0"
@@ -5112,7 +5121,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "C++",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "redhat-et/ripwire",
   "release": "v0.7.3"
@@ -5464,7 +5473,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Jupyter Notebook",
-  "last_push": "2026-12-09",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "sokrypton/ColabFold",
   "release": "v1.6.3"
@@ -5750,7 +5759,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Rust",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "the-open-engine/zeroshot",
   "release": "v19.0.0"
@@ -6268,7 +6277,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "C",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "zephyrproject-rtos/zephyr",
   "release": "v4.5.1"

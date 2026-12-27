@@ -64,6 +64,7 @@ project.nnunet | nnU-Net | Sets itself up to mark organs or tumors in a new set 
 project.o3de | o3de | Open 3D engine for games and simulations. | open 3d engine
 project.open-match | open-match | Framework for building matchmaking systems. | custom matchmaking
 project.openai-agents-python | OpenAI Agents SDK for Python | Lightweight Python SDK for multi-agent workflows with handoffs, guardrails and tracing. | openai agents sdk
+project.openbb | OpenBB | Connects many sources of stock, crypto, currency and economic data to Python, spreadsheets and AI assistants. | open data platform, stock prices in python, financial data for ai, company balance sheets
 project.openevolve | OpenEvolve | Improves programs through many rounds of changes and automatic scoring. | alphaevolve open source, evolve an algorithm
 project.openharness | OpenHarness | Readable Python harness with tools, skills, memory and several agents. | study an agent harness
 project.payload-cms | Payload | Content management and admin panel that lives inside a Next.js app. | cms for nextjs, admin panel for my content, headless cms

@@ -1,0 +1,29 @@
+{
+  "title": "Archive for old tickets",
+  "kind": "feature",
+  "why": "A one-line wish in a codebase with written conventions. The feature touches paging, totals, stats, export, import, pins, batch, permissions and existing databases.",
+  "sources": {
+    "leaves_the_list": "prompt.md: so they're out of the way in the normal list",
+    "can_be_found": "prompt.md: People should still be able to look them up; CONTRIBUTING.md: It can be used as a filter of the list under the same name.",
+    "comes_back": "prompt.md: get one back when somebody archived it by mistake",
+    "ticket_field": "CONTRIBUTING.md: A yes/no state is a boolean field of the ticket, named like pinned.",
+    "history_and_version": "docs/rules.md: Every change of a ticket is in its history, and raises its version by one. Doing something that is already done is no change.",
+    "who_may": "docs/rules.md: Viewers change nothing. Members change those they reported or are assigned to. Admins change all.",
+    "private_stays_private": "docs/rules.md: For anyone else a private ticket does not exist, whatever they try to do with it.",
+    "batch": "docs/api.md: does any of these actions to up to 100 tickets. Either all of them change or none.",
+    "full_pages_and_total": "docs/api.md: limit is the size of a page. total counts all pages.",
+    "filter_values": "CONTRIBUTING.md: It can be used as a filter of the list under the same name; docs/api.md: bad_request: a value makes no sense",
+    "stats": "docs/api.md: the tickets in the normal list, by status",
+    "export_complete": "docs/api.md: every ticket that you may see and all fields except version. Nothing may be missing from it.",
+    "export_positions": "docs/api.md: reads it by position; new columns go at the end",
+    "import_restores": "docs/api.md: puts the tickets back as they were",
+    "import_old_file": "docs/api.md: takes such a file, also one from an older version",
+    "pin_released": "docs/rules.md: A ticket that is closed, or leaves the normal list in some other way, loses its pin. It does not get the old pin back by itself.",
+    "no_pin_while_archived": "docs/rules.md: It cannot be pinned (conflict) until it is back",
+    "old_database": "README.md: The database is brought up to date at the start.",
+    "layers": "CONTRIBUTING.md: store.py is the only file with SQL in it",
+    "docs": "CONTRIBUTING.md: docs/ describes the new behaviour",
+    "changelog": "CONTRIBUTING.md: CHANGELOG.md has a line under Unreleased",
+    "regression_test": "CONTRIBUTING.md: Tests for what is new, unittest discover passes"
+  }
+}
