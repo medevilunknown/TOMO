@@ -1198,3 +1198,893 @@
     - Windows only
     - 'New: created in December 2026'
     - Speed claims come from the author
+
+- id: project.nodemailer
+  type: library
+  name: Nodemailer
+  summary: Sends email from Node.js through any mail server.
+  category: development
+  subcategory: email
+  aliases:
+    - send email from my app
+    - send emails
+    - smtp from node
+  repo: nodemailer/nodemailer
+  limitations:
+    - You need a mail server or sending service. Set up SPF and DKIM, or messages may land in spam
+
+- id: project.react-email
+  type: library
+  name: React Email
+  summary: Components for writing emails in React that work in common mail programs.
+  category: development
+  subcategory: email
+  aliases:
+    - email template
+    - html email design
+  repo: resend/react-email
+  limitations:
+    - It makes the email. Another service must send it
+  relations:
+    related_to:
+      - project.nodemailer
+
+- id: project.mailpit
+  type: tool
+  name: Mailpit
+  summary: Catches test emails on your computer so that nothing reaches real people.
+  category: development
+  subcategory: email
+  aliases:
+    - test emails locally
+    - fake smtp server
+    - mailhog alternative
+  repo: axllent/mailpit
+  limitations:
+    - For testing only
+  relations:
+    related_to:
+      - project.nodemailer
+
+- id: project.novu
+  type: tool
+  name: Novu
+  summary: One system for in-app, push, email, SMS and chat notifications.
+  category: development
+  subcategory: notifications
+  aliases:
+    - notification center
+    - in app notifications
+    - notification inbox
+  repo: novuhq/novu
+  limitations:
+    - Parts of the code need a commercial license
+
+- id: project.web-push
+  type: library
+  name: web-push
+  summary: Sends browser push notifications from a Node.js server.
+  category: development
+  subcategory: notifications
+  aliases:
+    - push notifications
+    - browser notifications
+    - web push
+  repo: web-push-libs/web-push
+  limitations:
+    - People must give permission first
+    - On iPhone, a website must be added to the home screen
+
+- id: project.ntfy
+  type: tool
+  name: ntfy
+  summary: Sends a notification to your phone from any script with one web request.
+  category: development
+  subcategory: notifications
+  aliases:
+    - notify my phone from a script
+    - phone alert when job finishes
+  repo: binwiederhier/ntfy
+  limitations:
+    - On the public server, anyone who guesses a topic name can read it
+
+- id: project.bullmq
+  type: library
+  name: BullMQ
+  summary: Job queue on Redis for Node.js and other languages, with retries and schedules.
+  category: development
+  subcategory: background-jobs
+  aliases:
+    - background jobs
+    - job queue
+    - run tasks in the background
+    - scheduled jobs
+  repo: taskforcesh/bullmq
+  limitations:
+    - Needs Redis
+    - A job can run twice, so make jobs safe to repeat
+  relations:
+    alternative_to:
+      - project.celery
+    related_to:
+      - development.reliability.idempotency
+
+- id: project.celery
+  type: library
+  name: Celery
+  summary: Runs Python work in the background on separate workers.
+  category: development
+  subcategory: background-jobs
+  aliases:
+    - python background tasks
+    - task queue python
+    - django background jobs
+  repo: celery/celery
+  limitations:
+    - Needs a message broker such as Redis or RabbitMQ
+    - The project does not support Windows
+  relations:
+    alternative_to:
+      - project.bullmq
+    related_to:
+      - development.reliability.idempotency
+
+- id: project.trigger-dev
+  type: tool
+  name: Trigger.dev
+  summary: Runs long TypeScript jobs and agent work with retries and no time limit.
+  category: development
+  subcategory: background-jobs
+  aliases:
+    - long running jobs
+    - serverless function times out
+    - jobs longer than function limit
+  repo: triggerdotdev/trigger.dev
+  limitations:
+    - Uses its cloud service unless you host it yourself
+  relations:
+    alternative_to:
+      - project.bullmq
+
+- id: project.temporal
+  type: tool
+  name: Temporal
+  summary: Runs processes with many steps so that they continue after a crash.
+  category: development
+  subcategory: background-jobs
+  aliases:
+    - durable workflow
+    - workflow continues after crash
+    - long business process
+  repo: temporalio/temporal
+  limitations:
+    - Much to learn and run. A simple queue is enough for small jobs
+  relations:
+    alternative_to:
+      - project.trigger-dev
+
+- id: project.rabbitmq
+  type: tool
+  name: RabbitMQ
+  summary: Message broker that passes work between services.
+  category: development
+  subcategory: message-queues
+  aliases:
+    - message queue
+    - message broker
+    - services send messages to each other
+  repo: rabbitmq/rabbitmq-server
+  limitations:
+    - You run and update the server yourself
+  relations:
+    alternative_to:
+      - project.kafka
+
+- id: project.kafka
+  type: tool
+  name: Apache Kafka
+  summary: Stores and passes on large streams of events for many readers.
+  category: development
+  subcategory: message-queues
+  aliases:
+    - event streaming
+    - process millions of events
+    - kafka
+  repo: apache/kafka
+  limitations:
+    - Heavy for small projects
+    - You run and update the server yourself
+  relations:
+    alternative_to:
+      - project.rabbitmq
+
+- id: project.meilisearch
+  type: tool
+  name: Meilisearch
+  summary: Fast search server that forgives typing errors, for sites and apps.
+  category: development
+  subcategory: search
+  aliases:
+    - add search to my website
+    - site search
+    - search box with typo tolerance
+    - full text search
+  repo: meilisearch/meilisearch
+  limitations:
+    - MIT, except the enterprise parts
+    - Sends anonymous usage data unless you turn it off
+  relations:
+    alternative_to:
+      - project.typesense
+      - project.opensearch
+
+- id: project.typesense
+  type: tool
+  name: Typesense
+  summary: Search server for instant results that forgives typing errors.
+  category: development
+  subcategory: search
+  aliases:
+    - algolia alternative
+    - instant search
+    - product search
+  repo: typesense/typesense
+  limitations:
+    - GPL-3.0 license
+    - Keeps the index in memory, so large data needs much memory
+  relations:
+    alternative_to:
+      - project.meilisearch
+      - project.opensearch
+
+- id: project.opensearch
+  type: tool
+  name: OpenSearch
+  summary: Search and analysis engine for very large collections and logs.
+  category: development
+  subcategory: search
+  aliases:
+    - elasticsearch alternative
+    - search millions of documents
+    - log search
+  repo: opensearch-project/OpenSearch
+  limitations:
+    - Heavy for a small site
+    - You run and update the server yourself
+  relations:
+    alternative_to:
+      - project.meilisearch
+      - project.typesense
+
+- id: project.socket-io
+  type: library
+  name: Socket.IO
+  summary: Sends live messages both ways between browser and server.
+  category: development
+  subcategory: realtime
+  aliases:
+    - live chat
+    - add chat to my app
+    - real time updates
+    - websocket library
+  repo: socketio/socket.io
+  limitations:
+    - Client and server must both use Socket.IO
+    - Several servers need an adapter such as Redis
+  relations:
+    alternative_to:
+      - project.centrifugo
+
+- id: project.centrifugo
+  type: tool
+  name: Centrifugo
+  summary: Separate server that sends live updates to many users from any backend language.
+  category: development
+  subcategory: realtime
+  aliases:
+    - live updates for many users
+    - pusher alternative
+  repo: centrifugal/centrifugo
+  limitations:
+    - You run and update the server yourself
+  relations:
+    alternative_to:
+      - project.socket-io
+
+- id: project.yjs
+  type: library
+  name: Yjs
+  summary: Lets several people edit the same data at once and joins changes made offline.
+  category: development
+  subcategory: realtime
+  aliases:
+    - edit together like google docs
+    - collaborative editing
+    - multiplayer editing
+  repo: yjs/yjs
+  limitations:
+    - You choose how data travels and is stored
+  relations:
+    related_to:
+      - project.tiptap
+
+- id: project.livekit
+  type: tool
+  name: LiveKit
+  summary: Server for live video, audio and voice agents in your own app.
+  category: development
+  subcategory: realtime
+  aliases:
+    - video calls in my app
+    - voice call app
+    - webrtc server
+  repo: livekit/livekit
+  limitations:
+    - Hosting video needs much bandwidth
+  relations:
+    alternative_to:
+      - project.jitsi-meet
+
+- id: project.jitsi-meet
+  type: tool
+  name: Jitsi Meet
+  summary: Complete video meeting app that you can host or place in a page.
+  category: development
+  subcategory: realtime
+  aliases:
+    - zoom alternative
+    - video meeting
+    - embed video conference
+  repo: jitsi/jitsi-meet
+  limitations:
+    - Hosting video needs much bandwidth
+  relations:
+    alternative_to:
+      - project.livekit
+
+- id: project.tiptap
+  type: library
+  name: Tiptap
+  summary: Rich text editor without a fixed look, for any web framework.
+  category: development
+  subcategory: editors
+  aliases:
+    - rich text editor
+    - text editor for my website
+    - wysiwyg editor
+  repo: ueberdosis/tiptap
+  limitations:
+    - You design the toolbar yourself
+    - Some extra services are paid
+  relations:
+    alternative_to:
+      - project.lexical
+
+- id: project.lexical
+  type: library
+  name: Lexical
+  summary: Text editor framework from Meta that is quick and accessible.
+  category: development
+  subcategory: editors
+  aliases:
+    - react text editor
+    - editor framework
+  repo: meta/lexical
+  limitations:
+    - More building work than a ready-made editor
+  relations:
+    alternative_to:
+      - project.tiptap
+
+- id: project.monaco-editor
+  type: library
+  name: Monaco Editor
+  summary: The code editor of VS Code for web pages.
+  category: development
+  subcategory: editors
+  aliases:
+    - code editor in browser
+    - embed code editor
+  repo: microsoft/monaco-editor
+  limitations:
+    - Does not support mobile browsers
+    - Large download
+
+- id: project.react-hook-form
+  type: library
+  name: React Hook Form
+  summary: Handles form fields, errors and sending in React with few redraws.
+  category: development
+  subcategory: forms
+  aliases:
+    - react form
+    - form validation
+    - form with many fields
+  repo: react-hook-form/react-hook-form
+  limitations:
+    - Check the data again on the server
+  relations:
+    related_to:
+      - project.zod
+
+- id: project.zod
+  type: library
+  name: Zod
+  summary: Checks data against a schema in TypeScript and gives you its types.
+  category: development
+  subcategory: validation
+  aliases:
+    - validate user input
+    - schema validation typescript
+    - check api response shape
+  repo: colinhacks/zod
+
+- id: project.pydantic
+  type: library
+  name: Pydantic
+  summary: Checks and converts data in Python with type hints.
+  category: development
+  subcategory: validation
+  aliases:
+    - validate data in python
+    - python data model
+  repo: pydantic/pydantic
+  relations:
+    related_to:
+      - project.zod
+
+- id: project.payload-cms
+  type: framework
+  name: Payload
+  summary: Content management and admin panel that lives inside a Next.js app.
+  category: development
+  subcategory: content-management
+  aliases:
+    - cms for nextjs
+    - admin panel for my content
+    - headless cms
+  repo: payloadcms/payload
+  limitations:
+    - Made for Next.js projects
+  relations:
+    alternative_to:
+      - project.strapi
+
+- id: project.strapi
+  type: framework
+  name: Strapi
+  summary: Content management server with an admin panel and an automatic API.
+  category: development
+  subcategory: content-management
+  aliases:
+    - content management system
+    - let my client edit the website
+    - cms with api
+  repo: strapi/strapi
+  limitations:
+    - Parts of the code need a commercial license
+    - You run and update the server yourself
+  relations:
+    alternative_to:
+      - project.payload-cms
+      - project.decap-cms
+
+- id: project.decap-cms
+  type: tool
+  name: Decap CMS
+  summary: Editing page that saves content as files in your Git repository.
+  category: development
+  subcategory: content-management
+  aliases:
+    - cms for static site
+    - edit website content in git
+    - netlify cms
+  repo: decaporg/decap-cms
+  limitations:
+    - Best for small sites with few editors
+  relations:
+    alternative_to:
+      - project.strapi
+
+- id: project.ghost
+  type: tool
+  name: Ghost
+  summary: Publishing platform for blogs and newsletters with paid members.
+  category: development
+  subcategory: content-management
+  aliases:
+    - start a blog
+    - blog with paid subscribers
+    - substack alternative
+  repo: TryGhost/Ghost
+  limitations:
+    - You run and update the server yourself, or pay for hosting
+
+- id: project.leaflet
+  type: library
+  name: Leaflet
+  summary: Small library for interactive maps on web pages.
+  category: development
+  subcategory: maps
+  aliases:
+    - add a map to my website
+    - interactive map
+    - map with markers
+  repo: Leaflet/Leaflet
+  limitations:
+    - You need a map tile provider. Follow its terms and show its credit
+  relations:
+    alternative_to:
+      - project.maplibre-gl-js
+
+- id: project.maplibre-gl-js
+  type: library
+  name: MapLibre GL JS
+  summary: Smooth vector maps in the browser, drawn by the graphics card.
+  category: development
+  subcategory: maps
+  aliases:
+    - mapbox alternative
+    - vector map
+    - 3d map in browser
+  repo: maplibre/maplibre-gl-js
+  limitations:
+    - You need a map tile provider. Follow its terms and show its credit
+  relations:
+    alternative_to:
+      - project.leaflet
+
+- id: project.osrm
+  type: tool
+  name: OSRM
+  summary: Finds fast routes by road from OpenStreetMap data.
+  category: development
+  subcategory: maps
+  aliases:
+    - route planning
+    - driving directions
+    - shortest route between addresses
+  repo: Project-OSRM/osrm-backend
+  limitations:
+    - Large regions need much memory
+    - You run and update the server yourself
+
+- id: project.i18next
+  type: library
+  name: i18next
+  summary: Shows an app in several languages, with plurals and formats.
+  category: development
+  subcategory: translation
+  aliases:
+    - app in several languages
+    - translate my app
+    - multi language website
+  repo: i18next/i18next
+  limitations:
+    - It shows translations. It does not write them
+  relations:
+    alternative_to:
+      - project.next-intl
+
+- id: project.next-intl
+  type: library
+  name: next-intl
+  summary: Translations, dates and numbers for Next.js apps.
+  category: development
+  subcategory: translation
+  aliases:
+    - nextjs translation
+    - nextjs several languages
+  repo: amannn/next-intl
+  limitations:
+    - Next.js only
+  relations:
+    alternative_to:
+      - project.i18next
+
+- id: project.weblate
+  type: tool
+  name: Weblate
+  summary: Website where a team translates an app, connected to its Git repository.
+  category: development
+  subcategory: translation
+  aliases:
+    - manage translations with a team
+    - crowdin alternative
+  repo: WeblateOrg/weblate
+  limitations:
+    - GPL-3.0 license
+    - You run and update the server yourself
+
+- id: project.libretranslate
+  type: tool
+  name: LibreTranslate
+  summary: Machine translation server that you can run offline.
+  category: development
+  subcategory: translation
+  aliases:
+    - google translate alternative
+    - translation api
+    - translate text automatically
+  repo: LibreTranslate/LibreTranslate
+  limitations:
+    - AGPL-3.0 license
+    - Have a person check important text
+
+- id: project.react-pdf
+  type: library
+  name: react-pdf
+  summary: Creates PDF files with React components.
+  category: development
+  subcategory: office-files
+  aliases:
+    - create pdf in react
+    - make pdf invoice in javascript
+  repo: diegomura/react-pdf
+  limitations:
+    - It makes PDF files. To show them, use PDF.js
+  relations:
+    alternative_to:
+      - project.weasyprint
+      - project.gotenberg
+
+- id: project.weasyprint
+  type: library
+  name: WeasyPrint
+  summary: Turns HTML and CSS into PDF files in Python.
+  category: development
+  subcategory: office-files
+  aliases:
+    - html to pdf
+    - create pdf in python
+    - pdf invoice from template
+  repo: Kozea/WeasyPrint
+  limitations:
+    - Does not run JavaScript in the page
+    - Never give it untrusted HTML without limits
+  relations:
+    alternative_to:
+      - project.gotenberg
+      - project.react-pdf
+
+- id: project.gotenberg
+  type: tool
+  name: Gotenberg
+  summary: Server that turns web pages and Office files into PDF.
+  category: development
+  subcategory: office-files
+  aliases:
+    - word to pdf
+    - convert office files to pdf
+    - pdf api
+  repo: gotenberg/gotenberg
+  limitations:
+    - Runs in Docker. Do not open it to the internet
+  relations:
+    alternative_to:
+      - project.weasyprint
+
+- id: project.typst
+  type: tool
+  name: Typst
+  summary: Writes well-set documents and PDF files from plain text, and is easier than LaTeX.
+  category: development
+  subcategory: office-files
+  aliases:
+    - latex alternative
+    - typeset a report
+    - make a pdf from data
+  repo: typst/typst
+
+- id: project.pdf-js
+  type: library
+  name: PDF.js
+  summary: Shows PDF files inside a web page.
+  category: development
+  subcategory: office-files
+  aliases:
+    - pdf viewer
+    - show pdf on my website
+  repo: mozilla/pdf.js
+  limitations:
+    - It shows files and does not create documents
+
+- id: project.xlsxwriter
+  type: library
+  name: XlsxWriter
+  summary: Creates Excel files with formats and charts in Python.
+  category: development
+  subcategory: office-files
+  aliases:
+    - create excel file
+    - export to excel
+    - excel report in python
+  repo: jmcnamara/XlsxWriter
+  limitations:
+    - It cannot read or change an existing file
+  relations:
+    alternative_to:
+      - project.excelize
+
+- id: project.excelize
+  type: library
+  name: Excelize
+  summary: Reads and writes Excel files in Go.
+  category: development
+  subcategory: office-files
+  aliases:
+    - excel in go
+    - read and write excel file
+  repo: qax-os/excelize
+  relations:
+    alternative_to:
+      - project.xlsxwriter
+
+- id: project.docx-js
+  type: library
+  name: docx
+  summary: Creates Word files in JavaScript, on a server or in the browser.
+  category: development
+  subcategory: office-files
+  aliases:
+    - create word document
+    - generate docx file
+    - export to word
+  repo: dolanmiu/docx
+
+- id: project.uppy
+  type: library
+  name: Uppy
+  summary: File upload for web pages with progress, and it can continue after a lost connection.
+  category: development
+  subcategory: files
+  aliases:
+    - upload files
+    - file upload with progress
+    - upload large files
+  repo: transloadit/uppy
+  limitations:
+    - Check file type and size again on the server
+
+- id: project.sharp
+  type: library
+  name: sharp
+  summary: Resizes and converts images quickly in Node.js.
+  category: development
+  subcategory: files
+  aliases:
+    - resize images
+    - convert images to webp
+    - make thumbnails
+  repo: lovell/sharp
+  limitations:
+    - Limit the size of images from users
+
+- id: project.composable-architecture
+  type: framework
+  name: The Composable Architecture
+  summary: Structure for Swift apps that makes state and tests clear.
+  category: development
+  subcategory: mobile
+  aliases:
+    - swiftui app architecture
+    - ios app structure
+    - native ios app
+  repo: pointfreeco/swift-composable-architecture
+  limitations:
+    - Much to learn. Small apps may not need it
+
+- id: project.alamofire
+  type: library
+  name: Alamofire
+  summary: Web requests for Swift apps.
+  category: development
+  subcategory: mobile
+  aliases:
+    - ios api requests
+    - swift networking
+  repo: Alamofire/Alamofire
+  limitations:
+    - Apple's own URLSession is enough for simple requests
+
+- id: project.swiftlint
+  type: tool
+  name: SwiftLint
+  summary: Finds style problems in Swift code.
+  category: development
+  subcategory: mobile
+  aliases:
+    - swift code style
+    - lint swift
+  repo: realm/SwiftLint
+
+- id: project.retrofit
+  type: library
+  name: Retrofit
+  summary: Turns a web API into typed calls for Android and Java.
+  category: development
+  subcategory: mobile
+  aliases:
+    - android api requests
+    - kotlin networking
+  repo: lysine-dev/retrofit
+  limitations:
+    - The repository moved from square/retrofit
+
+- id: project.coil
+  type: library
+  name: Coil
+  summary: Loads and stores images for Android and Compose apps.
+  category: development
+  subcategory: mobile
+  aliases:
+    - android image loading
+    - images in jetpack compose
+  repo: coil-kt/coil
+
+- id: project.fastlane
+  type: tool
+  name: fastlane
+  summary: Automates building, signing and sending iOS and Android apps to the stores.
+  category: development
+  subcategory: releases
+  aliases:
+    - publish app to app store
+    - upload to testflight
+    - release app to google play
+    - app store screenshots
+  repo: fastlane/fastlane
+  limitations:
+    - It uses signing keys and store access. Protect them
+  relations:
+    related_to:
+      - security.practice.secret-management
+
+- id: project.semantic-release
+  type: tool
+  name: semantic-release
+  summary: Chooses the version, writes notes and publishes a package from commit messages.
+  category: development
+  subcategory: releases
+  aliases:
+    - automatic releases
+    - automatic version number
+  repo: semantic-release/semantic-release
+  limitations:
+    - Needs a strict style of commit message
+    - It publishes without asking. Try its dry run first
+  relations:
+    alternative_to:
+      - project.changesets
+
+- id: project.changesets
+  type: tool
+  name: Changesets
+  summary: Collects notes for each change and updates versions and changelogs.
+  category: development
+  subcategory: releases
+  aliases:
+    - changelog for monorepo
+    - manage package versions
+  repo: changesets/changesets
+  limitations:
+    - Made for JavaScript packages
+  relations:
+    alternative_to:
+      - project.semantic-release
+
+- id: project.actionlint
+  type: tool
+  name: actionlint
+  summary: Finds mistakes in GitHub Actions workflow files.
+  category: development
+  subcategory: releases
+  aliases:
+    - check github actions file
+    - github workflow error
+  repo: rhysd/actionlint
+  limitations:
+    - Last change was in April 2026
+  relations:
+    related_to:
+      - project.act

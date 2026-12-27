@@ -451,3 +451,71 @@
     - project.nanoclaw
     - project.openhuman
   verification_status: unverified
+
+- id: collection.app-building-blocks
+  type: collection
+  name: App building blocks
+  summary: One first choice for each common need of an app. Take only what you need.
+  category: development
+  subcategory: collection
+  aliases:
+    - app essentials
+    - common parts of an app
+    - app stack
+  items:
+    - project.stripe-node
+    - project.nodemailer
+    - project.web-push
+    - project.bullmq
+    - project.meilisearch
+    - project.socket-io
+    - project.tiptap
+    - project.react-hook-form
+    - project.zod
+    - project.payload-cms
+    - project.leaflet
+    - project.i18next
+    - project.uppy
+    - project.sharp
+    - project.weasyprint
+    - project.xlsxwriter
+    - project.fastlane
+  verification_status: unverified
+
+- id: collection.documents-and-files
+  type: collection
+  name: Create documents
+  summary: Libraries and servers that make or show PDF, Excel and Word files.
+  category: development
+  subcategory: collection
+  aliases:
+    - make pdf excel or word files
+    - generate documents
+  items:
+    - project.react-pdf
+    - project.weasyprint
+    - project.gotenberg
+    - project.typst
+    - project.pdf-js
+    - project.xlsxwriter
+    - project.excelize
+    - project.docx-js
+  verification_status: unverified
+
+- id: collection.online-business
+  type: collection
+  name: Sell online
+  summary: Payments, billing, shops and newsletters.
+  category: development
+  subcategory: collection
+  aliases:
+    - start an online store
+    - tools for selling online
+  items:
+    - project.stripe-node
+    - project.polar-billing
+    - project.lago
+    - project.medusa
+    - project.saleor
+    - project.listmonk
+  verification_status: unverified

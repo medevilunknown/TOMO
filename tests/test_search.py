@@ -59,6 +59,15 @@ class Search(unittest.TestCase):
         for name, rid in (("agent harness", "ai-agents.agents.agent-harness"), ("Pi", "project.pi"), ("react", "project.react")):
             self.assertEqual(INDEX.search(name)[0]["id"], rid)
 
+    def test_word_order_in_speech_queries(self):
+        listen, speak = {"project.whisper", "project.whisper-cpp", "project.faster-whisper"}, {"project.kokoro", "project.piper1-gpl", "model.kokoro-82m"}
+        for queries, good, bad in ((("speech to text", "stt", "voice to text"), listen, speak), (("text to speech", "tts", "text to voice"), speak, listen)):
+            for q in queries:
+                with self.subTest(q):
+                    found = {h["id"] for h in INDEX.search(q, limit=5)}
+                    self.assertTrue(found & good, found)
+                    self.assertFalse(found & bad, found)
+
     def test_fill(self):
         self.assertEqual(fill("Make {{a}} for {{ b }}", {"a": "x {{b}}"}), ("Make x {{b}} for {{ b }}", ["b"]))
 

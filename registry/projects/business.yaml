@@ -60,3 +60,110 @@
   aliases:
     - calendly alternative
   repo: calcom/cal.diy
+
+- id: project.stripe-node
+  type: library
+  name: Stripe for Node.js
+  summary: Official library for taking payments and subscriptions with Stripe from a Node.js server.
+  category: business
+  subcategory: payments
+  aliases:
+    - accept payments
+    - stripe
+    - add checkout to my app
+    - subscription payments
+    - monthly subscription
+  repo: stripe/stripe-node
+  limitations:
+    - Keep the secret key on the server and begin in test mode
+    - Needs a Stripe account, and Stripe takes fees
+    - Sends request timing data to Stripe unless you turn it off
+  relations:
+    related_to:
+      - development.reliability.idempotency
+      - security.practice.secret-management
+
+- id: project.polar-billing
+  type: tool
+  name: Polar
+  summary: Payment platform for software that sells as the merchant of record and handles sales tax.
+  category: business
+  subcategory: payments
+  aliases:
+    - sell software online
+    - merchant of record
+    - sell digital products
+  repo: polarsource/polar
+  limitations:
+    - The hosted service takes fees
+    - Issues are turned off in the repository
+  relations:
+    alternative_to:
+      - project.stripe-node
+
+- id: project.lago
+  type: tool
+  name: Lago
+  summary: Self-hosted billing that measures use and makes invoices from it.
+  category: business
+  subcategory: payments
+  aliases:
+    - usage based billing
+    - metered billing
+    - invoice customers by usage
+  repo: getlago/lago
+  limitations:
+    - AGPL-3.0 license
+    - Some features are premium only
+    - It needs a separate payment provider
+
+- id: project.medusa
+  type: framework
+  name: Medusa
+  summary: Building blocks in TypeScript for a custom online shop with cart, orders and admin.
+  category: business
+  subcategory: online-shops
+  aliases:
+    - online store
+    - build an online shop
+    - ecommerce backend
+    - shopify alternative
+  repo: medusajs/medusa
+  limitations:
+    - MIT, except the enterprise parts named in its license file
+  relations:
+    alternative_to:
+      - project.saleor
+
+- id: project.saleor
+  type: framework
+  name: Saleor
+  summary: Online shop server in Python that your own storefront uses through GraphQL.
+  category: business
+  subcategory: online-shops
+  aliases:
+    - headless commerce
+    - ecommerce api
+  repo: saleor/saleor
+  limitations:
+    - You must build or add a storefront
+    - You run and update the server yourself
+  relations:
+    alternative_to:
+      - project.medusa
+
+- id: project.listmonk
+  type: tool
+  name: listmonk
+  summary: Self-hosted newsletter and mailing list manager.
+  category: business
+  subcategory: newsletters
+  aliases:
+    - send a newsletter
+    - mailchimp alternative
+    - mailing list
+  repo: knadh/listmonk
+  limitations:
+    - AGPL-3.0 license
+    - Needs PostgreSQL and a mail sending service
+    - Write only to people who agreed

@@ -11,6 +11,7 @@ project.bevy | Bevy | Data-driven game engine in Rust built around an ECS. | rus
 project.bmad-method | BMAD Method | Agile way of working with agents, from idea and plan to story and code. | bmad, agile with ai agents
 project.capacitor | capacitor | Runs web apps as native mobile apps. | web app to mobile
 project.colyseus | Colyseus | Server framework for real-time multiplayer games in Node.js. | multiplayer server, game rooms
+project.composable-architecture | The Composable Architecture | Structure for Swift apps that makes state and tests clear. | swiftui app architecture, ios app structure, native ios app
 project.compose-multiplatform | compose-multiplatform | Shares Kotlin user interfaces across Android, iOS, desktop and web. | kotlin multiplatform ui
 project.crewai | crewAI | Python framework for role-based groups of agents and event-driven flows. | multi agent team, role playing agents
 project.deepagents | deepagents | Agent harness with planning, subagents and a file system built on LangGraph. | deep agent, agent harness
@@ -47,6 +48,7 @@ project.littlejs | LittleJS | Very small 2D engine for browser games. | tiny gam
 project.llama-index | llama_index | Framework for connecting documents and data to language model applications. | rag framework, chat with documents
 project.love2d | LÖVE | 2D game framework scripted in Lua. | lua game
 project.mastra | mastra | TypeScript framework for agents, workflows and evaluation. | typescript agents
+project.medusa | Medusa | Building blocks in TypeScript for a custom online shop with cart, orders and admin. | online store, build an online shop, ecommerce backend, shopify alternative
 project.meta-harness | Meta-Harness | Searches for better harness code for one kind of task by learning from earlier runs. | optimize harness automatically
 project.monogame | MonoGame | C# framework for cross-platform games. | xna, c# game
 project.nerfstudio | nerfstudio | Toolkit for creating and viewing neural radiance fields and splats. | 3d scan from photos
@@ -57,6 +59,7 @@ project.open-match | open-match | Framework for building matchmaking systems. | 
 project.openai-agents-python | OpenAI Agents SDK for Python | Lightweight Python SDK for multi-agent workflows with handoffs, guardrails and tracing. | openai agents sdk
 project.openevolve | OpenEvolve | Improves programs through many rounds of changes and automatic scoring. | alphaevolve open source, evolve an algorithm
 project.openharness | OpenHarness | Readable Python harness with tools, skills, memory and several agents. | study an agent harness
+project.payload-cms | Payload | Content management and admin panel that lives inside a Next.js app. | cms for nextjs, admin panel for my content, headless cms
 project.phaser | phaser | 2D game framework for browsers. | html5 game, browser game 2d
 project.phoenix-elixir | phoenix | Elixir web framework with real-time features. | elixir web, live view
 project.playcanvas-engine | PlayCanvas engine | WebGL and WebGPU runtime for 3D games and scenes. | browser 3d game
@@ -69,6 +72,7 @@ project.react-native | React Native | Builds native mobile apps with React. | re
 project.react-router | react-router | Router for React that can also act as a full-stack framework. | remix, react routes
 project.remotion | Remotion | Makes videos with React code. Check its company licence terms. | programmatic video, video with code
 project.routellm | RouteLLM | Research framework that sends easy questions to a cheaper model. | cheaper model for easy questions
+project.saleor | Saleor | Online shop server in Python that your own storefront uses through GraphQL. | headless commerce, ecommerce api
 project.scrapy | scrapy | Framework for large crawling projects in Python. | crawler framework
 project.semantic-kernel | semantic-kernel | SDK for adding model calls and plugins to C#, Python and Java apps. | dotnet ai sdk
 project.skillopt | SkillOpt | Improves agent skills through repeated trials and keeps only changes that score better. | improve my agent skill, test a skill
@@ -76,6 +80,7 @@ project.smolagents | smolagents | Small library for agents that write their acti
 project.spring-boot | spring-boot | Framework for standalone Java applications. | java backend
 project.stagehand | stagehand | Browser automation framework mixing code with natural language steps. | ai browser testing
 project.strands-harness-sdk | Strands Agents | Kit for building agents in Python and TypeScript with tools, memory and sessions. | aws agent sdk, strands
+project.strapi | Strapi | Content management server with an admin panel and an automatic API. | content management system, let my client edit the website, cms with api
 project.streamlit | streamlit | Turns Python scripts into data apps. | python dashboard
 project.svelte | svelte | Compiler-based framework that ships little runtime code. | svelte 5
 project.tailwindcss | tailwindcss | Utility-first CSS framework. | tailwind, css utility classes

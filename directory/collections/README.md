@@ -6,10 +6,12 @@
 
 - [Agent foundations](#collection-agent-foundations): Build agents that can be tested, watched and stopped.
 - [AI filmmaking](#collection-ai-filmmaking): Direct generated video with the language of cinema.
+- [App building blocks](#collection-app-building-blocks): One first choice for each common need of an app. Take only what you need.
 - [Animation made with code](#collection-code-made-animation): Tools and skills that make 3D scenes, motion graphics and video from code instead of a video model.
 - [Coding agents](#collection-coding-agents): Programs that read, change and test code for you. Choose by model, license and permissions.
 - [Current code](#collection-current-code): Stop assistants from writing outdated code.
 - [Distinctive interfaces](#collection-distinctive-interfaces): Move away from the default template look.
+- [Create documents](#collection-documents-and-files): Libraries and servers that make or show PDF, Excel and Word files.
 - [Fewer tokens](#collection-fewer-tokens): Reduce what agents read and what they cost.
 - [Game Feel](#collection-game-feel): Twenty-five techniques that make actions feel responsive and heavy.
 - [Harness engineering resources](#collection-harness-engineering): Learn, build, measure and improve the system around a model.
@@ -19,6 +21,7 @@
 - [Several agents at once](#collection-many-agents): Tools for running agents side by side in separate workspaces and reviewing the results.
 - [Mobile game performance](#collection-mobile-game-performance): Hold a steady frame rate on weak phones.
 - [Multiplayer games](#collection-multiplayer-games): Engines, networking and techniques for playing together.
+- [Sell online](#collection-online-business): Payments, billing, shops and newsletters.
 - [Personal agents](#collection-personal-agents): Assistants that stay on and work through your chat apps. They need careful permissions.
 - [Safer code](#collection-safer-code): Defensive habits for people who ship software.
 - [Ship with confidence](#collection-ship-with-confidence): Test, release and recover.
@@ -60,6 +63,32 @@ Direct generated video with the language of cinema.
 - [AI filmmaker setup](../setups/README.md#setup-ai-filmmaker): Plan with boards, generate short clips and finish in an editor.
 
 <sub>`collection.ai-filmmaking` · Unverified</sub>
+
+<a id="collection-app-building-blocks"></a>
+
+### App building blocks
+
+One first choice for each common need of an app. Take only what you need.
+
+- [Stripe for Node.js](../projects/business.md#project-stripe-node): Official library for taking payments and subscriptions with Stripe from a Node.js server.
+- [Nodemailer](../projects/development.md#project-nodemailer): Sends email from Node.js through any mail server.
+- [web-push](../projects/development.md#project-web-push): Sends browser push notifications from a Node.js server.
+- [BullMQ](../projects/development.md#project-bullmq): Job queue on Redis for Node.js and other languages, with retries and schedules.
+- [Meilisearch](../projects/development.md#project-meilisearch): Fast search server that forgives typing errors, for sites and apps.
+- [Socket.IO](../projects/development.md#project-socket-io): Sends live messages both ways between browser and server.
+- [Tiptap](../projects/development.md#project-tiptap): Rich text editor without a fixed look, for any web framework.
+- [React Hook Form](../projects/development.md#project-react-hook-form): Handles form fields, errors and sending in React with few redraws.
+- [Zod](../projects/development.md#project-zod): Checks data against a schema in TypeScript and gives you its types.
+- [Payload](../projects/development.md#project-payload-cms): Content management and admin panel that lives inside a Next.js app.
+- [Leaflet](../projects/development.md#project-leaflet): Small library for interactive maps on web pages.
+- [i18next](../projects/development.md#project-i18next): Shows an app in several languages, with plurals and formats.
+- [Uppy](../projects/development.md#project-uppy): File upload for web pages with progress, and it can continue after a lost connection.
+- [sharp](../projects/development.md#project-sharp): Resizes and converts images quickly in Node.js.
+- [WeasyPrint](../projects/development.md#project-weasyprint): Turns HTML and CSS into PDF files in Python.
+- [XlsxWriter](../projects/development.md#project-xlsxwriter): Creates Excel files with formats and charts in Python.
+- [fastlane](../projects/development.md#project-fastlane): Automates building, signing and sending iOS and Android apps to the stores.
+
+<sub>`collection.app-building-blocks` · Unverified</sub>
 
 <a id="collection-code-made-animation"></a>
 
@@ -143,6 +172,23 @@ Move away from the default template look.
 - [Design consistency](../skills/README.md#skill-design-consistency): Find and repair inconsistencies in type, colour, spacing, components and wording across screens.
 
 <sub>`collection.distinctive-interfaces` · Unverified</sub>
+
+<a id="collection-documents-and-files"></a>
+
+### Create documents
+
+Libraries and servers that make or show PDF, Excel and Word files.
+
+- [react-pdf](../projects/development.md#project-react-pdf): Creates PDF files with React components.
+- [WeasyPrint](../projects/development.md#project-weasyprint): Turns HTML and CSS into PDF files in Python.
+- [Gotenberg](../projects/development.md#project-gotenberg): Server that turns web pages and Office files into PDF.
+- [Typst](../projects/development.md#project-typst): Writes well-set documents and PDF files from plain text, and is easier than LaTeX.
+- [PDF.js](../projects/development.md#project-pdf-js): Shows PDF files inside a web page.
+- [XlsxWriter](../projects/development.md#project-xlsxwriter): Creates Excel files with formats and charts in Python.
+- [Excelize](../projects/development.md#project-excelize): Reads and writes Excel files in Go.
+- [docx](../projects/development.md#project-docx-js): Creates Word files in JavaScript, on a server or in the browser.
+
+<sub>`collection.documents-and-files` · Unverified</sub>
 
 <a id="collection-fewer-tokens"></a>
 
@@ -337,6 +383,21 @@ Engines, networking and techniques for playing together.
 - [Multiplayer mobile game](../workflows/README.md#workflow-multiplayer-mobile-game): Go from core loop to a tested online build for phones.
 
 <sub>`collection.multiplayer-games` · Unverified</sub>
+
+<a id="collection-online-business"></a>
+
+### Sell online
+
+Payments, billing, shops and newsletters.
+
+- [Stripe for Node.js](../projects/business.md#project-stripe-node): Official library for taking payments and subscriptions with Stripe from a Node.js server.
+- [Polar](../projects/business.md#project-polar-billing): Payment platform for software that sells as the merchant of record and handles sales tax.
+- [Lago](../projects/business.md#project-lago): Self-hosted billing that measures use and makes invoices from it.
+- [Medusa](../projects/business.md#project-medusa): Building blocks in TypeScript for a custom online shop with cart, orders and admin.
+- [Saleor](../projects/business.md#project-saleor): Online shop server in Python that your own storefront uses through GraphQL.
+- [listmonk](../projects/business.md#project-listmonk): Self-hosted newsletter and mailing list manager.
+
+<sub>`collection.online-business` · Unverified</sub>
 
 <a id="collection-personal-agents"></a>
 

@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Analytics](#analytics) · [Research](#research) · [Scheduling](#scheduling)
+[Analytics](#analytics) · [Newsletters](#newsletters) · [Online shops](#online-shops) · [Payments](#payments) · [Research](#research) · [Scheduling](#scheduling)
 
 <a id="analytics"></a>
 
@@ -16,6 +16,33 @@
 | <a id="project-plausible-analytics"></a>[Plausible Analytics](https://github.com/plausible/analytics) | Lightweight web analytics. | Tool | AGPL-3.0 | 2026-12 |
 | <a id="project-posthog"></a>[posthog](https://github.com/PostHog/posthog) | Product analytics, feature flags and session replay. | Tool | other | 2026-12 |
 | <a id="project-umami"></a>[umami](https://github.com/umami-software/umami) | Privacy-focused web analytics. | Tool | MIT | 2026-12 |
+
+<a id="newsletters"></a>
+
+## Newsletters
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-listmonk"></a>[listmonk](https://github.com/knadh/listmonk) | Self-hosted newsletter and mailing list manager. AGPL-3.0 license Needs PostgreSQL and a mail sending service Write only to people who agreed | Tool | AGPL-3.0 | 2026-12 |
+
+<a id="online-shops"></a>
+
+## Online shops
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-medusa"></a>[Medusa](https://github.com/medusajs/medusa) | Building blocks in TypeScript for a custom online shop with cart, orders and admin. MIT, except the enterprise parts named in its license file | Framework | other | 2026-12 |
+| <a id="project-saleor"></a>[Saleor](https://github.com/saleor/saleor) | Online shop server in Python that your own storefront uses through GraphQL. You must build or add a storefront You run and update the server yourself | Framework | BSD-3-Clause | 2026-12 |
+
+<a id="payments"></a>
+
+## Payments
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-lago"></a>[Lago](https://github.com/getlago/lago) | Self-hosted billing that measures use and makes invoices from it. AGPL-3.0 license Some features are premium only It needs a separate payment provider | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-polar-billing"></a>[Polar](https://github.com/polarsource/polar) | Payment platform for software that sells as the merchant of record and handles sales tax. The hosted service takes fees Issues are turned off in the repository | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-stripe-node"></a>[Stripe for Node.js](https://github.com/stripe/stripe-node) | Official library for taking payments and subscriptions with Stripe from a Node.js server. Keep the secret key on the server and begin in test mode Needs a Stripe account, and Stripe takes fees Sends request timing data to Stripe unless you turn it off | Library | MIT | 2026-12 |
 
 <a id="research"></a>
 
