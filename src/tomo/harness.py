@@ -169,8 +169,32 @@ def _overlap(index, r, chosen):
     return None
 
 
-def compose(index, request, project=None, budget="balanced", meaning=None, exclude_categories=(), exclude_types=()):
-    """The smallest useful combination for a request, with reasons, steps, permissions and checks."""
+def candidates(index, request, meaning, project=None, most=8, exclude_categories=(), exclude_types=()):
+    """Entries that might help, for the assistant to choose from. Matching words finds the field, but not the problem."""
+    facts = understand(request, (project or {}).get("technologies", ()), meaning)
+    hide = {"exclude_categories": tuple(exclude_categories), "exclude_types": tuple(exclude_types)}
+    if "areas" in meaning and not facts["areas"]:
+        return []
+    types = ("workflow",) + tuple(t for ts, _ in ROLES.values() for t in ts)
+    best = {}
+    for query in facts["terms"] + [request]:
+        want = set(index.parse(query)[0]) - VAGUE
+        for place, h in enumerate(index.search(query, limit=4, types=types, **hide)):
+            r = index.resources[h["id"]]
+            named = len({t for words, _ in index.phrases[r["id"]] for t in words} & want)
+            near = r["category"] in facts["areas"]
+            if not named or unfit(r, facts) or not near and (named < 2 or h["confidence"] != "strong") or query == request and h["confidence"] == "weak":
+                continue
+            rank = ({"strong": 0, "partial": 1, "weak": 2}[h["confidence"]], -min(named, 2), place)
+            best[r["id"]] = min(best.get(r["id"], rank), rank)
+    rows = [index.resources[i] for i in sorted(best, key=lambda i: (best[i], i))[:most]]
+    return [dict({k: r[k] for k in ("id", "type", "name", "summary")}, **({"limit": r["limitations"][0]} if r.get("limitations") else {})) for r in rows]
+
+
+def compose(index, request, project=None, budget="balanced", meaning=None, exclude_categories=(), exclude_types=(), keep=None):
+    """The smallest useful combination for a request, with reasons, steps, permissions and checks.
+
+    With `keep`, the assistant has chosen the helpers itself, and TOMO adds none."""
     facts = understand(request, (project or {}).get("technologies", ()), meaning)
     room = BUDGETS.get(budget, budget if isinstance(budget, int) else BUDGETS["balanced"])
     hide = {"exclude_categories": tuple(exclude_categories), "exclude_types": tuple(exclude_types)}
@@ -178,14 +202,23 @@ def compose(index, request, project=None, budget="balanced", meaning=None, exclu
         return {"request": request, "state": "no_match", "understood": facts, "selected": {}, "rejected": [], "executed": False, "message": "This is outside the fields that TOMO covers. Work without it."}
     allowed = lambda r: r["category"] not in exclude_categories and r["type"] not in exclude_types
     # Professional terms from the host find more than the words of a complaint, so they come first.
-    groups = index.plan(request, per_group=5, **hide)
+    facts["chosen"] = keep is not None
+    groups = index.plan(request, per_group=5, **hide) if keep is None else {"approach": [{"id": i, "type": "workflow"} for i in keep if index.resources[i]["type"] == "workflow"]}
     flow = next((index.resources[h["id"]] for h in groups.get("approach", []) if h["type"] == "workflow"), None)
-    if flow and (facts["intent"] not in ("build", "create", "setup") or unfit(flow, facts) or facts["areas"] and flow["category"] not in facts["areas"]):
+    if flow and keep is None and (facts["intent"] not in ("build", "create", "setup") or unfit(flow, facts) or facts["areas"] and flow["category"] not in facts["areas"]):
         flow = None  # A workflow builds something new. It would mislead a repair or a question.
     chosen, rejected, picked = [], [], {}
     words = len(index.parse(request)[0]) if not facts["terms"] else 2
     installed = {k["id"]: k for k in (project or {}).get("known_packages", [])}
-    for role in WANTS[facts["intent"]]:
+    for r in [index.resources[i] for i in keep or []]:
+        role = next((role for role, (types, _) in ROLES.items() if r["type"] in types), None)
+        problem = unfit(r, facts) or _overlap(index, r, chosen)
+        if problem:
+            rejected.append({"id": r["id"], "name": r["name"], "reason": problem})
+        elif role and allowed(r):
+            picked.setdefault(role, []).append(_brief(r, "Chosen by the assistant"))
+            chosen.append(r)
+    for role in WANTS[facts["intent"]] if keep is None else ():
         types, most = ROLES[role]
         found = {}
         for query in facts["terms"]:
@@ -221,7 +254,7 @@ def compose(index, request, project=None, budget="balanced", meaning=None, exclu
             reason = "Already in the project (%s)" % installed[r["id"]]["installed"] if r["id"] in installed else (h.get("why") or ["Fits the request"])[0]
             picked.setdefault(role, []).append(_brief(r, reason))
             chosen.append(r)
-    helpful = [i for role, items in picked.items() for i in items if role != "tools" or facts["intent"] in ("choose", "build", "setup", "improve", "create")]
+    helpful = [i for role, items in picked.items() for i in items if keep or role != "tools" or facts["intent"] in ("choose", "build", "setup", "improve", "create")]
     if not flow and not helpful and not (project or {}).get("old_patterns"):
         return {"request": request, "state": "no_match", "understood": facts, "selected": {}, "rejected": rejected[:5], "executed": False,
                 "message": ("Say what the project is, or let TOMO read it: tomo harness compose \"...\" --project FOLDER. " if not facts["areas"] and not project else "") + "TOMO has nothing that clearly fits. Work without it, and do not invent an entry."}
@@ -302,7 +335,7 @@ def instructions(p):
         lines += ["", "Method: %s (%s)" % (p["method"]["name"], p["method"]["id"])]
     lines += ["%d. %s: %s" % (n, s["name"], s["do"]) for n, s in enumerate(p.get("steps") or [], 1)]
     if p["selected"]:
-        lines += ["", "Helpers. They were matched by words, so drop any that does not fit. Load one with its id only when a step needs it:"]
+        lines += ["", ("Helpers. " if p["understood"]["chosen"] else "Helpers. They were matched by words, so drop any that does not fit. ") + "Load one with its id only when a step needs it:"]
         lines += ["- %s (%s): %s" % (i["name"], i["id"], i["summary"]) for items in p["selected"].values() for i in items]
     if p.get("rejected"):
         lines += ["", "Left out:"] + ["- %s: %s" % (r["name"], r["reason"]) for r in p["rejected"][:3]]
