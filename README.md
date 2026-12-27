@@ -90,6 +90,8 @@ More about [the MCP server](docs/mcp.md).
 
 ## Browse
 
+**[AI film workshop](skills/tomo/personal/reel-continuity/workshop/README.md)** · Plan a six-second scene with blocking diagrams you draw, a downloadable shot sheet, reusable prompts and an 18-point review. [Suggest a workshop or file](https://github.com/medevilunknown/TOMO/issues/new?template=workshop.yml)
+
 <img align="right" src="assets/characters/tiger-book.webp" alt="" width="150">
 
 | By type | Entries |
