@@ -4,6 +4,7 @@ description: Find out why database access is slow and fix it with evidence from 
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Database performance

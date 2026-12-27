@@ -4,6 +4,7 @@ description: Search a local directory of techniques, GitHub projects, libraries,
 compatibility: Reading works in any assistant that can open files. The search script needs Python 3.9 or newer. No network.
 metadata:
   source: https://github.com/medevilunknown/TOMO
+license: CC-BY-4.0 for text, Apache-2.0 for scripts
 ---
 
 # TOMO

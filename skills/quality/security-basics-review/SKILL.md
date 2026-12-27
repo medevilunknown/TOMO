@@ -4,6 +4,7 @@ description: Review your own project for common security mistakes in access rule
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Security basics review

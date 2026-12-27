@@ -81,7 +81,7 @@ You can also let [Scout](docs/scout.md) write the first draft from a link.
 
 - Name the original creator in `creator` and link to the source.
 - Only send work that you made or may share. You keep the ownership of what you write.
-- The project license is [not decided yet](LICENSING.md). When a license is chosen, contributors will be asked before their work is placed under it.
+- By sending work you agree that it is published under the [project licenses](LICENSING.md): Apache-2.0 for code and CC BY 4.0 for content.
 - You may add a name of your choice to [CONTRIBUTORS.md](CONTRIBUTORS.md). A nickname is fine, and it is optional.
 
 ## How a review works

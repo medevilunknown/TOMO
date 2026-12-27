@@ -10,6 +10,6 @@
 
 - [ ] I searched for duplicates
 - [ ] Creator, source and license are correct or marked as unknown
-- [ ] The words are mine, or I may share them
+- [ ] The work is mine or I may share it, and it may be published under the [project licenses](https://github.com/medevilunknown/TOMO/blob/main/LICENSING.md)
 - [ ] I ran `tomo build`, `tomo validate` and `python tests.py`, or I would like help with that
 - [ ] I said so if this is my own project

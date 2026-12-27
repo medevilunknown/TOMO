@@ -4,6 +4,7 @@ description: Design a short first-use journey that reaches a useful result, with
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Onboarding design

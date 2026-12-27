@@ -4,6 +4,7 @@ description: Decide with evidence whether an application is ready for a major la
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Launch readiness

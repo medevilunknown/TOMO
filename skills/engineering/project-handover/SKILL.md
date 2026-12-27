@@ -4,6 +4,7 @@ description: Prepare a project so another person or team can run and change it. 
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Project handover

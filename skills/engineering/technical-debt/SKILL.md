@@ -4,6 +4,7 @@ description: Rank technical debt by the cost it causes and pick the next repair.
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Technical debt

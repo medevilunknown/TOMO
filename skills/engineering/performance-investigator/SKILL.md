@@ -4,6 +4,7 @@ description: Find and fix the largest measured performance cost in a project. Us
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Performance investigator

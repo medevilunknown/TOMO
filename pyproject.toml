@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.24"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
@@ -7,6 +7,8 @@ name = "tomo-registry"
 description = "One repo. A world of knowledge. Find techniques, tools, prompts, skills and AI setups by describing what you want."
 readme = "README.md"
 requires-python = ">=3.9"
+license = "Apache-2.0 AND CC-BY-4.0 AND LicenseRef-TOMO-Artwork"
+license-files = ["LICENSE", "LICENSE-CONTENT", "LICENSING.md", "NOTICE"]
 dynamic = ["version"]
 dependencies = []
 keywords = ["ai", "agents", "prompts", "skills", "mcp", "directory"]

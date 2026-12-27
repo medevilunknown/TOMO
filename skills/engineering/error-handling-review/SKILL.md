@@ -4,6 +4,7 @@ description: Check how a program behaves when things fail and make failures clea
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Error handling review

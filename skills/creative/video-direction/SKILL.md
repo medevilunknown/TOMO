@@ -4,6 +4,7 @@ description: Direct a short filmed or AI-generated video from message to shot li
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Video direction

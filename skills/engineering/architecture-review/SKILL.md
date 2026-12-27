@@ -4,6 +4,7 @@ description: Review how a system is divided and where it will fail or resist cha
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Architecture review

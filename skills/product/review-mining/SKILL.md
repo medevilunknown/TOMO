@@ -4,6 +4,7 @@ description: Turn a permitted collection of product reviews into ranked, evidenc
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Review mining

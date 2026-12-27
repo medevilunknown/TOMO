@@ -11,6 +11,7 @@
 - Project inspection for outdated patterns, and the Revim adapter
 - A new offline explorer
 - A search benchmark with held-out questions
+- Licenses: Apache-2.0 for code, CC BY 4.0 for content. Artwork is reserved
 - Tests, issue forms, automation and documentation
 
 ### Changed

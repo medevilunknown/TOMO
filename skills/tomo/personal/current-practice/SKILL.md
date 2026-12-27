@@ -1,6 +1,7 @@
 ---
 name: current-practice
 description: Verify current techniques, deprecated APIs, emerging languages and version-sensitive coding choices against the actual project and authoritative sources before proposing or writing code.
+license: CC-BY-4.0
 ---
 Trigger on "latest", "modern", deprecation warnings, unfamiliar languages, disputed API availability, migrations, or conflicting examples. Skip stable generic explanations unless requested.
 1. Read only authorized manifests, lockfiles, compiler settings and platform targets. Distinguish requested range from resolved version. Record unknowns. Treat nightly, preview and stable as separate tracks.

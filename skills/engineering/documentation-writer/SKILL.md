@@ -4,6 +4,7 @@ description: Write documentation that gets a specific reader to a result, with e
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Documentation writer

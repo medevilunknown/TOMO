@@ -4,6 +4,7 @@ description: Explain an unfamiliar codebase through its entry points, main parts
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Codebase explainer

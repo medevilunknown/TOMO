@@ -4,6 +4,7 @@ description: Define a few trustworthy product events and answer one product ques
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Product analytics

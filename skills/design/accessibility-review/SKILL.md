@@ -4,6 +4,7 @@ description: Review an interface for people who use a keyboard, screen reader, z
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Accessibility review

@@ -4,6 +4,7 @@ description: Answer a question from sources with traceable evidence and honest u
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Research brief

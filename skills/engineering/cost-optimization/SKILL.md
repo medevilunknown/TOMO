@@ -4,6 +4,7 @@ description: Reduce hosting, storage and AI model costs without harming what mat
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Cost optimization

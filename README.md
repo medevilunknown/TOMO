@@ -188,4 +188,6 @@ You do not need to write code. If you ever searched for something and only later
 
 ## License and credits
 
-The project license is not decided yet. Until the owner chooses one, normal copyright applies. The [recommendation](LICENSING.md) explains the options. Every project, model and dataset listed here keeps its own license and belongs to its creators.
+Code is licensed under [Apache-2.0](LICENSE), and content under [CC BY 4.0](LICENSE-CONTENT). The TOMO name and artwork are reserved. [What this means for you](LICENSING.md).
+
+Every project, model and dataset listed here keeps its own license and belongs to its creators.

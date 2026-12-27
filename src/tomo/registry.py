@@ -88,7 +88,7 @@ def compile_entry(entry, facts):
                 r[k] = fact[k]
         if r.get("hub_id"):
             r.setdefault("url", "https://huggingface.co/" + ("datasets/" if r["type"] == "dataset" else "") + r["hub_id"])
-    r.setdefault("license", "unknown" if r["type"] in PROJECT_TYPES + ("dataset", "asset") else "see LICENSING.md")
+    r.setdefault("license", "unknown" if r["type"] in PROJECT_TYPES + ("dataset", "asset", "research-paper", "integration") else "CC-BY-4.0")
     r.setdefault("verification_status", "unverified")
     r.setdefault("status", "active")
     return r

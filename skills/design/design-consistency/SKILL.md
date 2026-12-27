@@ -4,6 +4,7 @@ description: Find and repair inconsistencies in type, colour, spacing, component
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Design consistency

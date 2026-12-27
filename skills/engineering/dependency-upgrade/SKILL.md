@@ -4,6 +4,7 @@ description: Plan and carry out dependency upgrades in small checked steps. Use 
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Dependency upgrade

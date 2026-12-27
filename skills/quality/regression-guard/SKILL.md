@@ -4,6 +4,7 @@ description: Make sure a fixed or finished behaviour does not break again. Use a
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Regression guard

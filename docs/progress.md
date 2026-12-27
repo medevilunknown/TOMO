@@ -53,6 +53,6 @@ Last updated on 2026-12-27. This page lists only what exists and what was actual
 
 ## Remaining
 
-The owner needs to choose [a license](../LICENSING.md), enable private vulnerability reporting, and decide whether to publish the website. Everything else is in the [roadmap](../ROADMAP.md).
+The owner needs to enable private vulnerability reporting and decide whether to publish the website. Everything else is in the [roadmap](../ROADMAP.md).
 
 Design decisions are recorded in [the architecture](architecture.md).

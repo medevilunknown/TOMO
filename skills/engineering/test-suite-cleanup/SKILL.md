@@ -4,6 +4,7 @@ description: Repair slow, flaky or redundant tests while keeping their unique co
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Test suite cleanup

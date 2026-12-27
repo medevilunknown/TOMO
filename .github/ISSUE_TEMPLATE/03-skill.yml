@@ -101,5 +101,5 @@ body:
   attributes:
     label: Before you send it
     options:
-    - label: I made this or may share it, and I named the original creator if I know them
+    - label: I made this or may share it, I named the original creator if I know them, and my text may be published under CC BY 4.0
       required: true

@@ -4,6 +4,7 @@ description: Review why a game action feels weak, stiff, floaty or unresponsive 
 metadata:
   source: TOMO
   version: "1.0"
+license: CC-BY-4.0
 ---
 
 # Game feel review
