@@ -222,3 +222,133 @@
   sources:
     - url: https://owasp.org/www-project-application-security-verification-standard/
   verification_status: unverified
+
+- id: security.practice.threat-model
+  type: technique
+  name: Threat model in an hour
+  summary: Ask what you protect, from whom, how they would get in and what you do about it.
+  category: security
+  subcategory: practice
+  aliases:
+    - what could go wrong with security
+    - is my app safe
+    - how would someone attack this
+  problem: Security work starts with tools instead of what matters.
+  how:
+    - Draw the parts and where data crosses between them.
+    - List what would hurt most if stolen, changed or lost.
+    - 'Walk through each crossing: pretend to be someone, change data, read data, block it.'
+    - Rank by harm and ease, and fix the top five.
+  checks:
+    - Each top risk has a decision and an owner.
+    - A second person finds no missing crossing.
+  verification_status: unverified
+
+- id: security.practice.email-sender-protection
+  type: technique
+  name: Stop others from sending mail in your name
+  summary: SPF, DKIM and DMARC let receivers reject false mail from your domain.
+  category: security
+  subcategory: practice
+  aliases:
+    - someone sends emails as our company
+    - our mail goes to spam
+    - spoofed email
+  problem: Customers receive false mail that seems to come from you.
+  how:
+    - List every service that sends mail for you.
+    - Publish SPF and turn on DKIM for each of them.
+    - Start DMARC with p=none and read the reports for a few weeks.
+    - Move to quarantine, then reject, when real mail passes.
+    - Warn customers how you never ask for payment.
+  checks:
+    - A test from an unlisted server is rejected.
+    - All real services pass in the reports.
+  verification_status: unverified
+
+- id: security.practice.account-takeover-first-hour
+  type: technique
+  name: First hour after an account was taken over
+  summary: Cut off access, save evidence and warn others, in that order.
+  category: security
+  subcategory: practice
+  aliases:
+    - my account got hacked
+    - someone logged into my email
+    - hacked instagram
+  problem: Someone else is in an account, and each minute counts.
+  how:
+    - Use a clean device.
+    - Secure the email account first, because it can reset the others.
+    - Change the password, end all sessions, and check recovery data, forwarding rules and connected apps.
+    - Turn on a second factor that is not a text message where possible.
+    - Save pictures and times, tell contacts and, for money, call the bank.
+  checks:
+    - No unknown session, rule, app or recovery address is left.
+  verification_status: unverified
+
+- id: security.practice.safe-hacking-practice
+  type: technique
+  name: Learning security legally
+  summary: Practise only on systems made for it or with written permission.
+  category: security
+  subcategory: practice
+  aliases:
+    - learn ethical hacking
+    - beginner ctf
+    - how do I start with hacking challenges
+    - binary and port ctf
+  problem: Beginners do not know where to start, or they try things on real systems.
+  how:
+    - 'Choose one area for a month: web, cryptography, forensics, reversing or binary exploitation.'
+    - Use made-for-it targets and old challenges with written solutions.
+    - Try for an hour, read one step of the solution, then go on alone.
+    - For Linux programs on another computer type, use a matching virtual machine or a remote server.
+    - Write your own solution afterwards.
+  checks:
+    - You solve a similar challenge a week later without help.
+    - Every target was yours or allowed it.
+  verification_status: unverified
+
+- id: security.practice.binary-exploitation-path
+  type: technique
+  name: First steps in binary exploitation
+  summary: Learn memory and the debugger before the tricks.
+  category: security
+  subcategory: practice
+  aliases:
+    - pwn challenges
+    - buffer overflow beginner
+    - binary with a port number
+  problem: A challenge gives a program and an address, and the group does not know what to do.
+  how:
+    - 'Only on challenges made for it: check type and protections of the file, then run it in a virtual machine.'
+    - Learn the stack, calls and registers with tiny C programs in a debugger.
+    - 'Go in order: change a variable, change the return address, leak an address, return-oriented programming.'
+    - Script the talk with the program, first local, then remote.
+    - On an ARM computer, run an x86-64 Linux machine by emulation or remotely.
+  checks:
+    - Each person repeats the solution alone and explains the memory drawing.
+  verification_status: unverified
+
+- id: security.practice.personal-security-basics
+  type: technique
+  name: Security basics for a small group
+  summary: A password manager, a second factor, updates and backups stop most common trouble.
+  category: security
+  subcategory: practice
+  aliases:
+    - security for a small office
+    - protect my family online
+    - where do I start with security
+  problem: People buy tools, but share one password.
+  how:
+    - Give everyone a password manager and unique passwords.
+    - Turn on a second factor for email, bank and admin accounts first.
+    - Turn on automatic updates and disk encryption.
+    - Keep a backup that is not always connected, and restore one file.
+    - Agree on a call back for each change of bank details.
+  checks:
+    - Everyone has done it, shown on a list.
+    - The restored file opens.
+  verification_status: unverified

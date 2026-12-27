@@ -4,9 +4,77 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
+[Finance](#finance) · [Operations](#operations) · [People](#people) · [Strategy](#strategy)
+
 <a id="finance"></a>
 
 ## Finance
+
+<a id="business-finance-break-even"></a>
+
+### Break-even point
+
+How many sales pay all costs.
+
+**Problem:** Sales go well, but nobody knows if money is left.
+
+**How**
+
+1. Add the costs that come every month, with your own pay.
+2. Subtract the cost of one sale from its price.
+3. Divide the monthly costs by what is left.
+4. Repeat with a price 10% lower and costs 10% higher.
+
+**Quality checks**
+
+- The number is compared with the best month so far.
+
+<sub>`business.finance.break-even` · Unverified</sub>
+
+<a id="business-finance-cash-flow-forecast"></a>
+
+### A cash forecast you can defend
+
+Build it from things you can count, and show a normal, bad and very bad case.
+
+**Problem:** A bank wants numbers for years, and there is little history.
+
+**How**
+
+1. Start with drivers: customers per week, price, days worked, cost per job, fixed costs.
+2. Use your real months for them, with the lowest and highest seen.
+3. Write each assumption with its source next to the number.
+4. Make the sheet monthly for the first year, with tax, loan payment and your own pay.
+5. Change two or three drivers for the bad case, and show the lowest cash month and what you would do.
+
+**Quality checks**
+
+- Changing one driver changes all years.
+- The forecast for the past months comes near what really happened.
+- You can explain each number in one sentence.
+
+<sub>`business.finance.cash-flow-forecast` · Unverified</sub>
+
+<a id="business-finance-getting-paid-on-time"></a>
+
+### Getting invoices paid
+
+Clear terms, fast invoices and a fixed order of reminders.
+
+**Problem:** Work is done, but the money comes months later.
+
+**How**
+
+1. Agree on price, date and part payment before the work.
+2. Send the invoice on the day of delivery, with one simple way to pay.
+3. Remind on fixed days in the same friendly words.
+4. Stop new work after a date you wrote in the terms.
+
+**Quality checks**
+
+- The average days until payment fall over three months.
+
+<sub>`business.finance.getting-paid-on-time` · Unverified</sub>
 
 <a id="business-finance-unit-economics"></a>
 
@@ -37,4 +105,215 @@ For {{project}} separate observed values from assumptions. Show revenue less var
 Sources: [libreoffice.org](https://www.libreoffice.org/)
 
 <sub>`business.finance.unit-economics` · Unverified</sub>
+
+<a id="operations"></a>
+
+## Operations
+
+<a id="business-operations-lending-and-stock-tracker"></a>
+
+### Tracking things that go out and come back
+
+Give each item its own number and one current state, and block dates before promising.
+
+**Problem:** The same item is promised to two people.
+
+**How**
+
+1. Label each item with a number or code.
+2. Allow few states: free, reserved, out, cleaning, repair.
+3. Keep one row for each booking with item, from, to and person.
+4. Let a formula warn when two bookings of one item overlap, with cleaning time added.
+5. Change the state by phone at the counter, with a form.
+6. Count the shelf once a week against the list.
+
+**Quality checks**
+
+- Try to book an item twice. The warning appears.
+- The weekly count matches the list.
+
+<sub>`business.operations.lending-and-stock-tracker` · Unverified</sub>
+
+<a id="business-operations-one-change-at-a-time"></a>
+
+### Modernizing a small firm step by step
+
+Change the inside first and keep the door that customers use.
+
+**Problem:** Old ways cost hours, but customers and family fear a big change.
+
+**How**
+
+1. Measure what each old step costs in hours and mistakes.
+2. Choose one step that helps staff and that customers do not notice, for example typing an order once.
+3. Keep the old channel open, and turn it into the new system at the entrance.
+4. Run both for a month with a date to decide.
+5. Offer customers the new way with a benefit, and do not force it.
+
+**Quality checks**
+
+- Hours or mistakes fell by a number that was written before.
+- No customer was lost because of the change.
+
+<sub>`business.operations.one-change-at-a-time` · Unverified</sub>
+
+<a id="business-operations-process-map"></a>
+
+### Drawing how work really flows
+
+Follow one real order from start to end and mark waiting, double typing and mistakes.
+
+**Problem:** Everyone knows only their own step.
+
+**How**
+
+1. Follow three real cases with the people who do the work.
+2. Write each step, who, how long and how long it waits.
+3. Mark data that is typed twice.
+4. Fix the step with the most waiting or mistakes, and leave the rest.
+
+**Quality checks**
+
+- The people who do it agree with the drawing.
+- The same case is timed after the change.
+
+<sub>`business.operations.process-map` · Unverified</sub>
+
+<a id="business-operations-reorder-point"></a>
+
+### When to order again
+
+Order when stock falls to what you sell during delivery plus a reserve.
+
+**Problem:** Things run out or go bad on the shelf.
+
+**How**
+
+1. Count what sells in a normal and in a strong week.
+2. Multiply by the delivery time and add a reserve for the strong week.
+3. Mark that amount on the shelf.
+4. For fresh goods, note what was thrown away and what ran out each day.
+
+**Quality checks**
+
+- Both the days without stock and the waste fall.
+
+<sub>`business.operations.reorder-point` · Unverified</sub>
+
+<a id="business-operations-simple-customer-ledger"></a>
+
+### One ledger for repeat customers
+
+One row for each customer and day settles what was delivered, paused and paid.
+
+**Problem:** Orders live in chats and a notebook, and each month ends in an argument.
+
+**How**
+
+1. Make one shared sheet: customer list, daily marks and payments.
+2. Mark only exceptions, such as paused, extra or cancelled, by a fixed time each day.
+3. Let the sheet work out the bill from the marks.
+4. Send each customer the same short summary every week, so that mistakes show early.
+5. Write the pause rule in one sentence and send it to all.
+
+**Quality checks**
+
+- Bills of last month, worked out again from the sheet, match or explain each difference.
+- Disputes per month fall.
+
+<sub>`business.operations.simple-customer-ledger` · Unverified</sub>
+
+<a id="business-operations-standard-procedure"></a>
+
+### A work instruction people use
+
+One page, written by the person who does it, tested by someone new.
+
+**Problem:** Only one person knows how something is done.
+
+**How**
+
+1. Record the person doing it once.
+2. Write the steps with pictures of what right looks like.
+3. Mark the two or three places where mistakes are expensive.
+4. Let a new person do it without help and fix what is unclear.
+5. Put a name and a review date on it.
+
+**Quality checks**
+
+- The new person succeeds without asking.
+
+<sub>`business.operations.standard-procedure` · Unverified</sub>
+
+<a id="people"></a>
+
+## People
+
+<a id="business-people-structured-interview"></a>
+
+### Structured job interview
+
+Ask everyone the same questions and score before you talk about them.
+
+**Problem:** The most likeable person gets the job.
+
+**How**
+
+1. Write the three things the job really needs.
+2. Prepare one question about past behaviour or one small paid work sample for each.
+3. Describe a weak, good and strong answer first.
+4. Score alone, then compare.
+5. Leave out questions about private life. Rules differ by country.
+
+**Quality checks**
+
+- Two people score the same answer within one point.
+
+<sub>`business.people.structured-interview` · Unverified</sub>
+
+<a id="strategy"></a>
+
+## Strategy
+
+<a id="business-strategy-customer-choice"></a>
+
+### Choosing which customers to serve
+
+Compare groups by need, money, reach and joy, and pick one to start.
+
+**Problem:** The offer tries to fit everyone and convinces nobody.
+
+**How**
+
+1. List past customers and mark who paid, stayed and told others.
+2. Group them by the problem they had, not by age.
+3. Pick the group with a painful problem that you can reach.
+4. Write what you will not do for the others.
+
+**Quality checks**
+
+- Ten people from the group recognize the problem in your words.
+
+<sub>`business.strategy.customer-choice` · Unverified</sub>
+
+<a id="business-strategy-questions-for-a-contract"></a>
+
+### Reading a contract before signing
+
+Find money, duties, ending and risk, then take the open points to a lawyer.
+
+**Problem:** Someone signs because the text is long.
+
+**How**
+
+1. Write in plain words who does what, by when and for how much.
+2. Look for renewal, notice, penalties, liability, rights to the work and the law that applies.
+3. Mark what is missing or one-sided.
+4. Ask in writing to change it, and get a lawyer for large or lasting duties. This is not legal advice.
+
+**Quality checks**
+
+- You can explain how to leave and what it costs.
+
+<sub>`business.strategy.questions-for-a-contract` · Unverified</sub>
 

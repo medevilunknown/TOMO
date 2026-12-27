@@ -22,3 +22,259 @@
   sources:
     - url: https://www.libreoffice.org/
   verification_status: unverified
+
+- id: business.finance.cash-flow-forecast
+  type: technique
+  name: A cash forecast you can defend
+  summary: Build it from things you can count, and show a normal, bad and very bad case.
+  category: business
+  subcategory: finance
+  aliases:
+    - financial projection for bank loan
+    - three year forecast
+    - cash flow plan
+    - business plan numbers
+  problem: A bank wants numbers for years, and there is little history.
+  how:
+    - 'Start with drivers: customers per week, price, days worked, cost per job, fixed costs.'
+    - Use your real months for them, with the lowest and highest seen.
+    - Write each assumption with its source next to the number.
+    - Make the sheet monthly for the first year, with tax, loan payment and your own pay.
+    - Change two or three drivers for the bad case, and show the lowest cash month and what you would do.
+  checks:
+    - Changing one driver changes all years.
+    - The forecast for the past months comes near what really happened.
+    - You can explain each number in one sentence.
+  verification_status: unverified
+
+- id: business.finance.break-even
+  type: technique
+  name: Break-even point
+  summary: How many sales pay all costs.
+  category: business
+  subcategory: finance
+  aliases:
+    - how many do I need to sell
+    - when will I make profit
+    - is my price high enough
+  problem: Sales go well, but nobody knows if money is left.
+  how:
+    - Add the costs that come every month, with your own pay.
+    - Subtract the cost of one sale from its price.
+    - Divide the monthly costs by what is left.
+    - Repeat with a price 10% lower and costs 10% higher.
+  checks:
+    - The number is compared with the best month so far.
+  verification_status: unverified
+
+- id: business.finance.getting-paid-on-time
+  type: technique
+  name: Getting invoices paid
+  summary: Clear terms, fast invoices and a fixed order of reminders.
+  category: business
+  subcategory: finance
+  aliases:
+    - customers pay late
+    - unpaid invoices
+    - chase payment
+  problem: Work is done, but the money comes months later.
+  how:
+    - Agree on price, date and part payment before the work.
+    - Send the invoice on the day of delivery, with one simple way to pay.
+    - Remind on fixed days in the same friendly words.
+    - Stop new work after a date you wrote in the terms.
+  checks:
+    - The average days until payment fall over three months.
+  verification_status: unverified
+
+- id: business.operations.simple-customer-ledger
+  type: technique
+  name: One ledger for repeat customers
+  summary: One row for each customer and day settles what was delivered, paused and paid.
+  category: business
+  subcategory: operations
+  aliases:
+    - monthly billing dispute
+    - customers pause their order
+    - milk or tiffin account
+    - track deliveries and payments
+  problem: Orders live in chats and a notebook, and each month ends in an argument.
+  how:
+    - 'Make one shared sheet: customer list, daily marks and payments.'
+    - Mark only exceptions, such as paused, extra or cancelled, by a fixed time each day.
+    - Let the sheet work out the bill from the marks.
+    - Send each customer the same short summary every week, so that mistakes show early.
+    - Write the pause rule in one sentence and send it to all.
+  checks:
+    - Bills of last month, worked out again from the sheet, match or explain each difference.
+    - Disputes per month fall.
+  verification_status: unverified
+
+- id: business.operations.lending-and-stock-tracker
+  type: technique
+  name: Tracking things that go out and come back
+  summary: Give each item its own number and one current state, and block dates before promising.
+  category: business
+  subcategory: operations
+  aliases:
+    - double booked my equipment
+    - track rental items
+    - who has which item
+    - inventory on phone
+  problem: The same item is promised to two people.
+  how:
+    - Label each item with a number or code.
+    - 'Allow few states: free, reserved, out, cleaning, repair.'
+    - Keep one row for each booking with item, from, to and person.
+    - Let a formula warn when two bookings of one item overlap, with cleaning time added.
+    - Change the state by phone at the counter, with a form.
+    - Count the shelf once a week against the list.
+  checks:
+    - Try to book an item twice. The warning appears.
+    - The weekly count matches the list.
+  verification_status: unverified
+
+- id: business.operations.reorder-point
+  type: technique
+  name: When to order again
+  summary: Order when stock falls to what you sell during delivery plus a reserve.
+  category: business
+  subcategory: operations
+  aliases:
+    - run out of stock
+    - too much stock
+    - how much to order
+  problem: Things run out or go bad on the shelf.
+  how:
+    - Count what sells in a normal and in a strong week.
+    - Multiply by the delivery time and add a reserve for the strong week.
+    - Mark that amount on the shelf.
+    - For fresh goods, note what was thrown away and what ran out each day.
+  checks:
+    - Both the days without stock and the waste fall.
+  verification_status: unverified
+
+- id: business.operations.process-map
+  type: technique
+  name: Drawing how work really flows
+  summary: Follow one real order from start to end and mark waiting, double typing and mistakes.
+  category: business
+  subcategory: operations
+  aliases:
+    - we type everything twice
+    - improve our office process
+    - where do we lose time
+  problem: Everyone knows only their own step.
+  how:
+    - Follow three real cases with the people who do the work.
+    - Write each step, who, how long and how long it waits.
+    - Mark data that is typed twice.
+    - Fix the step with the most waiting or mistakes, and leave the rest.
+  checks:
+    - The people who do it agree with the drawing.
+    - The same case is timed after the change.
+  verification_status: unverified
+
+- id: business.operations.one-change-at-a-time
+  type: technique
+  name: Modernizing a small firm step by step
+  summary: Change the inside first and keep the door that customers use.
+  category: business
+  subcategory: operations
+  aliases:
+    - old family business go digital
+    - still use fax and paper
+    - staff do not want new software
+  problem: Old ways cost hours, but customers and family fear a big change.
+  how:
+    - Measure what each old step costs in hours and mistakes.
+    - Choose one step that helps staff and that customers do not notice, for example typing an order once.
+    - Keep the old channel open, and turn it into the new system at the entrance.
+    - Run both for a month with a date to decide.
+    - Offer customers the new way with a benefit, and do not force it.
+  checks:
+    - Hours or mistakes fell by a number that was written before.
+    - No customer was lost because of the change.
+  verification_status: unverified
+
+- id: business.operations.standard-procedure
+  type: technique
+  name: A work instruction people use
+  summary: One page, written by the person who does it, tested by someone new.
+  category: business
+  subcategory: operations
+  aliases:
+    - write down how we do things
+    - training new employees
+    - only one person knows how
+  problem: Only one person knows how something is done.
+  how:
+    - Record the person doing it once.
+    - Write the steps with pictures of what right looks like.
+    - Mark the two or three places where mistakes are expensive.
+    - Let a new person do it without help and fix what is unclear.
+    - Put a name and a review date on it.
+  checks:
+    - The new person succeeds without asking.
+  verification_status: unverified
+
+- id: business.people.structured-interview
+  type: technique
+  name: Structured job interview
+  summary: Ask everyone the same questions and score before you talk about them.
+  category: business
+  subcategory: people
+  aliases:
+    - hire my first employee
+    - interview questions
+    - how to choose a candidate
+  problem: The most likeable person gets the job.
+  how:
+    - Write the three things the job really needs.
+    - Prepare one question about past behaviour or one small paid work sample for each.
+    - Describe a weak, good and strong answer first.
+    - Score alone, then compare.
+    - Leave out questions about private life. Rules differ by country.
+  checks:
+    - Two people score the same answer within one point.
+  verification_status: unverified
+
+- id: business.strategy.customer-choice
+  type: technique
+  name: Choosing which customers to serve
+  summary: Compare groups by need, money, reach and joy, and pick one to start.
+  category: business
+  subcategory: strategy
+  aliases:
+    - who is my target customer
+    - we try to sell to everyone
+    - find a niche
+  problem: The offer tries to fit everyone and convinces nobody.
+  how:
+    - List past customers and mark who paid, stayed and told others.
+    - Group them by the problem they had, not by age.
+    - Pick the group with a painful problem that you can reach.
+    - Write what you will not do for the others.
+  checks:
+    - Ten people from the group recognize the problem in your words.
+  verification_status: unverified
+
+- id: business.strategy.questions-for-a-contract
+  type: technique
+  name: Reading a contract before signing
+  summary: Find money, duties, ending and risk, then take the open points to a lawyer.
+  category: business
+  subcategory: strategy
+  aliases:
+    - check a contract
+    - freelance agreement
+    - what should I look for before signing
+  problem: Someone signs because the text is long.
+  how:
+    - Write in plain words who does what, by when and for how much.
+    - Look for renewal, notice, penalties, liability, rights to the work and the law that applies.
+    - Mark what is missing or one-sided.
+    - Ask in writing to change it, and get a lawyer for large or lasting duties. This is not legal advice.
+  checks:
+    - You can explain how to leave and what it costs.
+  verification_status: unverified

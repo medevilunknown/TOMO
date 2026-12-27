@@ -23,3 +23,220 @@
   sources:
     - url: https://apps.ankiweb.net/
   verification_status: unverified
+
+- id: education.planning.backward-design
+  type: technique
+  name: Plan from the end
+  summary: Decide what learners can do at the end and how you will see it, then plan lessons.
+  category: education
+  subcategory: planning
+  aliases:
+    - plan a course
+    - lesson plan
+    - create a training
+  problem: Lessons are full of activities, but the goal is unclear.
+  how:
+    - Write what a learner can do afterwards, with a verb you can see.
+    - Write the task that shows it.
+    - Plan only what leads to that task.
+    - Leave time to repeat and correct.
+  checks:
+    - Each activity points to one goal.
+    - A colleague guesses the goal from the task.
+  verification_status: unverified
+
+- id: education.planning.one-task-many-levels
+  type: technique
+  name: One task for all levels
+  summary: Everyone starts the same activity, and it can go very deep.
+  category: education
+  subcategory: planning
+  aliases:
+    - class with different levels
+    - mixed ability activity
+    - some students finish early
+    - differentiate without different worksheets
+  problem: Fast learners wait, slow learners are lost, and separate sheets shame them.
+  how:
+    - Choose a task that anyone can start with their hands, such as folding, cutting or sorting.
+    - 'Ask an open question with many right answers: find as many ways as you can.'
+    - Prepare two hints and two harder questions, and give them quietly by looking at the work.
+    - Let pairs explain their way to each other.
+    - End by comparing different ways, simple ones first.
+  checks:
+    - Every learner has something to show after ten minutes.
+    - The fastest still have an open question at the end.
+  verification_status: unverified
+
+- id: education.planning.hands-on-before-symbols
+  type: technique
+  name: Objects, pictures, then symbols
+  summary: Learners handle a thing, draw it and only then write the formula.
+  category: education
+  subcategory: planning
+  aliases:
+    - teach fractions
+    - kids do not understand math
+    - explain math with objects
+  problem: Learners copy the rule and cannot use it.
+  how:
+    - Start with things they can move, fold or cut.
+    - Let them draw what they did.
+    - Write numbers next to the drawing.
+    - Go back one step when somebody gets stuck.
+  checks:
+    - A learner draws a picture for a new sum without help.
+  verification_status: unverified
+
+- id: education.teaching.worked-examples
+  type: technique
+  name: Worked examples that fade
+  summary: Show a full solution, then leave out more and more steps.
+  category: education
+  subcategory: teaching
+  aliases:
+    - students cannot start problems
+    - explain step by step
+    - learn a new skill faster
+  problem: Beginners stare at an empty page.
+  how:
+    - Show one complete solution and say why each step comes.
+    - Give the same kind with the last step missing, then two.
+    - Let them explain a step in their words.
+    - Mix with older kinds of problems at the end.
+  checks:
+    - They solve a new one without the example a few days later.
+  verification_status: unverified
+
+- id: education.teaching.misconception-check
+  type: technique
+  name: Finding the wrong idea
+  summary: A short question whose wrong answers show how someone thinks.
+  category: education
+  subcategory: teaching
+  aliases:
+    - students nod but do not understand
+    - check understanding in class
+    - common mistakes
+  problem: Everyone nods, and the test goes badly.
+  how:
+    - Collect typical mistakes.
+    - Write one question in which each wrong answer comes from one mistake.
+    - Let all answer at the same time.
+    - Let neighbours argue, then vote again.
+    - Teach the mistake you saw, not the whole topic.
+  checks:
+    - The second vote is better for the right reason, which one learner explains.
+  verification_status: unverified
+
+- id: education.teaching.explain-with-analogy
+  type: technique
+  name: Explaining something hard in simple words
+  summary: One picture from daily life, and where it stops being true.
+  category: education
+  subcategory: teaching
+  aliases:
+    - explain like I am five
+    - explain to a beginner
+    - explain a technical thing to my family
+  problem: An expert explains with more expert words.
+  how:
+    - Ask what they know already.
+    - Choose one thing from their day that works the same way.
+    - Go through it once from start to end.
+    - Say where the picture is wrong.
+    - Let them explain it back.
+  checks:
+    - They explain it to a third person and get the main point right.
+  verification_status: unverified
+
+- id: education.assessment.assessment-with-ai-around
+  type: technique
+  name: Grading when AI can write the essay
+  summary: 'Grade thinking you can see: steps, choices and a short talk.'
+  category: education
+  subcategory: assessment
+  aliases:
+    - students use chatgpt for essays
+    - ai detectors are wrong
+    - cheating with ai
+    - change my exam
+  problem: Finished texts no longer show what a learner can do, and detectors accuse innocent people.
+  how:
+    - Do not decide about a person with a detector.
+    - State for each task what help is allowed.
+    - Move part of the grade to work in class, by hand or in a locked room.
+    - 'Ask for steps: a plan, sources with notes and a changed draft.'
+    - Add a five-minute talk about their own text, for all or for a random part of a large course.
+    - Work out the hours for the staff first.
+  checks:
+    - The hours fit the staff.
+    - A learner who did the work passes the talk easily.
+    - Learners with special needs have a fair way.
+  verification_status: unverified
+
+- id: education.assessment.clear-rubric
+  type: technique
+  name: A rubric with few rows
+  summary: Three to five things you look for, each with an example of good.
+  category: education
+  subcategory: assessment
+  aliases:
+    - grade essays fairly
+    - grading takes too long
+    - students complain about grades
+  problem: Grades differ between markers, and learners do not know why.
+  how:
+    - Pick what the goal needs, not spelling by habit.
+    - Describe weak, good and strong with real examples.
+    - Let two people mark the same five papers and fix unclear rows.
+    - Give it to learners before they start.
+  checks:
+    - Two markers differ by at most one step.
+  verification_status: unverified
+
+- id: education.learning.study-plan
+  type: technique
+  name: A study plan that holds
+  summary: Work back from the date, test yourself and leave free days.
+  category: education
+  subcategory: learning
+  aliases:
+    - study for an exam
+    - learn a new career
+    - where do I start learning
+    - self study plan
+  problem: The plan is perfect on day one and dead on day four.
+  how:
+    - Find out what the exam or job asks, with real tasks from it.
+    - Do one now to see the gaps.
+    - Plan small steps on fixed days with one free day each week.
+    - Begin each session with questions about the last ones, without notes.
+    - Do a real task every two weeks.
+  checks:
+    - The two-week tasks get better.
+    - The plan survived one missed week.
+  verification_status: unverified
+
+- id: education.tools.offline-learning-server
+  type: technique
+  name: A learning library without internet
+  summary: One small computer keeps the content and shares it over local WiFi.
+  category: education
+  subcategory: tools
+  aliases:
+    - school without internet
+    - offline encyclopedia for kids
+    - offline lessons and videos
+  problem: The line is down most of the day, but learners have devices.
+  how:
+    - Use one spare computer as a server and a WiFi router without internet.
+    - Install an offline learning platform and an offline encyclopedia, such as Kolibri and Kiwix.
+    - Load the content over a good line elsewhere, on a disk.
+    - Choose by language and class, because disks fill quickly.
+    - Try it with all devices at once and with the internet cable out.
+    - Show two people how to start and update it.
+  checks:
+    - A lesson, a video and an article open on every device without internet.
+    - Another person restarts it after a power cut.
+  verification_status: unverified

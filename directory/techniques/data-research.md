@@ -4,11 +4,123 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Data science](#data-science) · [Extraction](#extraction) · [Research discovery](#research-discovery) · [Visualization](#visualization)
+[Causality](#causality) · [Data science](#data-science) · [Extraction](#extraction) · [Research discovery](#research-discovery) · [Statistics](#statistics) · [Visualization](#visualization)
+
+<a id="causality"></a>
+
+## Causality
+
+<a id="data-research-causality-ab-test-plan"></a>
+
+### Planning a fair A/B test
+
+Fix the measure, the size and the end date before you start.
+
+**Problem:** A test is stopped as soon as one side looks better.
+
+**How**
+
+1. Write the one main measure and the smallest change that matters.
+2. Calculate the needed number of people first. With too few, do not test, but interview.
+3. Assign people at random and keep them in their group.
+4. Run whole weeks until the planned end.
+
+**Quality checks**
+
+- The report shows the difference with its range, also when nothing was found.
+
+<sub>`data-research.causality.ab-test-plan` · Unverified</sub>
+
+<a id="data-research-causality-before-and-after-with-season"></a>
+
+### Did the change work, or was it the season?
+
+Compare with the trend and with a similar group that did not change.
+
+**Problem:** A number improved after a change, but other things changed too.
+
+**How**
+
+1. Plot the number per week or month, as a rate, for at least one or two years before.
+2. Mark the change and look for a jump or a new slope that the old pattern does not explain.
+3. Compare with the same season in earlier years and with a similar group without the change.
+4. List what else changed at that time.
+5. Say how unsure you are. A few events can move a lot by chance.
+
+**Quality checks**
+
+- The conclusion names the comparison, the other causes and what would change your mind.
+
+<sub>`data-research.causality.before-and-after-with-season` · Unverified</sub>
+
+<a id="data-research-causality-control-chart"></a>
+
+### Control chart
+
+Shows whether a number really changed or only moves as usual.
+
+**Problem:** People react to every rise and fall.
+
+**How**
+
+1. Plot at least 15 to 20 points in time order with their average.
+2. Add limits that come from the usual point-to-point movement.
+3. React to a point outside the limits or a long run on one side.
+4. Mark events on the chart, and do not search for reasons for normal movement.
+
+**Quality checks**
+
+- The rule for a signal was written before looking at new points.
+
+<sub>`data-research.causality.control-chart` · Unverified</sub>
+
+<a id="data-research-causality-difference-in-differences"></a>
+
+### Difference in differences
+
+Subtract the change of a group without the measure from the change of the group with it.
+
+**Problem:** A plain before and after mixes the effect with everything else.
+
+**How**
+
+1. Choose a comparison group that moved in parallel before.
+2. Show both lines before the change.
+3. Subtract the two changes.
+4. Repeat with a false date and with a number that should not change.
+
+**Quality checks**
+
+- The false date shows no effect.
+- The lines ran in parallel before.
+
+<sub>`data-research.causality.difference-in-differences` · Unverified</sub>
 
 <a id="data-science"></a>
 
 ## Data science
+
+<a id="data-research-data-science-cleaning-log"></a>
+
+### Cleaning data without losing track
+
+Never change the original, and write each correction as a repeatable step.
+
+**Problem:** Values are fixed by hand, and later nobody knows what changed.
+
+**How**
+
+1. Keep the original file read-only.
+2. Count rows, empty cells, duplicates and odd values first.
+3. Write each fix as a step that can run again.
+4. Put doubtful rows in a separate list instead of guessing.
+
+**Quality checks**
+
+- Running all steps on the original gives the same result.
+- Rows in equal rows kept plus rows set aside.
+
+<sub>`data-research.data-science.cleaning-log` · Unverified</sub>
 
 <a id="data-research-data-science-group-leakage"></a>
 
@@ -40,9 +152,54 @@ Sources: [scikit-learn.org](https://scikit-learn.org/)
 
 <sub>`data-research.data-science.group-leakage` · Unverified</sub>
 
+<a id="data-research-data-science-larger-than-memory"></a>
+
+### Data larger than memory on one computer
+
+Read only the needed columns and rows, straight from column files.
+
+**Problem:** A normal data frame does not fit, and a cluster is too much work.
+
+**How**
+
+1. Keep the data in Parquet, sorted or split by the column you filter most.
+2. Query the files directly with an engine that works in pieces and can use the disk, such as DuckDB or Polars.
+3. Select columns and filter first, and join last.
+4. Try on one part, then on all, and watch memory and disk.
+
+**Quality checks**
+
+- The full query ends on this computer, and the row counts match the source.
+
+<sub>`data-research.data-science.larger-than-memory` · Unverified</sub>
+
 <a id="extraction"></a>
 
 ## Extraction
+
+<a id="data-research-extraction-digitizing-handwritten-records"></a>
+
+### Digitizing handwritten records
+
+Let software read, but let checks and people decide about doubtful cells.
+
+**Problem:** Old pages must become a table, and silent guesses would spoil it.
+
+**How**
+
+1. Photograph or scan flat, in even light, and keep the originals.
+2. Straighten pages and cut them into columns before reading.
+3. Try 20 pages by hand first, so that you can measure errors.
+4. Store the reading, its certainty and a link to the picture for each cell.
+5. Send low certainty, impossible values and wrong column totals to a person.
+6. Type a random sample twice.
+
+**Quality checks**
+
+- The error rate on the sample is known for each column.
+- No doubtful cell has a value without a flag.
+
+<sub>`data-research.extraction.digitizing-handwritten-records` · Unverified</sub>
 
 <a id="data-research-extraction-permitted-web-extraction"></a>
 
@@ -111,6 +268,99 @@ For {{project}} record population, method, result, uncertainty and source link. 
 Sources: [zotero.org](https://www.zotero.org/)
 
 <sub>`data-research.research-discovery.evidence-matrix` · Unverified</sub>
+
+<a id="data-research-research-discovery-quick-literature-review"></a>
+
+### A quick literature review
+
+Search with written rules, so that others can repeat it.
+
+**Problem:** A few found papers are taken as the whole picture.
+
+**How**
+
+1. Write the question and what counts before searching.
+2. Search two sources and save the exact words and dates.
+3. Screen titles, then full texts, and note why you excluded one.
+4. Record method, size and weakness, not only the result.
+5. Look also for studies that found nothing.
+
+**Quality checks**
+
+- Another person repeats the search and finds about the same list.
+
+<sub>`data-research.research-discovery.quick-literature-review` · Unverified</sub>
+
+<a id="statistics"></a>
+
+## Statistics
+
+<a id="data-research-statistics-choosing-a-test"></a>
+
+### Choosing a statistical test
+
+The question and the kind of data decide, not the name of the test.
+
+**Problem:** Tests are picked from habit, and the assumptions are never checked.
+
+**How**
+
+1. Write the question as a comparison, a relation or a prediction.
+2. Note the kind of measure, the number of groups and whether the same people appear twice.
+3. Plot the data before testing.
+4. Report the size of the effect with its range, not only a p-value.
+5. Name how many tests you ran.
+
+**Quality checks**
+
+- Another person reaches the same test from your notes.
+
+<sub>`data-research.statistics.choosing-a-test` · Unverified</sub>
+
+<a id="data-research-statistics-coding-open-answers"></a>
+
+### Sorting open answers into themes
+
+Read a sample, write clear rules for themes, then let two people check each other.
+
+**Problem:** There are too many free-text answers to read and count.
+
+**How**
+
+1. Read 100 to 200 random answers and draft themes with a rule and an example.
+2. Let two people sort the same 50 and discuss the differences.
+3. Use a model for the rest, and allow 'none of these'.
+4. Check a random sample of each theme by hand.
+
+**Quality checks**
+
+- Agreement between two people is written down.
+- The error rate on the hand-checked sample is reported.
+
+<sub>`data-research.statistics.coding-open-answers` · Unverified</sub>
+
+<a id="data-research-statistics-survey-design"></a>
+
+### Questions that give usable answers
+
+Ask about real behaviour, one thing at a time, and try it on five people.
+
+**Problem:** The answers come in, and no decision follows.
+
+**How**
+
+1. Write the decision first and delete questions that cannot change it.
+2. Ask about the last time, not about usually or would you.
+3. Avoid two questions in one and leading words.
+4. Watch five people fill it in.
+5. Note who did not answer.
+
+**Quality checks**
+
+- Each question is linked to a decision.
+- Testers explain each question as you meant it.
+
+<sub>`data-research.statistics.survey-design` · Unverified</sub>
 
 <a id="visualization"></a>
 

@@ -852,3 +852,42 @@
   relations:
     related_to:
       - creative.animation.code-made-animation
+
+- id: project.ffmpeg-normalize
+  type: tool
+  name: ffmpeg-normalize
+  summary: Brings many audio or video files to the same loudness.
+  category: creative
+  subcategory: audio
+  aliases:
+    - same volume for all files
+    - normalize audio
+    - lufs target
+  repo: slhck/ffmpeg-normalize
+
+- id: project.deepfilternet
+  type: tool
+  name: DeepFilterNet
+  summary: Removes background noise from speech on your own computer.
+  category: creative
+  subcategory: audio
+  aliases:
+    - remove noise from voice
+    - speech enhancement
+  repo: Rikorose/DeepFilterNet
+  limitations:
+    - Last release in 2023. Listen for artefacts and compare with the original
+
+- id: project.ardour
+  type: tool
+  name: Ardour
+  summary: Records, edits and mixes many audio tracks.
+  category: creative
+  subcategory: audio
+  aliases:
+    - record a band
+    - audio workstation
+    - open source daw
+  repo: Ardour/ardour
+  limitations:
+    - The GitHub repository is a mirror. Ready-made downloads cost money

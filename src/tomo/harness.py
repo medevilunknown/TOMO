@@ -119,7 +119,8 @@ def unfit(r, facts, installed=()):
     have = _families(facts["technologies"])
     if have and r["type"] in ("library", "framework", "migration-guide"):
         named = _families([n for n in FAMILY_OF if re.search(r"(?<![\w.])%s(?![\w#+])" % re.escape(n), (r["name"] + " " + r["summary"] + " " + str(r.get("technology", ""))).lower())])
-        made_for = named or ({LANGUAGE_FAMILY[r["language"].lower()]} if str(r.get("language", "")).lower() in LANGUAGE_FAMILY else set())
+        language = LANGUAGE_FAMILY.get(str(r.get("language", "")).lower())
+        made_for = named or ({language} if language and language not in ("rust", "go") else set())  # Rust and Go are often only the inside of a tool for others.
         if made_for and not made_for & have:
             return "It is made for %s, and this work uses %s" % (", ".join(sorted(made_for)), ", ".join(sorted(have)))
     return None
@@ -183,7 +184,8 @@ def candidates(index, request, meaning, project=None, most=8, exclude_categories
             r = index.resources[h["id"]]
             named = len({t for words, _ in index.phrases[r["id"]] for t in words} & want)
             near = r["category"] in facts["areas"]
-            if not named or unfit(r, facts) or not near and (named < 2 or h["confidence"] != "strong") or query == request and h["confidence"] == "weak":
+            called = len(want) == 1 and h["confidence"] == "strong" and set(index.parse(r["name"])[0]) == want  # Asked for by name, whatever its field.
+            if not named or unfit(r, facts) or not near and not called and (named < 2 or h["confidence"] != "strong") or query == request and h["confidence"] == "weak":
                 continue
             rank = ({"strong": 0, "partial": 1, "weak": 2}[h["confidence"]], -min(named, 2), place)
             best[r["id"]] = min(best.get(r["id"], rank), rank)

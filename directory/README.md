@@ -6,8 +6,8 @@ Everything in TOMO, readable without installing anything.
 
 | Section | Entries |
 |---|---|
-| [Projects](projects/README.md) | 715 |
-| [Techniques](techniques/README.md) | 157 |
+| [Projects](projects/README.md) | 770 |
+| [Techniques](techniques/README.md) | 251 |
 | [Prompts](prompts/README.md) | 36 |
 | [Skills](skills/README.md) | 26 |
 | [Harnesses](harnesses/README.md) | 23 |

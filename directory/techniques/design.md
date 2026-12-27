@@ -4,7 +4,7 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Accessibility](#accessibility) · [Graphic](#graphic) · [Interaction](#interaction) · [Layout](#layout) · [Motion](#motion) · [Navigation](#navigation) · [States](#states) · [Systems](#systems)
+[Accessibility](#accessibility) · [Graphic](#graphic) · [Interaction](#interaction) · [Layout](#layout) · [Motion](#motion) · [Navigation](#navigation) · [Presentation](#presentation) · [Research](#research) · [States](#states) · [Systems](#systems)
 
 <a id="accessibility"></a>
 
@@ -75,6 +75,49 @@ Related to: [Text contrast](design.md#design-accessibility-contrast)
 
 ## Graphic
 
+<a id="design-graphic-brand-basics"></a>
+
+### A small brand kit
+
+One page with logo use, colours, type, picture style and words.
+
+**Problem:** Every flyer, post and page looks like it came from someone else.
+
+**How**
+
+1. Write three words the brand should feel like and three it must not.
+2. Choose two typefaces at most, one main colour and neutral tones.
+3. Show the logo at its smallest size and with its free space.
+4. Add one good and one bad example for pictures and wording.
+
+**Quality checks**
+
+- Another person makes a flyer from the page alone, and it fits.
+
+<sub>`design.graphic.brand-basics` · Unverified</sub>
+
+<a id="design-graphic-icon-family"></a>
+
+### An icon family
+
+Shared rules for grid, line, corner and detail make separate icons look related.
+
+**Problem:** Icons drawn one by one differ in weight, size and detail.
+
+**How**
+
+1. Draw keylines for a circle, square and two rectangles on one grid.
+2. Fix line weight, corner radius, gap size and viewing angle.
+3. Design the five hardest icons first, and correct the rules with them.
+4. Adjust by eye, because equal sizes do not look equal.
+
+**Quality checks**
+
+- Shown together in one colour, no icon stands out by weight.
+- Each one still reads at the smallest size or longest distance.
+
+<sub>`design.graphic.icon-family` · Unverified</sub>
+
 <a id="design-graphic-optical-alignment"></a>
 
 ### Optical alignment
@@ -105,9 +148,74 @@ Sources: [inkscape.org](https://inkscape.org/)
 
 <sub>`design.graphic.optical-alignment` · Unverified</sub>
 
+<a id="design-graphic-print-preparation"></a>
+
+### Preparing a file for print
+
+Size, bleed, resolution and colour must match what the printer asks for.
+
+**Problem:** A design looks right on screen and wrong on paper or a truck.
+
+**How**
+
+1. Ask the printer for size, bleed, colour profile and file type.
+2. Use vector shapes for logos and text. Redraw a small blurry logo instead of enlarging it.
+3. Check photo resolution at the final size.
+4. Order one proof before the full run.
+
+**Quality checks**
+
+- The proof matches at arm's length and nothing important is cut off.
+
+<sub>`design.graphic.print-preparation` · Unverified</sub>
+
+<a id="design-graphic-symbol-comprehension-test"></a>
+
+### Testing whether signs are understood
+
+Show a symbol without words and ask what it means and what people would do.
+
+**Problem:** The designer knows what a symbol means, but visitors do not.
+
+**How**
+
+1. Start with public symbol standards where one exists.
+2. Ask at least ten people from the real audience, one symbol at a time, without choices.
+3. Record exact answers, including the opposite meaning.
+4. Redraw or add a word when many people fail. Medical and safety signs need stricter tests.
+5. View it at the real distance and light.
+
+**Quality checks**
+
+- Written results show the share of correct and dangerous wrong answers for each symbol.
+
+<sub>`design.graphic.symbol-comprehension-test` · Unverified</sub>
+
 <a id="interaction"></a>
 
 ## Interaction
+
+<a id="design-interaction-form-design"></a>
+
+### Forms people finish
+
+Ask less, explain errors next to the field and never lose what was typed.
+
+**Problem:** People leave a form halfway or send wrong data.
+
+**How**
+
+1. Remove each field that nobody uses.
+2. Use one column, visible labels and the right keyboard on phones.
+3. Check a field when the person leaves it, and say how to fix it.
+4. Keep the answers after an error or a lost connection.
+
+**Quality checks**
+
+- Finish it on a phone with one hand and with the keyboard only.
+- Count where people stop, before and after.
+
+<sub>`design.interaction.form-design` · Unverified</sub>
 
 <a id="design-interaction-microinteractions"></a>
 
@@ -406,6 +514,79 @@ Specify {{project}} with scoped commands, shortcut hints, fuzzy matching and foc
 Sources: [radix-ui.com](https://www.radix-ui.com/)
 
 <sub>`design.navigation.command-palette` · Unverified</sub>
+
+<a id="presentation"></a>
+
+## Presentation
+
+<a id="design-presentation-slide-story"></a>
+
+### A slide deck that makes one argument
+
+Each title states a conclusion, and the titles alone tell the story.
+
+**Problem:** Slides list topics and the audience must find the point.
+
+**How**
+
+1. Write what the audience should decide at the end.
+2. Write the titles as full sentences in order, before any design.
+3. Give each slide one proof for its title. Move the rest to an appendix.
+4. Cut every slide whose removal does not weaken the argument.
+
+**Quality checks**
+
+- Someone reads only the titles and repeats the argument.
+- Each number has a source and a date.
+
+<sub>`design.presentation.slide-story` · Unverified</sub>
+
+<a id="research"></a>
+
+## Research
+
+<a id="design-research-card-sorting"></a>
+
+### Card sorting
+
+Let people group and name the content, then build the menu from that.
+
+**Problem:** The menu follows the company's departments, not how visitors think.
+
+**How**
+
+1. Write 30 to 50 real items on cards.
+2. Ask people to group them and name each group.
+3. Compare the groups and keep their words.
+4. Test the new menu with find-this tasks, without any design.
+
+**Quality checks**
+
+- Most people find items in the new menu at the first try.
+
+<sub>`design.research.card-sorting` · Unverified</sub>
+
+<a id="design-research-five-person-usability-test"></a>
+
+### A small usability test
+
+Watch five people try real tasks and stay silent.
+
+**Problem:** The team argues about taste because nobody watched a user.
+
+**How**
+
+1. Choose three tasks that matter and write them without words from the interface.
+2. Ask people to think aloud, and do not help.
+3. Note where they stop, go back or guess.
+4. Fix the worst problem and test again with new people.
+
+**Quality checks**
+
+- Notes contain actions and quotes, not opinions.
+- The same task goes better in the next round.
+
+<sub>`design.research.five-person-usability-test` · Unverified</sub>
 
 <a id="states"></a>
 

@@ -50,3 +50,218 @@
       - development.quality.review-mining
   difficulty: beginner
   verification_status: unverified
+
+- id: marketing.content.content-pillars
+  type: technique
+  name: Content pillars
+  summary: Three or four lasting themes make a plan that one person can keep up.
+  category: marketing
+  subcategory: content
+  aliases:
+    - what should I post
+    - content calendar for small business
+    - weeks of posts
+    - social media plan
+  problem: Posts are invented each morning, or they all sell.
+  how:
+    - Write what people ask you, fear or want to know.
+    - Choose three or four themes from it, with at most one about your offer.
+    - Plan one or two posts a week that you can keep up.
+    - 'Make a month in one session: photos first, words second.'
+    - Keep what gets replies and saves, and drop the rest.
+  checks:
+    - Six weeks are finished in the time you really have.
+    - A stranger can say what you stand for from nine posts.
+  verification_status: unverified
+
+- id: marketing.content.tone-of-voice
+  type: technique
+  name: Tone of voice
+  summary: Describe how you sound with pairs of do and do not.
+  category: marketing
+  subcategory: content
+  aliases:
+    - sound less salesy
+    - warm but professional
+    - writing sounds corporate
+    - apology email to customers
+  problem: Texts sound like advertising or like a law firm.
+  how:
+    - 'Pick three words, each with a limit: warm, but not cute.'
+    - Write for one real person, and read it aloud.
+    - Say facts and what happens next. Cut promises you cannot keep.
+    - Keep five before and after examples.
+    - For grief, illness or mistakes, let someone who knows the situation read it first.
+  checks:
+    - Someone who knows you says it sounds like you.
+    - No sentence would fit any other company.
+  verification_status: unverified
+
+- id: marketing.email.clicks-in-a-newsletter
+  type: technique
+  name: From opened to clicked
+  summary: One reader, one reason, one clear link.
+  category: marketing
+  subcategory: email
+  aliases:
+    - newsletter opens but no clicks
+    - low click rate
+    - nobody clicks my email
+  problem: Many people open the mail, but few click.
+  how:
+    - Do not trust opens. Some mail programs load pictures by themselves.
+    - Give each mail one purpose and one main link, early and again at the end.
+    - Say what is behind the link and for whom, not 'read more'.
+    - 'For long buying times, offer something useful before the purchase: a guide, a comparison, a stock alert.'
+    - Split the list by interest or by last purchase.
+    - Test one change on part of the list.
+  checks:
+    - Clicks per delivered mail rise over several issues, not once.
+    - Replies or requests rise as well.
+  verification_status: unverified
+
+- id: marketing.email.win-back-readers
+  type: technique
+  name: A list that stopped reading
+  summary: Clean the list, say what changed and let people choose less.
+  category: marketing
+  subcategory: email
+  aliases:
+    - nobody opens my newsletter
+    - newsletter open rate dropped
+    - emails go to spam
+  problem: Fewer people open each month.
+  how:
+    - Check that sending is set up correctly and look at spam complaints.
+    - Find when it fell and what changed.
+    - Ask silent readers once if they want to stay, and remove the others.
+    - Send less, with one useful thing that readers asked for.
+  checks:
+    - Complaints fall and clicks per delivered mail rise.
+  verification_status: unverified
+
+- id: marketing.analytics.ad-incrementality
+  type: technique
+  name: Did the ads cause the sales?
+  summary: Compare with what would have happened without the ads.
+  category: marketing
+  subcategory: analytics
+  aliases:
+    - agency says ads work but revenue is flat
+    - is my ad spend worth it
+    - roas looks too good
+    - check my marketing agency
+  problem: The report shows a high return, but total sales did not move.
+  how:
+    - Divide all sales by all ad costs per month, before and after.
+    - Separate searches for your own name and people who had already bought. Ads there often claim sales you would
+      have had.
+    - Compare the sales in the ad report with real orders, and check for double counting and long time windows.
+    - Ask for new customers and what each one cost.
+    - Pause one region or campaign for a few weeks and compare it with a similar one.
+  checks:
+    - You can say how many sales would be missing without the ads, with a range.
+  verification_status: unverified
+
+- id: marketing.search.visible-in-ai-answers
+  type: technique
+  name: Being named by AI assistants
+  summary: Assistants repeat what clear, trusted pages say about you.
+  category: marketing
+  subcategory: search
+  aliases:
+    - chatgpt does not mention my shop
+    - show up in ai search
+    - ai recommends my competitor
+  problem: People ask an assistant where to buy, and the business is never named.
+  how:
+    - Ask several assistants the real questions of customers, and note who is named and which sources are shown.
+    - 'Write one page with facts in plain text: what, where, for whom, prices, opening times.'
+    - Keep name, address and description the same in maps, directories and profiles.
+    - 'Get listed where the sources come from: fairs, local press, craft directories, reviews by real customers.'
+    - Repeat each month. Answers vary, and nobody can promise a place.
+  checks:
+    - The same questions are asked each month and recorded, five times each.
+    - No review or fact is invented.
+  verification_status: unverified
+
+- id: marketing.search.local-listing
+  type: technique
+  name: Being found nearby
+  summary: A complete map entry with real pictures and answers brings more than a new website.
+  category: marketing
+  subcategory: search
+  aliases:
+    - show up on google maps
+    - local customers cannot find me
+    - small shop online
+  problem: People nearby search and find others.
+  how:
+    - Claim the entry on the common map services.
+    - Fill in category, times, services and phone, and keep them the same everywhere.
+    - Add your own new pictures each month.
+    - Ask happy customers for an honest review without a reward, and answer all of them.
+  checks:
+    - A stranger finds you with a search for the service and the place.
+  verification_status: unverified
+
+- id: marketing.search.search-intent
+  type: technique
+  name: Writing for what people search
+  summary: Look at what the results answer, and answer it better.
+  category: marketing
+  subcategory: search
+  aliases:
+    - seo for my site
+    - no visitors from google
+    - blog gets no traffic
+  problem: Pages are written about the company, and nobody searches for that.
+  how:
+    - Collect the questions customers ask.
+    - Search each one and see if people want to learn, compare or buy.
+    - Make one page for each question, with the answer first.
+    - Show who wrote it and from what experience.
+    - Update the pages that nearly work before writing new ones.
+  checks:
+    - The page gets clicks for the question it was written for within a few months.
+  verification_status: unverified
+
+- id: marketing.launch.small-campaign-test
+  type: technique
+  name: Testing a campaign with little money
+  summary: Write what result would stop it before you spend.
+  category: marketing
+  subcategory: launch
+  aliases:
+    - first ads with small budget
+    - test my marketing idea
+    - which channel works
+  problem: Money is spent on five channels, and nobody knows what worked.
+  how:
+    - Choose one group, one offer and one channel.
+    - Write the cost for one customer that you can afford.
+    - Decide the amount and the end date.
+    - Ask each customer how they heard about you, next to the numbers.
+  checks:
+    - You stop or go on by the rule written before.
+  verification_status: unverified
+
+- id: marketing.launch.honest-testimonials
+  type: technique
+  name: Asking for testimonials
+  summary: Ask about the doubt before, the result and the surprise.
+  category: marketing
+  subcategory: launch
+  aliases:
+    - get customer reviews
+    - testimonials for my website
+    - case study
+  problem: Praise like 'great service' convinces nobody.
+  how:
+    - Ask soon after a good result.
+    - 'Use three questions: what made you hesitate, what changed, what would you tell a friend.'
+    - Shorten, but do not change the meaning, and let them approve it.
+    - Show name and context only with permission.
+  checks:
+    - Each one answers a real doubt of new customers.
+  verification_status: unverified

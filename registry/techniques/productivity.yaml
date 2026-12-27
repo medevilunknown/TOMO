@@ -23,3 +23,235 @@
   sources:
     - url: https://obsidian.md/
   verification_status: unverified
+
+- id: productivity.planning.forgiving-task-system
+  type: technique
+  name: A task system that survives neglect
+  summary: One list, few rules and an easy way back after weeks away.
+  category: productivity
+  subcategory: planning
+  aliases:
+    - I always abandon my planner
+    - adhd to do list
+    - todo app does not stick
+    - organize my life without guilt
+  problem: Each planner works for a week and then becomes a pile of guilt.
+  how:
+    - Use one place for everything and one-tap adding from the phone.
+    - Keep only a short Today list, with three things at most.
+    - Turn off streaks, badges and overdue marks.
+    - 'Write a five-minute restart: move everything old to ''Later'', pick three.'
+    - Tie it to something that already happens every day.
+  checks:
+    - After two weeks away, the restart takes five minutes.
+    - Nothing with a real deadline lives only in 'Later'.
+  verification_status: unverified
+
+- id: productivity.planning.weekly-review
+  type: technique
+  name: Weekly review
+  summary: Twenty minutes to empty the inboxes, look ahead and choose.
+  category: productivity
+  subcategory: planning
+  aliases:
+    - plan my week
+    - always busy but nothing done
+    - too many things to do
+  problem: The week is full, but the important work does not move.
+  how:
+    - Collect loose notes and messages in one list.
+    - Look at the past and the next two weeks in the calendar.
+    - Choose up to three results for the week and put time for them in the calendar.
+    - Delete or hand over what will not happen.
+  checks:
+    - The three results had real time in the calendar.
+  verification_status: unverified
+
+- id: productivity.planning.prioritize-by-cost-of-delay
+  type: technique
+  name: What to do first
+  summary: Ask what gets worse if it waits, and how long it takes.
+  category: productivity
+  subcategory: planning
+  aliases:
+    - everything is urgent
+    - how to prioritize
+    - too many projects
+  problem: Everything is called important.
+  how:
+    - Write each item as a result, not an activity.
+    - Note what waiting one month costs.
+    - Divide by the rough time it needs.
+    - Limit started work to two or three items.
+  checks:
+    - The person who asked can see why their item waits.
+  verification_status: unverified
+
+- id: productivity.meetings.meeting-audit
+  type: technique
+  name: Cutting meetings for good
+  summary: Remove the reason for a meeting, not only the meeting.
+  category: productivity
+  subcategory: meetings
+  aliases:
+    - too many meetings
+    - meetings all day
+    - cancelled meeting came back
+    - reduce meetings
+  problem: Cancelled meetings come back as smaller ones, because the need behind them stayed.
+  how:
+    - 'List two weeks of meetings with hours, people and purpose: decide, inform, solve or connect.'
+    - Move informing to a written update with a fixed day.
+    - Write who may decide what alone, because unclear decisions create meetings.
+    - Cancel all repeating ones for two weeks and bring back only those that are missed, with an end date.
+    - Put the rest in the hours that time zones share.
+  checks:
+    - Hours per week fall and stay down after six weeks.
+    - Decisions do not take longer than before.
+  verification_status: unverified
+
+- id: productivity.meetings.async-update
+  type: technique
+  name: Written updates instead of status meetings
+  summary: A short text on a fixed day answers the questions before they are asked.
+  category: productivity
+  subcategory: meetings
+  aliases:
+    - status meeting alternative
+    - remote team in different time zones
+    - daily standup is a waste
+  problem: People in several time zones meet only to report.
+  how:
+    - 'Agree on one place, one day and three lines: done, next, blocked.'
+    - Answer questions in the same place within a day.
+    - Call only for blocked things, with the two people it needs.
+    - Keep decisions in one searchable list.
+  checks:
+    - Everyone can say what blocks the project without a call.
+  verification_status: unverified
+
+- id: productivity.automation.automate-with-what-you-have
+  type: technique
+  name: Automating office work without installing anything
+  summary: Use the functions that are already in your office programs.
+  category: productivity
+  subcategory: automation
+  aliases:
+    - automate excel report
+    - copy paste every week
+    - locked work laptop
+    - same report every monday
+  problem: The same numbers are copied by hand each week, and new software is not allowed.
+  how:
+    - Write each step and time it once.
+    - 'Ask what is allowed: import of files and web data, macros, scripts and mail merge differ by company.'
+    - Import files from a fixed folder with the built-in data import instead of typing.
+    - Link the chart and the text to that table.
+    - Let the mail stop as a draft for a last look.
+    - Keep the old way for two rounds and compare.
+  checks:
+    - Old and new give the same numbers twice.
+    - A missing or changed file shows an error, not an old number.
+  verification_status: unverified
+
+- id: productivity.automation.automation-worth-it
+  type: technique
+  name: Is it worth automating?
+  summary: Compare the time saved with building, upkeep and the harm of a silent mistake.
+  category: productivity
+  subcategory: automation
+  aliases:
+    - should I automate this
+    - save time on repetitive work
+  problem: A task that takes minutes gets weeks of automation.
+  how:
+    - Count how often, how long and how much a mistake costs.
+    - Simplify or drop the task first.
+    - Automate the most boring step, and keep a person at the risky one.
+    - Add a message when it fails.
+  checks:
+    - The hours saved after three months are more than the hours spent.
+  verification_status: unverified
+
+- id: productivity.notes.leave-a-notes-app
+  type: technique
+  name: Moving notes out of an app
+  summary: Export to plain files, move in small steps and check links and attachments.
+  category: productivity
+  subcategory: notes
+  aliases:
+    - export evernote
+    - move my notes to markdown
+    - leave notion
+    - keep my notes for decades
+  problem: Years of notes sit in one company's format.
+  how:
+    - Export everything and keep that export untouched.
+    - 'Test the change with 50 difficult notes: scans, tables, tags, links and web pages.'
+    - Compare two converters on those notes.
+    - Convert all to Markdown with a folder for attachments, and keep PDF copies of the pages where the look matters.
+    - Count notes and attachments, and look for broken links.
+    - Keep the old account for some months.
+  checks:
+    - The counts match, or each missing note is on a list.
+    - Links open in a plain editor on another computer.
+  verification_status: unverified
+
+- id: productivity.notes.filing-by-use
+  type: technique
+  name: Filing by next use
+  summary: Put things where you will look for them, with a date first in the name.
+  category: productivity
+  subcategory: notes
+  aliases:
+    - organize my files
+    - cannot find documents
+    - folder structure
+  problem: Files have names like final2, and searching takes longer than working.
+  how:
+    - Make few folders by project or area, not by file type.
+    - 'Name files date, topic, version: 2026-03-01-offer-smith.'
+    - Archive finished projects as a whole.
+    - Sort old files only when you need them.
+  checks:
+    - Another person finds three named files within a minute.
+  verification_status: unverified
+
+- id: productivity.communication.email-triage
+  type: technique
+  name: Getting an inbox under control
+  summary: 'Decide once for each message: answer, plan, hand over or delete.'
+  category: productivity
+  subcategory: communication
+  aliases:
+    - too many emails
+    - inbox out of control
+  problem: The inbox is also the task list, and things get lost.
+  how:
+    - Archive everything older than a month. Search will find it.
+    - Look at mail at set times.
+    - Answer what takes two minutes, and put the rest on the task list.
+    - Send newsletters to a folder with a rule, or leave them.
+  checks:
+    - Nothing in the inbox is older than a week.
+  verification_status: unverified
+
+- id: productivity.communication.delegate-with-outcome
+  type: technique
+  name: Handing over work
+  summary: Give the result, the limits and the check-in time, not the steps.
+  category: productivity
+  subcategory: communication
+  aliases:
+    - how to delegate
+    - team asks me everything
+    - I do everything myself
+  problem: Work comes back unfinished, or every decision returns to you.
+  how:
+    - Say what done looks like, by when and why it matters.
+    - Say what they may decide alone and when to ask.
+    - Let them repeat it in their words.
+    - Check at one agreed point, not all the time.
+  checks:
+    - The person decided at least one thing alone, and it was fine.
+  verification_status: unverified

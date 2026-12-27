@@ -4,11 +4,33 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Analytics](#analytics) · [Launch](#launch)
+[Analytics](#analytics) · [Content](#content) · [Email](#email) · [Launch](#launch) · [Search](#search)
 
 <a id="analytics"></a>
 
 ## Analytics
+
+<a id="marketing-analytics-ad-incrementality"></a>
+
+### Did the ads cause the sales?
+
+Compare with what would have happened without the ads.
+
+**Problem:** The report shows a high return, but total sales did not move.
+
+**How**
+
+1. Divide all sales by all ad costs per month, before and after.
+2. Separate searches for your own name and people who had already bought. Ads there often claim sales you would have had.
+3. Compare the sales in the ad report with real orders, and check for double counting and long time windows.
+4. Ask for new customers and what each one cost.
+5. Pause one region or campaign for a few weeks and compare it with a similar one.
+
+**Quality checks**
+
+- You can say how many sales would be missing without the ads, with a range.
+
+<sub>`marketing.analytics.ad-incrementality` · Unverified</sub>
 
 <a id="marketing-analytics-cohort-retention"></a>
 
@@ -41,9 +63,129 @@ Sources: [posthog.com](https://posthog.com/)
 
 <sub>`marketing.analytics.cohort-retention` · Unverified</sub>
 
+<a id="content"></a>
+
+## Content
+
+<a id="marketing-content-content-pillars"></a>
+
+### Content pillars
+
+Three or four lasting themes make a plan that one person can keep up.
+
+**Problem:** Posts are invented each morning, or they all sell.
+
+**How**
+
+1. Write what people ask you, fear or want to know.
+2. Choose three or four themes from it, with at most one about your offer.
+3. Plan one or two posts a week that you can keep up.
+4. Make a month in one session: photos first, words second.
+5. Keep what gets replies and saves, and drop the rest.
+
+**Quality checks**
+
+- Six weeks are finished in the time you really have.
+- A stranger can say what you stand for from nine posts.
+
+<sub>`marketing.content.content-pillars` · Unverified</sub>
+
+<a id="marketing-content-tone-of-voice"></a>
+
+### Tone of voice
+
+Describe how you sound with pairs of do and do not.
+
+**Problem:** Texts sound like advertising or like a law firm.
+
+**How**
+
+1. Pick three words, each with a limit: warm, but not cute.
+2. Write for one real person, and read it aloud.
+3. Say facts and what happens next. Cut promises you cannot keep.
+4. Keep five before and after examples.
+5. For grief, illness or mistakes, let someone who knows the situation read it first.
+
+**Quality checks**
+
+- Someone who knows you says it sounds like you.
+- No sentence would fit any other company.
+
+<sub>`marketing.content.tone-of-voice` · Unverified</sub>
+
+<a id="email"></a>
+
+## Email
+
+<a id="marketing-email-clicks-in-a-newsletter"></a>
+
+### From opened to clicked
+
+One reader, one reason, one clear link.
+
+**Problem:** Many people open the mail, but few click.
+
+**How**
+
+1. Do not trust opens. Some mail programs load pictures by themselves.
+2. Give each mail one purpose and one main link, early and again at the end.
+3. Say what is behind the link and for whom, not 'read more'.
+4. For long buying times, offer something useful before the purchase: a guide, a comparison, a stock alert.
+5. Split the list by interest or by last purchase.
+6. Test one change on part of the list.
+
+**Quality checks**
+
+- Clicks per delivered mail rise over several issues, not once.
+- Replies or requests rise as well.
+
+<sub>`marketing.email.clicks-in-a-newsletter` · Unverified</sub>
+
+<a id="marketing-email-win-back-readers"></a>
+
+### A list that stopped reading
+
+Clean the list, say what changed and let people choose less.
+
+**Problem:** Fewer people open each month.
+
+**How**
+
+1. Check that sending is set up correctly and look at spam complaints.
+2. Find when it fell and what changed.
+3. Ask silent readers once if they want to stay, and remove the others.
+4. Send less, with one useful thing that readers asked for.
+
+**Quality checks**
+
+- Complaints fall and clicks per delivered mail rise.
+
+<sub>`marketing.email.win-back-readers` · Unverified</sub>
+
 <a id="launch"></a>
 
 ## Launch
+
+<a id="marketing-launch-honest-testimonials"></a>
+
+### Asking for testimonials
+
+Ask about the doubt before, the result and the surprise.
+
+**Problem:** Praise like 'great service' convinces nobody.
+
+**How**
+
+1. Ask soon after a good result.
+2. Use three questions: what made you hesitate, what changed, what would you tell a friend.
+3. Shorten, but do not change the meaning, and let them approve it.
+4. Show name and context only with permission.
+
+**Quality checks**
+
+- Each one answers a real doubt of new customers.
+
+<sub>`marketing.launch.honest-testimonials` · Unverified</sub>
 
 <a id="marketing-launch-positioning-statement"></a>
 
@@ -72,4 +214,95 @@ Say who the product is for, what it replaces and why it is better, in one senten
 Related to: [Review mining](development.md#development-quality-review-mining)
 
 <sub>`marketing.launch.positioning-statement` · Unverified</sub>
+
+<a id="marketing-launch-small-campaign-test"></a>
+
+### Testing a campaign with little money
+
+Write what result would stop it before you spend.
+
+**Problem:** Money is spent on five channels, and nobody knows what worked.
+
+**How**
+
+1. Choose one group, one offer and one channel.
+2. Write the cost for one customer that you can afford.
+3. Decide the amount and the end date.
+4. Ask each customer how they heard about you, next to the numbers.
+
+**Quality checks**
+
+- You stop or go on by the rule written before.
+
+<sub>`marketing.launch.small-campaign-test` · Unverified</sub>
+
+<a id="search"></a>
+
+## Search
+
+<a id="marketing-search-local-listing"></a>
+
+### Being found nearby
+
+A complete map entry with real pictures and answers brings more than a new website.
+
+**Problem:** People nearby search and find others.
+
+**How**
+
+1. Claim the entry on the common map services.
+2. Fill in category, times, services and phone, and keep them the same everywhere.
+3. Add your own new pictures each month.
+4. Ask happy customers for an honest review without a reward, and answer all of them.
+
+**Quality checks**
+
+- A stranger finds you with a search for the service and the place.
+
+<sub>`marketing.search.local-listing` · Unverified</sub>
+
+<a id="marketing-search-search-intent"></a>
+
+### Writing for what people search
+
+Look at what the results answer, and answer it better.
+
+**Problem:** Pages are written about the company, and nobody searches for that.
+
+**How**
+
+1. Collect the questions customers ask.
+2. Search each one and see if people want to learn, compare or buy.
+3. Make one page for each question, with the answer first.
+4. Show who wrote it and from what experience.
+5. Update the pages that nearly work before writing new ones.
+
+**Quality checks**
+
+- The page gets clicks for the question it was written for within a few months.
+
+<sub>`marketing.search.search-intent` · Unverified</sub>
+
+<a id="marketing-search-visible-in-ai-answers"></a>
+
+### Being named by AI assistants
+
+Assistants repeat what clear, trusted pages say about you.
+
+**Problem:** People ask an assistant where to buy, and the business is never named.
+
+**How**
+
+1. Ask several assistants the real questions of customers, and note who is named and which sources are shown.
+2. Write one page with facts in plain text: what, where, for whom, prices, opening times.
+3. Keep name, address and description the same in maps, directories and profiles.
+4. Get listed where the sources come from: fairs, local press, craft directories, reviews by real customers.
+5. Repeat each month. Answers vary, and nobody can promise a place.
+
+**Quality checks**
+
+- The same questions are asked each month and recorded, five times each.
+- No review or fact is invented.
+
+<sub>`marketing.search.visible-in-ai-answers` · Unverified</sub>
 

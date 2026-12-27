@@ -21,6 +21,7 @@ project.bullet3 | bullet3 | Collision detection and physics simulation, also use
 project.bullmq | BullMQ | Job queue on Redis for Node.js and other languages, with retries and schedules. | background jobs, job queue, run tasks in the background, scheduled jobs
 project.cadquery | CadQuery | Python library for parametric 3D parts, with STEP and STL export. | parametric cad script, step file from code
 project.cannon-es | cannon-es | Lightweight 3D physics in JavaScript. | threejs physics
+project.causal-impact | CausalImpact | R package that estimates the effect of a change from a time series. | effect of a campaign over time, before and after with a control series
 project.celery | Celery | Runs Python work in the background on separate workers. | python background tasks, task queue python, django background jobs
 project.cesiumjs | CesiumJS | Shows a 3D globe and large 3D maps in the browser. | 3d globe, google earth in browser, 3d city map
 project.chakra-ui | chakra-ui | Component system for React. | chakra
@@ -37,6 +38,7 @@ project.daisyui | daisyui | Component classes for Tailwind CSS. | tailwind compo
 project.darts | Darts | One simple interface for many forecasting methods, with testing on past data. | predict future values, backtest a forecast, time series library
 project.diffusers | Diffusers | Python library for diffusion models that make images, video and audio. | stable diffusion python
 project.docx-js | docx | Creates Word files in JavaScript, on a server or in the browser. | create word document, generate docx file, export to word
+project.dowhy | DoWhy | Python library that states the assumptions behind cause and effect and tests them. | cause or coincidence, causal inference in python
 project.drei | drei | Ready-made helpers for React Three Fiber. | r3f helpers
 project.drizzle-orm | drizzle-orm | TypeScript ORM with SQL-like queries. | typescript orm
 project.eagle | EAGLE | Speculative decoding method that speeds up text generation on your own hardware. | speed up local llm
@@ -120,8 +122,10 @@ project.postprocessing | postprocessing | Post-processing effects for Three.js. 
 project.prisma-orm | Prisma ORM | Type-safe database toolkit for Node.js. | node orm, database schema
 project.prophet | Prophet | Forecasts daily data with seasons and holidays. | forecast with holidays, facebook prophet
 project.puppeteer | puppeteer | JavaScript API for controlling Chrome and Firefox. | headless chrome, screenshot website
+project.pwntools | pwntools | Python toolkit for scripting binary challenges. | ctf tools, pwn challenge script, talk to a remote challenge
 project.pydantic | Pydantic | Checks and converts data in Python with type hints. | validate data in python, python data model
 project.pydicom | pydicom | Reads and changes DICOM scan files in Python. | read dicom, dicom in python, remove patient data from dicom
+project.pymc | PyMC | Bayesian models in Python that show how unsure an answer is. | bayesian model, uncertainty of an estimate
 project.pyod | PyOD | Finds unusual values in tables and time series with many methods. | anomaly detection, find outliers, detect strange sensor values
 project.pystac-client | PySTAC Client | Searches open satellite catalogs by place and date. | find satellite images, search sentinel images, stac api
 project.radix-primitives | primitives | Unstyled accessible React components. | accessible dialog, headless ui
@@ -163,6 +167,7 @@ project.sqlalchemy | sqlalchemy | Python SQL toolkit and object mapper. | python
 project.sqlite-vec | sqlite-vec | Vector search extension for SQLite. | vector search sqlite, embedded vector search
 project.stable-baselines3 | Stable-Baselines3 | Reliable reinforcement learning methods in PyTorch. | train an agent with rewards, ppo implementation
 project.statsforecast | StatsForecast | Quick classic forecasting methods for many series at once. | forecast sales, time series forecasting, demand forecast
+project.statsmodels | statsmodels | Classic statistical models and tests in Python. | regression in python, hypothesis tests in python, seasonal model
 project.stripe-node | Stripe for Node.js | Official library for taking payments and subscriptions with Stripe from a Node.js server. | accept payments, stripe, add checkout to my app, subscription payments
 project.sympy | sympy | Symbolic mathematics in Python. | solve equations python
 project.tanstack-query | TanStack Query | Fetches, caches and refreshes server data in web apps. | react query, api caching, loading state

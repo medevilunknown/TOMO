@@ -1068,3 +1068,214 @@
       - project.remotion
   difficulty: intermediate
   verification_status: unverified
+
+- id: creative.audio.gain-staging
+  type: technique
+  name: Gain staging
+  summary: Set a healthy level at every step, from microphone to export, so nothing hisses or clips.
+  category: creative
+  subcategory: audio
+  aliases:
+    - recording too quiet
+    - hiss when I turn it up
+    - microphone level
+  problem: The recording is too quiet, and raising it later also raises the hiss.
+  how:
+    - Move closer to the microphone before touching any knob.
+    - Raise the preamp until normal peaks sit around -12 dBFS and loud ones never reach 0.
+    - Set all later faders and effects to neutral, then adjust one at a time.
+    - If the preamp runs out of clean gain, add an inline booster or a microphone with a higher output.
+  checks:
+    - Record ten seconds of silence and speech. The silence is clearly quieter at the final level.
+    - No meter reaches 0 dBFS.
+  verification_status: unverified
+
+- id: creative.audio.recording-cleanup
+  type: technique
+  name: Cleaning up a bad recording
+  summary: Remove hum, noise and echo in small steps, in the right order.
+  category: creative
+  subcategory: audio
+  aliases:
+    - hum in my recording
+    - background noise in interview
+    - echo in voice recording
+    - sounds like a bathroom
+  problem: A recording that cannot be repeated has hum, noise or room echo.
+  how:
+    - Work on a copy and keep the original.
+    - Cut the hum first with narrow filters at its base frequency and multiples, often 50 or 60 Hz.
+    - Learn the noise from a silent part and reduce it gently, twice lightly instead of once heavily.
+    - Reduce echo last. Strong settings make a voice sound metallic, so stop early.
+    - Add quiet room tone under the cuts.
+  checks:
+    - Compare with the original at the same loudness. Words are easier to understand, not only quieter.
+    - No watery or metallic sound on headphones.
+  verification_status: unverified
+
+- id: creative.audio.voice-processing-chain
+  type: technique
+  name: Voice processing chain
+  summary: One saved order of effects that makes every voice recording sound alike.
+  category: creative
+  subcategory: audio
+  aliases:
+    - podcast sounds amateur
+    - same sound every episode
+    - voice over settings
+  problem: Each recording sounds different, and settings are guessed again every time.
+  how:
+    - 'Order the steps: cleanup, high-pass filter, equalizer, compressor, de-esser, limiter.'
+    - Set each one on a normal sentence, with small changes.
+    - Finish by measuring loudness and matching the target of the platform or client.
+    - Save the chain as a template and change only the input level next time.
+  checks:
+    - Two recordings from different days play one after the other without a jump.
+    - Loudness and true peak match the written target.
+  verification_status: unverified
+
+- id: creative.audio.room-treatment
+  type: technique
+  name: Treating a small recording room
+  summary: Soft, thick material near the voice does more than an expensive microphone.
+  category: creative
+  subcategory: audio
+  aliases:
+    - room echo when recording
+    - record voice at home
+    - closet recording
+  problem: Small hard rooms colour the voice, and software removes that badly.
+  how:
+    - Clap and listen for ringing.
+    - Hang thick blankets or clothes behind and beside the speaker, not only thin foam.
+    - Speak a hand's width from the microphone, slightly off its axis.
+    - Turn off fridges, fans and computers, and note to turn them on again.
+  checks:
+    - A clap sounds dry.
+    - A test recording needs no echo removal.
+  verification_status: unverified
+
+- id: creative.writing.scene-goal-and-conflict
+  type: technique
+  name: Goal and conflict in each scene
+  summary: Each scene needs someone who wants something now and someone or something in the way.
+  category: creative
+  subcategory: writing
+  aliases:
+    - scenes feel flat
+    - characters agree too much
+    - story is boring in the middle
+    - script feedback says it drags
+  problem: Characters agree, nothing changes and readers stop.
+  how:
+    - 'Write one line for each scene: who wants what, from whom, and why now.'
+    - Give the other person an opposite want that is just as reasonable.
+    - 'End the scene with a changed situation: a gain that costs something, or a loss.'
+    - Merge or cut scenes in which nothing changes.
+  checks:
+    - Cover the dialogue. The one-line list alone shows rising trouble.
+    - A new reader can say what each lead wanted in the scene.
+  verification_status: unverified
+
+- id: creative.writing.midpoint-turn
+  type: technique
+  name: Midpoint turn
+  summary: Something in the middle changes what the story is about, so the second half is not more of the same.
+  category: creative
+  subcategory: writing
+  aliases:
+    - saggy middle
+    - second act problem
+    - readers stop halfway
+  problem: The start and end work, but the middle repeats the same kind of trouble.
+  how:
+    - State the question that drives the first half.
+    - Let a choice by the main character answer it or make it harder, instead of an outside shock.
+    - Raise the personal price after it.
+    - Check that later scenes could not happen before this turn.
+  checks:
+    - Swapping a scene from before the turn with one after it breaks the story.
+    - Test readers can name the moment when things changed.
+  verification_status: unverified
+
+- id: creative.writing.subtext-in-dialogue
+  type: technique
+  name: Subtext in dialogue
+  summary: People talk about one thing while they want another.
+  category: creative
+  subcategory: writing
+  aliases:
+    - dialogue sounds fake
+    - characters say exactly what they feel
+    - on the nose dialogue
+  problem: Characters explain their feelings, and it sounds written.
+  how:
+    - Write what each person really wants in the margin.
+    - Let them talk about something ordinary in front of them.
+    - Replace the most direct line with an action or a change of subject.
+    - Read it aloud and cut greetings and repeated answers.
+  checks:
+    - A listener guesses the hidden want without being told.
+  verification_status: unverified
+
+- id: creative.writing.story-in-one-sentence
+  type: technique
+  name: Logline
+  summary: Who wants what, what stands in the way and what is lost if they fail, in one sentence.
+  category: creative
+  subcategory: writing
+  aliases:
+    - describe my story in one sentence
+    - pitch a film idea
+    - what is my story about
+  problem: The idea takes five minutes to explain, and listeners remember a different part.
+  how:
+    - Name the person by role and flaw, not by name.
+    - Add the goal, the obstacle and the price of failure.
+    - Cut world details that do not change the choice.
+    - Try three versions with different main conflicts.
+  checks:
+    - Someone who heard it once repeats it correctly a day later.
+  verification_status: unverified
+
+- id: creative.writing.picture-book-plan
+  type: technique
+  name: Page plan for an illustrated story
+  summary: Plan words and pictures together, one spread at a time, before drawing.
+  category: creative
+  subcategory: writing
+  aliases:
+    - write a children's book
+    - kids story with pictures
+    - story for my child
+  problem: Text and pictures repeat each other, or the story does not fit the pages.
+  how:
+    - Count the pages the printer needs, then draw a tiny box for each spread.
+    - Give each spread one event and a reason to turn the page.
+    - Let the picture show what the text leaves out.
+    - Write one reference description for each character and reuse it.
+  checks:
+    - Read the tiny version aloud to a child. The page turns come at the right moments.
+  verification_status: unverified
+
+- id: creative.photography.phone-photo-series
+  type: technique
+  name: A photo series with only a phone
+  summary: One place, one light and a short list make many pictures that belong together.
+  category: creative
+  subcategory: photography
+  aliases:
+    - good photos with my phone
+    - no stock photos
+    - photos for a small business
+  problem: Phone pictures look random next to each other.
+  how:
+    - Choose one window or shaded place and one distance.
+    - List ten pictures of real hands, tools, places and details before you start.
+    - Lock focus and exposure on the subject.
+    - Edit one picture, then copy the same settings to all.
+    - Ask people before you show them.
+  checks:
+    - Nine pictures in a grid look like one set.
+    - Everyone who can be recognized agreed.
+  verification_status: unverified

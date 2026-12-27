@@ -87,3 +87,251 @@
   aliases:
     - simple notes server
   repo: usememos/memos
+
+- id: project.kolibri
+  type: tool
+  name: Kolibri
+  summary: Lessons, videos and exercises for schools without steady internet.
+  category: education
+  subcategory: offline-learning
+  aliases:
+    - offline school
+    - learning platform without internet
+    - khan academy offline
+  repo: learningequality/kolibri
+  limitations:
+    - One computer in the network must run it as a server
+
+- id: project.kiwix
+  type: tool
+  name: Kiwix tools
+  summary: Serves Wikipedia and other sites from a file, without internet.
+  category: education
+  subcategory: offline-learning
+  aliases:
+    - wikipedia offline
+    - offline encyclopedia
+    - read websites offline
+  repo: kiwix/kiwix-tools
+  limitations:
+    - Large collections need a lot of disk space
+
+- id: project.anki
+  type: tool
+  name: Anki
+  summary: Flashcards that come back shortly before you forget them.
+  category: education
+  subcategory: learning
+  aliases:
+    - flashcards
+    - spaced repetition app
+    - remember vocabulary
+  repo: ankitects/anki
+  limitations:
+    - Good cards take time to write
+
+- id: project.moodle
+  type: tool
+  name: Moodle
+  summary: Course platform for schools with tasks, tests and grades.
+  category: education
+  subcategory: courses
+  aliases:
+    - online course platform
+    - learning management system
+    - school course website
+  repo: moodle/moodle
+  limitations:
+    - Needs someone who looks after the server
+
+- id: project.nocodb
+  type: tool
+  name: NocoDB
+  summary: Spreadsheet view with forms and mobile use on top of a database.
+  category: productivity
+  subcategory: databases
+  aliases:
+    - airtable alternative
+    - no code database
+    - inventory without code
+  repo: nocodb/nocodb
+  limitations:
+    - Back up its data yourself when you run it
+    - Read its license before you offer it to others
+
+- id: project.grist
+  type: tool
+  name: Grist
+  summary: Spreadsheet with real tables, links, forms and access rules.
+  category: productivity
+  subcategory: databases
+  aliases:
+    - better spreadsheet
+    - spreadsheet and database
+    - linked tables
+  repo: gristlabs/grist-core
+  limitations:
+    - Back up its data yourself when you run it
+
+- id: project.baserow
+  type: tool
+  name: Baserow
+  summary: No-code database with tables, forms and simple apps.
+  category: productivity
+  subcategory: databases
+  aliases:
+    - database without code
+    - airtable self hosted
+  repo: baserow/baserow
+  limitations:
+    - Back up its data yourself when you run it
+    - Some features need a paid plan
+
+- id: project.paperless-ngx
+  type: tool
+  name: Paperless-ngx
+  summary: Scans, reads and files paper documents so that you can search them.
+  category: productivity
+  subcategory: documents
+  aliases:
+    - organize paper documents
+    - scan letters and find them
+    - digital archive at home
+  repo: paperless-ngx/paperless-ngx
+  limitations:
+    - Back up its data yourself when you run it
+
+- id: project.stirling-pdf
+  type: tool
+  name: Stirling PDF
+  summary: Merges, splits, signs and converts PDF files on your own computer.
+  category: productivity
+  subcategory: documents
+  aliases:
+    - edit pdf offline
+    - merge pdf
+    - split pdf
+  repo: Stirling-Tools/Stirling-PDF
+  limitations:
+    - Some features need a paid plan
+
+- id: project.docuseal
+  type: tool
+  name: DocuSeal
+  summary: Fills and signs documents online, on your own server.
+  category: productivity
+  subcategory: documents
+  aliases:
+    - sign documents online
+    - docusign alternative
+  repo: docusealco/docuseal
+  limitations:
+    - Rules for valid signatures differ by country
+
+- id: project.libreoffice
+  type: tool
+  name: LibreOffice
+  summary: Free office programs for text, tables and slides.
+  category: productivity
+  subcategory: documents
+  aliases:
+    - free microsoft office alternative
+    - open word files free
+  repo: LibreOffice/core
+  limitations:
+    - The GitHub repository is a mirror for reading
+    - Complex Office files can look different
+
+- id: project.joplin
+  type: tool
+  name: Joplin
+  summary: Notes in Markdown with sync, and import from Evernote.
+  category: productivity
+  subcategory: notes
+  aliases:
+    - evernote alternative
+    - encrypted notes
+    - import enex
+  repo: laurent22/joplin
+  limitations:
+    - The server part has its own license
+
+- id: project.obsidian-importer
+  type: tool
+  name: Obsidian Importer
+  summary: Converts notes from Evernote, Notion, Apple Notes and others to Markdown files.
+  category: productivity
+  subcategory: notes
+  aliases:
+    - evernote to markdown
+    - notion to markdown
+    - convert my notes
+  repo: obsidianmd/obsidian-importer
+  limitations:
+    - Runs inside Obsidian, which is free but not open source
+    - Keep the original export and check the result
+
+- id: project.vikunja
+  type: tool
+  name: Vikunja
+  summary: To-do lists and projects on your own server.
+  category: productivity
+  subcategory: tasks
+  aliases:
+    - todoist alternative
+    - shared task list
+  repo: go-vikunja/vikunja
+  limitations:
+    - Back up its data yourself when you run it
+
+- id: project.super-productivity
+  type: tool
+  name: Super Productivity
+  summary: To-do list with time tracking that works offline.
+  category: productivity
+  subcategory: tasks
+  aliases:
+    - offline todo app
+    - track time on tasks
+    - daily planner app
+  repo: super-productivity/super-productivity
+
+- id: project.activitywatch
+  type: tool
+  name: ActivityWatch
+  summary: Records which programs you use, and keeps the data on your computer.
+  category: productivity
+  subcategory: time
+  aliases:
+    - where does my time go
+    - automatic time tracking
+  repo: ActivityWatch/activitywatch
+  limitations:
+    - Tell other people if they use the same computer
+
+- id: project.nextcloud
+  type: tool
+  name: Nextcloud
+  summary: Files, calendar and contacts on your own server.
+  category: productivity
+  subcategory: files
+  aliases:
+    - google drive alternative
+    - own cloud
+    - shared calendar self hosted
+  repo: nextcloud/server
+  limitations:
+    - Back up its data yourself when you run it
+
+- id: project.syncthing
+  type: tool
+  name: Syncthing
+  summary: Keeps folders the same on several devices without a cloud.
+  category: productivity
+  subcategory: files
+  aliases:
+    - sync files between computers
+    - sync without cloud
+  repo: syncthing/syncthing
+  limitations:
+    - Sync is not a backup. A deleted file is deleted everywhere

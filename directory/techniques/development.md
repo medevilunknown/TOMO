@@ -4,7 +4,7 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Data](#data) · [Embedded](#embedded) · [Frontend](#frontend) · [Observability](#observability) · [Performance](#performance) · [Practice](#practice) · [Quality](#quality) · [Reliability](#reliability)
+[Data](#data) · [Debugging](#debugging) · [Embedded](#embedded) · [Frontend](#frontend) · [Learning](#learning) · [Observability](#observability) · [Performance](#performance) · [Planning](#planning) · [Practice](#practice) · [Quality](#quality) · [Reliability](#reliability)
 
 <a id="data"></a>
 
@@ -39,6 +39,75 @@ Works with: [postgres-mcp](../projects/ai-agents.md#project-postgres-mcp)
 Related to: [Runtime profiling](development.md#development-quality-runtime-profiling)
 
 <sub>`development.data.query-plan-review` · Unverified</sub>
+
+<a id="debugging"></a>
+
+## Debugging
+
+<a id="development-debugging-bisect-the-change"></a>
+
+### Finding the change that broke it
+
+Halve the list of changes until one is left.
+
+**Problem:** Something broke, and many things changed since it worked.
+
+**How**
+
+1. Find one version that works and one that fails.
+2. Write a quick test for the fault.
+3. Test the version in the middle, and repeat with the half that contains the fault.
+4. Include settings, data, dependencies and services in the list, not only code.
+
+**Quality checks**
+
+- Undoing the one change removes the fault, and adding it brings it back.
+
+<sub>`development.debugging.bisect-the-change` · Unverified</sub>
+
+<a id="development-debugging-memory-leak-hunt"></a>
+
+### Finding a memory leak
+
+Compare memory at two moments under the same load and look at what only grows.
+
+**Problem:** A program slows down over hours or days, and a restart helps.
+
+**How**
+
+1. Record memory, event delay, open connections and request time every minute, which costs little.
+2. Repeat the load on a copy, so that days become minutes.
+3. Take a heap snapshot after warm-up and another after load, away from the live machine if it is small.
+4. Look at what grew: caches without a limit, listeners, timers, closures and connections that never return.
+5. Fix one, and run the same load again.
+
+**Quality checks**
+
+- Memory returns to about the same level after each load round.
+- The live graph stays flat for longer than the old time to failure.
+
+<sub>`development.debugging.memory-leak-hunt` · Unverified</sub>
+
+<a id="development-debugging-race-condition"></a>
+
+### Race condition
+
+Two things happen in an order nobody planned.
+
+**Problem:** A fault appears rarely and vanishes when you look closely.
+
+**How**
+
+1. Write the two actions that can overlap and what both touch.
+2. Add a pause at the critical place to make it happen every time.
+3. Make the step atomic: a database rule, a lock or one queue.
+4. Keep the forced overlap as a test.
+
+**Quality checks**
+
+- The forced test fails before the fix and passes a thousand times after it.
+
+<sub>`development.debugging.race-condition` · Unverified</sub>
 
 <a id="embedded"></a>
 
@@ -108,6 +177,53 @@ Related to: [Runtime profiling](development.md#development-quality-runtime-profi
 Sources: [web.dev on INP](https://web.dev/articles/inp)
 
 <sub>`development.frontend.interaction-performance` · Unverified</sub>
+
+<a id="learning"></a>
+
+## Learning
+
+<a id="development-learning-browser-rendering"></a>
+
+### How a browser draws a page
+
+HTML and CSS become trees, then sizes, then pixels, then layers.
+
+**Problem:** Someone uses a framework daily but cannot say how things get on the screen.
+
+**How**
+
+1. Build a page with one box and plain JavaScript.
+2. Record it in the browser's performance panel and find parse, style, layout, paint and composite.
+3. Change width, then colour, then transform, and compare which steps run.
+4. Put a slow script first, then defer it, and watch the first picture move.
+5. Explain it to someone with a drawing.
+
+**Quality checks**
+
+- You predict which steps a change causes, then the recording agrees.
+
+<sub>`development.learning.browser-rendering` · Unverified</sub>
+
+<a id="development-learning-learn-by-rebuilding"></a>
+
+### Learning by rebuilding something small
+
+Rebuild a tiny version of a thing you use, then compare.
+
+**Problem:** Tutorials feel clear, but nothing stays.
+
+**How**
+
+1. Choose one small behaviour of a tool you use.
+2. Write what you think happens, before you look.
+3. Build it in under a hundred lines without the tool.
+4. Compare with the real thing and write the three biggest differences.
+
+**Quality checks**
+
+- You build it again a week later without notes.
+
+<sub>`development.learning.learn-by-rebuilding` · Unverified</sub>
 
 <a id="observability"></a>
 
@@ -187,6 +303,31 @@ Related to: [Runtime profiling](development.md#development-quality-runtime-profi
 Sources: [docs.flutter.dev](https://docs.flutter.dev/perf)
 
 <sub>`development.performance.list-virtualization` · Unverified</sub>
+
+<a id="planning"></a>
+
+## Planning
+
+<a id="development-planning-buy-or-build"></a>
+
+### Buy, adapt or build
+
+Compare the full cost over three years, not the first month.
+
+**Problem:** A choice is made by price or pride, and the running work is forgotten.
+
+**How**
+
+1. List the few needs that make you different. Everything else can be ordinary.
+2. Price each option for three years with fees, setup, upkeep and your hours.
+3. Check how you get your data out.
+4. Try the ready-made option for a week with real work.
+
+**Quality checks**
+
+- One page shows the costs, the risk of leaving and the reason.
+
+<sub>`development.planning.buy-or-build` · Unverified</sub>
 
 <a id="practice"></a>
 
@@ -573,6 +714,52 @@ Sources: [docs.n8n.io](https://docs.n8n.io/)
 
 <sub>`development.reliability.idempotency` · Unverified</sub>
 
+<a id="development-reliability-incident-response"></a>
+
+### Handling an outage
+
+Stop the damage first, find the cause second and learn without blame.
+
+**Problem:** Everyone tries things at once and nobody knows what changed.
+
+**How**
+
+1. Name one person who decides and one place to write.
+2. Undo the last change or switch the part off before you search for the cause.
+3. Tell users what is affected and when the next message comes.
+4. Afterwards write a timeline, the causes and two or three real fixes with owners.
+
+**Quality checks**
+
+- The timeline shows when it started, was noticed and ended.
+- Each fix has an owner and a date.
+
+<sub>`development.reliability.incident-response` · Unverified</sub>
+
+<a id="development-reliability-private-pages-in-shared-cache"></a>
+
+### Private pages in a shared cache
+
+A cache between server and visitor must never keep a page that belongs to one person.
+
+**Problem:** After adding a cache or CDN, some visitors see another person's account.
+
+**How**
+
+1. Treat it as a security incident: turn off caching for all pages with accounts now, clear the cache and end all sessions.
+2. Send 'Cache-Control: private, no-store' with every answer that depends on the visitor.
+3. Never let the cache keep an answer that sets a session cookie.
+4. Allow caching only for a short list of public paths.
+5. Check also for shared variables on the server that hold the current user.
+6. Find out who was affected and whether the law asks you to tell them.
+
+**Quality checks**
+
+- Two accounts and one visitor without an account request the same address in turn, and each sees only their own page.
+- The cache status of private pages is never a hit.
+
+<sub>`development.reliability.private-pages-in-shared-cache` · Unverified</sub>
+
 <a id="development-reliability-retry-with-backoff"></a>
 
 ### Retry with backoff
@@ -604,4 +791,26 @@ Repeat failed calls after growing, slightly random waits, and then stop.
 Related to: [Idempotency](development.md#development-reliability-idempotency)
 
 <sub>`development.reliability.retry-with-backoff` · Unverified</sub>
+
+<a id="development-reliability-safe-database-change"></a>
+
+### Changing a database without downtime
+
+Add the new form, copy, switch, and only then remove the old one.
+
+**Problem:** A change to a table breaks the running program or locks the data.
+
+**How**
+
+1. Take a backup and restore it once as a test.
+2. Add the new column or table next to the old one.
+3. Write to both, copy old rows in small batches and compare.
+4. Switch reading, wait, and remove the old one in a later release.
+
+**Quality checks**
+
+- Old and new program versions both work in the middle of the change.
+- The way back was tried.
+
+<sub>`development.reliability.safe-database-change` · Unverified</sub>
 

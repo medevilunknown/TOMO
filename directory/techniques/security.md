@@ -10,6 +10,28 @@
 
 ## Practice
 
+<a id="security-practice-account-takeover-first-hour"></a>
+
+### First hour after an account was taken over
+
+Cut off access, save evidence and warn others, in that order.
+
+**Problem:** Someone else is in an account, and each minute counts.
+
+**How**
+
+1. Use a clean device.
+2. Secure the email account first, because it can reset the others.
+3. Change the password, end all sessions, and check recovery data, forwarding rules and connected apps.
+4. Turn on a second factor that is not a text message where possible.
+5. Save pictures and times, tell contacts and, for money, call the bank.
+
+**Quality checks**
+
+- No unknown session, rule, app or recovery address is left.
+
+<sub>`security.practice.account-takeover-first-hour` · Unverified</sub>
+
 <a id="security-practice-backup-and-restore"></a>
 
 ### Backup and restore
@@ -35,6 +57,28 @@ Prove that data can be restored before you need it.
 Related to: [Launch rehearsal](development.md#development-quality-launch-rehearsal)
 
 <sub>`security.practice.backup-and-restore` · Unverified</sub>
+
+<a id="security-practice-binary-exploitation-path"></a>
+
+### First steps in binary exploitation
+
+Learn memory and the debugger before the tricks.
+
+**Problem:** A challenge gives a program and an address, and the group does not know what to do.
+
+**How**
+
+1. Only on challenges made for it: check type and protections of the file, then run it in a virtual machine.
+2. Learn the stack, calls and registers with tiny C programs in a debugger.
+3. Go in order: change a variable, change the return address, leak an address, return-oriented programming.
+4. Script the talk with the program, first local, then remote.
+5. On an ARM computer, run an x86-64 Linux machine by emulation or remotely.
+
+**Quality checks**
+
+- Each person repeats the solution alone and explains the memory drawing.
+
+<sub>`security.practice.binary-exploitation-path` · Unverified</sub>
 
 <a id="security-practice-dependency-hygiene"></a>
 
@@ -67,6 +111,29 @@ Related to: [Version-aware coding](development.md#development-practice-version-a
 Sources: [OWASP vulnerable dependencies](https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html)
 
 <sub>`security.practice.dependency-hygiene` · Unverified</sub>
+
+<a id="security-practice-email-sender-protection"></a>
+
+### Stop others from sending mail in your name
+
+SPF, DKIM and DMARC let receivers reject false mail from your domain.
+
+**Problem:** Customers receive false mail that seems to come from you.
+
+**How**
+
+1. List every service that sends mail for you.
+2. Publish SPF and turn on DKIM for each of them.
+3. Start DMARC with p=none and read the reports for a few weeks.
+4. Move to quarantine, then reject, when real mail passes.
+5. Warn customers how you never ask for payment.
+
+**Quality checks**
+
+- A test from an unlisted server is rejected.
+- All real services pass in the reports.
+
+<sub>`security.practice.email-sender-protection` · Unverified</sub>
 
 <a id="security-practice-least-privilege"></a>
 
@@ -161,6 +228,52 @@ Sources: [OWASP password storage](https://cheatsheetseries.owasp.org/cheatsheets
 
 <sub>`security.practice.password-and-session-handling` · Unverified</sub>
 
+<a id="security-practice-personal-security-basics"></a>
+
+### Security basics for a small group
+
+A password manager, a second factor, updates and backups stop most common trouble.
+
+**Problem:** People buy tools, but share one password.
+
+**How**
+
+1. Give everyone a password manager and unique passwords.
+2. Turn on a second factor for email, bank and admin accounts first.
+3. Turn on automatic updates and disk encryption.
+4. Keep a backup that is not always connected, and restore one file.
+5. Agree on a call back for each change of bank details.
+
+**Quality checks**
+
+- Everyone has done it, shown on a list.
+- The restored file opens.
+
+<sub>`security.practice.personal-security-basics` · Unverified</sub>
+
+<a id="security-practice-safe-hacking-practice"></a>
+
+### Learning security legally
+
+Practise only on systems made for it or with written permission.
+
+**Problem:** Beginners do not know where to start, or they try things on real systems.
+
+**How**
+
+1. Choose one area for a month: web, cryptography, forensics, reversing or binary exploitation.
+2. Use made-for-it targets and old challenges with written solutions.
+3. Try for an hour, read one step of the solution, then go on alone.
+4. For Linux programs on another computer type, use a matching virtual machine or a remote server.
+5. Write your own solution afterwards.
+
+**Quality checks**
+
+- You solve a similar challenge a week later without help.
+- Every target was yours or allowed it.
+
+<sub>`security.practice.safe-hacking-practice` · Unverified</sub>
+
 <a id="security-practice-secret-management"></a>
 
 ### Secret management
@@ -192,6 +305,28 @@ Related to: [Least privilege](security.md#security-practice-least-privilege)
 Sources: [OWASP secrets management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
 
 <sub>`security.practice.secret-management` · Unverified</sub>
+
+<a id="security-practice-threat-model"></a>
+
+### Threat model in an hour
+
+Ask what you protect, from whom, how they would get in and what you do about it.
+
+**Problem:** Security work starts with tools instead of what matters.
+
+**How**
+
+1. Draw the parts and where data crosses between them.
+2. List what would hurt most if stolen, changed or lost.
+3. Walk through each crossing: pretend to be someone, change data, read data, block it.
+4. Rank by harm and ease, and fix the top five.
+
+**Quality checks**
+
+- Each top risk has a decision and an owner.
+- A second person finds no missing crossing.
+
+<sub>`security.practice.threat-model` · Unverified</sub>
 
 <a id="review"></a>
 

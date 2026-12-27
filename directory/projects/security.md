@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[AI safety](#ai-safety) · [Dependencies](#dependencies) · [Guidance](#guidance) · [Secrets](#secrets) · [Static analysis](#static-analysis) · [Supply chain](#supply-chain)
+[AI safety](#ai-safety) · [Dependencies](#dependencies) · [Guidance](#guidance) · [Learning](#learning) · [Passwords](#passwords) · [Secrets](#secrets) · [Static analysis](#static-analysis) · [Supply chain](#supply-chain) · [Testing](#testing)
 
 <a id="ai-safety"></a>
 
@@ -33,6 +33,28 @@
 | <a id="project-asvs"></a>[OWASP ASVS](https://github.com/OWASP/ASVS) | Verification standard for application security requirements. | Repository | CC-BY-SA-4.0 | 2026-12 |
 | <a id="project-cheatsheetseries"></a>[OWASP Cheat Sheet Series](https://github.com/OWASP/CheatSheetSeries) | Short, practical guides for secure application development. | Repository | CC-BY-SA-4.0 | 2026-12 |
 
+<a id="learning"></a>
+
+## Learning
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-cyberchef"></a>[CyberChef](https://github.com/gchq/CyberChef) | Decodes, converts and inspects data in the browser by dragging steps. | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-ghidra"></a>[Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Turns a compiled program back into readable code for study. Check that the license of a program allows this | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-juice-shop"></a>[OWASP Juice Shop](https://github.com/juice-shop/juice-shop) | An online shop with deliberate holes for practising web security. Never put it on a public server | Tool | MIT | 2026-12 |
+| <a id="project-pwndbg"></a>[pwndbg](https://github.com/pwndbg/pwndbg) | Makes GDB and LLDB easier to read when you study a program. Use only on programs you may inspect | Tool | MIT | 2026-12 |
+| <a id="project-pwntools"></a>[pwntools](https://github.com/Gallopsled/pwntools) | Python toolkit for scripting binary challenges. Use only on challenges and systems that allow it Works best on Linux | Library | other | 2026-12 |
+| <a id="project-radare2"></a>[radare2](https://github.com/radareorg/radare2) | Command line toolkit for studying compiled programs. Hard to learn. Ghidra is easier to start with | Tool | other | 2026-12 |
+
+<a id="passwords"></a>
+
+## Passwords
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-bitwarden"></a>[Bitwarden](https://github.com/bitwarden/clients) | Password manager for all devices, with sharing for families and teams. Some parts use a different license | Tool | other | 2026-12 |
+| <a id="project-keepassxc"></a>[KeePassXC](https://github.com/keepassxreboot/keepassxc) | Password manager that keeps an encrypted file on your computer. You must back up the file. A lost main password cannot be recovered | Tool | other | 2026-12 |
+
 <a id="secrets"></a>
 
 ## Secrets
@@ -60,4 +82,13 @@
 | <a id="project-cosign"></a>[cosign](https://github.com/sigstore/cosign) | Signs and verifies containers and other artifacts. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-scorecard"></a>[OpenSSF Scorecard](https://github.com/ossf/scorecard) | Checks the security practices of open source projects. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-zizmor"></a>[zizmor](https://github.com/zizmorcore/zizmor) | Static analysis for GitHub Actions workflows. | Tool | MIT | 2026-12 |
+
+<a id="testing"></a>
+
+## Testing
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-wstg"></a>[Web Security Testing Guide](https://github.com/OWASP/wstg) | Step by step guide to testing the security of web apps. The text is under CC BY-SA | Repository | CC-BY-SA-4.0 | 2026-12 |
+| <a id="project-zap"></a>[ZAP](https://github.com/zaproxy/zaproxy) | Scans a website for common security problems. Scan only sites you own or have permission for A clean scan does not prove that a site is safe | Tool | Apache-2.0 | 2026-12 |
 

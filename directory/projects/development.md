@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Accessibility](#accessibility) · [Authentication](#authentication) · [Backend](#backend) · [Background jobs](#background-jobs) · [Blockchain](#blockchain) · [Code visualization](#code-visualization) · [Content management](#content-management) · [Databases](#databases) · [Desktop](#desktop) · [Devops](#devops) · [Documentation](#documentation) · [Editors](#editors) · [Electronics](#electronics) · [Email](#email) · [Files](#files) · [Forms](#forms) · [Frontend](#frontend) · [Fullstack](#fullstack) · [Home automation](#home-automation) · [Lists](#lists) · [Maps](#maps) · [Message queues](#message-queues) · [Mobile](#mobile) · [Modernization](#modernization) · [Notifications](#notifications) · [Office files](#office-files) · [Performance](#performance) · [Productivity](#productivity) · [Realtime](#realtime) · [Releases](#releases) · [Robotics](#robotics) · [Search](#search) · [Testing](#testing) · [Translation](#translation) · [Validation](#validation)
+[Accessibility](#accessibility) · [Authentication](#authentication) · [Backend](#backend) · [Background jobs](#background-jobs) · [Blockchain](#blockchain) · [Code visualization](#code-visualization) · [Content management](#content-management) · [Databases](#databases) · [Desktop](#desktop) · [Devops](#devops) · [Documentation](#documentation) · [Editors](#editors) · [Electronics](#electronics) · [Email](#email) · [Files](#files) · [Forms](#forms) · [Frontend](#frontend) · [Fullstack](#fullstack) · [Home automation](#home-automation) · [Lists](#lists) · [Local environment](#local-environment) · [Maps](#maps) · [Message queues](#message-queues) · [Mobile](#mobile) · [Modernization](#modernization) · [Notifications](#notifications) · [Office files](#office-files) · [Performance](#performance) · [Productivity](#productivity) · [Realtime](#realtime) · [Releases](#releases) · [Robotics](#robotics) · [Search](#search) · [Testing](#testing) · [Translation](#translation) · [Validation](#validation)
 
 <a id="accessibility"></a>
 
@@ -258,6 +258,14 @@
 | <a id="project-developer-roadmap"></a>[developer-roadmap](https://github.com/nilbuild/developer-roadmap) | Roadmaps and guides for developer roles and skills. | Repository | other | 2026-12 |
 | <a id="project-public-apis"></a>[public-apis](https://github.com/public-apis/public-apis) | Community list of free and public APIs. | Repository | MIT | 2026-12 |
 | <a id="project-system-design-primer"></a>[system-design-primer](https://github.com/donnemartin/system-design-primer) | Study guide for designing large systems, with diagrams and exercises. | Repository | other | 2026-09 |
+
+<a id="local-environment"></a>
+
+## Local environment
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-lima"></a>[Lima](https://github.com/lima-vm/lima) | Runs Linux virtual machines on a Mac, also for another processor type. Emulating another processor type is slow | Tool | Apache-2.0 | 2026-12 |
 
 <a id="maps"></a>
 

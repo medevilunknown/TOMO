@@ -167,3 +167,167 @@
     - AGPL-3.0 license
     - Needs PostgreSQL and a mail sending service
     - Write only to people who agreed
+
+- id: project.odoo
+  type: tool
+  name: Odoo
+  summary: Business apps for sales, stock, accounting and more in one system.
+  category: business
+  subcategory: operations
+  aliases:
+    - small business software
+    - erp for small company
+  repo: odoo/odoo
+  limitations:
+    - Start with one app. Some apps need a paid plan
+
+- id: project.erpnext
+  type: tool
+  name: ERPNext
+  summary: Complete open source system for orders, stock and accounting.
+  category: business
+  subcategory: operations
+  aliases:
+    - open source erp
+    - manage orders and stock
+  repo: frappe/erpnext
+  limitations:
+    - Setup takes time and someone who knows accounting
+
+- id: project.inventree
+  type: tool
+  name: InvenTree
+  summary: Tracks parts, stock and suppliers.
+  category: business
+  subcategory: operations
+  aliases:
+    - parts inventory
+    - stock control for workshop
+  repo: inventree/InvenTree
+  limitations:
+    - Back up its data yourself when you run it
+
+- id: project.snipe-it
+  type: tool
+  name: Snipe-IT
+  summary: Tracks equipment that people take and bring back.
+  category: business
+  subcategory: operations
+  aliases:
+    - who has which laptop
+    - check in check out equipment
+    - asset tracking
+  repo: grokability/snipe-it
+  limitations:
+    - Back up its data yourself when you run it
+    - Made for company equipment, not for paid rentals
+
+- id: project.invoice-ninja
+  type: tool
+  name: Invoice Ninja
+  summary: Invoices, quotes and repeated bills for small firms.
+  category: business
+  subcategory: finance
+  aliases:
+    - make invoices
+    - recurring invoices
+    - quote and invoice app
+  repo: invoiceninja/invoiceninja
+  limitations:
+    - Source available, not fully open. Read its license
+    - Check local tax rules
+
+- id: project.actual
+  type: tool
+  name: Actual Budget
+  summary: Personal budget app that keeps data on your devices.
+  category: business
+  subcategory: finance
+  aliases:
+    - personal budget
+    - ynab alternative
+    - track my spending
+  repo: actualbudget/actual
+
+- id: project.firefly-iii
+  type: tool
+  name: Firefly III
+  summary: Tracks personal income and spending on your own server.
+  category: business
+  subcategory: finance
+  aliases:
+    - household money tracker
+    - self hosted finance
+  repo: firefly-iii/firefly-iii
+  limitations:
+    - Back up its data yourself when you run it
+
+- id: project.espocrm
+  type: tool
+  name: EspoCRM
+  summary: Keeps customers, calls and offers in one place.
+  category: business
+  subcategory: customers
+  aliases:
+    - simple crm
+    - customer list for a small business
+  repo: espocrm/espocrm
+  limitations:
+    - Back up its data yourself when you run it
+
+- id: project.twenty
+  type: tool
+  name: Twenty
+  summary: Modern customer database that you can shape yourself.
+  category: business
+  subcategory: customers
+  aliases:
+    - salesforce alternative
+    - modern crm
+  repo: twentyhq/twenty
+  limitations:
+    - Back up its data yourself when you run it
+    - Read its license
+
+- id: project.matomo
+  type: tool
+  name: Matomo
+  summary: Website statistics on your own server.
+  category: marketing
+  subcategory: analytics
+  aliases:
+    - google analytics alternative
+    - website visitors without google
+  repo: matomo-org/matomo
+  limitations:
+    - Back up its data yourself when you run it
+    - Privacy rules still apply
+
+- id: project.mautic
+  type: tool
+  name: Mautic
+  summary: Emails, forms and follow-ups that react to what contacts do.
+  category: marketing
+  subcategory: automation
+  aliases:
+    - email automation
+    - lead nurturing
+    - marketing automation
+  repo: mautic/mautic
+  limitations:
+    - Needs consent from the contacts
+    - Heavy for a small list
+
+- id: project.meridian
+  type: tool
+  name: Meridian
+  summary: Estimates what each marketing channel adds to sales.
+  category: marketing
+  subcategory: measurement
+  aliases:
+    - marketing mix model
+    - which channel drives sales
+  repo: google/meridian
+  limitations:
+    - Needs long data and statistics knowledge
+    - Published by a company that sells ads

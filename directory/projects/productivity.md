@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Automation](#automation) · [Notes](#notes)
+[Automation](#automation) · [Databases](#databases) · [Documents](#documents) · [Files](#files) · [Notes](#notes) · [Tasks](#tasks) · [Time](#time)
 
 <a id="automation"></a>
 
@@ -18,6 +18,36 @@
 | <a id="project-n8n"></a>[n8n](https://github.com/n8n-io/n8n) | Workflow automation with a visual editor. Check its fair-code licence. Fair-code licence limits some commercial use | Tool | other | 2026-12 |
 | <a id="project-flowise"></a>[Flowise](https://github.com/FlowiseAI/Flowise) | Visual builder for model workflows. **Archived upstream.** Repository is archived | Tool | other | 2026-08 |
 
+<a id="databases"></a>
+
+## Databases
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-baserow"></a>[Baserow](https://github.com/baserow/baserow) | No-code database with tables, forms and simple apps. Back up its data yourself when you run it Some features need a paid plan | Tool | other | 2026-12 |
+| <a id="project-grist"></a>[Grist](https://github.com/gristlabs/grist-core) | Spreadsheet with real tables, links, forms and access rules. Back up its data yourself when you run it | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-nocodb"></a>[NocoDB](https://github.com/nocodb/nocodb) | Spreadsheet view with forms and mobile use on top of a database. Back up its data yourself when you run it Read its license before you offer it to others | Tool | other | 2026-12 |
+
+<a id="documents"></a>
+
+## Documents
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-docuseal"></a>[DocuSeal](https://github.com/docusealco/docuseal) | Fills and signs documents online, on your own server. Rules for valid signatures differ by country | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-libreoffice"></a>[LibreOffice](https://github.com/LibreOffice/core) | Free office programs for text, tables and slides. The GitHub repository is a mirror for reading Complex Office files can look different | Tool | GPL-3.0 | 2026-12 |
+| <a id="project-paperless-ngx"></a>[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Scans, reads and files paper documents so that you can search them. Back up its data yourself when you run it | Tool | GPL-3.0 | 2026-12 |
+| <a id="project-stirling-pdf"></a>[Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Merges, splits, signs and converts PDF files on your own computer. Some features need a paid plan | Tool | other | 2026-12 |
+
+<a id="files"></a>
+
+## Files
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-nextcloud"></a>[Nextcloud](https://github.com/nextcloud/server) | Files, calendar and contacts on your own server. Back up its data yourself when you run it | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-syncthing"></a>[Syncthing](https://github.com/syncthing/syncthing) | Keeps folders the same on several devices without a cloud. Sync is not a backup. A deleted file is deleted everywhere | Tool | MPL-2.0 | 2026-12 |
+
 <a id="notes"></a>
 
 ## Notes
@@ -25,6 +55,25 @@
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
 | <a id="project-appflowy"></a>[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Open source workspace for notes and projects. | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-joplin"></a>[Joplin](https://github.com/laurent22/joplin) | Notes in Markdown with sync, and import from Evernote. The server part has its own license | Tool | other | 2026-12 |
 | <a id="project-logseq"></a>[logseq](https://github.com/logseq/logseq) | Local-first outliner and knowledge base. | Tool | AGPL-3.0 | 2026-12 |
 | <a id="project-memos"></a>[memos](https://github.com/usememos/memos) | Self-hosted quick notes. | Tool | MIT | 2026-12 |
+| <a id="project-obsidian-importer"></a>[Obsidian Importer](https://github.com/obsidianmd/obsidian-importer) | Converts notes from Evernote, Notion, Apple Notes and others to Markdown files. Runs inside Obsidian, which is free but not open source Keep the original export and check the result | Tool | MIT | 2026-12 |
+
+<a id="tasks"></a>
+
+## Tasks
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-super-productivity"></a>[Super Productivity](https://github.com/super-productivity/super-productivity) | To-do list with time tracking that works offline. | Tool | MIT | 2026-12 |
+| <a id="project-vikunja"></a>[Vikunja](https://github.com/go-vikunja/vikunja) | To-do lists and projects on your own server. Back up its data yourself when you run it | Tool | AGPL-3.0 | 2026-12 |
+
+<a id="time"></a>
+
+## Time
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-activitywatch"></a>[ActivityWatch](https://github.com/ActivityWatch/activitywatch) | Records which programs you use, and keeps the data on your computer. Tell other people if they use the same computer | Tool | MPL-2.0 | 2026-12 |
 

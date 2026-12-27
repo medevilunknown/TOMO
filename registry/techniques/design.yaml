@@ -540,3 +540,169 @@
       - design.systems.spacing-scale
   difficulty: beginner
   verification_status: unverified
+
+- id: design.graphic.icon-family
+  type: technique
+  name: An icon family
+  summary: Shared rules for grid, line, corner and detail make separate icons look related.
+  category: design
+  subcategory: graphic
+  aliases:
+    - make a set of icons
+    - pictograms that match
+    - icons look inconsistent
+  problem: Icons drawn one by one differ in weight, size and detail.
+  how:
+    - Draw keylines for a circle, square and two rectangles on one grid.
+    - Fix line weight, corner radius, gap size and viewing angle.
+    - Design the five hardest icons first, and correct the rules with them.
+    - Adjust by eye, because equal sizes do not look equal.
+  checks:
+    - Shown together in one colour, no icon stands out by weight.
+    - Each one still reads at the smallest size or longest distance.
+  verification_status: unverified
+
+- id: design.graphic.symbol-comprehension-test
+  type: technique
+  name: Testing whether signs are understood
+  summary: Show a symbol without words and ask what it means and what people would do.
+  category: design
+  subcategory: graphic
+  aliases:
+    - do people understand my icon
+    - signs for visitors
+    - wayfinding symbols
+  problem: The designer knows what a symbol means, but visitors do not.
+  how:
+    - Start with public symbol standards where one exists.
+    - Ask at least ten people from the real audience, one symbol at a time, without choices.
+    - Record exact answers, including the opposite meaning.
+    - Redraw or add a word when many people fail. Medical and safety signs need stricter tests.
+    - View it at the real distance and light.
+  checks:
+    - Written results show the share of correct and dangerous wrong answers for each symbol.
+  verification_status: unverified
+
+- id: design.graphic.print-preparation
+  type: technique
+  name: Preparing a file for print
+  summary: Size, bleed, resolution and colour must match what the printer asks for.
+  category: design
+  subcategory: graphic
+  aliases:
+    - print my design
+    - blurry when printed
+    - send file to print shop
+  problem: A design looks right on screen and wrong on paper or a truck.
+  how:
+    - Ask the printer for size, bleed, colour profile and file type.
+    - Use vector shapes for logos and text. Redraw a small blurry logo instead of enlarging it.
+    - Check photo resolution at the final size.
+    - Order one proof before the full run.
+  checks:
+    - The proof matches at arm's length and nothing important is cut off.
+  verification_status: unverified
+
+- id: design.graphic.brand-basics
+  type: technique
+  name: A small brand kit
+  summary: One page with logo use, colours, type, picture style and words.
+  category: design
+  subcategory: graphic
+  aliases:
+    - brand identity for small business
+    - make everything look consistent
+    - brand guidelines
+  problem: Every flyer, post and page looks like it came from someone else.
+  how:
+    - Write three words the brand should feel like and three it must not.
+    - Choose two typefaces at most, one main colour and neutral tones.
+    - Show the logo at its smallest size and with its free space.
+    - Add one good and one bad example for pictures and wording.
+  checks:
+    - Another person makes a flyer from the page alone, and it fits.
+  verification_status: unverified
+
+- id: design.presentation.slide-story
+  type: technique
+  name: A slide deck that makes one argument
+  summary: Each title states a conclusion, and the titles alone tell the story.
+  category: design
+  subcategory: presentation
+  aliases:
+    - slides are boring
+    - pitch deck feedback
+    - too much text on slides
+    - presentation for my boss
+  problem: Slides list topics and the audience must find the point.
+  how:
+    - Write what the audience should decide at the end.
+    - Write the titles as full sentences in order, before any design.
+    - Give each slide one proof for its title. Move the rest to an appendix.
+    - Cut every slide whose removal does not weaken the argument.
+  checks:
+    - Someone reads only the titles and repeats the argument.
+    - Each number has a source and a date.
+  verification_status: unverified
+
+- id: design.research.five-person-usability-test
+  type: technique
+  name: A small usability test
+  summary: Watch five people try real tasks and stay silent.
+  category: design
+  subcategory: research
+  aliases:
+    - do people understand my app
+    - test my website with users
+    - users get lost
+  problem: The team argues about taste because nobody watched a user.
+  how:
+    - Choose three tasks that matter and write them without words from the interface.
+    - Ask people to think aloud, and do not help.
+    - Note where they stop, go back or guess.
+    - Fix the worst problem and test again with new people.
+  checks:
+    - Notes contain actions and quotes, not opinions.
+    - The same task goes better in the next round.
+  verification_status: unverified
+
+- id: design.research.card-sorting
+  type: technique
+  name: Card sorting
+  summary: Let people group and name the content, then build the menu from that.
+  category: design
+  subcategory: research
+  aliases:
+    - menu is confusing
+    - organize website content
+    - people cannot find things
+  problem: The menu follows the company's departments, not how visitors think.
+  how:
+    - Write 30 to 50 real items on cards.
+    - Ask people to group them and name each group.
+    - Compare the groups and keep their words.
+    - Test the new menu with find-this tasks, without any design.
+  checks:
+    - Most people find items in the new menu at the first try.
+  verification_status: unverified
+
+- id: design.interaction.form-design
+  type: technique
+  name: Forms people finish
+  summary: Ask less, explain errors next to the field and never lose what was typed.
+  category: design
+  subcategory: interaction
+  aliases:
+    - people abandon my form
+    - checkout form is annoying
+    - signup form too long
+  problem: People leave a form halfway or send wrong data.
+  how:
+    - Remove each field that nobody uses.
+    - Use one column, visible labels and the right keyboard on phones.
+    - Check a field when the person leaves it, and say how to fix it.
+    - Keep the answers after an error or a lost connection.
+  checks:
+    - Finish it on a phone with one hand and with the keyboard only.
+    - Count where people stop, before and after.
+  verification_status: unverified
