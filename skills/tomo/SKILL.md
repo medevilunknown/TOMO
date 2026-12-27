@@ -55,6 +55,7 @@ Keep results under about 500 tokens for a quick answer, 1,500 for normal work an
 - **A technique**: implement the smallest version, then run its checks.
 - **A harness** (`harness.*`): follow its stages, permissions and stop rules. It is a plan for you, not a program.
 - **Changing code**: read [personal/current-practice/SKILL.md](personal/current-practice/SKILL.md) and the matching `guide.*` entry. Check the installed version before you use a newer pattern.
+- **Film workshops, blocking, previs, shot sheets or cinematic shot review**: start with [the film workshop](personal/reel-continuity/workshop/README.md) and open only the worksheet needed.
 - **Cuts between video shots**: read [personal/reel-continuity/SKILL.md](personal/reel-continuity/SKILL.md).
 - **A large codebase**: if `architecture.revim` exists, use Revim to locate the relevant part first.
 - **An AI setup** (`setup.*`): compare it with the user's hardware, privacy and budget. Hardware fit is unknown until tested.

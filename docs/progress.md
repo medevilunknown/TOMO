@@ -17,7 +17,7 @@ Last updated on 2026-12-27. This page lists only what exists and what was actual
 | Project inspection | Versions, outdated patterns and Revim maps |
 | Explorer | Offline page with search, filters, comparison, bookmarks and connections |
 | Upkeep | `refresh` and `check`, and a weekly report workflow |
-| Community | Eleven issue forms, a pull request template and contributor documents |
+| Community | Twelve issue forms, a pull request template and contributor documents |
 
 ## Checked
 

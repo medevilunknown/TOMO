@@ -1,0 +1,29 @@
+name: Share a workshop or file
+description: Suggest a guide, slide deck, checklist, template or production resource.
+title: "[Workshop] "
+body:
+  - type: textarea
+    id: resource
+    attributes:
+      label: What did you find?
+      description: A single idea, creator link or your own worksheet is enough. Only attach files you may share publicly. Remove private details.
+      placeholder: A blocking checklist for cinematic shots
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What does it help someone do?
+      description: Optional. Describe the problem, a useful page or a before and after example.
+  - type: input
+    id: credit
+    attributes:
+      label: Creator, original source or reuse terms
+      description: Optional. If permission is unclear, share the original link only.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you send it
+      options:
+        - label: I made this or may share it, I named the original creator if I know them, and my text may be published under CC BY 4.0
+          required: true

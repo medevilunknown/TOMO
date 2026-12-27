@@ -17,7 +17,7 @@ skill.onboarding-design | Onboarding design | Design a short first-use journey t
 skill.performance-investigator | Performance investigator | Find and fix the largest measured performance cost in a project. | make it faster, find bottleneck
 skill.product-analytics | Product analytics | Define a few trustworthy product events and answer one product question with them. | tracking plan, which events to track
 skill.project-handover | Project handover | Prepare a project so another person or team can run and change it. | handover document, transfer project
-skill.reel-continuity | Reel continuity | Review a short shot list for continuity of hands, props and movement between cuts. | continuity check, props change between shots
+skill.reel-continuity | Reel continuity | Review a short shot list for continuity of hands, props and movement between cuts. | continuity check, props change between shots, film workshop, shot sheet
 skill.regression-guard | Regression guard | Make sure a fixed or finished behaviour does not break again. | bug came back, prevent regression
 skill.research-brief | Research brief | Answer a question from sources with traceable evidence and honest uncertainty. | literature review, fact check
 skill.review-mining | Review mining | Turn a permitted collection of product reviews into ranked, evidence-backed product decisions. | analyze app reviews, competitor complaints
