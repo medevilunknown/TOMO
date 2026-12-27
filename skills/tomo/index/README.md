@@ -8,7 +8,7 @@ Full records are in resources.jsonl, one JSON object per line. Search it for `"i
 | List | Entries | Categories |
 |---|---|---|
 | [Prompts](prompt.md) | 36 | creative 10, development 6, gaming 5, ai-agents 3, design 3, business 2, data-research 2, security 2, education 1, marketing 1, productivity 1 |
-| [Skills](skill.md) | 25 | development 14, business 3, design 2, creative 2, gaming 1, data-research 1, security 1, ai-agents 1 |
+| [Skills](skill.md) | 26 | development 15, business 3, design 2, creative 2, gaming 1, data-research 1, security 1, ai-agents 1 |
 | [Harnesses](harness.md) | 22 | development 12, ai-agents 4, creative 2, data-research 2, design 1, gaming 1 |
 | [Repositories](repository.md) | 62 | ai-agents 21, design 16, creative 10, development 6, gaming 5, security 3, data-research 1 |
 | [Tools](tool.md) | 316 | ai-agents 107, development 93, data-research 40, creative 30, gaming 11, business 9, security 9, design 9, productivity 8 |

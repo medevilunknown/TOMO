@@ -35,6 +35,27 @@
       - project.revim
       - project.dependency-cruiser
 
+- id: skill.build-loop
+  type: skill
+  name: Build loop
+  summary: Take a coding request from a vague wish to finished, checked work by understanding, building, attacking and reviewing it.
+  category: development
+  subcategory: engineering
+  aliases:
+    - plan build test review loop
+    - make the ai finish the job
+    - ai says done but it is not
+  path: skills/engineering/build-loop
+  verification_status: unverified
+  relations:
+    works_with:
+      - harness.build
+      - harness.debug
+      - harness.launch-readiness
+    related_to:
+      - skill.error-handling-review
+      - skill.launch-readiness
+
 - id: skill.codebase-explainer
   type: skill
   name: Codebase explainer

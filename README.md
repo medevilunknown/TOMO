@@ -35,7 +35,7 @@ PROMPTS
     prompt.gaming.combat-feel-pass
 ```
 
-There are <!--total-->1298<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-27<!--/-->. Every entry shows how far it has been checked.
+There are <!--total-->1299<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-27<!--/-->. Every entry shows how far it has been checked.
 
 ## Quick start
 
@@ -100,7 +100,7 @@ More about [the MCP server](docs/mcp.md).
 | [Models](directory/models/README.md) from Hugging Face | <!--n-models-->51<!--/--> |
 | [Datasets](directory/datasets/README.md) | <!--n-datasets-->31<!--/--> |
 | [Prompts](directory/prompts/README.md) with variables and checks | <!--n-prompts-->36<!--/--> |
-| [Skills](directory/skills/README.md) for assistants | <!--n-skills-->25<!--/--> |
+| [Skills](directory/skills/README.md) for assistants | <!--n-skills-->26<!--/--> |
 | [Migration guides](directory/guides/README.md): old pattern to current one | <!--n-guides-->25<!--/--> |
 | [Harnesses](directory/harnesses/README.md): plans with stop rules | <!--n-harnesses-->22<!--/--> |
 | [AI setups](directory/setups/README.md): complete working environments | <!--n-setups-->21<!--/--> |
@@ -108,7 +108,7 @@ More about [the MCP server](docs/mcp.md).
 
 | By category | Entries | Start with |
 |---|---:|---|
-| Development | <!--c-development-->329<!--/--> | [Projects](directory/projects/development.md), [techniques](directory/techniques/development.md) |
+| Development | <!--c-development-->330<!--/--> | [Projects](directory/projects/development.md), [techniques](directory/techniques/development.md) |
 | AI and agents | <!--c-ai-agents-->329<!--/--> | [Projects](directory/projects/ai-agents.md), [techniques](directory/techniques/ai-agents.md) |
 | Gaming | <!--c-gaming-->143<!--/--> | [Projects](directory/projects/gaming.md), [techniques](directory/techniques/gaming.md) |
 | Creative | <!--c-creative-->188<!--/--> | [Projects](directory/projects/creative.md), [techniques](directory/techniques/creative.md) |
