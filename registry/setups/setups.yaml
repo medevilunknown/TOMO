@@ -47,6 +47,7 @@
       - model.qwen2-5-coder-1-5b-instruct
       - model.qwen2-5-coder-7b-instruct
   optional_software:
+    - 'Original suggestion: Local · VS Code + Ollama + a small code model such as Qwen2.5-Coder 1.5B'
     - Continue extension
     - Open WebUI
   config: |-
@@ -54,7 +55,6 @@
     ollama run qwen2.5-coder:1.5b "Explain what a mutex is"
   tags:
     - original-recipe
-  problem: 'Original components: Local · VS Code + Ollama + a small code model such as Qwen2.5-Coder 1.5B'
   variables:
     project: Your computer, limits and goal
   prompt: Adapt this candidate setup to {{project}}. Use the modernize playbook. Check unified memory and free disk.
@@ -531,11 +531,11 @@
       - harness.game-development
       - skill.game-feel-review
   optional_software:
+    - 'Original suggestion: Godot + existing coding model + local profiler'
     - Godot MCP server
     - Blender
   tags:
     - original-recipe
-  problem: 'Original components: Godot + existing coding model + local profiler'
   variables:
     project: Your computer, limits and goal
   prompt: Adapt this candidate setup to {{project}}. Use the build playbook. Use a machine that runs the target
@@ -690,11 +690,11 @@
       - model.flux-1-schnell
       - model.stable-diffusion-xl-base-1-0
   optional_software:
+    - 'Original suggestion: ComfyUI + approved SDXL weights'
     - Real-ESRGAN
     - rembg
   tags:
     - original-recipe
-  problem: 'Original components: ComfyUI + approved SDXL weights'
   variables:
     project: Your computer, limits and goal
   prompt: Adapt this candidate setup to {{project}}. Use the create playbook. Check GPU support, available VRAM
@@ -799,12 +799,12 @@
       - project.whisperx
       - skill.reel-continuity
   optional_software:
+    - 'Original suggestion: Local Whisper + FFmpeg + reel-continuity skill'
     - WhisperX
     - PySceneDetect
   config: whisper clip.mp4 --model small --output_format srt
   tags:
     - original-recipe
-  problem: 'Original components: Local Whisper + FFmpeg + reel-continuity skill'
   variables:
     project: Your computer, limits and goal
   prompt: Adapt this candidate setup to {{project}}. Use the create playbook. Use a laptop with enough storage for
@@ -903,11 +903,11 @@
       - skill.research-brief
       - data-research.research-discovery.evidence-matrix
   optional_software:
+    - 'Original suggestion: Browser + Zotero + approved document model'
     - Docling
     - Ollama
   tags:
     - original-recipe
-  problem: 'Original components: Browser + Zotero + approved document model'
   variables:
     project: Your computer, limits and goal
   prompt: Adapt this candidate setup to {{project}}. Use the research playbook. Use public papers and a browser-capable
@@ -963,11 +963,11 @@
       - skill.architecture-review
       - harness.review
   optional_software:
+    - 'Original suggestion: Local map + your approved coding assistant + Tomo'
     - A coding agent
   config: tomo inspect /path/to/project
   tags:
     - original-recipe
-  problem: 'Original components: Local map + your approved coding assistant + Tomo'
   variables:
     project: Your computer, limits and goal
   prompt: Adapt this candidate setup to {{project}}. Use the review playbook. Use a sample repo on a development

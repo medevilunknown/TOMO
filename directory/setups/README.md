@@ -481,8 +481,6 @@ Works with: [Playwright](../projects/development.md#project-playwright), [Playwr
 
 Godot with an assistant that proposes small, measured changes.
 
-**Problem:** Original components: Godot + existing coding model + local profiler
-
 **Goals**
 
 - Prototyping and improving game feel
@@ -507,6 +505,7 @@ Adapt this candidate setup to {{project}}. Use the build playbook. Use a machine
 
 **Optional**
 
+- Original suggestion: Godot + existing coding model + local profiler
 - Godot MCP server
 - Blender
 
@@ -547,8 +546,6 @@ Sources: [godotengine.org](https://godotengine.org/)
 
 Make images on your own graphics card with repeatable settings.
 
-**Problem:** Original components: ComfyUI + approved SDXL weights
-
 **Goals**
 
 - Private image generation
@@ -572,6 +569,7 @@ Adapt this candidate setup to {{project}}. Use the create playbook. Check GPU su
 
 **Optional**
 
+- Original suggestion: ComfyUI + approved SDXL weights
 - Real-ESRGAN
 - rembg
 
@@ -663,8 +661,6 @@ Works with: [Ollama](../projects/ai-agents.md#project-ollama), [llama.cpp](../pr
 
 Private coding help on an Apple Silicon laptop with a small local model.
 
-**Problem:** Original components: Local · VS Code + Ollama + a small code model such as Qwen2.5-Coder 1.5B
-
 **Goals**
 
 - Code help without sending code away
@@ -689,6 +685,7 @@ Adapt this candidate setup to {{project}}. Use the modernize playbook. Check uni
 
 **Optional**
 
+- Original suggestion: Local · VS Code + Ollama + a small code model such as Qwen2.5-Coder 1.5B
 - Continue extension
 - Open WebUI
 
@@ -841,8 +838,6 @@ Works with: [Ollama](../projects/ai-agents.md#project-ollama), [open-webui](../p
 
 Caption and check vertical videos on your own computer.
 
-**Problem:** Original components: Local Whisper + FFmpeg + reel-continuity skill
-
 **Goals**
 
 - Fast captions and clean cuts
@@ -867,6 +862,7 @@ Adapt this candidate setup to {{project}}. Use the create playbook. Use a laptop
 
 **Optional**
 
+- Original suggestion: Local Whisper + FFmpeg + reel-continuity skill
 - WhisperX
 - PySceneDetect
 
@@ -911,8 +907,6 @@ Sources: [github.com](https://github.com/openai/whisper)
 
 Collect papers, question them and keep every claim traceable.
 
-**Problem:** Original components: Browser + Zotero + approved document model
-
 **Goals**
 
 - Reviewing literature with evidence
@@ -936,6 +930,7 @@ Adapt this candidate setup to {{project}}. Use the research playbook. Use public
 
 **Optional**
 
+- Original suggestion: Browser + Zotero + approved document model
 - Docling
 - Ollama
 
@@ -976,8 +971,6 @@ Sources: [zotero.org](https://www.zotero.org/)
 
 See a codebase as a map in Revim and let TOMO suggest what fits it.
 
-**Problem:** Original components: Local map + your approved coding assistant + Tomo
-
 **Goals**
 
 - Understanding and reviewing code made with AI
@@ -1002,6 +995,7 @@ Adapt this candidate setup to {{project}}. Use the review playbook. Use a sample
 
 **Optional**
 
+- Original suggestion: Local map + your approved coding assistant + Tomo
 - A coding agent
 
 **Install**

@@ -34,7 +34,7 @@ class Migration(unittest.TestCase):
                 # The old Godot recipes linked to the documentation's front page, which supports nothing. They now link to the exact page or to none.
                 if old["reference"] != "https://docs.godotengine.org/":
                     self.assertIn(old["reference"], [s["url"] for s in r["sources"]])
-                self.assertIn(old["meaning"], r["summary"] + " " + (r.get("problem") or ""))
+                self.assertIn(old["meaning"], " ".join([r["summary"]] + (r.get("optional_software") or [])))
                 have = " ".join(r["aliases"] + [r["name"]]).lower()
                 for word in old["aliases"].lower().replace(",", " ").split():
                     self.assertIn(word, have)
