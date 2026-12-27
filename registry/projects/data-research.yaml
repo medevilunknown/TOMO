@@ -622,3 +622,20 @@
   aliases:
     - article text extraction
   repo: adbar/trafilatura
+
+- id: project.webxtract
+  type: library
+  name: webxtract
+  summary: Extracts article text, details and Markdown from web pages.
+  category: data-research
+  subcategory: web-extraction
+  aliases:
+    - article to markdown
+    - clean web page text for ai
+  repo: taehnkim/webxtract
+  limitations:
+    - 'New: small project with few users'
+    - Respect the terms of each site
+  relations:
+    related_to:
+      - ai-agents.context.tool-output-filtering

@@ -14,6 +14,14 @@
 - Licenses: Apache-2.0 for code, CC BY 4.0 for content. Artwork is reserved
 - Tests, issue forms, automation and documentation
 
+- 64 projects for saving tokens, searching code and making animation with code
+- 15 techniques, 8 terms and 11 research papers about cost and context
+- A guide to [fewer tokens](docs/tokens.md) and a check for [bought stars](docs/stars.md)
+
+### Fixed
+
+- An entry of type research paper, asset or integration no longer breaks `tomo build`
+
 ### Changed
 
 - README lists moved to generated pages in `directory/`

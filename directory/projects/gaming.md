@@ -55,6 +55,7 @@
 | <a id="project-defold"></a>[defold](https://github.com/defold/defold) | Lightweight engine for 2D and mobile games with Lua scripts. | Framework | other | 2026-12 |
 | <a id="project-excalibur"></a>[Excalibur](https://github.com/excaliburjs/Excalibur) | 2D game engine in TypeScript. | Framework | BSD-2-Clause | 2026-12 |
 | <a id="project-flame"></a>[Flame](https://github.com/flame-engine/flame) | 2D game engine on top of Flutter. | Framework | MIT | 2026-12 |
+| <a id="project-game-anything"></a>[Game-Anything](https://github.com/HKUDS/Game-Anything) | Builds learning games with an agent and tests them in Godot, Unity or Unreal. New: created in December 2026 Asset generation uses your own paid keys | Framework | MIT | 2026-12 |
 | <a id="project-godot"></a>[Godot](https://github.com/godotengine/godot) | Free 2D and 3D game engine with its own editor and GDScript or C# scripting. | Framework | MIT | 2026-12 |
 | <a id="project-libgdx"></a>[libgdx](https://github.com/libgdx/libgdx) | Java framework for desktop, Android and web games. | Framework | Apache-2.0 | 2026-12 |
 | <a id="project-littlejs"></a>[LittleJS](https://github.com/KilledByAPixel/LittleJS) | Very small 2D engine for browser games. | Framework | MIT | 2026-12 |
@@ -65,6 +66,7 @@
 | <a id="project-playcanvas-engine"></a>[PlayCanvas engine](https://github.com/playcanvas/engine) | WebGL and WebGPU runtime for 3D games and scenes. | Framework | MIT | 2026-12 |
 | <a id="project-raylib"></a>[raylib](https://github.com/raysan5/raylib) | Simple C library for learning game programming. | Library | Zlib | 2026-12 |
 | <a id="project-sdl"></a>[SDL](https://github.com/libsdl-org/SDL) | Cross-platform layer for windows, input, audio and graphics. | Library | Zlib | 2026-12 |
+| <a id="project-ivanmurzak-unity-mcp"></a>[Unity-MCP by IvanMurzak](https://github.com/IvanMurzak/Unity-MCP) | Connects an agent to the Unity Editor to change scenes, run tests and take pictures. An agent can change your project. Use version control | MCP server | Apache-2.0 | 2026-12 |
 
 <a id="game-ai"></a>
 

@@ -372,3 +372,527 @@
       quote: Prompt Injection
   difficulty: advanced
   verification_status: unverified
+
+- id: ai-agents.context.stable-prompt-prefix
+  type: technique
+  name: Stable prompt prefix
+  summary: Keep the start of every request identical so that the provider can reuse it at a lower price.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - prompt cache not working
+    - cache hit rate low
+    - cached tokens zero
+  problem: Every request pays full price although most of it repeats.
+  why: Providers reuse only an unchanged beginning. One changed character near the top makes everything after it
+    new.
+  how:
+    - 'Order requests from stable to changing: tools, instructions, documents, conversation, new question.'
+    - Move dates, ids and user names out of the first part.
+    - Do not add, remove or reorder tools during a session.
+    - Read the cached token count in each response.
+  checks:
+    - The cached token count is above zero from the second request.
+    - The first part of two requests is identical byte for byte.
+  avoid_when:
+    - Requests are short or rarely repeated. Writing a cache can cost extra.
+  relations:
+    works_with:
+      - project.cost-xray
+  sources:
+    - url: https://platform.claude.com/docs/en/build-with-claude/prompt-caching
+      title: Prompt caching
+      quote: Place static content (tool definitions, system instructions, context, examples) at the beginning of
+        your prompt.
+      checked: '2026-12-27'
+    - url: https://developers.openai.com/api/docs/guides/prompt-caching
+      title: Prompt caching
+      quote: Prompt caching reuses work when requests share the same prompt prefix.
+      checked: '2026-12-27'
+    - url: https://arxiv.org/abs/2610.34817
+      title: Silent and Costly
+      quote: most mis-integrations fail silently without causing observable runtime failures
+      checked: '2026-12-27'
+  difficulty: intermediate
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.tool-output-filtering
+  type: technique
+  name: Filter tool output
+  summary: Cut logs and command output down to the useful lines before the model reads them.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - long log fills context
+    - test output too long
+    - terminal output too many tokens
+  problem: A long log enters the context and is sent again with every later step.
+  why: Output that never enters the context is never paid for, and nothing cached has to change.
+  how:
+    - Find the tool results that are largest.
+    - Return failures, counts and file positions instead of everything.
+    - Save the full output to a file and give its path.
+    - Let the agent ask for more lines when needed.
+  checks:
+    - Errors in the full output also appear in the short one.
+    - The agent does not run the command again to see what was cut.
+  avoid_when:
+    - The hidden part may contain the cause, such as a security review of a full log.
+  relations:
+    works_with:
+      - project.rtk
+      - project.sqz
+  sources:
+    - url: https://code.claude.com/docs/en/costs
+      title: Manage costs
+      quote: Custom hooks can preprocess data before Claude sees it.
+      checked: '2026-12-27'
+  difficulty: beginner
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.observation-masking
+  type: technique
+  name: Observation masking
+  summary: Replace old tool results with a short note and keep the decisions.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - old tool results fill context
+    - remove old file contents from history
+  problem: Old file contents and logs stay in a long agent session after they were used.
+  why: Dropping old results worked as well as summaries in one study. With cheap cached input the saving can turn
+    into a loss, so timing matters.
+  how:
+    - Keep the latest results complete.
+    - Replace older ones with a note that says what was read and where to find it.
+    - Remove many at once instead of one per step.
+    - Compare the cost of whole sessions with and without it.
+  checks:
+    - The agent still finishes the same tasks.
+    - Total cost falls after cache prices are included.
+  avoid_when:
+    - Cached input is much cheaper than new input and sessions are short.
+  relations:
+    works_with:
+      - ai-agents.context.batched-context-edits
+  sources:
+    - url: https://arxiv.org/abs/2508.21433
+      title: The Complexity Trap
+      quote: a simple environment observation masking strategy halves cost relative to the raw agent
+      checked: '2026-12-27'
+    - url: https://arxiv.org/abs/2611.22238
+      title: Context Has a Price
+      quote: retrieved code reduces read and search commands by 18--34%, but increases cost by 33--42%
+      checked: '2026-12-27'
+  difficulty: advanced
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.batched-context-edits
+  type: technique
+  name: Batched context edits
+  summary: Clean up old context rarely and in large steps, because each change breaks the cache.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - clearing context made it more expensive
+    - when to compact the conversation
+  problem: Trimming the history often makes the bill larger instead of smaller.
+  why: Everything after an edit must be processed again at full price.
+  how:
+    - Mark results that are no longer needed, but leave them in place.
+    - Remove them together once keeping them has cost about as much as one rebuild.
+    - Set a minimum amount to clear each time.
+    - Prefer the pause between two tasks.
+  checks:
+    - Cache writes appear a few times per session, not at every step.
+    - The cost of a whole session falls.
+  avoid_when:
+    - The provider has no cache discount. Then earlier removal is better.
+  relations:
+    works_with:
+      - ai-agents.context.stable-prompt-prefix
+  sources:
+    - url: https://arxiv.org/abs/2612.28038
+      title: Mark Now, Sweep Later
+      quote: eager masking pays 1.6-2.3x as much for input
+      checked: '2026-12-27'
+    - url: https://platform.claude.com/docs/en/build-with-claude/context-editing
+      title: Context editing
+      quote: You’ll incur cache write costs each time content is cleared, but subsequent requests can reuse the
+        newly cached prefix.
+      checked: '2026-12-27'
+  difficulty: advanced
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.symbol-level-retrieval
+  type: technique
+  name: Symbol-level retrieval
+  summary: Ask for one function and its callers instead of reading whole files.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - agent reads whole files
+    - find function without reading everything
+  problem: The agent opens many complete files to find a few lines.
+  why: A language server or code index knows where a definition starts and ends.
+  how:
+    - Give the agent a tool that finds definitions and references.
+    - Ask for the symbol first and open the file only when that is not enough.
+    - Tell the agent in one line when to use the tool.
+    - Compare cost and success on your own tasks.
+  checks:
+    - The agent opens fewer whole files.
+    - Success stays the same.
+  avoid_when:
+    - The project is small or mostly prose.
+    - Extra code is added to every request. One study found that this raised cost.
+  relations:
+    works_with:
+      - project.serena
+      - project.semble
+      - project.codegraph
+  sources:
+    - url: https://arxiv.org/abs/2612.29124
+      title: SWELSP
+      quote: SWELSP can reduce API cost by 10.1-21.3% on SWE-bench Multilingual, and 19.8-29.6% on SWE-QA while
+        maintaining task performance
+      checked: '2026-12-27'
+    - url: https://arxiv.org/abs/2611.22238
+      title: Context Has a Price
+      quote: retrieved code reduces read and search commands by 18--34%, but increases cost by 33--42%
+      checked: '2026-12-27'
+  difficulty: intermediate
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.on-demand-tool-loading
+  type: technique
+  name: On-demand tool loading
+  summary: Let the agent search for a tool instead of describing all tools in every request.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - too many mcp servers
+    - mcp uses too much context
+    - agent picks the wrong tool
+  problem: Dozens of tool descriptions fill the context before the work starts.
+  why: A short list or a search is enough until one tool is needed. Choosing also gets easier.
+  how:
+    - Turn off servers that you do not use.
+    - Use tool search if your assistant has it.
+    - Prefer a command-line program when it does the same job.
+    - Keep descriptions short and names clear.
+  checks:
+    - A new session starts with a small context.
+    - The agent still finds the right tool.
+  avoid_when:
+    - You have only a few small tools.
+  relations:
+    works_with:
+      - project.pi-mcp-adapter
+  sources:
+    - url: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool
+      title: Tool search
+      quote: Tool search typically reduces this by over 85 percent, loading only the 3–5 tools Claude needs for
+        a given request.
+      checked: '2026-12-27'
+  difficulty: beginner
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.code-execution-with-tools
+  type: technique
+  name: Code between tools
+  summary: Let the agent write a small program that calls tools and returns only the result.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - large data passes through the model
+    - process many rows with an agent
+  problem: Large results travel through the model only to be handed to the next tool.
+  why: A program can filter, join and count data outside the context.
+  how:
+    - Offer tools as functions inside a sandbox without secrets.
+    - Ask for a program that returns a short result.
+    - Limit time, memory and network access.
+    - Log what the program did.
+  checks:
+    - Raw data does not appear in the conversation.
+    - The result matches a manual check.
+  avoid_when:
+    - You cannot run untrusted code safely.
+  relations:
+    works_with:
+      - ai-agents.context.on-demand-tool-loading
+  sources:
+    - url: https://www.anthropic.com/engineering/code-execution-with-mcp
+      title: Code execution with MCP
+      quote: code execution can enable agents to interact with MCP servers more efficiently, handling more tools
+        while using fewer tokens.
+      checked: '2026-12-27'
+  difficulty: advanced
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.concise-output
+  type: technique
+  name: Shorten the answer, not the question
+  summary: Ask for brief answers, but keep your own instructions complete.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - ai answers are too long
+    - caveman prompt
+    - save output tokens
+  problem: Long answers cost money and time, and shortening the prompt does not help.
+  why: Output usually costs more per token than input. A crippled prompt makes models answer longer and worse.
+  how:
+    - Say what the answer must contain and how long it may be.
+    - Ask for a draft of a few words per step when reasoning is shown.
+    - Request changes as a diff instead of a full file.
+    - Keep your request in normal, complete sentences.
+  checks:
+    - Answers are shorter and still correct.
+    - Nobody has to ask a follow-up question to understand them.
+  avoid_when:
+    - The reader needs an explanation, or a full file is required.
+  relations:
+    works_with:
+      - project.caveman
+  sources:
+    - url: https://arxiv.org/abs/2606.24083
+      title: CAVEWOMAN
+      quote: it raises net cost rather than lowering it
+      checked: '2026-12-27'
+    - url: https://arxiv.org/abs/2502.18600
+      title: Chain of Draft
+      quote: CoD matches or surpasses CoT in accuracy while using as little as only 7.6% of the tokens
+      checked: '2026-12-27'
+  difficulty: beginner
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.effort-and-model-routing
+  type: technique
+  name: Effort and model routing
+  summary: Use lower effort or a smaller model for easy work, and choose before the session starts.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - which model for simple tasks
+    - use cheaper model
+    - reasoning effort setting
+  problem: Every small task runs on the strongest model with maximum effort.
+  why: Effort changes how much a model writes and checks. Changing the model mid-session throws away its cache.
+  how:
+    - Start with medium effort and raise it when a check fails.
+    - Give simple, checkable tasks to a smaller model.
+    - Decide per task or per helper, not per message.
+    - Give the router the session history.
+  checks:
+    - Tests pass as often as before.
+    - Cost per solved task falls, including retries.
+  avoid_when:
+    - Mistakes are expensive and hard to notice.
+  relations:
+    works_with:
+      - project.semantic-router
+      - project.routellm
+  sources:
+    - url: https://platform.claude.com/docs/en/build-with-claude/effort
+      title: Effort
+      quote: At low , the model uses fewer tokens but checks its work less.
+      checked: '2026-12-27'
+    - url: https://arxiv.org/abs/2612.11850
+      title: Where the Tokens Go
+      quote: dropping effort from high to medium cut cost by 17-40%
+      checked: '2026-12-27'
+    - url: https://arxiv.org/abs/2610.19292
+      title: Whose turn is it?
+      quote: changing models can sacrifice reuse of the conversational prompt cache
+      checked: '2026-12-27'
+    - url: https://arxiv.org/abs/2406.18665
+      title: RouteLLM
+      quote: significantly reduces costs-by over 2 times in certain cases-without compromising the quality of responses
+      checked: '2026-12-27'
+  difficulty: intermediate
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.subagent-isolation
+  type: technique
+  name: Isolated helpers
+  summary: Send reading and searching to a helper that returns only a short finding.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - research fills main conversation
+    - split work between agents
+  problem: A side question fills the main conversation with files that are never needed again.
+  why: The helper has its own context. Only its answer returns.
+  how:
+    - Give the helper one question and the places to look.
+    - Ask for a short answer with file positions.
+    - Use a smaller model for simple searches.
+    - Check important claims yourself.
+  checks:
+    - The main conversation grows by the answer only.
+  avoid_when:
+    - The task is small. A helper reads its own instructions first and can cost more in total.
+  relations:
+    works_with:
+      - term.subagent
+  sources:
+    - url: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+      title: Effective context engineering
+      quote: specialized sub-agents can handle focused tasks with clean context windows.
+      checked: '2026-12-27'
+  difficulty: intermediate
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.fresh-session
+  type: technique
+  name: One task per session
+  summary: Start a new session for each task and carry over a short note.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - ai gets worse in long chat
+    - when to start a new chat
+    - long conversation slow
+  problem: Old topics stay in the conversation, cost money and lead to wrong assumptions.
+  why: Each step sends the history again. Models also recover badly after a wrong turn.
+  how:
+    - Finish or stop the task.
+    - Write down the goal, decisions, open points and files.
+    - Start a new session with that note.
+    - After two failed corrections, begin again with a better request.
+  checks:
+    - The new session needs no question about the old one.
+  avoid_when:
+    - The next step depends on many details from this session.
+  relations:
+    works_with:
+      - project.planning-with-files
+  sources:
+    - url: https://code.claude.com/docs/en/costs
+      title: Manage costs
+      quote: 'Clear between tasks : Use /clear to start fresh when switching to unrelated work.'
+      checked: '2026-12-27'
+    - url: https://arxiv.org/abs/2505.06120
+      title: LLMs Get Lost In Multi-Turn Conversation
+      quote: with an average drop of 39% across six generation tasks
+      checked: '2026-12-27'
+  difficulty: beginner
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.short-instruction-files
+  type: technique
+  name: Short instruction files
+  summary: Keep AGENTS.md or CLAUDE.md to rules that the agent cannot find out itself.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - agents.md too long
+    - claude.md best practice
+    - agent ignores my rules
+  problem: A long instruction file is loaded in every session and still gets ignored.
+  why: Agents follow instructions, but general overviews did not help them in a study and raised cost.
+  how:
+    - Remove descriptions of folders and technology.
+    - Keep commands, unusual rules and things that must never happen.
+    - Move rare knowledge into skills.
+    - Turn rules that must always hold into an automatic check.
+  checks:
+    - Removing a line would cause a mistake. Otherwise delete it.
+    - The agent still runs the right commands.
+  avoid_when:
+    - The project really has many unusual rules. Then split them by folder.
+  relations:
+    works_with:
+      - ai-agents.context.progressive-disclosure
+  sources:
+    - url: https://arxiv.org/abs/2602.11988
+      title: Evaluating AGENTS.md
+      quote: providing context files does not generally improve task success rates, while increasing inference cost
+        by over 20% on average
+      checked: '2026-12-27'
+    - url: https://code.claude.com/docs/en/best-practices
+      title: Best practices
+      quote: every line in it takes a little of Claude’s attention on every task, whether it’s relevant or not.
+      checked: '2026-12-27'
+  difficulty: beginner
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: ai-agents.context.compact-tabular-data
+  type: technique
+  name: Compact tables
+  summary: Send many similar records as a table instead of JSON that repeats every field name.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - json too large for prompt
+    - csv or json for ai
+  problem: JSON repeats each field name for every record.
+  why: A table names its columns once.
+  how:
+    - Remove fields that the task does not need.
+    - Use CSV for flat data, or TOON for lists inside records.
+    - Keep nested data as compact JSON.
+    - State how many rows there are.
+  checks:
+    - Converting back gives the same data.
+    - The model answers test questions about the data correctly.
+  avoid_when:
+    - Records differ from each other or are deeply nested. A table format can then be larger.
+  relations:
+    works_with:
+      - project.toon
+  difficulty: beginner
+  verification_status: unverified
+
+- id: ai-agents.evaluation.whole-session-cost
+  type: technique
+  name: Measure whole sessions
+  summary: Compare the cost per finished task, not the size of one answer.
+  category: ai-agents
+  subcategory: evaluation
+  aliases:
+    - does this token saver work
+    - compare agent cost
+    - measure token savings
+  problem: A tool promises 90% fewer tokens, but the bill stays the same.
+  why: The saving may cover a small part of the input, break the cache or cause extra steps.
+  how:
+    - Choose five to ten real tasks with a check.
+    - Run each several times with and without the change.
+    - Count new input, cached input, output and retries separately.
+    - Compare the cost per solved task.
+  checks:
+    - The difference is larger than the variation between repeated runs.
+    - Results are as good as before.
+  avoid_when:
+    - A one-time task. Measuring would cost more than it saves.
+  relations:
+    works_with:
+      - project.ccusage
+      - project.codeburn
+  sources:
+    - url: https://arxiv.org/abs/2611.22238
+      title: Context Has a Price
+      quote: retrieved code reduces read and search commands by 18--34%, but increases cost by 33--42%
+      checked: '2026-12-27'
+    - url: https://arxiv.org/abs/2612.11850
+      title: Where the Tokens Go
+      quote: dropping effort from high to medium cut cost by 17-40%
+      checked: '2026-12-27'
+  difficulty: intermediate
+  verification_status: source-verified
+  last_verified: '2026-12-27'

@@ -390,3 +390,16 @@
   aliases:
     - ui font
   repo: rsms/inter
+
+- id: project.emil-skills
+  type: repository
+  name: Emil Kowalski skills
+  summary: Skills that help an agent choose good interface animations and details.
+  category: design
+  subcategory: motion
+  aliases:
+    - ui animation skill
+    - polish interface with ai
+  repo: emilkowalski/skills
+  limitations:
+    - Reflects one designer's taste

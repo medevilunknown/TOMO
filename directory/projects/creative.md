@@ -13,12 +13,18 @@
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
 | <a id="project-blender"></a>[Blender](https://github.com/blender/blender) | Mirror of the Blender 3D creation suite. | Tool | other | 2026-12 |
+| <a id="project-blender-skills"></a>[Blender skills](https://github.com/EL4CTEO/blender-skills) | Skills and tools that let an agent build, animate, render and check Blender scenes. Made for Blender 5.2 and 5.3 An agent can change your scene. Work on a copy | Repository | MIT | 2026-12 |
+| <a id="project-blender-anything"></a>[blender-anything](https://github.com/TiElixir/blender-anything) | Rebuilds a real place from a phone video as a Blender scene. New: created in December 2026 It reports which measurements are guesses | Repository | MIT | 2026-12 |
+| <a id="project-bob"></a>[Bob](https://github.com/Bndrwe/bob) | Single small program that models, lights and renders 3D scenes from a script. New: created in December 2026 Speed claims come from the author | Tool | MIT | 2026-12 |
 | <a id="project-drei"></a>[drei](https://github.com/pmndrs/drei) | Ready-made helpers for React Three Fiber. | Library | MIT | 2026-12 |
 | <a id="project-hunyuan3d-2"></a>[Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Model that generates textured 3D assets from images. | Model | other | 2025-10 |
+| <a id="project-img2threejs"></a>[img2threejs](https://github.com/img2threejs/img2threejs) | Rebuilds an object from one photo as editable three.js code. The hidden side of an object is a guess Optional generators are paid services | Repository | Apache-2.0 | 2026-12 |
 | <a id="project-meshroom"></a>[Meshroom](https://github.com/alicevision/Meshroom) | Photogrammetry software for building 3D models from photos. | Tool | other | 2026-12 |
 | <a id="project-nerfstudio"></a>[nerfstudio](https://github.com/nerfstudio-project/nerfstudio) | Toolkit for creating and viewing neural radiance fields and splats. | Framework | Apache-2.0 | 2025-07 |
 | <a id="project-postprocessing"></a>[postprocessing](https://github.com/pmndrs/postprocessing) | Post-processing effects for Three.js. | Library | Zlib | 2026-12 |
 | <a id="project-react-three-fiber"></a>[React Three Fiber](https://github.com/pmndrs/react-three-fiber) | React renderer for Three.js. | Library | MIT | 2026-12 |
+| <a id="project-rust-blender-mcp"></a>[rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | MCP server for Blender that can undo every step and sends many edits at once. New: created in December 2026 An agent can change your scene. Work on a copy | MCP server | Apache-2.0 | 2026-12 |
+| <a id="project-sculta"></a>[Sculta](https://github.com/wrong-nebula/sculta) | Small 3D modeling engine that agents control with a short text language. GPL-3.0 license New: created in December 2026 Makes shapes from geometry, not detailed characters | Tool | GPL-3.0 | 2026-12 |
 | <a id="project-supersplat"></a>[supersplat](https://github.com/playcanvas/supersplat) | Browser editor for 3D Gaussian splats. | Tool | MIT | 2026-12 |
 | <a id="project-three-js"></a>[Three.js](https://github.com/mrdoob/three.js) | 3D graphics library for the browser. | Library | MIT | 2026-12 |
 | <a id="project-trellis"></a>[TRELLIS](https://github.com/microsoft/TRELLIS) | Model for generating 3D assets from text or images. | Model | MIT | 2026-10 |
@@ -29,7 +35,12 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-3d-animator-lite"></a>[3D Animator Lite](https://github.com/codesiddhant/3d-animator-lite) | Agent skill that writes short looping 3D scenes in three.js and draws them on your computer. Free to use, also for paid work, but the skill may not be passed on or changed and shared Makes one loop of 6 to 10 seconds. Longer films need the paid version New: created in December 2026 | Repository | other | 2026-12 |
+| <a id="project-cpp-3d-styles"></a>[cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | Recipes with code for short 3D films in different looks, written in C++. New: created in December 2026 You need a C++ compiler | Repository | MIT | 2026-12 |
+| <a id="project-motion-design-skill"></a>[Motion design skill](https://github.com/LottieFiles/motion-design-skill) | Teaches agents timing, easing and choreography for any animation library. Principles only. It draws nothing itself | Repository | MIT | 2026-11 |
+| <a id="project-nanolize"></a>[nanolize](https://github.com/NVlabs/nanolize) | Skill and system from NVIDIA researchers for making 3D films with code. The full example needs four CUDA graphics cards and paid model use | Repository | Apache-2.0 | 2026-12 |
 | <a id="project-opentoonz"></a>[opentoonz](https://github.com/opentoonz/opentoonz) | 2D animation production software. | Tool | other | 2026-12 |
+| <a id="project-pixelcore"></a>[pixelcore](https://github.com/xikhar/pixelcore) | Skill and small engine for lit, layered and moving pixel art. New: created in December 2026 | Repository | MIT | 2026-12 |
 | <a id="project-synfig"></a>[synfig](https://github.com/synfig/synfig) | Vector 2D animation software. | Tool | GPL-3.0 | 2026-12 |
 
 <a id="audio"></a>
@@ -96,8 +107,11 @@
 | <a id="project-lottie-web"></a>[Lottie for web](https://github.com/airbnb/lottie-web) | Plays After Effects animations on the web. | Library | MIT | 2025-09 |
 | <a id="project-manim"></a>[manim](https://github.com/ManimCommunity/manim) | Python library for mathematical animations. | Library | MIT | 2026-12 |
 | <a id="project-motion-canvas"></a>[motion-canvas](https://github.com/motion-canvas/motion-canvas) | Creates explanatory animations in TypeScript. | Tool | MIT | 2026-07 |
+| <a id="project-motion-skills"></a>[motion-skills](https://github.com/iart-ai/motion-skills) | Skills for explainers, animated charts, captions and code-drawn video. Some parts use Remotion, which has its own license terms | Repository | MIT | 2026-12 |
+| <a id="project-openmotion"></a>[OpenMotion](https://github.com/nexu-io/openmotion) | Motion video studio in which an agent and a person edit the same project. The cloud version is a separate service | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-rive-runtime"></a>[Rive runtime](https://github.com/rive-app/rive-runtime) | Low-level C++ runtime for Rive interactive graphics. | Library | MIT | 2026-12 |
 | <a id="project-theatre"></a>[theatre](https://github.com/theatre-js/theatre) | Timeline editor for animating web scenes. Little recent activity | Library | Apache-2.0 | 2024-08 |
+| <a id="project-video-shotcraft"></a>[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Skill that makes product videos from your own screens with tuned shots. Needs a page or app that it can capture | Repository | Apache-2.0 | 2026-12 |
 
 <a id="video-editing"></a>
 
@@ -107,6 +121,7 @@
 |---|---|---|---|---|
 | <a id="project-auto-editor"></a>[auto-editor](https://github.com/WyattBlue/auto-editor) | Cuts silence and dead space from recordings automatically. | Tool | Unlicense | 2026-12 |
 | <a id="project-ffmpeg"></a>[FFmpeg](https://github.com/FFmpeg/FFmpeg) | Mirror of the standard tool for converting and processing media. | Tool | other | 2026-12 |
+| <a id="project-hyperframes"></a>[HyperFrames](https://github.com/heygen-com/hyperframes) | Writes videos as web pages that people and agents can edit down to a frame. Some media features use online services | Framework | Apache-2.0 | 2026-12 |
 | <a id="project-kdenlive"></a>[Kdenlive](https://github.com/KDE/kdenlive) | Free video editor from KDE. | Tool | GPL-3.0 | 2026-12 |
 | <a id="project-moviepy"></a>[moviepy](https://github.com/Zulko/moviepy) | Video editing in Python. | Library | MIT | 2026-08 |
 | <a id="project-obs-studio"></a>[obs-studio](https://github.com/obsproject/obs-studio) | Records and streams video. | Tool | GPL-2.0 | 2026-12 |

@@ -1167,3 +1167,34 @@
     - unit test javascript
     - jest alternative
   repo: vitest-dev/vitest
+
+- id: project.atlas
+  type: tool
+  name: Atlas
+  summary: Claude Code plugin that shows a codebase as boxes and marks what changed.
+  category: development
+  subcategory: code-visualization
+  aliases:
+    - see my codebase as boxes
+    - visualize code changes
+  repo: papapitufo/atlas
+  limitations:
+    - 'New: created in December 2026'
+    - Works with Claude Code
+  relations:
+    related_to:
+      - skill.codebase-explainer
+
+- id: project.fastsh
+  type: tool
+  name: fastsh
+  summary: Windows program that makes the many small commands of coding agents start faster.
+  category: development
+  subcategory: productivity
+  aliases:
+    - coding agent slow on windows
+  repo: QwinkleTee/fastsh
+  limitations:
+    - Windows only
+    - 'New: created in December 2026'
+    - Speed claims come from the author

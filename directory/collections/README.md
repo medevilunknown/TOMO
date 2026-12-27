@@ -6,6 +6,7 @@
 
 - [Agent foundations](#collection-agent-foundations): Build agents that can be tested, watched and stopped.
 - [AI filmmaking](#collection-ai-filmmaking): Direct generated video with the language of cinema.
+- [Animation made with code](#collection-code-made-animation): Tools and skills that make 3D scenes, motion graphics and video from code instead of a video model.
 - [Current code](#collection-current-code): Stop assistants from writing outdated code.
 - [Distinctive interfaces](#collection-distinctive-interfaces): Move away from the default template look.
 - [Fewer tokens](#collection-fewer-tokens): Reduce what agents read and what they cost.
@@ -17,6 +18,7 @@
 - [Multiplayer games](#collection-multiplayer-games): Engines, networking and techniques for playing together.
 - [Safer code](#collection-safer-code): Defensive habits for people who ship software.
 - [Ship with confidence](#collection-ship-with-confidence): Test, release and recover.
+- [Research on tokens and cost](#collection-token-research): Studies of what lowers the cost of AI agents, including ideas that made it worse.
 - [Web motion](#collection-web-motion): Libraries and techniques for animated interfaces and landing pages.
 
 <a id="collection-agent-foundations"></a>
@@ -54,6 +56,28 @@ Direct generated video with the language of cinema.
 - [AI filmmaker setup](../setups/README.md#setup-ai-filmmaker): Plan with boards, generate short clips and finish in an editor.
 
 <sub>`collection.ai-filmmaking` · Unverified</sub>
+
+<a id="collection-code-made-animation"></a>
+
+### Animation made with code
+
+Tools and skills that make 3D scenes, motion graphics and video from code instead of a video model.
+
+- [Animation made with code](../techniques/creative.md#creative-animation-code-made-animation): Let an agent write a scene as code, so that a change edits one line instead of generating a new video.
+- [3D Animator Lite](../projects/creative.md#project-3d-animator-lite): Agent skill that writes short looping 3D scenes in three.js and draws them on your computer.
+- [HyperFrames](../projects/creative.md#project-hyperframes): Writes videos as web pages that people and agents can edit down to a frame.
+- [Remotion](../projects/creative.md#project-remotion): Makes videos with React code. Check its company licence terms.
+- [video-shotcraft](../projects/creative.md#project-video-shotcraft): Skill that makes product videos from your own screens with tuned shots.
+- [motion-skills](../projects/creative.md#project-motion-skills): Skills for explainers, animated charts, captions and code-drawn video.
+- [Motion design skill](../projects/creative.md#project-motion-design-skill): Teaches agents timing, easing and choreography for any animation library.
+- [img2threejs](../projects/creative.md#project-img2threejs): Rebuilds an object from one photo as editable three.js code.
+- [pixelcore](../projects/creative.md#project-pixelcore): Skill and small engine for lit, layered and moving pixel art.
+- [cpp-3d-styles](../projects/creative.md#project-cpp-3d-styles): Recipes with code for short 3D films in different looks, written in C++.
+- [Blender skills](../projects/creative.md#project-blender-skills): Skills and tools that let an agent build, animate, render and check Blender scenes.
+- [Sculta](../projects/creative.md#project-sculta): Small 3D modeling engine that agents control with a short text language.
+- [Bob](../projects/creative.md#project-bob): Single small program that models, lights and renders 3D scenes from a script.
+
+<sub>`collection.code-made-animation` · Unverified</sub>
 
 <a id="collection-current-code"></a>
 
@@ -95,9 +119,23 @@ Move away from the default template look.
 Reduce what agents read and what they cost.
 
 - [Token budgeting](../techniques/ai-agents.md#ai-agents-context-token-budgeting): Give the assistant only what the current step needs.
+- [Measure whole sessions](../techniques/ai-agents.md#ai-agents-evaluation-whole-session-cost): Compare the cost per finished task, not the size of one answer.
+- [Stable prompt prefix](../techniques/ai-agents.md#ai-agents-context-stable-prompt-prefix): Keep the start of every request identical so that the provider can reuse it at a lower price.
+- [Filter tool output](../techniques/ai-agents.md#ai-agents-context-tool-output-filtering): Cut logs and command output down to the useful lines before the model reads them.
+- [Short instruction files](../techniques/ai-agents.md#ai-agents-context-short-instruction-files): Keep AGENTS.md or CLAUDE.md to rules that the agent cannot find out itself.
+- [One task per session](../techniques/ai-agents.md#ai-agents-context-fresh-session): Start a new session for each task and carry over a short note.
+- [On-demand tool loading](../techniques/ai-agents.md#ai-agents-context-on-demand-tool-loading): Let the agent search for a tool instead of describing all tools in every request.
+- [Symbol-level retrieval](../techniques/ai-agents.md#ai-agents-context-symbol-level-retrieval): Ask for one function and its callers instead of reading whole files.
+- [Effort and model routing](../techniques/ai-agents.md#ai-agents-context-effort-and-model-routing): Use lower effort or a smaller model for easy work, and choose before the session starts.
+- [Shorten the answer, not the question](../techniques/ai-agents.md#ai-agents-context-concise-output): Ask for brief answers, but keep your own instructions complete.
+- [Batched context edits](../techniques/ai-agents.md#ai-agents-context-batched-context-edits): Clean up old context rarely and in large steps, because each change breaks the cache.
 - [Progressive disclosure](../techniques/ai-agents.md#ai-agents-context-progressive-disclosure): Show an agent a short index first and details only on request.
+- [ccusage](../projects/ai-agents.md#project-ccusage): Shows how many tokens coding agents used per day, session or month from local logs.
+- [rtk](../projects/ai-agents.md#project-rtk): Shortens command output before a coding agent reads it.
+- [Semble](../projects/ai-agents.md#project-semble): Code search for agents that returns matching pieces instead of whole files.
 - [serena](../projects/ai-agents.md#project-serena): MCP server offering symbol-level code search and editing through language servers.
 - [repomix](../projects/ai-agents.md#project-repomix): Packs a repository into one model-friendly file with token counts and secret checks.
+- [TOON](../projects/ai-agents.md#project-toon): Compact text format for sending tables and lists of records to a model.
 - [LLMLingua](../projects/ai-agents.md#project-llmlingua): Compresses prompts to reduce token use.
 - [litellm](../projects/ai-agents.md#project-litellm): One interface and proxy for many model providers with cost tracking.
 - [Prompt caching](../terminology/ai-agents.md#term-prompt-caching): Reusing the processed beginning of a prompt to save time and money.
@@ -258,6 +296,26 @@ Test, release and recover.
 - [sentry](../projects/development.md#project-sentry): Error tracking and performance monitoring. Check its licence for self-hosting.
 
 <sub>`collection.ship-with-confidence` · Unverified</sub>
+
+<a id="collection-token-research"></a>
+
+### Research on tokens and cost
+
+Studies of what lowers the cost of AI agents, including ideas that made it worse.
+
+- [Where the Tokens Go](../papers/README.md#paper-where-the-tokens-go): Measures what a production coding agent spends tokens on. Lower effort saved the most.
+- [Context Has a Price](../papers/README.md#paper-context-has-a-price): More than 20,000 agent runs show that adding or removing context can raise cost when cached input is cheap.
+- [Mark Now, Sweep Later](../papers/README.md#paper-mark-now-sweep-later): Shows when to remove old tool results so that breaking the cache pays off.
+- [The Complexity Trap](../papers/README.md#paper-complexity-trap): Leaving out old tool results halved cost and solved as many tasks as summaries.
+- [Evaluating AGENTS.md](../papers/README.md#paper-evaluating-agents-md): Repository instruction files did not generally raise success and added over 20% cost.
+- [CAVEWOMAN](../papers/README.md#paper-cavewoman): Short answers saved money on most models. Shortened prompts cost more and lowered accuracy.
+- [Chain of Draft](../papers/README.md#paper-chain-of-draft): Reasoning in very short drafts kept accuracy with far fewer tokens.
+- [SWELSP](../papers/README.md#paper-swelsp): Symbol navigation for coding agents lowered cost and kept success the same.
+- [Whose turn is it? Context-guided model routing](../papers/README.md#paper-history-aware-routing): A router for agents does better when it sees the session, because switching models has a cache cost.
+- [Silent and Costly](../papers/README.md#paper-silent-and-costly): Prompt caching is often set up wrongly, and most of these mistakes show no error.
+- [LLMs Get Lost In Multi-Turn Conversation](../papers/README.md#paper-lost-in-multi-turn): Models did much worse when a task arrived in pieces than when it was stated at once.
+
+<sub>`collection.token-research` · Unverified</sub>
 
 <a id="collection-web-motion"></a>
 

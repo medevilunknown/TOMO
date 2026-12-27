@@ -55,6 +55,7 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-atlas"></a>[Atlas](https://github.com/papapitufo/atlas) | Claude Code plugin that shows a codebase as boxes and marks what changed. New: created in December 2026 Works with Claude Code | Tool | MIT | 2026-12 |
 | <a id="project-dependency-cruiser"></a>[dependency-cruiser](https://github.com/sverweij/dependency-cruiser) | Validates and visualizes dependencies in JavaScript projects. | Tool | MIT | 2026-12 |
 | <a id="project-joern"></a>[joern](https://github.com/joernio/joern) | Analyzes code as a queryable graph. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-madge"></a>[madge](https://github.com/pahen/madge) | Draws JavaScript module dependency graphs and finds circular imports. | Tool | MIT | 2026-01 |
@@ -202,6 +203,7 @@
 |---|---|---|---|---|
 | <a id="project-ast-grep"></a>[ast-grep](https://github.com/ast-grep/ast-grep) | Searches, lints and rewrites code by syntax structure. | Tool | MIT | 2026-12 |
 | <a id="project-biome"></a>[biome](https://github.com/biomejs/biome) | Formatter and linter for web languages in one tool. | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-fastsh"></a>[fastsh](https://github.com/QwinkleTee/fastsh) | Windows program that makes the many small commands of coding agents start faster. Windows only New: created in December 2026 Speed claims come from the author | Tool | MIT | 2026-12 |
 | <a id="project-jj"></a>[jj](https://github.com/jj-vcs/jj) | Git-compatible version control system. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-mise"></a>[mise](https://github.com/jdx/mise) | Manages tool versions, environment variables and tasks per project. | Tool | MIT | 2026-12 |
 | <a id="project-renovate"></a>[renovate](https://github.com/renovatebot/renovate) | Opens pull requests that update dependencies. | Tool | AGPL-3.0 | 2026-12 |

@@ -25,6 +25,7 @@ project.daisyui | daisyui | Component classes for Tailwind CSS. | tailwind compo
 project.diffusers | Diffusers | Python library for diffusion models that make images, video and audio. | stable diffusion python
 project.drei | drei | Ready-made helpers for React Three Fiber. | r3f helpers
 project.drizzle-orm | drizzle-orm | TypeScript ORM with SQL-like queries. | typescript orm
+project.eagle | EAGLE | Speculative decoding method that speeds up text generation on your own hardware. | speed up local llm
 project.echarts | echarts | Interactive charts for the browser. | chart library
 project.entt | entt | Header-only entity component system for C++. | entt ecs
 project.faster-whisper | faster-whisper | Faster Whisper transcription using CTranslate2. | quick transcription
@@ -33,9 +34,11 @@ project.filament | filament | Physically based renderer for mobile and desktop. 
 project.flash-list | flash-list | Fast list component for React Native. | react native list lag, flatlist slow
 project.flecs | flecs | Entity component system for C and C++. | ecs c++
 project.gamenetworkingsockets | GameNetworkingSockets | Reliable and unreliable messages over UDP for games. | udp game networking
+project.gepa | GEPA | Improves prompts and other text by testing versions and learning from failures. | improve my prompt automatically, optimize system prompt
 project.ggpo | ggpo | Rollback networking for fast peer-to-peer games. | fighting game netcode, rollback
 project.godot-voxel | godot_voxel | Voxel terrain module for Godot. | minecraft like terrain
 project.google-benchmark | Google Benchmark | Microbenchmark library for C++. | measure c++ speed
+project.gptcache | GPTCache | Reuses an earlier answer when a new question means the same. | cache ai answers, same question asked again
 project.graphiti | graphiti | Builds temporal knowledge graphs for agent memory. | knowledge graph memory
 project.gsap | GSAP | Timeline animation for the web with scroll plugins. | scroll animation, animate website, animated landing page
 project.guardrails | Guardrails | Adds programmable guardrails to model conversations. | stop chatbot off topic
@@ -44,11 +47,13 @@ project.hypothesis | hypothesis | Property-based testing that searches for faili
 project.instructor | instructor | Gets validated structured data from language models with Pydantic. | json from llm, structured output
 project.jax | jax | Differentiable array computing with compilation to accelerators. | jax numpy gpu
 project.joltphysics | JoltPhysics | Multi-core rigid body physics for games. | 3d physics engine
+project.kvpress | KVPress | Research toolkit for shrinking the memory that long prompts need. | long prompt runs out of memory, compress kv cache
 project.lenis | lenis | Smooth scrolling for the web. | smooth scroll
 project.lightrag | LightRAG | Lightweight graph-based retrieval. | light rag
 project.lightyear | lightyear | Networking with prediction and rollback for Bevy. | bevy multiplayer
 project.limboai | limboai | Behavior trees and state machines for Godot 4. | godot enemy ai
 project.llmlingua | LLMLingua | Compresses prompts to reduce token use. | prompt too long, consume fewer tokens, prompt compression
+project.lmcache | LMCache | Stores and shares processed prompts between model servers for faster answers. | share kv cache between servers, faster first token
 project.lottie-web | Lottie for web | Plays After Effects animations on the web. | lottie, after effects web
 project.lygia | lygia | Reusable shader functions in several shading languages. | shader library
 project.manim | manim | Python library for mathematical animations. | math animation, educational video
@@ -103,6 +108,7 @@ project.scipy | scipy | Scientific algorithms for Python. | optimization, statis
 project.scrapling | Scrapling | Python scraping library with adaptive selectors. Use only on sites that permit it. | extract data from website, web scraping python
 project.sdl | SDL | Cross-platform layer for windows, input, audio and graphics. | sdl3, input and window library
 project.sdl-gpu | sdl-gpu | Hardware-accelerated 2D drawing for SDL. | sdl gpu 2d
+project.semantic-router | Semantic Router | Chooses a route by meaning in milliseconds instead of asking a large model. | route requests without llm, intent routing
 project.sentence-transformers | sentence-transformers | Embedding and reranking models for search. | text embeddings, semantic search
 project.solid | SolidJS | Fine-grained reactive library for user interfaces. | solidjs signals
 project.spine-runtimes | Spine runtimes | Runtimes for Spine 2D skeletal animation. Use needs a Spine licence. | 2d skeleton animation
@@ -116,6 +122,7 @@ project.terrain3d | Terrain3D | Editable terrain system for Godot 4. | godot ter
 project.theatre | theatre | Timeline editor for animating web scenes. | animate threejs timeline
 project.three-js | Three.js | 3D graphics library for the browser. | 3d website, webgl, 3d in browser
 project.tone-js | Tone.js | Framework for interactive music in the browser. | web synth
+project.toon | TOON | Compact text format for sending tables and lists of records to a model. | json uses too many tokens, compact json for llm, token oriented object notation
 project.trafilatura | trafilatura | Extracts main text and metadata from web pages. | article text extraction
 project.transformers | Transformers | Model definitions for text, vision, audio and multimodal work. | pretrained models python
 project.tree-sitter | tree-sitter | Incremental parsing library with grammars for many languages. | parse code, syntax tree
@@ -123,6 +130,7 @@ project.trl | trl | Post-training of language models with SFT, DPO and related m
 project.ultralytics | ultralytics | YOLO models for detection, segmentation and tracking. AGPL licensed. | object detection, yolo
 project.vercel-ai-sdk | Vercel AI SDK | TypeScript toolkit for streaming model output, tool calls and chat interfaces. | ai sdk, chat ui streaming, nextjs chatbot
 project.web-vitals | web-vitals | Measures Core Web Vitals on real page visits. | lcp inp cls
+project.webxtract | webxtract | Extracts article text, details and Markdown from web pages. | article to markdown, clean web page text for ai
 project.wgpu | wgpu | Portable graphics in Rust based on WebGPU. | webgpu rust
 project.xgboost | xgboost | Gradient boosting for tabular data. | tabular prediction
 project.xyflow | React Flow (xyflow) | Node-based editors and diagrams for React and Svelte. | react flow, node editor

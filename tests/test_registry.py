@@ -10,7 +10,7 @@ from .base import DEV, INDEX, ROOT, dev
 if DEV:
     import yaml
     from tomo import registry
-    from tomo.build import build
+    from tomo.build import build, folder_of
 
 GOOD = {"id": "term.test-entry", "type": "terminology", "name": "Test entry", "summary": "A short description of a test entry.", "category": "development", "subcategory": "general", "aliases": ["test entry phrase"], "verification_status": "unverified"}
 
@@ -75,6 +75,12 @@ class Registry(unittest.TestCase):
 
 
 class Content(unittest.TestCase):
+    @dev
+    def test_every_type_has_a_page(self):
+        types = json.loads((ROOT / "schemas" / "resource.schema.json").read_text(encoding="utf8"))["properties"]["type"]["enum"]
+        for t in types:
+            self.assertTrue(folder_of({"type": t}), t)
+
     def test_relations_resolve(self):
         for a, kind, b in INDEX.edges():
             self.assertIn(b, INDEX.resources, "%s %s" % (a, kind))

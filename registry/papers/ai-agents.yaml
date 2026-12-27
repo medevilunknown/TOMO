@@ -1,0 +1,249 @@
+- id: paper.context-has-a-price
+  type: research-paper
+  name: Context Has a Price
+  summary: More than 20,000 agent runs show that adding or removing context can raise cost when cached input is
+    cheap.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - does removing context save money
+  url: https://arxiv.org/abs/2611.22238
+  limitations:
+    - Only the abstract was read for this entry
+    - Open models on code tasks
+  relations:
+    related_to:
+      - ai-agents.context.observation-masking
+      - ai-agents.evaluation.whole-session-cost
+  sources:
+    - url: https://arxiv.org/abs/2611.22238
+      title: Context Has a Price
+      quote: retrieved code reduces read and search commands by 18--34%, but increases cost by 33--42%
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: paper.mark-now-sweep-later
+  type: research-paper
+  name: Mark Now, Sweep Later
+  summary: Shows when to remove old tool results so that breaking the cache pays off.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - best time to clear context
+  url: https://arxiv.org/abs/2612.28038
+  limitations:
+    - Only the abstract was read for this entry
+  relations:
+    related_to:
+      - ai-agents.context.batched-context-edits
+  sources:
+    - url: https://arxiv.org/abs/2612.28038
+      title: Mark Now, Sweep Later
+      quote: eager masking pays 1.6-2.3x as much for input
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: paper.where-the-tokens-go
+  type: research-paper
+  name: Where the Tokens Go
+  summary: Measures what a production coding agent spends tokens on. Lower effort saved the most.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - what costs tokens in coding agents
+  url: https://arxiv.org/abs/2612.11850
+  limitations:
+    - Only the abstract was read for this entry
+    - Written by the makers of the agent that was measured
+  relations:
+    related_to:
+      - ai-agents.context.effort-and-model-routing
+  sources:
+    - url: https://arxiv.org/abs/2612.11850
+      title: Where the Tokens Go
+      quote: dropping effort from high to medium cut cost by 17-40%
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: paper.evaluating-agents-md
+  type: research-paper
+  name: Evaluating AGENTS.md
+  summary: Repository instruction files did not generally raise success and added over 20% cost.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - is agents.md useful
+  url: https://arxiv.org/abs/2602.11988
+  limitations:
+    - Only the abstract was read for this entry
+  relations:
+    related_to:
+      - ai-agents.context.short-instruction-files
+  sources:
+    - url: https://arxiv.org/abs/2602.11988
+      title: Evaluating AGENTS.md
+      quote: providing context files does not generally improve task success rates, while increasing inference cost
+        by over 20% on average
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: paper.cavewoman
+  type: research-paper
+  name: CAVEWOMAN
+  summary: Short answers saved money on most models. Shortened prompts cost more and lowered accuracy.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - does caveman prompting work
+  url: https://arxiv.org/abs/2606.24083
+  limitations:
+    - Only the abstract was read for this entry
+  relations:
+    related_to:
+      - ai-agents.context.concise-output
+  sources:
+    - url: https://arxiv.org/abs/2606.24083
+      title: CAVEWOMAN
+      quote: it raises net cost rather than lowering it
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: paper.complexity-trap
+  type: research-paper
+  name: The Complexity Trap
+  summary: Leaving out old tool results halved cost and solved as many tasks as summaries.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - masking or summarizing history
+  url: https://arxiv.org/abs/2508.21433
+  limitations:
+    - Only the abstract was read for this entry
+    - Later studies found higher cost when cached input is cheap
+  relations:
+    related_to:
+      - ai-agents.context.observation-masking
+  sources:
+    - url: https://arxiv.org/abs/2508.21433
+      title: The Complexity Trap
+      quote: a simple environment observation masking strategy halves cost relative to the raw agent
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: paper.lost-in-multi-turn
+  type: research-paper
+  name: LLMs Get Lost In Multi-Turn Conversation
+  summary: Models did much worse when a task arrived in pieces than when it was stated at once.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - why chat gets worse over time
+  url: https://arxiv.org/abs/2505.06120
+  limitations:
+    - Only the abstract was read for this entry
+  relations:
+    related_to:
+      - ai-agents.context.fresh-session
+  sources:
+    - url: https://arxiv.org/abs/2505.06120
+      title: LLMs Get Lost In Multi-Turn Conversation
+      quote: with an average drop of 39% across six generation tasks
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: paper.swelsp
+  type: research-paper
+  name: SWELSP
+  summary: Symbol navigation for coding agents lowered cost and kept success the same.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - language server for agents
+  url: https://arxiv.org/abs/2612.29124
+  limitations:
+    - Only the abstract was read for this entry
+  relations:
+    related_to:
+      - ai-agents.context.symbol-level-retrieval
+  sources:
+    - url: https://arxiv.org/abs/2612.29124
+      title: SWELSP
+      quote: SWELSP can reduce API cost by 10.1-21.3% on SWE-bench Multilingual, and 19.8-29.6% on SWE-QA while
+        maintaining task performance
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: paper.chain-of-draft
+  type: research-paper
+  name: Chain of Draft
+  summary: Reasoning in very short drafts kept accuracy with far fewer tokens.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - shorter chain of thought
+  url: https://arxiv.org/abs/2502.18600
+  limitations:
+    - Only the abstract was read for this entry
+    - Models that hide their reasoning may ignore the instruction
+  relations:
+    related_to:
+      - ai-agents.context.concise-output
+  sources:
+    - url: https://arxiv.org/abs/2502.18600
+      title: Chain of Draft
+      quote: CoD matches or surpasses CoT in accuracy while using as little as only 7.6% of the tokens
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: paper.history-aware-routing
+  type: research-paper
+  name: Whose turn is it? Context-guided model routing
+  summary: A router for agents does better when it sees the session, because switching models has a cache cost.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - switch models during a session
+  url: https://arxiv.org/abs/2610.19292
+  limitations:
+    - Only the abstract was read for this entry
+  relations:
+    related_to:
+      - ai-agents.context.effort-and-model-routing
+  sources:
+    - url: https://arxiv.org/abs/2610.19292
+      title: Whose turn is it?
+      quote: changing models can sacrifice reuse of the conversational prompt cache
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: paper.silent-and-costly
+  type: research-paper
+  name: Silent and Costly
+  summary: Prompt caching is often set up wrongly, and most of these mistakes show no error.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - prompt caching bugs
+  url: https://arxiv.org/abs/2610.34817
+  limitations:
+    - Only the abstract was read for this entry
+  relations:
+    related_to:
+      - ai-agents.context.stable-prompt-prefix
+  sources:
+    - url: https://arxiv.org/abs/2610.34817
+      title: Silent and Costly
+      quote: most mis-integrations fail silently without causing observable runtime failures
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'

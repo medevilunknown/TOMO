@@ -211,6 +211,10 @@
   relations:
     alternative_to:
       - project.gitingest
+  verification_status: tested
+  test_evidence: Repomix 1.19.0, macOS on Apple silicon, no network, 2026-12-27. The source folder of this repository
+    became 219,496 bytes, and 94,422 with --compress.
+  last_verified: '2026-12-27'
 
 - id: project.deepeval
   type: framework
@@ -1134,3 +1138,735 @@
     - guaranteed valid json
     - constrained decoding
   repo: dottxt-ai/outlines
+
+- id: project.rtk
+  type: tool
+  name: rtk
+  summary: Shortens command output before a coding agent reads it.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - shorten terminal output
+    - smaller command output
+    - git log uses many tokens
+  repo: rtk-ai/rtk
+  limitations:
+    - The author notes that 90% less command output is not a 90% smaller bill
+    - Some commands pass through unchanged
+    - Read its privacy page about collected data before use
+  relations:
+    related_to:
+      - ai-agents.context.tool-output-filtering
+  verification_status: tested
+  test_evidence: rtk 1.4.0, macOS on Apple silicon, no network, 2026-12-27. git log -n 40 went from 6,084 to 3,186
+    bytes and ls -la from 744 to 239. git ls-files and git show --stat did not change.
+  last_verified: '2026-12-27'
+
+- id: project.sqz
+  type: tool
+  name: sqz
+  summary: Compresses command output and repeated file reads, and keeps the original for later.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - compress build logs
+    - repeated file reads
+  repo: ojuschugh1/sqz
+  limitations:
+    - Savings are reported by the author. Measure on your own work
+    - The npm package runs an install script. Release files are available without one
+  relations:
+    related_to:
+      - ai-agents.context.tool-output-filtering
+  verification_status: tested
+  test_evidence: sqz 2.2.0, macOS on Apple silicon, no network, 2026-12-27. git log -n 40 went from 6,084 to 2,445
+    bytes. A plain file list did not change.
+  last_verified: '2026-12-27'
+
+- id: project.headroom
+  type: tool
+  name: Headroom
+  summary: Compresses tool output, logs, files and history before they reach the model.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - compress context
+    - context compression proxy
+  repo: headroomlabs-ai/headroom
+  limitations:
+    - Savings are reported by the author. Measure on your own work
+  relations:
+    related_to:
+      - ai-agents.context.tool-output-filtering
+
+- id: project.context-mode
+  type: tool
+  name: context-mode
+  summary: Plugin that keeps large tool output outside the context and lets the agent search it.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - keep tool output out of context
+  repo: mksglu/context-mode
+  limitations:
+    - 'Elastic License 2.0: you may not offer it to others as a hosted service'
+    - Savings are reported by the author. Measure on your own work
+  relations:
+    related_to:
+      - ai-agents.context.tool-output-filtering
+
+- id: project.lean-ctx
+  type: tool
+  name: LeanCTX
+  summary: Local layer that shortens file reads, command output and code searches for agents.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - context gateway
+  repo: yvgude/lean-ctx
+  limitations:
+    - The npm package runs install scripts
+    - Its author describes the main claim as a stance until a cost study exists
+  relations:
+    related_to:
+      - ai-agents.context.tool-output-filtering
+
+- id: project.tokenwise
+  type: tool
+  name: TokenWise
+  summary: Trims repeated tool output for coding agents and can bring back the full original.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - trim test output
+  repo: HKUDS/TokenWise
+  limitations:
+    - Savings are reported by the author. Measure on your own work
+  relations:
+    related_to:
+      - ai-agents.context.tool-output-filtering
+
+- id: project.caveman
+  type: tool
+  name: caveman
+  summary: Skill that makes an agent answer in very few words.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - agent talks too much
+    - shorter answers from ai
+    - terse replies
+  repo: JuliusBrussee/caveman
+  limitations:
+    - The project's own test found little gain over simply asking for concise answers
+    - Very short answers can drop explanations that you need
+  relations:
+    related_to:
+      - ai-agents.context.concise-output
+
+- id: project.toon
+  type: library
+  name: TOON
+  summary: Compact text format for sending tables and lists of records to a model.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - json uses too many tokens
+    - compact json for llm
+    - token oriented object notation
+  repo: toon-format/toon
+  limitations:
+    - Best for many records with the same fields. Deeply nested data can become larger than compact JSON
+  relations:
+    related_to:
+      - ai-agents.context.compact-tabular-data
+  verification_status: tested
+  test_evidence: TOON CLI 4.1.1, macOS on Apple silicon, no network, 2026-12-27. 449 uniform records went from 82,738
+    bytes of compact JSON to 41,659. A nested JSON schema grew from 6,005 to 6,446. Both converted back without
+    any change.
+  last_verified: '2026-12-27'
+
+- id: project.pi-mcp-adapter
+  type: tool
+  name: Pi MCP adapter
+  summary: Lets the Pi agent use MCP servers without loading every tool description.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - mcp tools fill context
+  repo: nicobailon/pi-mcp-adapter
+  limitations:
+    - Made for the Pi coding agent
+  relations:
+    related_to:
+      - ai-agents.context.on-demand-tool-loading
+
+- id: project.dbhub
+  type: mcp-server
+  name: DBHub
+  summary: Small MCP server for several databases that offers two tools by default.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - database mcp
+    - let ai query my database
+  repo: bytebase/dbhub
+  limitations:
+    - Use a read-only database account
+    - Needs Node.js 22.5 or newer
+  relations:
+    related_to:
+      - ai-agents.context.on-demand-tool-loading
+
+- id: project.mcpfs
+  type: tool
+  name: mcpfs
+  summary: Shows MCP servers as files, so an agent reads tools and resources with normal commands.
+  category: ai-agents
+  subcategory: mcp
+  aliases:
+    - mount mcp as files
+  repo: openai/mcpfs
+  limitations:
+    - A developer demo. Its authors say it is not ready for production
+    - Needs Linux to mount locally
+  relations:
+    related_to:
+      - ai-agents.context.on-demand-tool-loading
+
+- id: project.codegraph
+  type: tool
+  name: CodeGraph
+  summary: Local index of functions and calls that returns the code an agent asks about.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - code knowledge graph
+    - agent reads too many files
+  repo: colbymchenry/codegraph
+  limitations:
+    - Savings are reported by the author. Measure on your own work
+    - The index must be updated when code changes
+  relations:
+    related_to:
+      - ai-agents.context.symbol-level-retrieval
+  verification_status: tested
+  test_evidence: CodeGraph 1.6.7, macOS on Apple silicon, no network, 2026-12-27. Indexed the 104 supported files
+    of this repository in 9 seconds. One plain-language question returned the right function and its callers in
+    14,489 bytes.
+  last_verified: '2026-12-27'
+
+- id: project.code-review-graph
+  type: tool
+  name: code-review-graph
+  summary: Maps code locally so that a review reads only the files a change touches.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - review large pull request with ai
+    - blast radius of a change
+  repo: tirth8205/code-review-graph
+  limitations:
+    - Savings are reported by the author. Measure on your own work
+  relations:
+    related_to:
+      - ai-agents.context.symbol-level-retrieval
+  verification_status: tested
+  test_evidence: code-review-graph 2.4.0.1, macOS on Apple silicon, no network, 2026-12-27. Built a graph of 115
+    files in this repository. A two-word search returned the right function first.
+  last_verified: '2026-12-27'
+
+- id: project.semble
+  type: tool
+  name: Semble
+  summary: Code search for agents that returns matching pieces instead of whole files.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - semantic code search for agents
+    - search code by meaning
+  repo: MinishLab/semble
+  limitations:
+    - Downloads a 16 MB model on first use
+    - Savings are reported by the author. Measure on your own work
+  relations:
+    related_to:
+      - ai-agents.context.symbol-level-retrieval
+  verification_status: tested
+  test_evidence: Semble 0.9.2, macOS on Apple silicon, no network, 2026-12-27. After the model download it worked
+    offline. The right code came first for two of three plain-language questions and second for the third, in 3
+    to 4 KB each.
+  last_verified: '2026-12-27'
+
+- id: project.ripwire
+  type: tool
+  name: ripwire
+  summary: Prints a ranked map of the code that matters for a task, without a server.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - repo map for ai
+    - which files matter for this task
+  repo: redhat-et/ripwire
+  limitations:
+    - Output is dense and made for agents
+  relations:
+    related_to:
+      - ai-agents.context.symbol-level-retrieval
+  verification_status: tested
+  test_evidence: ripwire 0.7.3, macOS on Apple silicon, no network, 2026-12-27. One question about this repository
+    returned 9,808 bytes that included the right function.
+  last_verified: '2026-12-27'
+
+- id: project.codebase-memory-mcp
+  type: mcp-server
+  name: codebase-memory-mcp
+  summary: MCP server that keeps a searchable map of code, documents and settings.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - persistent code map
+  repo: DeusData/codebase-memory-mcp
+  limitations:
+    - Runs a background process while it is in use
+  relations:
+    related_to:
+      - ai-agents.context.symbol-level-retrieval
+
+- id: project.claude-context
+  type: mcp-server
+  name: Claude Context
+  summary: MCP plugin that searches a whole codebase by meaning.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - semantic search whole codebase
+  repo: zilliztech/claude-context
+  limitations:
+    - Needs a vector database and an embedding model. Cloud versions receive your code
+  relations:
+    related_to:
+      - ai-agents.context.symbol-level-retrieval
+
+- id: project.graphify
+  type: tool
+  name: Graphify
+  summary: Turns code and documents into a graph that agents can ask instead of reading files.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - graph of code and documents
+  repo: Graphify-Labs/graphify
+  limitations:
+    - Savings are reported by the author. Measure on your own work
+  relations:
+    related_to:
+      - ai-agents.context.symbol-level-retrieval
+
+- id: project.gitnexus
+  type: tool
+  name: GitNexus
+  summary: Indexes code into a graph of symbols, calls and flows for coding agents.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - call graph for agents
+  repo: abhigyanpatwari/GitNexus
+  limitations:
+    - 'PolyForm Noncommercial license: commercial use needs another agreement'
+  relations:
+    related_to:
+      - ai-agents.context.symbol-level-retrieval
+
+- id: project.code2prompt
+  type: tool
+  name: code2prompt
+  summary: Turns a folder of code into one prompt with filters and a token count.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - paste whole project into chatgpt
+  repo: mufeedvh/code2prompt
+  limitations:
+    - Sends whole files, so choose the folders with care
+  relations:
+    related_to:
+      - ai-agents.context.token-budgeting
+
+- id: project.claude-mem
+  type: tool
+  name: Claude-Mem
+  summary: Takes notes during a session and starts the next one with a short index.
+  category: ai-agents
+  subcategory: memory
+  aliases:
+    - claude forgets between sessions
+    - remember previous session
+  repo: thedotmack/claude-mem
+  limitations:
+    - Usage analytics are on by default
+    - A second agent writes the notes and uses tokens too
+  relations:
+    related_to:
+      - ai-agents.context.fresh-session
+
+- id: project.planning-with-files
+  type: tool
+  name: Planning with files
+  summary: Skill that keeps the goal, decisions and test results in three Markdown files.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - agent loses the plan
+    - continue after context reset
+  repo: OthmanAdi/planning-with-files
+  limitations:
+    - The files are read again, so keep them short
+  relations:
+    related_to:
+      - ai-agents.context.fresh-session
+
+- id: project.book-to-skill
+  type: tool
+  name: book-to-skill
+  summary: Turns a book or documents into a skill that loads one chapter at a time.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - turn pdf into skill
+    - use a book with ai
+  repo: virgiliojr94/book-to-skill
+  limitations:
+    - Use only books that you may copy for this purpose
+  relations:
+    related_to:
+      - ai-agents.context.progressive-disclosure
+
+- id: project.claude-code-best-practice
+  type: repository
+  name: Claude Code best practice
+  summary: Collected examples and tips for commands, agents, skills and rules in Claude Code.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - claude code tips
+    - claude code tricks
+  repo: shanraisshan/claude-code-best-practice
+  limitations:
+    - Tips age quickly. Check them against the official documentation
+  relations:
+    related_to:
+      - ai-agents.context.short-instruction-files
+
+- id: project.ccusage
+  type: tool
+  name: ccusage
+  summary: Shows how many tokens coding agents used per day, session or month from local logs.
+  category: ai-agents
+  subcategory: observability
+  aliases:
+    - how much did claude code cost
+    - token usage report
+  repo: ccusage/ccusage
+  limitations:
+    - Costs are calculated from list prices. They are not your bill
+  relations:
+    related_to:
+      - ai-agents.evaluation.whole-session-cost
+  verification_status: tested
+  test_evidence: 'ccusage 20.1.4, macOS on Apple silicon, no network, 2026-12-27. A made-up log with known token
+    counts gave the cost calculated by hand: 0.027 dollars.'
+  last_verified: '2026-12-27'
+
+- id: project.codeburn
+  type: tool
+  name: CodeBurn
+  summary: Breaks coding agent spending down by project, model and task from local files.
+  category: ai-agents
+  subcategory: observability
+  aliases:
+    - what is wasting my tokens
+    - ai cost by project
+  repo: getagentseal/codeburn
+  limitations:
+    - Amounts are what the tokens would cost at API prices, not an invoice
+  relations:
+    related_to:
+      - ai-agents.evaluation.whole-session-cost
+
+- id: project.tokscale
+  type: tool
+  name: Tokscale
+  summary: Fast token and cost report across many coding agents.
+  category: ai-agents
+  subcategory: observability
+  aliases:
+    - compare token usage across agents
+  repo: junhoyeo/tokscale
+  limitations:
+    - Its public leaderboard is optional. Submitting shares your usage numbers
+  relations:
+    related_to:
+      - ai-agents.evaluation.whole-session-cost
+
+- id: project.cost-xray
+  type: tool
+  name: cost-xray
+  summary: Local proxy that shows what each part of a request costs, including cache use.
+  category: ai-agents
+  subcategory: observability
+  aliases:
+    - why is this request so expensive
+    - see what the agent sends
+  repo: tigerless-labs/cost-xray
+  limitations:
+    - It sees complete requests, so run it only on your own computer
+    - Token counts for Claude are estimates
+  relations:
+    related_to:
+      - ai-agents.evaluation.whole-session-cost
+
+- id: project.claude-devtools
+  type: tool
+  name: claude-devtools
+  summary: Desktop viewer for Claude Code sessions, tool calls and context use.
+  category: ai-agents
+  subcategory: observability
+  aliases:
+    - inspect claude code session
+  repo: matt1398/claude-devtools
+  limitations:
+    - Works with Claude Code logs only
+  relations:
+    related_to:
+      - ai-agents.evaluation.whole-session-cost
+
+- id: project.abtop
+  type: tool
+  name: abtop
+  summary: Live terminal view of running coding agents, their context and limits.
+  category: ai-agents
+  subcategory: observability
+  aliases:
+    - monitor running agents
+    - top for ai agents
+  repo: graykode/abtop
+  limitations:
+    - Little recent activity
+  relations:
+    related_to:
+      - ai-agents.evaluation.whole-session-cost
+
+- id: project.claude-code-router
+  type: tool
+  name: Claude Code Router
+  summary: Local gateway that sends coding agent requests to the models you choose.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - use another model with claude code
+    - switch model automatically
+  repo: musistudio/claude-code-router
+  limitations:
+    - Switching models in a session loses the prompt cache
+    - Check that each provider allows this use
+    - Many open issues
+  relations:
+    related_to:
+      - ai-agents.context.effort-and-model-routing
+
+- id: project.routellm
+  type: framework
+  name: RouteLLM
+  summary: Research framework that sends easy questions to a cheaper model.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - cheaper model for easy questions
+  repo: lm-sys/RouteLLM
+  limitations:
+    - No package release for a long time
+    - Results are for single questions, not long agent sessions
+  relations:
+    related_to:
+      - ai-agents.context.effort-and-model-routing
+
+- id: project.semantic-router
+  type: library
+  name: Semantic Router
+  summary: Chooses a route by meaning in milliseconds instead of asking a large model.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - route requests without llm
+    - intent routing
+  repo: aurelio-labs/semantic-router
+  limitations:
+    - Needs example sentences and testing for each route
+  relations:
+    related_to:
+      - ai-agents.context.effort-and-model-routing
+
+- id: project.gptcache
+  type: library
+  name: GPTCache
+  summary: Reuses an earlier answer when a new question means the same.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - cache ai answers
+    - same question asked again
+  repo: zilliztech/GPTCache
+  limitations:
+    - A near match can return a wrong answer
+    - Last release was in 2024
+  relations:
+    related_to:
+      - term.semantic-cache
+
+- id: project.bifrost
+  type: tool
+  name: Bifrost
+  summary: Gateway for many model providers with fallback, balancing and caching.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - one api for all models
+    - llm gateway
+  repo: maximhq/bifrost
+  limitations:
+    - Some features belong to a paid edition
+  relations:
+    related_to:
+      - ai-agents.context.effort-and-model-routing
+
+- id: project.token-economizer
+  type: tool
+  name: TokenEconomizer
+  summary: Research plugin that learns from past sessions to lower the cost of coding agents.
+  category: ai-agents
+  subcategory: context
+  aliases:
+    - learn from past agent sessions
+  repo: microsoft/TokenEconomizer
+  limitations:
+    - Needs interfaces that agents do not officially support, so updates can break it
+    - Reports 18 to 31% lower mean cost in its own tests
+  relations:
+    related_to:
+      - ai-agents.evaluation.whole-session-cost
+
+- id: project.gepa
+  type: library
+  name: GEPA
+  summary: Improves prompts and other text by testing versions and learning from failures.
+  category: ai-agents
+  subcategory: prompt-optimization
+  aliases:
+    - improve my prompt automatically
+    - optimize system prompt
+  repo: gepa-ai/gepa
+  limitations:
+    - Needs a way to score results, and each round uses tokens
+  relations:
+    related_to:
+      - ai-agents.evaluation.prompt-regression-evaluation
+
+- id: project.skillopt
+  type: framework
+  name: SkillOpt
+  summary: Improves agent skills through repeated trials and keeps only changes that score better.
+  category: ai-agents
+  subcategory: prompt-optimization
+  aliases:
+    - improve my agent skill
+    - test a skill
+  repo: microsoft/SkillOpt
+  limitations:
+    - Each round uses tokens
+    - Needs tasks with checkable results
+  relations:
+    related_to:
+      - ai-agents.agents.custom-skill-authoring
+
+- id: project.lmcache
+  type: library
+  name: LMCache
+  summary: Stores and shares processed prompts between model servers for faster answers.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - share kv cache between servers
+    - faster first token
+  repo: LMCache/LMCache
+  limitations:
+    - For people who run their own model servers
+  relations:
+    related_to:
+      - term.kv-cache
+
+- id: project.kvpress
+  type: library
+  name: KVPress
+  summary: Research toolkit for shrinking the memory that long prompts need.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - long prompt runs out of memory
+    - compress kv cache
+  repo: NVIDIA/kvpress
+  limitations:
+    - Compression can lower answer quality
+  relations:
+    related_to:
+      - term.kv-cache
+
+- id: project.eagle
+  type: library
+  name: EAGLE
+  summary: Speculative decoding method that speeds up text generation on your own hardware.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - speed up local llm
+  repo: SafeAILab/EAGLE
+  limitations:
+    - Needs a matching draft model
+    - Little recent activity
+  relations:
+    related_to:
+      - term.speculative-decoding
+
+- id: project.splash
+  type: tool
+  name: Splash
+  summary: Model server for Apple silicon that works with coding agents.
+  category: ai-agents
+  subcategory: local-inference
+  aliases:
+    - fast local model on mac
+    - apple silicon inference
+  repo: incoai/splash
+  limitations:
+    - Apple silicon only
+    - 'New: created in September 2026'
+    - Speed claims come from the author
+  relations:
+    related_to:
+      - term.speculative-decoding
+
+- id: project.mirabase
+  type: tool
+  name: Mirabase
+  summary: Self-hosted context system that packs cited passages into a token budget.
+  category: ai-agents
+  subcategory: memory
+  aliases:
+    - self hosted agent memory
+  repo: mirabase/mirabase
+  limitations:
+    - 'New: created in December 2026'
+    - Savings are reported by the author. Measure on your own work
+  relations:
+    related_to:
+      - ai-agents.context.token-budgeting

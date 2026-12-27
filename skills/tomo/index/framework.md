@@ -26,11 +26,13 @@ project.fastmcp | fastmcp | Python framework that turns functions into MCP tools
 project.flame | Flame | 2D game engine on top of Flutter. | flutter game
 project.flask | flask | Lightweight Python web framework. | small python web app
 project.flutter | Flutter | Google's toolkit for building mobile, web and desktop apps from one codebase. | flutter app, dart ui, cross platform app
+project.game-anything | Game-Anything | Builds learning games with an agent and tests them in Godot, Unity or Unreal. | turn a lesson into a game, agent makes game
 project.gin | gin | Popular HTTP framework for Go. | go api, golang web
 project.godot | Godot | Free 2D and 3D game engine with its own editor and GDScript or C# scripting. | make a game free, 2d game engine
 project.gradio | gradio | Builds demos and interfaces for models in Python. | model demo ui
 project.haystack | haystack | Python framework for search, retrieval and agent pipelines. | rag pipeline
 project.hono | hono | Small web framework that runs on many JavaScript runtimes. | edge api, cloudflare workers api
+project.hyperframes | HyperFrames | Writes videos as web pages that people and agents can edit down to a frame. | video from html, ai edits my video
 project.inspect-ai | inspect_ai | Evaluation framework from the UK AI Security Institute. | model evaluation framework
 project.langgraph | langgraph | Library for building stateful agents as graphs with persistence and human approval steps. | agent graph, stateful agent workflow
 project.laravel | laravel | Application starter for the Laravel PHP framework. | php framework
@@ -58,8 +60,10 @@ project.rails | Ruby on Rails | Full-stack Ruby web framework. | ruby on rails
 project.react-native | React Native | Builds native mobile apps with React. | react native app
 project.react-router | react-router | Router for React that can also act as a full-stack framework. | remix, react routes
 project.remotion | Remotion | Makes videos with React code. Check its company licence terms. | programmatic video, video with code
+project.routellm | RouteLLM | Research framework that sends easy questions to a cheaper model. | cheaper model for easy questions
 project.scrapy | scrapy | Framework for large crawling projects in Python. | crawler framework
 project.semantic-kernel | semantic-kernel | SDK for adding model calls and plugins to C#, Python and Java apps. | dotnet ai sdk
+project.skillopt | SkillOpt | Improves agent skills through repeated trials and keeps only changes that score better. | improve my agent skill, test a skill
 project.smolagents | smolagents | Small library for agents that write their actions as code. | simple agent library, code agent
 project.spring-boot | spring-boot | Framework for standalone Java applications. | java backend
 project.stagehand | stagehand | Browser automation framework mixing code with natural language steps. | ai browser testing
