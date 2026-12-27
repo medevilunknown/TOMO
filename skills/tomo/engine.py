@@ -39,6 +39,8 @@ BUDGETS = {"minimal": 500, "balanced": 1500, "deep": 6000}
 
 def stem(word):
     """Small, predictable suffix stripping. The explorer has the same rules in JavaScript."""
+    if word in ("booking", "bookings"):  # an appointment, not a book
+        return "booking"
     if len(word) > 4 and word.endswith("ies"):
         return word[:-3] + "y"
     if len(word) > 5 and word.endswith("ing"):
@@ -60,6 +62,13 @@ def stem(word):
 
 def tokens(text):
     return [stem(w) for w in WORD.findall(str(text).lower())]
+
+
+def confidence(words, matched, coverage, phrase):
+    """How far to trust a result. One shared word in a long question says little, so it stays weak."""
+    if phrase and coverage >= 0.45 or coverage >= 0.6 and (matched > 1 or words == 1):
+        return "strong"
+    return "partial" if coverage >= 0.45 and matched > 1 or words < 3 and coverage >= 0.6 or coverage >= 0.3 and matched > 2 else "weak"
 
 
 STOP_STEMS = {stem(w) for w in STOP}
@@ -149,7 +158,7 @@ class Index:
             if t in self.idf or len(t) < 4:
                 final[t] = max(final.get(t, 0), w)
                 continue
-            near = difflib.get_close_matches(t, [v for v in self.idf if v[0] == t[0] and abs(len(v) - len(t)) < 3], 1, 0.75)
+            near = difflib.get_close_matches(t, [v for v in self.idf if v[0] == t[0] and abs(len(v) - len(t)) < 2], 1, 0.75)
             if near:
                 final[near[0]] = max(final.get(near[0], 0), 0.7)
                 notes.append("read '%s' as '%s'" % (t, near[0]))
@@ -170,7 +179,7 @@ class Index:
             rows = [r for r in self.resources.values() if self._passes(r, filters)]
             return [self._hit(r, 0.0, "browse", ["Matches the filters"], []) for r in sorted(rows, key=lambda r: r["name"].lower())[:limit]]
         unknown_idf = math.log(1 + len(self.resources))
-        total = sum(self.idf.get(t, unknown_idf) * w for t, w in q.items())
+        total = sum(self.idf.get(t, unknown_idf) * (w if w > 0.7 else 1.4) for t, w in q.items())  # 0.7 marks a guessed spelling
         scored = []
         for rid, w in self.weights.items():
             matched = [t for t in q if t in w]
@@ -201,8 +210,7 @@ class Index:
         for score, coverage, rid, matched, phrase in scored:
             if score < top * 0.3 or (coverage < 0.2 and not phrase):
                 continue
-            confidence = "strong" if phrase or coverage >= 0.6 else "partial" if coverage >= 0.35 else "weak"
-            hits.append(self._hit(self.resources[rid], score, confidence, self._why(rid, matched, phrase), notes))
+            hits.append(self._hit(self.resources[rid], score, confidence(len(q), len(matched), coverage, phrase), self._why(rid, matched, phrase), notes))
             if len(hits) >= limit:
                 break
         return hits
@@ -303,6 +311,7 @@ class Index:
     def plan(self, goal, per_group=3, exclude_categories=(), exclude_types=()):
         """Split a broad goal into parts and return a small set for each kind of help."""
         parts = [p.strip() for p in re.split(r"[,.;]|\band\b|\bwith\b|\bfor\b|\busing\b", str(goal), flags=re.I) if len(p.strip()) > 3]
+        parts = [p for p in parts if len(self.parse(p)[0]) > 1]  # One word, such as "recipe", says too little on its own.
         groups = {"approach": ("workflow", "harness", "collection"), "techniques": ("technique", "terminology"),
                   "skills": ("skill",), "prompts": ("prompt",), "projects": ("framework", "library", "tool", "repository", "mcp-server"),
                   "models_and_data": ("model", "dataset"), "setups_and_guides": ("setup", "migration-guide")}
@@ -326,7 +335,9 @@ class Index:
             if chosen:
                 out[group] = chosen
         # A matching workflow or harness names what its steps use. That finds help the words alone would miss.
-        lead = next((self.resources[h["id"]] for h in out.get("approach", []) if h["confidence"] == "strong" and h["type"] == "workflow"), None)
+        lead = next((self.resources[h["id"]] for h in out.get("approach", [])[:1] if h["type"] == "workflow"), None)
+        if lead:  # Loose word matches would push the parts of the workflow out.
+            out = {g: [h for h in hits if h["id"] == lead["id"] or g != "approach" and h["confidence"] == "strong" and h["for_part"] == goal][:1] for g, hits in out.items()}
         for stage in (lead or {}).get("stages", []):
             for rid in stage.get("use", []):
                 r = self.resources.get(rid)
@@ -334,7 +345,7 @@ class Index:
                 if not group or r["type"] in exclude_types or r["category"] in exclude_categories or r["status"] != "active":
                     continue
                 have = out.setdefault(group, [])
-                if len(have) < per_group and rid not in [h["id"] for h in have]:
+                if len(have) < per_group + 2 and rid not in [h["id"] for h in have]:
                     have.append(dict(self._hit(r, 0.0, "strong", ["Used in step '%s' of %s" % (stage["name"], lead["name"])], []), for_part=stage["name"]))
         return {g: hits for g, hits in out.items() if hits}
 

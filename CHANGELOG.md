@@ -19,12 +19,17 @@
 - 60 agent harnesses and related tools, with collections for coding agents, several agents at once, personal agents and better harnesses
 - 62 projects that most apps need: payments, shops, email, notifications, background jobs, search, live features, editors, forms, content, maps, translation, documents, native apps and releases, with three collections
 - 79 projects for specialist areas: electronics and smart home, robots and drones, 3D parts and printing, forecasting, maps and satellites, biology and chemistry, medical images and blockchain, with a collection for each
+- 15 workflows for common goals, such as a booking site, online store, photo recognition app, dashboard, chat, mobile app and smart device
+- Test sets for everyday goals, including one written by a separate AI agent, and for questions outside TOMO
 - A guide to [fewer tokens](docs/tokens.md) and a check for [bought stars](docs/stars.md)
 
 ### Fixed
 
 - An entry of type research paper, asset or integration no longer breaks `tomo build`
 - Typing the exact name of an entry now shows it first
+- Results that share only a few words with the question are now called weak, and TOMO says when it has no clear match
+- "Booking" is no longer read as "book", and spelling guesses are stricter
+- A plan now follows a fitting workflow and leaves out loose matches
 - A distance such as "within 5 km" no longer matches version numbers in names
 - "Speech to text" and "text to speech" no longer give the same results
 

@@ -45,7 +45,8 @@ Keep results under about 500 tokens for a quick answer, 1,500 for normal work an
 - Offer one recommendation and at most one alternative. Say why, what it costs and when not to use it.
 - Name the technique in plain words: "This is called hit stop. The game pauses for a moment on contact."
 - `verification_status` tells you how far to trust an entry. "unverified" means nobody recorded a test.
-- When nothing fits, say so. Label your own advice as yours. Never invent an entry, a repository or a number.
+- `confidence` tells you how well an entry fits. "weak" means it shares only a few words with the question. Read its summary, and drop it unless it clearly fits.
+- When nothing fits, try once with other words. Then say so. Label your own advice as yours. Never invent an entry, a repository or a number.
 
 ## 5. Apply
 

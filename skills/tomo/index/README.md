@@ -19,7 +19,7 @@ Full records are in resources.jsonl, one JSON object per line. Search it for `"i
 | [Datasets](dataset.md) | 31 | data-research 30, creative 1 |
 | [MCP servers](mcp-server.md) | 26 | ai-agents 24, gaming 1, creative 1 |
 | [AI setups](setup.md) | 21 | ai-agents 9, development 5, creative 3, design 1, gaming 1, data-research 1, education 1 |
-| [Workflows](workflow.md) | 8 | ai-agents 2, development 2, creative 2, design 1, gaming 1 |
+| [Workflows](workflow.md) | 23 | development 12, data-research 3, ai-agents 3, creative 2, design 1, education 1, gaming 1 |
 | [Terminology](terminology.md) | 149 | creative 36, development 31, gaming 27, ai-agents 25, design 13, security 6, business 4, data-research 4, marketing 2, education 1 |
 | [Research papers](research-paper.md) | 13 | ai-agents 13 |
 | [Collections](collection.md) | 31 | ai-agents 8, development 8, data-research 5, creative 3, design 3, gaming 3, security 1 |
