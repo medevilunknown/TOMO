@@ -11,7 +11,7 @@
 | [Interface design](design.md) | 45 |
 | [Creative work](creative.md) | 71 |
 | [Game development](gaming.md) | 64 |
-| [Data and research](data-research.md) | 98 |
+| [Data and research](data-research.md) | 99 |
 | [Security](security.md) | 13 |
 | [Productivity](productivity.md) | 8 |
 | [Business](business.md) | 12 |

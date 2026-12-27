@@ -5,4 +5,5 @@
 directory/** linguist-generated
 skills/tomo/index/** linguist-generated
 skills/tomo/engine.py linguist-generated
+skills/tomo/harness.py linguist-generated
 skills/tomo/mcp.py linguist-generated

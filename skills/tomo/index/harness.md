@@ -9,6 +9,7 @@ harness.design | Design | Shape an interface from the task to checked screens. |
 harness.discover | Discover | Name an unfamiliar effect or problem and offer one test. | what is this effect called, what is it called, unfamiliar effect or vocabulary
 harness.document | Document | Write documentation that a newcomer can follow. | write readme, document my code, documentation generation
 harness.game-development | Game development | Build a playable improvement and test it with people. | make a game, game prototype, build a multiplayer game with satisfying combat
+harness.improve-instructions | Improve instructions | Make the instructions, skills or tools around an AI better by trying changes on the same tasks. | improve my agent instructions, make my claude.md better, is my skill any good, propose probe compose
 harness.knowledge-extraction | Knowledge extraction | Turn a source into original, attributed notes. | summarize article, extract knowledge, take notes from paper
 harness.launch-readiness | Launch readiness | Decide whether a release is ready, with evidence. | ready to launch, help me prepare my app for launch, go live checklist
 harness.modernize | Modernize | Move code to a supported pattern that fits the installed version. | new techniques, stale examples, deprecated apis, upgrade legacy code

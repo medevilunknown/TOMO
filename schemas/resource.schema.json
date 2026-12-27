@@ -120,6 +120,24 @@
     "requires_version": {"$ref": "#/$defs/text"},
     "risks": {"$ref": "#/$defs/texts"},
     "rollback": {"$ref": "#/$defs/text"},
-    "path": {"type": "string", "pattern": "^skills/[a-z0-9/-]+$"}
+    "path": {"type": "string", "pattern": "^skills/[a-z0-9/-]+$"},
+    "integration": {
+      "type": "object", "additionalProperties": false, "required": ["level", "kind"],
+      "description": "How far TOMO works with an outside project. Never state a deeper level than what exists and was checked.",
+      "properties": {
+        "level": {"enum": ["reference", "recommendation", "configuration", "adapter", "coordination"]},
+        "kind": {"enum": ["workflow-system", "skill-collection", "mcp-server", "research-framework", "agent-runtime"]},
+        "fits": {"type": "array", "uniqueItems": true, "items": {"enum": ["fix", "improve", "build", "create", "modernize", "setup", "choose", "learn", "review"]}},
+        "capabilities": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z0-9-]+$"}},
+        "permissions": {"$ref": "#/$defs/texts"},
+        "needs": {"$ref": "#/$defs/texts"},
+        "install": {"$ref": "#/$defs/texts"},
+        "command": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+        "args": {"type": "array", "items": {"type": "string", "pattern": "^[A-Za-z0-9=._-]+$"}, "maxItems": 12},
+        "docs": {"$ref": "#/$defs/url"},
+        "tested": {"$ref": "#/$defs/text"},
+        "notes": {"$ref": "#/$defs/texts"}
+      }
+    }
   }
 }

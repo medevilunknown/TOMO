@@ -1,0 +1,779 @@
+[
+ {
+  "request": "my flutter app shows yellow and black stripes on the side when i open it on my moms small phone. on mine its fine",
+  "intent": "fix",
+  "area": [
+   "development",
+   "design"
+  ],
+  "platform": "Flutter",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Customers are getting charged twice when they tap Pay quickly. It started after last Thursday's release and I can't reproduce it on my laptop.",
+  "intent": "fix",
+  "area": [
+   "development",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "yaar mera character deewar ke andar ghus jata hai jab fast bhaagta hai, Godot use kar raha hu. kaise theek karu",
+  "intent": "fix",
+  "area": [
+   "gaming",
+   "development"
+  ],
+  "platform": "Godot",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "The bot I made for our help desk keeps making up refund rules that we don't have. How do I stop it?",
+  "intent": "fix",
+  "area": [
+   "ai-agents",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "someone got into my wordpress site and now it sends visitors to a casino page. pls help, dont want to pay for one of those cleanup services",
+  "intent": "fix",
+  "area": [
+   "security",
+   "development"
+  ],
+  "platform": "WordPress",
+  "avoid": [
+   "one of those cleanup services"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "The totals in my monthly sales sheet don't match the bank any more and I have no idea which row is wrong",
+  "intent": "fix",
+  "area": [
+   "data-research",
+   "business",
+   "productivity"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "People open my shop page and leave in like 5 seconds. it looks ok to me??",
+  "intent": "improve",
+  "area": [
+   "marketing",
+   "design",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "our AI bill went from 200 to 1900 dollars in two months and the answers aren't any better. need to bring it down without switching away from Claude",
+  "intent": "improve",
+  "area": [
+   "ai-agents",
+   "business",
+   "development"
+  ],
+  "platform": "Claude",
+  "avoid": [
+   "switching away from Claude"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Jumping in my platformer feels floaty and kind of boring. Nothing is broken, it just isn't fun.",
+  "intent": "improve",
+  "area": [
+   "gaming"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Our Postgres report takes 40 seconds to load for the big clients. I would rather not add another database or a caching server.",
+  "intent": "improve",
+  "area": [
+   "development",
+   "data-research"
+  ],
+  "platform": "Postgres",
+  "avoid": [
+   "another database",
+   "a caching server"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "podcast ki awaaz bahut khokhli aati hai, jaise bathroom mein record kiya ho. thoda professional banana hai",
+  "intent": "improve",
+  "area": [
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "my slides look like a school project. meeting with investors is on monday",
+  "intent": "improve",
+  "area": [
+   "design",
+   "business",
+   "productivity"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I want a small app where my tuition students can see their homework and marks. I have never coded before.",
+  "intent": "build",
+  "area": [
+   "education",
+   "development"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Need a little box that sits in the greenhouse and texts me when it gets too cold. Got a Raspberry Pi in a drawer already.",
+  "intent": "build",
+  "area": [
+   "development"
+  ],
+  "platform": "Raspberry Pi",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Make me something that reads the invoices landing in my inbox and fills in our accounts sheet, but asks me before it saves anything",
+  "intent": "build",
+  "area": [
+   "ai-agents",
+   "productivity",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "i wanna make a 2 player card game that runs in the browser, no unity please, my laptop dies",
+  "intent": "build",
+  "area": [
+   "gaming",
+   "development"
+  ],
+  "platform": null,
+  "avoid": [
+   "unity"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "We need an internal page in React where support can look up an order and issue a refund, with a record of who did what. No Redux, we've been burned.",
+  "intent": "build",
+  "area": [
+   "development",
+   "business"
+  ],
+  "platform": "React",
+  "avoid": [
+   "Redux"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "a notes app for field nurses that has to keep working with no signal at all and sync never, everything stays on the tablet",
+  "intent": "build",
+  "area": [
+   "development",
+   "productivity"
+  ],
+  "platform": null,
+  "avoid": [
+   "sync"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "need a 20 sec video of my handmade candles for insta, only have photos from my phone",
+  "intent": "create",
+  "area": [
+   "creative",
+   "marketing"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Write the opening scene of a radio play about two lighthouse keepers who haven't spoken in a year. Please don't make it sound like AI wrote it.",
+  "intent": "create",
+  "area": [
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "bhai channel ke liye ek mast intro music chahiye, 8 second ka, copyright wala lafda nahi hona chahiye aur free ho",
+  "intent": "create",
+  "area": [
+   "creative",
+   "marketing"
+  ],
+  "platform": null,
+  "avoid": [
+   "copyright wala lafda"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "I need forty little icons of swords, potions and shields that all look like they came from the same artist.",
+  "intent": "create",
+  "area": [
+   "gaming",
+   "creative",
+   "design"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Can you do a poster for our school science fair? something with planets, not cartoonish, A3 size",
+  "intent": "create",
+  "area": [
+   "design",
+   "creative",
+   "education"
+  ],
+  "platform": null,
+  "avoid": [
+   "cartoonish"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "We still run a Python 2.7 script every night that nobody dares touch. How do we get it onto something current without the night job failing?",
+  "intent": "modernize",
+  "area": [
+   "development"
+  ],
+  "platform": "Python",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Inherited an Angular 1 admin panel from 2015. Management wants it on a recent version but we can't stop shipping features meanwhile.",
+  "intent": "modernize",
+  "area": [
+   "development",
+   "business"
+  ],
+  "platform": "Angular",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "my old game was made in unity 5 and it wont even open in the new one, everything is pink. want to bring it up to date and rerelease",
+  "intent": "modernize",
+  "area": [
+   "gaming",
+   "development"
+  ],
+  "platform": "Unity",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Hamara billing software VB6 mein hai aur naye Windows pe nakhre karta hai. Isko aaj ke zamane ka banana hai, par data loss nahi chalega. Dukaan mein internet nahi hai, to bina net ke hi chalna chahiye.",
+  "intent": "modernize",
+  "area": [
+   "development",
+   "business"
+  ],
+  "platform": "VB6",
+  "avoid": [],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "our site is all jquery and php 5 pages, host says they are dropping it in march. want to move to newer php, not a full rewrite in javascript",
+  "intent": "modernize",
+  "area": [
+   "development",
+   "security"
+  ],
+  "platform": "PHP",
+  "avoid": [
+   "a full rewrite in javascript"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "just got a new macbook for work, whats the quickest way to get it ready for coding? i do mostly web stuff",
+  "intent": "setup",
+  "area": [
+   "development",
+   "productivity"
+  ],
+  "platform": "macOS",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I want a chatbot running on my own PC with the internet unplugged. Patient letters can't leave the building.",
+  "intent": "setup",
+  "area": [
+   "ai-agents",
+   "security"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "How do I let Cursor see our Jira tickets and our design files so I can stop copy pasting everything",
+  "intent": "setup",
+  "area": [
+   "ai-agents",
+   "development",
+   "productivity"
+  ],
+  "platform": "Cursor",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "college lab ke 30 windows computers pe same python aur jupyter dalna hai, internet bahut slow hai to offline install hi chalega",
+  "intent": "setup",
+  "area": [
+   "education",
+   "development",
+   "data-research"
+  ],
+  "platform": "Windows",
+  "avoid": [],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "trying to get blender to use my graphics card for rendering, its only using the processor and i dont know where to switch it",
+  "intent": "setup",
+  "area": [
+   "creative"
+  ],
+  "platform": "Blender",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Which is better for a first game, Unreal or something simpler? I'm 14 and I can't spend any money.",
+  "intent": "choose",
+  "area": [
+   "gaming",
+   "education"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "Looking for something to transcribe two-hour interviews in Tamil and English for my thesis. The recordings can't be uploaded anywhere, so no cloud services.",
+  "intent": "choose",
+  "area": [
+   "data-research",
+   "education",
+   "productivity"
+  ],
+  "platform": null,
+  "avoid": [
+   "cloud services"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "we're 6 people, need somewhere to track leads. hubspot is too much and spreadsheets are a mess",
+  "intent": "choose",
+  "area": [
+   "business",
+   "marketing",
+   "productivity"
+  ],
+  "platform": null,
+  "avoid": [
+   "hubspot",
+   "spreadsheets"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Is there a free thing like Photoshop? I only cut out backgrounds and put text on pictures, don't want a subscription",
+  "intent": "choose",
+  "area": [
+   "design",
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [
+   "a subscription"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "Should one assistant do the research, the writing and the checking, or should I split it into three that talk to each other?",
+  "intent": "choose",
+  "area": [
+   "ai-agents"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "can someone explain what an API is like im 10. my boss keeps saying it in meetings",
+  "intent": "learn",
+  "area": [
+   "development",
+   "education",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I shot a short film and the colours look different in every scene. I'd like to understand how people make them match, not just press an auto button.",
+  "intent": "learn",
+  "area": [
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [
+   "an auto button"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "What does it actually mean when a survey result says it could be off by 3 percent? Need to explain it to my team tomorrow",
+  "intent": "learn",
+  "area": [
+   "data-research",
+   "education",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "mujhe samajhna hai ki ye AI wale apne documents se jawab kaise dete hain. zero se batao, paise wale course nahi chahiye",
+  "intent": "learn",
+  "area": [
+   "ai-agents",
+   "education"
+  ],
+  "platform": null,
+  "avoid": [
+   "paise wale course"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "how do hackers get in even when the password is strong? teaching a class of seniors about staying safe online",
+  "intent": "learn",
+  "area": [
+   "security",
+   "education"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "App Store submission is on Friday. Can you go through my SwiftUI app and tell me what will get it rejected?",
+  "intent": "review",
+  "area": [
+   "development"
+  ],
+  "platform": "SwiftUI",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Before we email 12,000 people, check this newsletter for anything embarrassing or that would land in spam.",
+  "intent": "review",
+  "area": [
+   "marketing",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "i let an ai write most of my login code. is it safe to put live??",
+  "intent": "review",
+  "area": [
+   "security",
+   "development"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "My grandmother can't read our clinic's booking page. Could you look over the screens and list what would trip up older people or someone with bad eyesight?",
+  "intent": "review",
+  "area": [
+   "design"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Please go over the numbers and charts in my dissertation chapter and tell me if my conclusions hold up. I did it all in R.",
+  "intent": "review",
+  "area": [
+   "data-research",
+   "education"
+  ],
+  "platform": "R",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "5 days in Vietnam with two toddlers, where should we stay and what do we skip",
+  "intent": "choose",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "my dal always comes out watery, what am i doing wrong",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Woke up with a stiff neck and now my arm tingles. Should I be worried?",
+  "intent": "learn",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "How do I get red wine out of a wool carpet?",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "papa ke 60th birthday pe kya gift du, budget 3000",
+  "intent": "choose",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "What's the kindest way to tell my flatmate I'm moving out?",
+  "intent": "learn",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "I can run 5k but I'm dead by the end. how do i build up to a 10k by april",
+  "intent": "improve",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "My knitting pattern says 'k2tog' and I keep ending up with too few stitches. What went wrong?",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "grandad's memory is getting worse, he forgot my name twice this week. what should we do",
+  "intent": "learn",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "The doctor wrote me a new script for blood pressure tablets, can I take them with grapefruit juice?",
+  "intent": "learn",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "What wood should I use to build a treehouse platform that can hold three kids?",
+  "intent": "build",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "which model of pushchair folds small enough for a plane cabin",
+  "intent": "choose",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ }
+]
