@@ -253,7 +253,7 @@ A complete map entry with real pictures and answers brings more than a new websi
 1. Claim the entry on the common map services.
 2. Fill in category, times, services and phone, and keep them the same everywhere.
 3. Add your own new pictures each month.
-4. Ask happy customers for an honest review without a reward, and answer all of them.
+4. Ask all customers for an honest review, without a reward and without choosing only the happy ones, and answer all reviews.
 
 **Quality checks**
 

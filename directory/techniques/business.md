@@ -21,7 +21,7 @@ How many sales pay all costs.
 **How**
 
 1. Add the costs that come every month, with your own pay.
-2. Subtract the cost of one sale from its price.
+2. Subtract the cost of one sale from its price without VAT or sales tax.
 3. Divide the monthly costs by what is left.
 4. Repeat with a price 10% lower and costs 10% higher.
 
@@ -190,7 +190,7 @@ Order when stock falls to what you sell during delivery plus a reserve.
 **How**
 
 1. Count what sells in a normal and in a strong week.
-2. Multiply by the delivery time and add a reserve for the strong week.
+2. Multiply normal weekly sales by the delivery time in weeks. Add a reserve: strong week minus normal week, times the same number of weeks.
 3. Mark that amount on the shelf.
 4. For fresh goods, note what was thrown away and what ran out each day.
 

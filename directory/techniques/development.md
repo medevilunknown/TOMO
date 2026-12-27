@@ -77,7 +77,7 @@ Compare memory at two moments under the same load and look at what only grows.
 
 1. Record memory, event delay, open connections and request time every minute, which costs little.
 2. Repeat the load on a copy, so that days become minutes.
-3. Take a heap snapshot after warm-up and another after load, away from the live machine if it is small.
+3. On the copy, never on the live machine, take a heap snapshot after warm-up and another after load. It can contain passwords and personal data, so delete it afterwards.
 4. Look at what grew: caches without a limit, listeners, timers, closures and connections that never return.
 5. Fix one, and run the same load again.
 
@@ -186,7 +186,7 @@ Sources: [web.dev on INP](https://web.dev/articles/inp)
 
 ### Critical rendering path
 
-HTML and CSS become trees, then sizes, then pixels, then layers.
+HTML and CSS become trees, then sizes and positions, then painted layers that are combined into the picture.
 
 **Problem:** Someone uses a framework daily but cannot say how things get on the screen.
 
@@ -802,9 +802,9 @@ Add the new form, copy, switch, and only then remove the old one.
 
 **How**
 
-1. Take a backup and restore it once as a test.
+1. Take a backup and restore it into a separate database as a test, never over the live one.
 2. Add the new column or table next to the old one.
-3. Write to both, copy old rows in small batches and compare.
+3. Write to both, copy old rows in small batches without overwriting newer values, and compare.
 4. Switch reading, wait, and remove the old one in a later release.
 
 **Quality checks**

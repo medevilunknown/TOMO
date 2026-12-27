@@ -22,7 +22,7 @@ Grade thinking you can see: steps, choices and a short talk.
 
 1. Do not decide about a person with a detector.
 2. State for each task what help is allowed.
-3. Move part of the grade to work in class, by hand or in a locked room.
+3. Move part of the grade to work in class, by hand or on locked-down computers in a supervised room.
 4. Ask for steps: a plan, sources with notes and a changed draft.
 5. Add a five-minute talk about their own text, for all or for a random part of a large course.
 6. Work out the hours for the staff first.

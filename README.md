@@ -94,7 +94,7 @@ More about [the MCP server](docs/mcp.md).
 tomo harness compose "Improve combat in my Unity game, hits feel weak"
 ```
 
-TOMO picks one method and a few helpers, lists what needs your permission and says how to check the result. It runs nothing itself. In the terminal it picks helpers by matching words, so read the plan before you follow it. A connected assistant chooses them itself, which is more accurate: 26 of 29 were useful in a [small blind test](docs/harness.md#how-good-is-it), against 9 of 18. See [the harness](docs/harness.md).
+TOMO picks one method and a few helpers, lists what needs your permission and says how to check the result. It runs nothing itself. In the terminal it picks helpers by matching words, so read the plan before you follow it. A connected assistant chooses them itself, which is more accurate: 48 of 56 were useful in a [small blind test](docs/harness.md#how-good-is-it). See [the harness](docs/harness.md).
 
 ## Browse
 
@@ -182,7 +182,7 @@ flowchart LR
 
 Everything comes from one registry, so the pages, the command and the assistants never disagree. Search returns a few short results first and loads full entries only when asked, which keeps the cost in tokens low. See [how to get better results with fewer tokens](docs/tokens.md).
 
-**How good is search?** On 30 everyday questions written before tuning and kept out of it, a useful entry came first 70% of the time and appeared in the first five 77% of the time. The [misses are listed](docs/search.md), and new phrases from you are the best way to fix them.
+**How good is search?** On 30 everyday questions written before tuning and kept out of it, a useful entry came first 60% of the time and appeared in the first five 77% of the time. The [misses are listed](docs/search.md), and new phrases from you are the best way to fix them.
 
 **What TOMO does not do.** It does not retrain or change your AI model. It gives the model short, sourced entries to work with. In [our first test](docs/usefulness.md), a strong model gave better advice without TOMO than with it, so do not expect better answers from it yet. A listing is not an endorsement, and TOMO never installs a listed project for you. Read [the safety model](SECURITY.md).
 

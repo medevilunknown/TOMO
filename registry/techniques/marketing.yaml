@@ -200,7 +200,8 @@
     - Claim the entry on the common map services.
     - Fill in category, times, services and phone, and keep them the same everywhere.
     - Add your own new pictures each month.
-    - Ask happy customers for an honest review without a reward, and answer all of them.
+    - Ask all customers for an honest review, without a reward and without choosing only the happy ones, and answer
+      all reviews.
   checks:
     - A stranger finds you with a search for the service and the place.
   verification_status: unverified

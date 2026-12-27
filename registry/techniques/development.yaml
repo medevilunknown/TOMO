@@ -563,7 +563,8 @@
   how:
     - Record memory, event delay, open connections and request time every minute, which costs little.
     - Repeat the load on a copy, so that days become minutes.
-    - Take a heap snapshot after warm-up and another after load, away from the live machine if it is small.
+    - On the copy, never on the live machine, take a heap snapshot after warm-up and another after load. It can
+      contain passwords and personal data, so delete it afterwards.
     - 'Look at what grew: caches without a limit, listeners, timers, closures and connections that never return.'
     - Fix one, and run the same load again.
   checks:
@@ -649,9 +650,9 @@
     - database migration without downtime
   problem: A change to a table breaks the running program or locks the data.
   how:
-    - Take a backup and restore it once as a test.
+    - Take a backup and restore it into a separate database as a test, never over the live one.
     - Add the new column or table next to the old one.
-    - Write to both, copy old rows in small batches and compare.
+    - Write to both, copy old rows in small batches without overwriting newer values, and compare.
     - Switch reading, wait, and remove the old one in a later release.
   checks:
     - Old and new program versions both work in the middle of the change.
@@ -682,7 +683,7 @@
 - id: development.learning.browser-rendering
   type: technique
   name: Critical rendering path
-  summary: HTML and CSS become trees, then sizes, then pixels, then layers.
+  summary: HTML and CSS become trees, then sizes and positions, then painted layers that are combined into the picture.
   category: development
   subcategory: learning
   aliases:

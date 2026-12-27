@@ -20,11 +20,11 @@ Cut off access, save evidence and warn others, in that order.
 
 **How**
 
-1. Use a clean device.
-2. Secure the email account first, because it can reset the others.
-3. Change the password, end all sessions, and check recovery data, forwarding rules and connected apps.
+1. If money or bank details are involved, call the bank now on its official number. Use a clean device for everything else.
+2. Secure the email account first, because it can reset the others. If you are locked out, use the official recovery page and ignore strangers who offer help.
+3. Take a picture of unknown sessions, rules and apps, then change the password, end all sessions and remove them. Check the recovery data too.
 4. Turn on a second factor that is not a text message where possible.
-5. Save pictures and times, tell contacts and, for money, call the bank.
+5. Write down the times and tell your contacts.
 
 **Quality checks**
 
@@ -123,7 +123,7 @@ SPF, DKIM and DMARC let receivers reject false mail from your domain.
 **How**
 
 1. List every service that sends mail for you.
-2. Publish SPF and turn on DKIM for each of them.
+2. Publish one single SPF record that covers all of them, with at most 10 lookups, and turn on DKIM with your own domain for each.
 3. Start DMARC with p=none and read the reports for a few weeks.
 4. Move to quarantine, then reject, when real mail passes.
 5. Warn customers how you never ask for payment.
@@ -240,7 +240,7 @@ A password manager, a second factor, updates and backups stop most common troubl
 
 1. Give everyone a password manager and unique passwords.
 2. Turn on a second factor for email, bank and admin accounts first.
-3. Turn on automatic updates and disk encryption.
+3. First store the disk recovery key, the recovery method of the password manager and the backup codes safely away from the device. Then turn on automatic updates and disk encryption.
 4. Keep a backup that is not always connected, and restore one file.
 5. Agree on a call back for each change of bank details.
 

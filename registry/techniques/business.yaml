@@ -60,7 +60,7 @@
   problem: Sales go well, but nobody knows if money is left.
   how:
     - Add the costs that come every month, with your own pay.
-    - Subtract the cost of one sale from its price.
+    - Subtract the cost of one sale from its price without VAT or sales tax.
     - Divide the monthly costs by what is left.
     - Repeat with a price 10% lower and costs 10% higher.
   checks:
@@ -147,7 +147,8 @@
   problem: Things run out or go bad on the shelf.
   how:
     - Count what sells in a normal and in a strong week.
-    - Multiply by the delivery time and add a reserve for the strong week.
+    - 'Multiply normal weekly sales by the delivery time in weeks. Add a reserve: strong week minus normal week,
+      times the same number of weeks.'
     - Mark that amount on the shelf.
     - For fresh goods, note what was thrown away and what ran out each day.
   checks:

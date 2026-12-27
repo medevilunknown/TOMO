@@ -248,7 +248,7 @@ One saved order of effects that makes every voice recording sound alike.
 
 1. Order the steps: cleanup, high-pass filter, equalizer, compressor, de-esser, limiter.
 2. Set each one on a normal sentence, with small changes.
-3. Finish by measuring loudness and matching the target of the platform or client.
+3. Measure loudness, change the gain before the limiter to reach the target of the platform or client, then measure loudness and true peak again.
 4. Save the chain as a template and change only the input level next time.
 
 **Quality checks**

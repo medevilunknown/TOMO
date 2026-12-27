@@ -1127,7 +1127,8 @@
   how:
     - 'Order the steps: cleanup, high-pass filter, equalizer, compressor, de-esser, limiter.'
     - Set each one on a normal sentence, with small changes.
-    - Finish by measuring loudness and matching the target of the platform or client.
+    - Measure loudness, change the gain before the limiter to reach the target of the platform or client, then measure
+      loudness and true peak again.
     - Save the chain as a template and change only the input level next time.
   checks:
     - Two recordings from different days play one after the other without a jump.

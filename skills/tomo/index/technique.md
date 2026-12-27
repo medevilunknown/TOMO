@@ -135,7 +135,7 @@ development.debugging.memory-leak-hunt | Memory leak diagnosis | Compare memory 
 development.debugging.race-condition | Race condition | Two things happen in an order nobody planned. | happens only sometimes, random bug I cannot repeat, two users at the same time, works on second try
 development.embedded.sensor-smoothing | Sensor smoothing | Filtering trades response speed for noise reduction. | iot esp32 jitter readings
 development.frontend.interaction-performance | Interaction performance | Keep the main thread free so taps get a quick response. | website lag when clicking, inp, page freezes, react slow render
-development.learning.browser-rendering | Critical rendering path | HTML and CSS become trees, then sizes, then pixels, then layers. | what happens when a page loads, how does the browser show things, reflow and repaint
+development.learning.browser-rendering | Critical rendering path | HTML and CSS become trees, then sizes and positions, then painted layers that are combined into the picture. | what happens when a page loads, how does the browser show things, reflow and repaint
 development.learning.learn-by-rebuilding | Learning by rebuilding | Rebuild a tiny version of a thing you use, then compare. | learn programming by doing, stop watching tutorials, understand how it works inside
 development.observability.structured-logging | Structured logging | Write logs as fields so they can be searched and counted. | better logs, debug production, log json, trace request
 development.performance.list-virtualization | List virtualization | Only visible rows and a buffer need active views. | my app is slow when opening long lists, long list lag, flatlist slow, infinite feed slow

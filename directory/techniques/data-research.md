@@ -118,7 +118,7 @@ Never change the original, and write each correction as a repeatable step.
 **Quality checks**
 
 - Running all steps on the original gives the same result.
-- Rows in equal rows kept plus rows set aside.
+- Rows in equal rows kept, plus rows set aside, plus rows removed or merged as duplicates.
 
 <sub>`data-research.data-science.cleaning-log` · Unverified</sub>
 
@@ -188,7 +188,7 @@ Let software read, but let checks and people decide about doubtful cells.
 **How**
 
 1. Photograph or scan flat, in even light, and keep the originals.
-2. Straighten pages and cut them into columns before reading.
+2. In copies of the image files, straighten the pages and crop them into columns. Never cut or force flat the originals.
 3. Try 20 pages by hand first, so that you can measure errors.
 4. Store the reading, its certainty and a link to the picture for each cell.
 5. Send low certainty, impossible values and wrong column totals to a person.
@@ -329,7 +329,7 @@ Read a sample, write clear rules for themes, then let two people check each othe
 
 1. Read 100 to 200 random answers and draft themes with a rule and an example.
 2. Let two people sort the same 50 and discuss the differences.
-3. Use a model for the rest, and allow 'none of these'.
+3. Remove names and personal details. Then use a model that your privacy rules allow for the rest, with 'none of these' as an option.
 4. Check a random sample of each theme by hand.
 
 **Quality checks**

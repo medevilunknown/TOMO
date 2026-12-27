@@ -257,7 +257,8 @@
   problem: Customers receive false mail that seems to come from you.
   how:
     - List every service that sends mail for you.
-    - Publish SPF and turn on DKIM for each of them.
+    - Publish one single SPF record that covers all of them, with at most 10 lookups, and turn on DKIM with your
+      own domain for each.
     - Start DMARC with p=none and read the reports for a few weeks.
     - Move to quarantine, then reject, when real mail passes.
     - Warn customers how you never ask for payment.
@@ -278,11 +279,14 @@
     - hacked instagram
   problem: Someone else is in an account, and each minute counts.
   how:
-    - Use a clean device.
-    - Secure the email account first, because it can reset the others.
-    - Change the password, end all sessions, and check recovery data, forwarding rules and connected apps.
+    - If money or bank details are involved, call the bank now on its official number. Use a clean device for everything
+      else.
+    - Secure the email account first, because it can reset the others. If you are locked out, use the official recovery
+      page and ignore strangers who offer help.
+    - Take a picture of unknown sessions, rules and apps, then change the password, end all sessions and remove
+      them. Check the recovery data too.
     - Turn on a second factor that is not a text message where possible.
-    - Save pictures and times, tell contacts and, for money, call the bank.
+    - Write down the times and tell your contacts.
   checks:
     - No unknown session, rule, app or recovery address is left.
   verification_status: unverified
@@ -345,7 +349,8 @@
   how:
     - Give everyone a password manager and unique passwords.
     - Turn on a second factor for email, bank and admin accounts first.
-    - Turn on automatic updates and disk encryption.
+    - First store the disk recovery key, the recovery method of the password manager and the backup codes safely
+      away from the device. Then turn on automatic updates and disk encryption.
     - Keep a backup that is not always connected, and restore one file.
     - Agree on a call back for each change of bank details.
   checks:

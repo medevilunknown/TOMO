@@ -90,7 +90,7 @@ Decide once for each message: answer, plan, hand over or delete.
 
 **How**
 
-1. Archive everything older than a month. Search will find it.
+1. Scan mail older than a month for open deadlines, bills and promises, put those on the task list, then archive the rest.
 2. Look at mail at set times.
 3. Answer what takes two minutes, and put the rest on the task list.
 4. Send newsletters to a folder with a rule, or leave them.
@@ -246,7 +246,7 @@ One list, few rules and an easy way back after weeks away.
 1. Use one place for everything and one-tap adding from the phone.
 2. Keep only a short Today list, with three things at most.
 3. Turn off streaks, badges and overdue marks.
-4. Write a five-minute restart: move everything old to 'Later', pick three.
+4. Write a five-minute restart: put everything with a real deadline in the calendar with a reminder, move the rest to 'Later', pick three.
 5. Tie it to something that already happens every day.
 
 **Quality checks**

@@ -40,7 +40,8 @@
     - Use one place for everything and one-tap adding from the phone.
     - Keep only a short Today list, with three things at most.
     - Turn off streaks, badges and overdue marks.
-    - 'Write a five-minute restart: move everything old to ''Later'', pick three.'
+    - 'Write a five-minute restart: put everything with a real deadline in the calendar with a reminder, move the
+      rest to ''Later'', pick three.'
     - Tie it to something that already happens every day.
   checks:
     - After two weeks away, the restart takes five minutes.
@@ -228,7 +229,8 @@
     - inbox out of control
   problem: The inbox is also the task list, and things get lost.
   how:
-    - Archive everything older than a month. Search will find it.
+    - Scan mail older than a month for open deadlines, bills and promises, put those on the task list, then archive
+      the rest.
     - Look at mail at set times.
     - Answer what takes two minutes, and put the rest on the task list.
     - Send newsletters to a folder with a rule, or leave them.

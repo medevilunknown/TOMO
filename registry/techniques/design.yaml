@@ -701,7 +701,8 @@
     - Remove each field that nobody uses.
     - Use one column, visible labels and the right keyboard on phones.
     - Check a field when the person leaves it, and say how to fix it.
-    - Keep the answers after an error or a lost connection.
+    - Keep the answers after an error or a lost connection, but never store passwords, card numbers or security
+      codes this way.
   checks:
     - Finish it on a phone with one hand and with the keyboard only.
     - Count where people stop, before and after.

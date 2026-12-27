@@ -208,7 +208,7 @@ Ask less, explain errors next to the field and never lose what was typed.
 1. Remove each field that nobody uses.
 2. Use one column, visible labels and the right keyboard on phones.
 3. Check a field when the person leaves it, and say how to fix it.
-4. Keep the answers after an error or a lost connection.
+4. Keep the answers after an error or a lost connection, but never store passwords, card numbers or security codes this way.
 
 **Quality checks**
 
