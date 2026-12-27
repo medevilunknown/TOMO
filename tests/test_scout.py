@@ -115,6 +115,13 @@ class Freshness(unittest.TestCase):
         with mock.patch.object(net, "fetch", side_effect=fake):
             self.assertEqual({r["ids"][0]: r["state"] for r in freshness.check(self.ROWS)}, {"a": "ok", "b": "broken", "c": "could not check", "d": "quote missing"})
 
+    def test_hub_licenses_keep_their_exact_name(self):
+        for card, tags, want in (({"license": "other", "license_name": "flux-1-dev-non-commercial-license"}, ["license:other"], "flux-1-dev-non-commercial-license"),
+                                 ({"license": ["cc-by-sa-3.0", "gfdl"]}, ["license:cc-by-sa-3.0", "license:gfdl"], "cc-by-sa-3.0, gfdl"),
+                                 ({"license": "other"}, ["license:other"], "other"), ({"license": "mit"}, [], "mit"),
+                                 (None, ["license:apache-2.0"], "apache-2.0"), (None, None, "unknown")):
+            self.assertEqual(freshness.hub_license({"cardData": card, "tags": tags}), want)
+
     def test_refresh_reports_and_keeps_old_facts(self):
         with tempfile.TemporaryDirectory() as d:
             folder = Path(d) / "registry" / "evidence"

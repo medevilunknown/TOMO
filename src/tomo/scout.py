@@ -240,7 +240,8 @@ def from_form(raw):
     if not {"name", "what does it help with?"} <= set(parts):
         return None
     get = lambda k: "" if parts.get(k, "") in ("", "_No response_") else parts[k]
-    return {"title": get("name"), "description": get("what does it help with?"), "text": "\n".join(parts.values()), "creator": get("creator") or None, "source": "Community submission",
+    phrases = [w.strip(" -*\"'") for w in re.split(r"[\n,;]", get("what would someone type to find it?"))]
+    return {"aliases": [w[:100] for w in phrases if len(w) > 2][:12], "title": get("name"), "description": get("what does it help with?"), "text": "\n".join(parts.values()), "creator": get("creator") or None, "source": "Community submission",
             "facts": {"url": get("link") or None, "license": get("license") or "unknown"}, "submission": True}
 
 
@@ -339,7 +340,7 @@ def run(value, index, url=None, save=True):
     facts = {k: v for k, v in data["facts"].items() if v not in (None, "", [])}
     prefix = {"model": "model", "dataset": "dataset", "research-paper": "paper", "technique": category + ".community"}.get(rtype, "project")
     draft = {"id": "%s.%s" % (prefix, slug(data["title"])), "type": rtype, "name": data["title"][:80], "summary": (data.get("description") or "")[:200], "category": category,
-             "subcategory": "community", "aliases": [], "verification_status": "community-submitted"}
+             "subcategory": "community", "aliases": sorted(set(data.get("aliases") or [])), "verification_status": "community-submitted"}
     draft.update({k: facts[k] for k in ("repo", "hub_id", "license") if k in facts})
     if data.get("creator"):
         draft["creator"] = data["creator"][:200]
@@ -349,7 +350,7 @@ def run(value, index, url=None, save=True):
             draft["sources"] = [{"url": facts["url"], "title": data["title"][:200]}]
     if known:
         draft["relations"] = {"related_to": known[:4]}
-    todo = ["Write the summary in your own words" if not draft["summary"] else "Rewrite the summary in your own words", "Add three phrases that people would really type to 'aliases'",
+    todo = ["Write the summary in your own words" if not draft["summary"] else "Rewrite the summary in your own words", "Check the phrases in 'aliases'" if data.get("aliases") else "Add three phrases that people would really type to 'aliases'",
             "Confirm the type and category. They are guesses"]
     if facts.get("license", "unknown") == "unknown":
         todo.append("Find the license, or keep it as unknown")

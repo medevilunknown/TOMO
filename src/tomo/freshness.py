@@ -51,11 +51,25 @@ def merge_github(old, d):
     return new
 
 
+# Only these fields. The full answer lists every file and can be many megabytes.
+HUB_FIELDS = "?" + "&".join("expand[]=" + f for f in ("cardData", "tags", "gated", "sha", "lastModified"))
+
+
+def hub_license(d):
+    """The most exact name. Cards often say 'other' and give the real name in license_name."""
+    card = d.get("cardData") if isinstance(d.get("cardData"), dict) else {}
+    named = card.get("license") or [t.split(":", 1)[1] for t in d.get("tags") or [] if t.startswith("license:")]
+    names = [str(x) for x in (named if isinstance(named, list) else [named])]
+    if names == ["other"] and card.get("license_name"):
+        names = [str(card["license_name"])]
+    return ", ".join(names)[:80] or "unknown"
+
+
 def hub_facts(items):
     def one(item):
         hub_id, kind = item
         try:
-            return hub_id, net.get_json("https://huggingface.co/api/%s/%s" % (kind, quote(hub_id))), None
+            return hub_id, net.get_json("https://huggingface.co/api/%s/%s%s" % (kind, quote(hub_id), HUB_FIELDS)), None
         except net.NetError as e:
             return hub_id, None, str(e)
     with ThreadPoolExecutor(6) as pool:
@@ -63,8 +77,7 @@ def hub_facts(items):
 
 
 def merge_hub(old, d):
-    tags = d.get("tags") or []
-    new = dict(old, license=next((t.split(":", 1)[1] for t in tags if t.startswith("license:")), "unknown"), gated=d.get("gated") or False, last_modified=(d.get("lastModified") or "")[:10], checked=today())
+    new = dict(old, license=hub_license(d), gated=d.get("gated") or False, last_modified=(d.get("lastModified") or "")[:10], checked=today())
     if d.get("sha"):
         new["revision"] = d["sha"]
     return new
