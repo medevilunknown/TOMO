@@ -896,6 +896,7 @@
     - store locations in database
     - find places nearby
     - distance between two places
+    - shops nearby
     - shops within a distance
     - spatial database
   repo: postgis/postgis

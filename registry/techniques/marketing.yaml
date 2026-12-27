@@ -99,7 +99,7 @@
 
 - id: marketing.email.clicks-in-a-newsletter
   type: technique
-  name: From opened to clicked
+  name: Click-to-open rate
   summary: One reader, one reason, one clear link.
   category: marketing
   subcategory: email
@@ -122,7 +122,7 @@
 
 - id: marketing.email.win-back-readers
   type: technique
-  name: A list that stopped reading
+  name: Re-engagement campaign
   summary: Clean the list, say what changed and let people choose less.
   category: marketing
   subcategory: email
@@ -142,7 +142,7 @@
 
 - id: marketing.analytics.ad-incrementality
   type: technique
-  name: Did the ads cause the sales?
+  name: Ad incrementality
   summary: Compare with what would have happened without the ads.
   category: marketing
   subcategory: analytics
@@ -165,7 +165,7 @@
 
 - id: marketing.search.visible-in-ai-answers
   type: technique
-  name: Being named by AI assistants
+  name: Generative engine optimization
   summary: Assistants repeat what clear, trusted pages say about you.
   category: marketing
   subcategory: search
@@ -187,14 +187,14 @@
 
 - id: marketing.search.local-listing
   type: technique
-  name: Being found nearby
+  name: Local SEO
   summary: A complete map entry with real pictures and answers brings more than a new website.
   category: marketing
   subcategory: search
   aliases:
     - show up on google maps
     - local customers cannot find me
-    - small shop online
+    - my business is not on the map
   problem: People nearby search and find others.
   how:
     - Claim the entry on the common map services.
@@ -207,7 +207,7 @@
 
 - id: marketing.search.search-intent
   type: technique
-  name: Writing for what people search
+  name: Search intent
   summary: Look at what the results answer, and answer it better.
   category: marketing
   subcategory: search
@@ -228,7 +228,7 @@
 
 - id: marketing.launch.small-campaign-test
   type: technique
-  name: Testing a campaign with little money
+  name: Campaign pilot
   summary: Write what result would stop it before you spend.
   category: marketing
   subcategory: launch
@@ -248,7 +248,7 @@
 
 - id: marketing.launch.honest-testimonials
   type: technique
-  name: Asking for testimonials
+  name: Customer testimonials
   summary: Ask about the doubt before, the result and the surprise.
   category: marketing
   subcategory: launch

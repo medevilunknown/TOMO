@@ -71,7 +71,7 @@ Raise one demand at a time and give rest after peaks.
 
 <a id="gaming-balance-dominant-strategy"></a>
 
-### Breaking a dominant strategy
+### Dominant strategy
 
 When one choice always wins, make others attractive before you weaken it.
 
@@ -94,7 +94,7 @@ When one choice always wins, make others attractive before you weaken it.
 
 <a id="gaming-balance-telemetry-questions"></a>
 
-### Reading play data
+### Gameplay telemetry
 
 Start with a question, then compare choices with results for the same kind of player.
 
@@ -156,7 +156,7 @@ Related to: [Playtesting](gaming.md#gaming-design-playtesting)
 
 <a id="gaming-design-first-ten-minutes"></a>
 
-### Teaching without a tutorial wall
+### Player onboarding
 
 Let players learn by doing one safe thing at a time.
 
@@ -2031,7 +2031,7 @@ Related to: [Frame budget](gaming.md#gaming-optimization-frame-budget), [Impact 
 
 <a id="gaming-physics-fast-object-collision"></a>
 
-### Fast objects passing through walls
+### Collision tunneling
 
 A fast object can be before a thin wall in one step and behind it in the next. This is called tunneling.
 
@@ -2052,7 +2052,7 @@ A fast object can be before a thin wall in one step and behind it in the next. T
 
 <a id="gaming-physics-fixed-timestep"></a>
 
-### Fixed physics timestep
+### Fixed timestep
 
 Physics advances in equal steps, however fast the pictures are drawn.
 

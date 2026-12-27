@@ -1092,7 +1092,7 @@
 
 - id: creative.audio.recording-cleanup
   type: technique
-  name: Cleaning up a bad recording
+  name: Audio restoration
   summary: Remove hum, noise and echo in small steps, in the right order.
   category: creative
   subcategory: audio
@@ -1136,7 +1136,7 @@
 
 - id: creative.audio.room-treatment
   type: technique
-  name: Treating a small recording room
+  name: Acoustic treatment
   summary: Soft, thick material near the voice does more than an expensive microphone.
   category: creative
   subcategory: audio
@@ -1157,7 +1157,7 @@
 
 - id: creative.writing.scene-goal-and-conflict
   type: technique
-  name: Goal and conflict in each scene
+  name: Scene conflict
   summary: Each scene needs someone who wants something now and someone or something in the way.
   category: creative
   subcategory: writing
@@ -1179,7 +1179,7 @@
 
 - id: creative.writing.midpoint-turn
   type: technique
-  name: Midpoint turn
+  name: Midpoint reversal
   summary: Something in the middle changes what the story is about, so the second half is not more of the same.
   category: creative
   subcategory: writing
@@ -1200,7 +1200,7 @@
 
 - id: creative.writing.subtext-in-dialogue
   type: technique
-  name: Subtext in dialogue
+  name: Subtext
   summary: People talk about one thing while they want another.
   category: creative
   subcategory: writing
@@ -1240,7 +1240,7 @@
 
 - id: creative.writing.picture-book-plan
   type: technique
-  name: Page plan for an illustrated story
+  name: Picture book storyboard
   summary: Plan words and pictures together, one spread at a time, before drawing.
   category: creative
   subcategory: writing
@@ -1260,7 +1260,7 @@
 
 - id: creative.photography.phone-photo-series
   type: technique
-  name: A photo series with only a phone
+  name: Smartphone photo series
   summary: One place, one light and a short list make many pictures that belong together.
   category: creative
   subcategory: photography

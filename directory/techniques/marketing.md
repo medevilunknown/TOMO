@@ -12,7 +12,7 @@
 
 <a id="marketing-analytics-ad-incrementality"></a>
 
-### Did the ads cause the sales?
+### Ad incrementality
 
 Compare with what would have happened without the ads.
 
@@ -119,7 +119,7 @@ Describe how you sound with pairs of do and do not.
 
 <a id="marketing-email-clicks-in-a-newsletter"></a>
 
-### From opened to clicked
+### Click-to-open rate
 
 One reader, one reason, one clear link.
 
@@ -143,7 +143,7 @@ One reader, one reason, one clear link.
 
 <a id="marketing-email-win-back-readers"></a>
 
-### A list that stopped reading
+### Re-engagement campaign
 
 Clean the list, say what changed and let people choose less.
 
@@ -168,7 +168,7 @@ Clean the list, say what changed and let people choose less.
 
 <a id="marketing-launch-honest-testimonials"></a>
 
-### Asking for testimonials
+### Customer testimonials
 
 Ask about the doubt before, the result and the surprise.
 
@@ -217,7 +217,7 @@ Related to: [Review mining](development.md#development-quality-review-mining)
 
 <a id="marketing-launch-small-campaign-test"></a>
 
-### Testing a campaign with little money
+### Campaign pilot
 
 Write what result would stop it before you spend.
 
@@ -242,7 +242,7 @@ Write what result would stop it before you spend.
 
 <a id="marketing-search-local-listing"></a>
 
-### Being found nearby
+### Local SEO
 
 A complete map entry with real pictures and answers brings more than a new website.
 
@@ -263,7 +263,7 @@ A complete map entry with real pictures and answers brings more than a new websi
 
 <a id="marketing-search-search-intent"></a>
 
-### Writing for what people search
+### Search intent
 
 Look at what the results answer, and answer it better.
 
@@ -285,7 +285,7 @@ Look at what the results answer, and answer it better.
 
 <a id="marketing-search-visible-in-ai-answers"></a>
 
-### Being named by AI assistants
+### Generative engine optimization
 
 Assistants repeat what clear, trusted pages say about you.
 

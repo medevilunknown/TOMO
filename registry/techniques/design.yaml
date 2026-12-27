@@ -543,7 +543,7 @@
 
 - id: design.graphic.icon-family
   type: technique
-  name: An icon family
+  name: Icon system
   summary: Shared rules for grid, line, corner and detail make separate icons look related.
   category: design
   subcategory: graphic
@@ -564,7 +564,7 @@
 
 - id: design.graphic.symbol-comprehension-test
   type: technique
-  name: Testing whether signs are understood
+  name: Symbol comprehension testing
   summary: Show a symbol without words and ask what it means and what people would do.
   category: design
   subcategory: graphic
@@ -585,7 +585,7 @@
 
 - id: design.graphic.print-preparation
   type: technique
-  name: Preparing a file for print
+  name: Prepress
   summary: Size, bleed, resolution and colour must match what the printer asks for.
   category: design
   subcategory: graphic
@@ -605,7 +605,7 @@
 
 - id: design.graphic.brand-basics
   type: technique
-  name: A small brand kit
+  name: Brand kit
   summary: One page with logo use, colours, type, picture style and words.
   category: design
   subcategory: graphic
@@ -625,7 +625,7 @@
 
 - id: design.presentation.slide-story
   type: technique
-  name: A slide deck that makes one argument
+  name: Presentation storyline
   summary: Each title states a conclusion, and the titles alone tell the story.
   category: design
   subcategory: presentation
@@ -647,7 +647,7 @@
 
 - id: design.research.five-person-usability-test
   type: technique
-  name: A small usability test
+  name: Usability testing
   summary: Watch five people try real tasks and stay silent.
   category: design
   subcategory: research
@@ -688,7 +688,7 @@
 
 - id: design.interaction.form-design
   type: technique
-  name: Forms people finish
+  name: Form usability
   summary: Ask less, explain errors next to the field and never lose what was typed.
   category: design
   subcategory: interaction

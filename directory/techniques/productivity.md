@@ -12,7 +12,7 @@
 
 <a id="productivity-automation-automate-with-what-you-have"></a>
 
-### Automating office work without installing anything
+### Built-in office automation
 
 Use the functions that are already in your office programs.
 
@@ -36,7 +36,7 @@ Use the functions that are already in your office programs.
 
 <a id="productivity-automation-automation-worth-it"></a>
 
-### Is it worth automating?
+### Automation payback
 
 Compare the time saved with building, upkeep and the harm of a silent mistake.
 
@@ -61,7 +61,7 @@ Compare the time saved with building, upkeep and the harm of a silent mistake.
 
 <a id="productivity-communication-delegate-with-outcome"></a>
 
-### Handing over work
+### Outcome-based delegation
 
 Give the result, the limits and the check-in time, not the steps.
 
@@ -82,7 +82,7 @@ Give the result, the limits and the check-in time, not the steps.
 
 <a id="productivity-communication-email-triage"></a>
 
-### Getting an inbox under control
+### Email triage
 
 Decide once for each message: answer, plan, hand over or delete.
 
@@ -107,7 +107,7 @@ Decide once for each message: answer, plan, hand over or delete.
 
 <a id="productivity-meetings-async-update"></a>
 
-### Written updates instead of status meetings
+### Asynchronous status update
 
 A short text on a fixed day answers the questions before they are asked.
 
@@ -128,7 +128,7 @@ A short text on a fixed day answers the questions before they are asked.
 
 <a id="productivity-meetings-meeting-audit"></a>
 
-### Cutting meetings for good
+### Meeting audit
 
 Remove the reason for a meeting, not only the meeting.
 
@@ -186,7 +186,7 @@ Sources: [obsidian.md](https://obsidian.md/)
 
 <a id="productivity-notes-filing-by-use"></a>
 
-### Filing by next use
+### Digital filing
 
 Put things where you will look for them, with a date first in the name.
 
@@ -207,7 +207,7 @@ Put things where you will look for them, with a date first in the name.
 
 <a id="productivity-notes-leave-a-notes-app"></a>
 
-### Moving notes out of an app
+### Notes migration
 
 Export to plain files, move in small steps and check links and attachments.
 
@@ -235,7 +235,7 @@ Export to plain files, move in small steps and check links and attachments.
 
 <a id="productivity-planning-forgiving-task-system"></a>
 
-### A task system that survives neglect
+### Low-friction task system
 
 One list, few rules and an easy way back after weeks away.
 
@@ -258,7 +258,7 @@ One list, few rules and an easy way back after weeks away.
 
 <a id="productivity-planning-prioritize-by-cost-of-delay"></a>
 
-### What to do first
+### Cost of delay
 
 Ask what gets worse if it waits, and how long it takes.
 

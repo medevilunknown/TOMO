@@ -12,7 +12,7 @@
 
 <a id="security-practice-account-takeover-first-hour"></a>
 
-### First hour after an account was taken over
+### Account takeover recovery
 
 Cut off access, save evidence and warn others, in that order.
 
@@ -60,7 +60,7 @@ Related to: [Launch rehearsal](development.md#development-quality-launch-rehears
 
 <a id="security-practice-binary-exploitation-path"></a>
 
-### First steps in binary exploitation
+### Binary exploitation basics
 
 Learn memory and the debugger before the tricks.
 
@@ -114,7 +114,7 @@ Sources: [OWASP vulnerable dependencies](https://cheatsheetseries.owasp.org/chea
 
 <a id="security-practice-email-sender-protection"></a>
 
-### Stop others from sending mail in your name
+### Email authentication
 
 SPF, DKIM and DMARC let receivers reject false mail from your domain.
 
@@ -230,7 +230,7 @@ Sources: [OWASP password storage](https://cheatsheetseries.owasp.org/cheatsheets
 
 <a id="security-practice-personal-security-basics"></a>
 
-### Security basics for a small group
+### Security hygiene
 
 A password manager, a second factor, updates and backups stop most common trouble.
 
@@ -253,7 +253,7 @@ A password manager, a second factor, updates and backups stop most common troubl
 
 <a id="security-practice-safe-hacking-practice"></a>
 
-### Learning security legally
+### Legal security practice
 
 Practise only on systems made for it or with written permission.
 
@@ -308,7 +308,7 @@ Sources: [OWASP secrets management](https://cheatsheetseries.owasp.org/cheatshee
 
 <a id="security-practice-threat-model"></a>
 
-### Threat model in an hour
+### Threat modeling
 
 Ask what you protect, from whom, how they would get in and what you do about it.
 

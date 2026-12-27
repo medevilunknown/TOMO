@@ -266,7 +266,7 @@ project.planning-with-files | Planning with files | Skill that keeps the goal, d
 project.platformio | PlatformIO | Builds, tests and uploads code for many boards, with fixed library versions. | embedded development, program a microcontroller, arduino in vscode
 project.plausible-analytics | Plausible Analytics | Lightweight web analytics. | simple website stats
 project.polar-billing | Polar | Payment platform for software that sells as the merchant of record and handles sales tax. | sell software online, merchant of record, sell digital products
-project.postgis | PostGIS | Adds places, distances and areas to PostgreSQL. | store locations in database, find places nearby, distance between two places, shops within a distance
+project.postgis | PostGIS | Adds places, distances and areas to PostgreSQL. | store locations in database, find places nearby, distance between two places, shops nearby
 project.postgres | PostgreSQL | Mirror of the PostgreSQL database source. | postgresql, relational database
 project.posthog | posthog | Product analytics, feature flags and session replay. | track users, retention, activation
 project.processing4 | processing4 | Environment for learning to code through visual art. | processing sketch

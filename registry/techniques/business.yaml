@@ -25,7 +25,7 @@
 
 - id: business.finance.cash-flow-forecast
   type: technique
-  name: A cash forecast you can defend
+  name: Cash flow forecast
   summary: Build it from things you can count, and show a normal, bad and very bad case.
   category: business
   subcategory: finance
@@ -49,7 +49,7 @@
 
 - id: business.finance.break-even
   type: technique
-  name: Break-even point
+  name: Break-even analysis
   summary: How many sales pay all costs.
   category: business
   subcategory: finance
@@ -69,7 +69,7 @@
 
 - id: business.finance.getting-paid-on-time
   type: technique
-  name: Getting invoices paid
+  name: Accounts receivable
   summary: Clear terms, fast invoices and a fixed order of reminders.
   category: business
   subcategory: finance
@@ -89,7 +89,7 @@
 
 - id: business.operations.simple-customer-ledger
   type: technique
-  name: One ledger for repeat customers
+  name: Subscription ledger
   summary: One row for each customer and day settles what was delivered, paused and paid.
   category: business
   subcategory: operations
@@ -112,7 +112,7 @@
 
 - id: business.operations.lending-and-stock-tracker
   type: technique
-  name: Tracking things that go out and come back
+  name: Rental asset tracking
   summary: Give each item its own number and one current state, and block dates before promising.
   category: business
   subcategory: operations
@@ -136,7 +136,7 @@
 
 - id: business.operations.reorder-point
   type: technique
-  name: When to order again
+  name: Reorder point
   summary: Order when stock falls to what you sell during delivery plus a reserve.
   category: business
   subcategory: operations
@@ -156,7 +156,7 @@
 
 - id: business.operations.process-map
   type: technique
-  name: Drawing how work really flows
+  name: Process mapping
   summary: Follow one real order from start to end and mark waiting, double typing and mistakes.
   category: business
   subcategory: operations
@@ -177,7 +177,7 @@
 
 - id: business.operations.one-change-at-a-time
   type: technique
-  name: Modernizing a small firm step by step
+  name: Incremental modernization
   summary: Change the inside first and keep the door that customers use.
   category: business
   subcategory: operations
@@ -199,7 +199,7 @@
 
 - id: business.operations.standard-procedure
   type: technique
-  name: A work instruction people use
+  name: Standard operating procedure
   summary: One page, written by the person who does it, tested by someone new.
   category: business
   subcategory: operations
@@ -241,7 +241,7 @@
 
 - id: business.strategy.customer-choice
   type: technique
-  name: Choosing which customers to serve
+  name: Customer segmentation
   summary: Compare groups by need, money, reach and joy, and pick one to start.
   category: business
   subcategory: strategy
@@ -261,7 +261,7 @@
 
 - id: business.strategy.questions-for-a-contract
   type: technique
-  name: Reading a contract before signing
+  name: Contract review
   summary: Find money, duties, ending and risk, then take the open points to a lawyer.
   category: business
   subcategory: strategy

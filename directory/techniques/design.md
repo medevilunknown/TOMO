@@ -77,7 +77,7 @@ Related to: [Text contrast](design.md#design-accessibility-contrast)
 
 <a id="design-graphic-brand-basics"></a>
 
-### A small brand kit
+### Brand kit
 
 One page with logo use, colours, type, picture style and words.
 
@@ -98,7 +98,7 @@ One page with logo use, colours, type, picture style and words.
 
 <a id="design-graphic-icon-family"></a>
 
-### An icon family
+### Icon system
 
 Shared rules for grid, line, corner and detail make separate icons look related.
 
@@ -150,7 +150,7 @@ Sources: [inkscape.org](https://inkscape.org/)
 
 <a id="design-graphic-print-preparation"></a>
 
-### Preparing a file for print
+### Prepress
 
 Size, bleed, resolution and colour must match what the printer asks for.
 
@@ -171,7 +171,7 @@ Size, bleed, resolution and colour must match what the printer asks for.
 
 <a id="design-graphic-symbol-comprehension-test"></a>
 
-### Testing whether signs are understood
+### Symbol comprehension testing
 
 Show a symbol without words and ask what it means and what people would do.
 
@@ -197,7 +197,7 @@ Show a symbol without words and ask what it means and what people would do.
 
 <a id="design-interaction-form-design"></a>
 
-### Forms people finish
+### Form usability
 
 Ask less, explain errors next to the field and never lose what was typed.
 
@@ -521,7 +521,7 @@ Sources: [radix-ui.com](https://www.radix-ui.com/)
 
 <a id="design-presentation-slide-story"></a>
 
-### A slide deck that makes one argument
+### Presentation storyline
 
 Each title states a conclusion, and the titles alone tell the story.
 
@@ -568,7 +568,7 @@ Let people group and name the content, then build the menu from that.
 
 <a id="design-research-five-person-usability-test"></a>
 
-### A small usability test
+### Usability testing
 
 Watch five people try real tasks and stay silent.
 

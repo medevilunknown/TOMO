@@ -225,7 +225,7 @@
 
 - id: security.practice.threat-model
   type: technique
-  name: Threat model in an hour
+  name: Threat modeling
   summary: Ask what you protect, from whom, how they would get in and what you do about it.
   category: security
   subcategory: practice
@@ -246,7 +246,7 @@
 
 - id: security.practice.email-sender-protection
   type: technique
-  name: Stop others from sending mail in your name
+  name: Email authentication
   summary: SPF, DKIM and DMARC let receivers reject false mail from your domain.
   category: security
   subcategory: practice
@@ -268,7 +268,7 @@
 
 - id: security.practice.account-takeover-first-hour
   type: technique
-  name: First hour after an account was taken over
+  name: Account takeover recovery
   summary: Cut off access, save evidence and warn others, in that order.
   category: security
   subcategory: practice
@@ -289,7 +289,7 @@
 
 - id: security.practice.safe-hacking-practice
   type: technique
-  name: Learning security legally
+  name: Legal security practice
   summary: Practise only on systems made for it or with written permission.
   category: security
   subcategory: practice
@@ -312,7 +312,7 @@
 
 - id: security.practice.binary-exploitation-path
   type: technique
-  name: First steps in binary exploitation
+  name: Binary exploitation basics
   summary: Learn memory and the debugger before the tricks.
   category: security
   subcategory: practice
@@ -333,7 +333,7 @@
 
 - id: security.practice.personal-security-basics
   type: technique
-  name: Security basics for a small group
+  name: Security hygiene
   summary: A password manager, a second factor, updates and backups stop most common trouble.
   category: security
   subcategory: practice

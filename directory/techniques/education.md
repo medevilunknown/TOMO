@@ -12,7 +12,7 @@
 
 <a id="education-assessment-assessment-with-ai-around"></a>
 
-### Grading when AI can write the essay
+### Authentic assessment
 
 Grade thinking you can see: steps, choices and a short talk.
 
@@ -37,7 +37,7 @@ Grade thinking you can see: steps, choices and a short talk.
 
 <a id="education-assessment-clear-rubric"></a>
 
-### A rubric with few rows
+### Grading rubric
 
 Three to five things you look for, each with an example of good.
 
@@ -93,7 +93,7 @@ Sources: [apps.ankiweb.net](https://apps.ankiweb.net/)
 
 <a id="education-learning-study-plan"></a>
 
-### A study plan that holds
+### Study plan
 
 Work back from the date, test yourself and leave free days.
 
@@ -120,7 +120,7 @@ Work back from the date, test yourself and leave free days.
 
 <a id="education-planning-backward-design"></a>
 
-### Plan from the end
+### Backward design
 
 Decide what learners can do at the end and how you will see it, then plan lessons.
 
@@ -142,7 +142,7 @@ Decide what learners can do at the end and how you will see it, then plan lesson
 
 <a id="education-planning-hands-on-before-symbols"></a>
 
-### Objects, pictures, then symbols
+### Concrete, pictorial, abstract
 
 Learners handle a thing, draw it and only then write the formula.
 
@@ -163,7 +163,7 @@ Learners handle a thing, draw it and only then write the formula.
 
 <a id="education-planning-one-task-many-levels"></a>
 
-### One task for all levels
+### Low floor, high ceiling task
 
 Everyone starts the same activity, and it can go very deep.
 
@@ -190,7 +190,7 @@ Everyone starts the same activity, and it can go very deep.
 
 <a id="education-teaching-explain-with-analogy"></a>
 
-### Explaining something hard in simple words
+### Explanation by analogy
 
 One picture from daily life, and where it stops being true.
 
@@ -212,7 +212,7 @@ One picture from daily life, and where it stops being true.
 
 <a id="education-teaching-misconception-check"></a>
 
-### Finding the wrong idea
+### Diagnostic question
 
 A short question whose wrong answers show how someone thinks.
 
@@ -234,7 +234,7 @@ A short question whose wrong answers show how someone thinks.
 
 <a id="education-teaching-worked-examples"></a>
 
-### Worked examples that fade
+### Faded worked examples
 
 Show a full solution, then leave out more and more steps.
 
@@ -259,7 +259,7 @@ Show a full solution, then leave out more and more steps.
 
 <a id="education-tools-offline-learning-server"></a>
 
-### A learning library without internet
+### Offline learning server
 
 One small computer keeps the content and shares it over local WiFi.
 

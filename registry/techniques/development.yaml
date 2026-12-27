@@ -550,7 +550,7 @@
 
 - id: development.debugging.memory-leak-hunt
   type: technique
-  name: Finding a memory leak
+  name: Memory leak diagnosis
   summary: Compare memory at two moments under the same load and look at what only grows.
   category: development
   subcategory: debugging
@@ -573,7 +573,7 @@
 
 - id: development.debugging.bisect-the-change
   type: technique
-  name: Finding the change that broke it
+  name: Bisection
   summary: Halve the list of changes until one is left.
   category: development
   subcategory: debugging
@@ -614,7 +614,7 @@
 
 - id: development.reliability.private-pages-in-shared-cache
   type: technique
-  name: Private pages in a shared cache
+  name: Private cache control
   summary: A cache between server and visitor must never keep a page that belongs to one person.
   category: development
   subcategory: reliability
@@ -639,7 +639,7 @@
 
 - id: development.reliability.safe-database-change
   type: technique
-  name: Changing a database without downtime
+  name: Expand and contract migration
   summary: Add the new form, copy, switch, and only then remove the old one.
   category: development
   subcategory: reliability
@@ -660,7 +660,7 @@
 
 - id: development.reliability.incident-response
   type: technique
-  name: Handling an outage
+  name: Incident response
   summary: Stop the damage first, find the cause second and learn without blame.
   category: development
   subcategory: reliability
@@ -681,7 +681,7 @@
 
 - id: development.learning.browser-rendering
   type: technique
-  name: How a browser draws a page
+  name: Critical rendering path
   summary: HTML and CSS become trees, then sizes, then pixels, then layers.
   category: development
   subcategory: learning
@@ -702,7 +702,7 @@
 
 - id: development.learning.learn-by-rebuilding
   type: technique
-  name: Learning by rebuilding something small
+  name: Learning by rebuilding
   summary: Rebuild a tiny version of a thing you use, then compare.
   category: development
   subcategory: learning
@@ -722,7 +722,7 @@
 
 - id: development.planning.buy-or-build
   type: technique
-  name: Buy, adapt or build
+  name: Build versus buy
   summary: Compare the full cost over three years, not the first month.
   category: development
   subcategory: planning

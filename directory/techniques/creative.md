@@ -163,7 +163,7 @@ Set a healthy level at every step, from microphone to export, so nothing hisses 
 
 <a id="creative-audio-recording-cleanup"></a>
 
-### Cleaning up a bad recording
+### Audio restoration
 
 Remove hum, noise and echo in small steps, in the right order.
 
@@ -186,7 +186,7 @@ Remove hum, noise and echo in small steps, in the right order.
 
 <a id="creative-audio-room-treatment"></a>
 
-### Treating a small recording room
+### Acoustic treatment
 
 Soft, thick material near the voice does more than an expensive microphone.
 
@@ -854,7 +854,7 @@ Sources: [darktable.org](https://www.darktable.org/)
 
 <a id="creative-photography-phone-photo-series"></a>
 
-### A photo series with only a phone
+### Smartphone photo series
 
 One place, one light and a short list make many pictures that belong together.
 
@@ -1326,7 +1326,7 @@ Sources: [ffmpeg.org](https://ffmpeg.org/)
 
 <a id="creative-writing-midpoint-turn"></a>
 
-### Midpoint turn
+### Midpoint reversal
 
 Something in the middle changes what the story is about, so the second half is not more of the same.
 
@@ -1348,7 +1348,7 @@ Something in the middle changes what the story is about, so the second half is n
 
 <a id="creative-writing-picture-book-plan"></a>
 
-### Page plan for an illustrated story
+### Picture book storyboard
 
 Plan words and pictures together, one spread at a time, before drawing.
 
@@ -1369,7 +1369,7 @@ Plan words and pictures together, one spread at a time, before drawing.
 
 <a id="creative-writing-scene-goal-and-conflict"></a>
 
-### Goal and conflict in each scene
+### Scene conflict
 
 Each scene needs someone who wants something now and someone or something in the way.
 
@@ -1412,7 +1412,7 @@ Who wants what, what stands in the way and what is lost if they fail, in one sen
 
 <a id="creative-writing-subtext-in-dialogue"></a>
 
-### Subtext in dialogue
+### Subtext
 
 People talk about one thing while they want another.
 

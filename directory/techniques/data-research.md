@@ -12,7 +12,7 @@
 
 <a id="data-research-causality-ab-test-plan"></a>
 
-### Planning a fair A/B test
+### A/B test design
 
 Fix the measure, the size and the end date before you start.
 
@@ -33,7 +33,7 @@ Fix the measure, the size and the end date before you start.
 
 <a id="data-research-causality-before-and-after-with-season"></a>
 
-### Did the change work, or was it the season?
+### Interrupted time series
 
 Compare with the trend and with a similar group that did not change.
 
@@ -102,7 +102,7 @@ Subtract the change of a group without the measure from the change of the group 
 
 <a id="data-research-data-science-cleaning-log"></a>
 
-### Cleaning data without losing track
+### Reproducible data cleaning
 
 Never change the original, and write each correction as a repeatable step.
 
@@ -154,7 +154,7 @@ Sources: [scikit-learn.org](https://scikit-learn.org/)
 
 <a id="data-research-data-science-larger-than-memory"></a>
 
-### Data larger than memory on one computer
+### Out-of-core analytics
 
 Read only the needed columns and rows, straight from column files.
 
@@ -179,7 +179,7 @@ Read only the needed columns and rows, straight from column files.
 
 <a id="data-research-extraction-digitizing-handwritten-records"></a>
 
-### Digitizing handwritten records
+### Handwritten record digitization
 
 Let software read, but let checks and people decide about doubtful cells.
 
@@ -271,7 +271,7 @@ Sources: [zotero.org](https://www.zotero.org/)
 
 <a id="data-research-research-discovery-quick-literature-review"></a>
 
-### A quick literature review
+### Rapid literature review
 
 Search with written rules, so that others can repeat it.
 
@@ -297,7 +297,7 @@ Search with written rules, so that others can repeat it.
 
 <a id="data-research-statistics-choosing-a-test"></a>
 
-### Choosing a statistical test
+### Statistical test selection
 
 The question and the kind of data decide, not the name of the test.
 
@@ -319,7 +319,7 @@ The question and the kind of data decide, not the name of the test.
 
 <a id="data-research-statistics-coding-open-answers"></a>
 
-### Sorting open answers into themes
+### Thematic coding
 
 Read a sample, write clear rules for themes, then let two people check each other.
 
@@ -341,7 +341,7 @@ Read a sample, write clear rules for themes, then let two people check each othe
 
 <a id="data-research-statistics-survey-design"></a>
 
-### Questions that give usable answers
+### Survey design
 
 Ask about real behaviour, one thing at a time, and try it on five people.
 

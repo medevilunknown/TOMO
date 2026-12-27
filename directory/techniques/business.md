@@ -12,7 +12,7 @@
 
 <a id="business-finance-break-even"></a>
 
-### Break-even point
+### Break-even analysis
 
 How many sales pay all costs.
 
@@ -33,7 +33,7 @@ How many sales pay all costs.
 
 <a id="business-finance-cash-flow-forecast"></a>
 
-### A cash forecast you can defend
+### Cash flow forecast
 
 Build it from things you can count, and show a normal, bad and very bad case.
 
@@ -57,7 +57,7 @@ Build it from things you can count, and show a normal, bad and very bad case.
 
 <a id="business-finance-getting-paid-on-time"></a>
 
-### Getting invoices paid
+### Accounts receivable
 
 Clear terms, fast invoices and a fixed order of reminders.
 
@@ -112,7 +112,7 @@ Sources: [libreoffice.org](https://www.libreoffice.org/)
 
 <a id="business-operations-lending-and-stock-tracker"></a>
 
-### Tracking things that go out and come back
+### Rental asset tracking
 
 Give each item its own number and one current state, and block dates before promising.
 
@@ -136,7 +136,7 @@ Give each item its own number and one current state, and block dates before prom
 
 <a id="business-operations-one-change-at-a-time"></a>
 
-### Modernizing a small firm step by step
+### Incremental modernization
 
 Change the inside first and keep the door that customers use.
 
@@ -159,7 +159,7 @@ Change the inside first and keep the door that customers use.
 
 <a id="business-operations-process-map"></a>
 
-### Drawing how work really flows
+### Process mapping
 
 Follow one real order from start to end and mark waiting, double typing and mistakes.
 
@@ -181,7 +181,7 @@ Follow one real order from start to end and mark waiting, double typing and mist
 
 <a id="business-operations-reorder-point"></a>
 
-### When to order again
+### Reorder point
 
 Order when stock falls to what you sell during delivery plus a reserve.
 
@@ -202,7 +202,7 @@ Order when stock falls to what you sell during delivery plus a reserve.
 
 <a id="business-operations-simple-customer-ledger"></a>
 
-### One ledger for repeat customers
+### Subscription ledger
 
 One row for each customer and day settles what was delivered, paused and paid.
 
@@ -225,7 +225,7 @@ One row for each customer and day settles what was delivered, paused and paid.
 
 <a id="business-operations-standard-procedure"></a>
 
-### A work instruction people use
+### Standard operating procedure
 
 One page, written by the person who does it, tested by someone new.
 
@@ -277,7 +277,7 @@ Ask everyone the same questions and score before you talk about them.
 
 <a id="business-strategy-customer-choice"></a>
 
-### Choosing which customers to serve
+### Customer segmentation
 
 Compare groups by need, money, reach and joy, and pick one to start.
 
@@ -298,7 +298,7 @@ Compare groups by need, money, reach and joy, and pick one to start.
 
 <a id="business-strategy-questions-for-a-contract"></a>
 
-### Reading a contract before signing
+### Contract review
 
 Find money, duties, ending and risk, then take the open points to a lawyer.
 

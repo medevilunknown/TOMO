@@ -46,7 +46,7 @@ Related to: [Runtime profiling](development.md#development-quality-runtime-profi
 
 <a id="development-debugging-bisect-the-change"></a>
 
-### Finding the change that broke it
+### Bisection
 
 Halve the list of changes until one is left.
 
@@ -67,7 +67,7 @@ Halve the list of changes until one is left.
 
 <a id="development-debugging-memory-leak-hunt"></a>
 
-### Finding a memory leak
+### Memory leak diagnosis
 
 Compare memory at two moments under the same load and look at what only grows.
 
@@ -184,7 +184,7 @@ Sources: [web.dev on INP](https://web.dev/articles/inp)
 
 <a id="development-learning-browser-rendering"></a>
 
-### How a browser draws a page
+### Critical rendering path
 
 HTML and CSS become trees, then sizes, then pixels, then layers.
 
@@ -206,7 +206,7 @@ HTML and CSS become trees, then sizes, then pixels, then layers.
 
 <a id="development-learning-learn-by-rebuilding"></a>
 
-### Learning by rebuilding something small
+### Learning by rebuilding
 
 Rebuild a tiny version of a thing you use, then compare.
 
@@ -310,7 +310,7 @@ Sources: [docs.flutter.dev](https://docs.flutter.dev/perf)
 
 <a id="development-planning-buy-or-build"></a>
 
-### Buy, adapt or build
+### Build versus buy
 
 Compare the full cost over three years, not the first month.
 
@@ -716,7 +716,7 @@ Sources: [docs.n8n.io](https://docs.n8n.io/)
 
 <a id="development-reliability-incident-response"></a>
 
-### Handling an outage
+### Incident response
 
 Stop the damage first, find the cause second and learn without blame.
 
@@ -738,7 +738,7 @@ Stop the damage first, find the cause second and learn without blame.
 
 <a id="development-reliability-private-pages-in-shared-cache"></a>
 
-### Private pages in a shared cache
+### Private cache control
 
 A cache between server and visitor must never keep a page that belongs to one person.
 
@@ -794,7 +794,7 @@ Related to: [Idempotency](development.md#development-reliability-idempotency)
 
 <a id="development-reliability-safe-database-change"></a>
 
-### Changing a database without downtime
+### Expand and contract migration
 
 Add the new form, copy, switch, and only then remove the old one.
 

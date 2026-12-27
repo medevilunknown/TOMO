@@ -111,7 +111,7 @@
 
 - id: data-research.causality.before-and-after-with-season
   type: technique
-  name: Did the change work, or was it the season?
+  name: Interrupted time series
   summary: Compare with the trend and with a similar group that did not change.
   category: data-research
   subcategory: causality
@@ -174,7 +174,7 @@
 
 - id: data-research.causality.ab-test-plan
   type: technique
-  name: Planning a fair A/B test
+  name: A/B test design
   summary: Fix the measure, the size and the end date before you start.
   category: data-research
   subcategory: causality
@@ -194,7 +194,7 @@
 
 - id: data-research.statistics.choosing-a-test
   type: technique
-  name: Choosing a statistical test
+  name: Statistical test selection
   summary: The question and the kind of data decide, not the name of the test.
   category: data-research
   subcategory: statistics
@@ -216,7 +216,7 @@
 
 - id: data-research.statistics.survey-design
   type: technique
-  name: Questions that give usable answers
+  name: Survey design
   summary: Ask about real behaviour, one thing at a time, and try it on five people.
   category: data-research
   subcategory: statistics
@@ -238,7 +238,7 @@
 
 - id: data-research.statistics.coding-open-answers
   type: technique
-  name: Sorting open answers into themes
+  name: Thematic coding
   summary: Read a sample, write clear rules for themes, then let two people check each other.
   category: data-research
   subcategory: statistics
@@ -259,7 +259,7 @@
 
 - id: data-research.data-science.larger-than-memory
   type: technique
-  name: Data larger than memory on one computer
+  name: Out-of-core analytics
   summary: Read only the needed columns and rows, straight from column files.
   category: data-research
   subcategory: data-science
@@ -280,7 +280,7 @@
 
 - id: data-research.data-science.cleaning-log
   type: technique
-  name: Cleaning data without losing track
+  name: Reproducible data cleaning
   summary: Never change the original, and write each correction as a repeatable step.
   category: data-research
   subcategory: data-science
@@ -301,7 +301,7 @@
 
 - id: data-research.extraction.digitizing-handwritten-records
   type: technique
-  name: Digitizing handwritten records
+  name: Handwritten record digitization
   summary: Let software read, but let checks and people decide about doubtful cells.
   category: data-research
   subcategory: extraction
@@ -325,7 +325,7 @@
 
 - id: data-research.research-discovery.quick-literature-review
   type: technique
-  name: A quick literature review
+  name: Rapid literature review
   summary: Search with written rules, so that others can repeat it.
   category: data-research
   subcategory: research-discovery

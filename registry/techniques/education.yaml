@@ -26,14 +26,14 @@
 
 - id: education.planning.backward-design
   type: technique
-  name: Plan from the end
+  name: Backward design
   summary: Decide what learners can do at the end and how you will see it, then plan lessons.
   category: education
   subcategory: planning
   aliases:
     - plan a course
     - lesson plan
-    - create a training
+    - design a workshop for beginners
   problem: Lessons are full of activities, but the goal is unclear.
   how:
     - Write what a learner can do afterwards, with a verb you can see.
@@ -47,7 +47,7 @@
 
 - id: education.planning.one-task-many-levels
   type: technique
-  name: One task for all levels
+  name: Low floor, high ceiling task
   summary: Everyone starts the same activity, and it can go very deep.
   category: education
   subcategory: planning
@@ -70,7 +70,7 @@
 
 - id: education.planning.hands-on-before-symbols
   type: technique
-  name: Objects, pictures, then symbols
+  name: Concrete, pictorial, abstract
   summary: Learners handle a thing, draw it and only then write the formula.
   category: education
   subcategory: planning
@@ -90,7 +90,7 @@
 
 - id: education.teaching.worked-examples
   type: technique
-  name: Worked examples that fade
+  name: Faded worked examples
   summary: Show a full solution, then leave out more and more steps.
   category: education
   subcategory: teaching
@@ -110,7 +110,7 @@
 
 - id: education.teaching.misconception-check
   type: technique
-  name: Finding the wrong idea
+  name: Diagnostic question
   summary: A short question whose wrong answers show how someone thinks.
   category: education
   subcategory: teaching
@@ -131,7 +131,7 @@
 
 - id: education.teaching.explain-with-analogy
   type: technique
-  name: Explaining something hard in simple words
+  name: Explanation by analogy
   summary: One picture from daily life, and where it stops being true.
   category: education
   subcategory: teaching
@@ -152,7 +152,7 @@
 
 - id: education.assessment.assessment-with-ai-around
   type: technique
-  name: Grading when AI can write the essay
+  name: Authentic assessment
   summary: 'Grade thinking you can see: steps, choices and a short talk.'
   category: education
   subcategory: assessment
@@ -177,7 +177,7 @@
 
 - id: education.assessment.clear-rubric
   type: technique
-  name: A rubric with few rows
+  name: Grading rubric
   summary: Three to five things you look for, each with an example of good.
   category: education
   subcategory: assessment
@@ -197,7 +197,7 @@
 
 - id: education.learning.study-plan
   type: technique
-  name: A study plan that holds
+  name: Study plan
   summary: Work back from the date, test yourself and leave free days.
   category: education
   subcategory: learning
@@ -220,7 +220,7 @@
 
 - id: education.tools.offline-learning-server
   type: technique
-  name: A learning library without internet
+  name: Offline learning server
   summary: One small computer keeps the content and shares it over local WiFi.
   category: education
   subcategory: tools

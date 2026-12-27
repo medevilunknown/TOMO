@@ -1968,7 +1968,7 @@
 
 - id: gaming.balance.dominant-strategy
   type: technique
-  name: Breaking a dominant strategy
+  name: Dominant strategy
   summary: When one choice always wins, make others attractive before you weaken it.
   category: gaming
   subcategory: balance
@@ -1991,7 +1991,7 @@
 
 - id: gaming.balance.telemetry-questions
   type: technique
-  name: Reading play data
+  name: Gameplay telemetry
   summary: Start with a question, then compare choices with results for the same kind of player.
   category: gaming
   subcategory: balance
@@ -2031,7 +2031,7 @@
 
 - id: gaming.physics.fast-object-collision
   type: technique
-  name: Fast objects passing through walls
+  name: Collision tunneling
   summary: A fast object can be before a thin wall in one step and behind it in the next. This is called tunneling.
   category: gaming
   subcategory: physics
@@ -2052,7 +2052,7 @@
 
 - id: gaming.physics.fixed-timestep
   type: technique
-  name: Fixed physics timestep
+  name: Fixed timestep
   summary: Physics advances in equal steps, however fast the pictures are drawn.
   category: gaming
   subcategory: physics
@@ -2072,7 +2072,7 @@
 
 - id: gaming.design.first-ten-minutes
   type: technique
-  name: Teaching without a tutorial wall
+  name: Player onboarding
   summary: Let players learn by doing one safe thing at a time.
   category: gaming
   subcategory: design
