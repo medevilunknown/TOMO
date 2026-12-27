@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.webp binary
+directory/** linguist-generated
+skills/tomo/index/** linguist-generated
+skills/tomo/engine.py linguist-generated
+skills/tomo/mcp.py linguist-generated

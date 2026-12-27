@@ -1,0 +1,20 @@
+# Changelog
+
+## Unreleased (0.1.0)
+
+### Added
+
+- One registry with a schema, validation and trust levels for all kinds of entries
+- Projects, models, datasets, techniques, terms, prompts, skills, harnesses, setups, workflows, collections and migration guides
+- The `tomo` command, a local read-only MCP server and a rewritten TOMO skill
+- Scout, which turns links and files into drafts for review
+- Project inspection for outdated patterns, and the Revim adapter
+- A new offline explorer
+- A search benchmark with held-out questions
+- Tests, issue forms, automation and documentation
+
+### Changed
+
+- README lists moved to generated pages in `directory/`
+- `catalog.json`, `repos.json` and `harnesses.json` were replaced by `registry/`. See [the migration notes](docs/migration.md)
+- Prompts use `{{project}}` instead of `[brief]`

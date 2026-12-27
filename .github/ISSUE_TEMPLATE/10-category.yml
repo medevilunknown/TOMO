@@ -1,0 +1,27 @@
+name: Request a new category
+description: Something important has no place yet
+title: '[Category] '
+body:
+- type: markdown
+  attributes:
+    value: Answer in your own words. Only the first questions are required, and "unknown" is a good answer. This form is public, so leave out private details, passwords
+      and keys.
+- type: input
+  id: category
+  attributes:
+    label: Which topic is missing?
+  validations:
+    required: true
+- type: textarea
+  id: who
+  attributes:
+    label: Who needs it, and what do they search for?
+  validations:
+    required: true
+- type: textarea
+  id: examples
+  attributes:
+    label: What would belong there?
+    description: Three to five examples with links help a lot
+  validations:
+    required: true

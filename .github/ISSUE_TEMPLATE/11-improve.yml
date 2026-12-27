@@ -1,0 +1,34 @@
+name: Improve existing content
+description: A search that found nothing useful, a better explanation, a translation or another idea
+title: '[Improve] '
+body:
+- type: markdown
+  attributes:
+    value: Answer in your own words. Only the first questions are required, and "unknown" is a good answer. This form is public, so leave out private details, passwords
+      and keys.
+- type: dropdown
+  id: kind
+  attributes:
+    label: What is it about?
+    options:
+    - Search did not find what I needed
+    - An entry could be better
+    - Translation or search words in another language
+    - The command, MCP server or explorer
+    - Documentation
+    - Something else
+  validations:
+    required: true
+- type: textarea
+  id: typed
+  attributes:
+    label: What did you type, or which page is it?
+    description: For searches, the exact words help most
+  validations:
+    required: true
+- type: textarea
+  id: better
+  attributes:
+    label: What would be better?
+  validations:
+    required: true
