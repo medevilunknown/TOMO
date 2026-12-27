@@ -639,3 +639,515 @@
   relations:
     related_to:
       - ai-agents.context.tool-output-filtering
+
+- id: project.gymnasium
+  type: library
+  name: Gymnasium
+  summary: Standard worlds and interface for reinforcement learning.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - reinforcement learning
+    - reinforcement learning environment
+  repo: Farama-Foundation/Gymnasium
+  relations:
+    related_to:
+      - project.stable-baselines3
+
+- id: project.stable-baselines3
+  type: library
+  name: Stable-Baselines3
+  summary: Reliable reinforcement learning methods in PyTorch.
+  category: data-research
+  subcategory: machine-learning
+  aliases:
+    - train an agent with rewards
+    - ppo implementation
+  repo: DLR-RM/stable-baselines3
+  relations:
+    related_to:
+      - project.gymnasium
+
+- id: project.statsforecast
+  type: library
+  name: StatsForecast
+  summary: Quick classic forecasting methods for many series at once.
+  category: data-research
+  subcategory: forecasting
+  aliases:
+    - forecast sales
+    - time series forecasting
+    - demand forecast
+  repo: Nixtla/statsforecast
+  limitations:
+    - Compare with a simple repeat of last season first
+  relations:
+    alternative_to:
+      - project.darts
+
+- id: project.darts
+  type: library
+  name: Darts
+  summary: One simple interface for many forecasting methods, with testing on past data.
+  category: data-research
+  subcategory: forecasting
+  aliases:
+    - predict future values
+    - backtest a forecast
+    - time series library
+  repo: unit8co/darts
+  relations:
+    alternative_to:
+      - project.statsforecast
+
+- id: project.prophet
+  type: library
+  name: Prophet
+  summary: Forecasts daily data with seasons and holidays.
+  category: data-research
+  subcategory: forecasting
+  aliases:
+    - forecast with holidays
+    - facebook prophet
+  repo: meta/prophet
+  limitations:
+    - In maintenance mode since 2026. It gets fixes but no new features
+  relations:
+    alternative_to:
+      - project.statsforecast
+      - project.darts
+
+- id: project.chronos
+  type: library
+  name: Chronos
+  summary: Pretrained models that forecast a new series without training.
+  category: data-research
+  subcategory: forecasting
+  aliases:
+    - forecast without training
+    - time series foundation model
+  repo: amazon-science/chronos-forecasting
+  limitations:
+    - Downloads a model. Compare it with simple methods on your data
+  relations:
+    alternative_to:
+      - project.timesfm
+      - project.statsforecast
+
+- id: project.timesfm
+  type: library
+  name: TimesFM
+  summary: Pretrained forecasting model from Google Research.
+  category: data-research
+  subcategory: forecasting
+  aliases:
+    - google time series model
+  repo: google-research/timesfm
+  limitations:
+    - The code is Apache-2.0, but the TimesFM 3.0 model may not be used commercially or in production
+  relations:
+    alternative_to:
+      - project.chronos
+
+- id: project.pyod
+  type: library
+  name: PyOD
+  summary: Finds unusual values in tables and time series with many methods.
+  category: data-research
+  subcategory: forecasting
+  aliases:
+    - anomaly detection
+    - find outliers
+    - detect strange sensor values
+  repo: yzhao062/pyod
+  limitations:
+    - Unusual does not mean wrong. Check results with a person
+
+- id: project.qgis
+  type: tool
+  name: QGIS
+  summary: Complete desktop program for maps and geographic analysis.
+  category: data-research
+  subcategory: geospatial
+  aliases:
+    - gis software
+    - arcgis alternative
+    - analyze map data
+  repo: qgis/QGIS
+  limitations:
+    - GPL-2.0 license
+
+- id: project.geopandas
+  type: library
+  name: GeoPandas
+  summary: Works with places, borders and shapes as tables in Python.
+  category: data-research
+  subcategory: geospatial
+  aliases:
+    - geographic data in python
+    - read shapefile
+    - points inside an area
+  repo: geopandas/geopandas
+  limitations:
+    - Check that all layers use the same coordinate system
+
+- id: project.rasterio
+  type: library
+  name: Rasterio
+  summary: Reads and writes satellite and height images in Python.
+  category: data-research
+  subcategory: geospatial
+  aliases:
+    - satellite image in python
+    - read geotiff
+  repo: rasterio/rasterio
+  relations:
+    related_to:
+      - project.gdal
+
+- id: project.gdal
+  type: tool
+  name: GDAL
+  summary: Converts almost any map or satellite file format.
+  category: data-research
+  subcategory: geospatial
+  aliases:
+    - convert map formats
+    - convert shapefile to geojson
+  repo: OSGeo/gdal
+
+- id: project.torchgeo
+  type: library
+  name: TorchGeo
+  summary: Data, tools and models for machine learning on satellite images.
+  category: data-research
+  subcategory: geospatial
+  aliases:
+    - satellite images
+    - machine learning on satellite images
+    - land cover classification
+  repo: torchgeo/torchgeo
+  limitations:
+    - Each dataset and model has its own license
+
+- id: project.leafmap
+  type: library
+  name: leafmap
+  summary: Interactive maps in Python notebooks with little code.
+  category: data-research
+  subcategory: geospatial
+  aliases:
+    - map in jupyter notebook
+    - show satellite image on a map
+  repo: opengeos/leafmap
+
+- id: project.pystac-client
+  type: library
+  name: PySTAC Client
+  summary: Searches open satellite catalogs by place and date.
+  category: data-research
+  subcategory: geospatial
+  aliases:
+    - find satellite images
+    - search sentinel images
+    - stac api
+  repo: stac-utils/pystac-client
+
+- id: project.xarray
+  type: library
+  name: Xarray
+  summary: Works with labeled data in many dimensions, such as climate and weather.
+  category: data-research
+  subcategory: geospatial
+  aliases:
+    - climate data
+    - netcdf in python
+    - weather data grid
+  repo: pydata/xarray
+
+- id: project.postgis
+  type: tool
+  name: PostGIS
+  summary: Adds places, distances and areas to PostgreSQL.
+  category: data-research
+  subcategory: geospatial
+  aliases:
+    - store locations in database
+    - find places nearby
+    - spatial database
+  repo: postgis/postgis
+  limitations:
+    - The GitHub repository is a mirror
+
+- id: project.cesiumjs
+  type: library
+  name: CesiumJS
+  summary: Shows a 3D globe and large 3D maps in the browser.
+  category: data-research
+  subcategory: geospatial
+  aliases:
+    - 3d globe
+    - google earth in browser
+    - 3d city map
+  repo: CesiumGS/cesium
+  limitations:
+    - Some map data comes from paid services with their own terms
+  relations:
+    alternative_to:
+      - project.maplibre-gl-js
+
+- id: project.biopython
+  type: library
+  name: Biopython
+  summary: Reads and analyzes DNA, RNA and protein data in Python.
+  category: data-research
+  subcategory: biology
+  aliases:
+    - analyze dna
+    - dna sequences in python
+    - read fasta file
+  repo: biopython/biopython
+
+- id: project.scanpy
+  type: library
+  name: Scanpy
+  summary: Analyzes gene activity in many single cells.
+  category: data-research
+  subcategory: biology
+  aliases:
+    - single cell data
+    - single cell rna analysis
+  repo: scverse/scanpy
+  limitations:
+    - Large data needs much memory
+
+- id: project.samtools
+  type: tool
+  name: SAMtools
+  summary: Sorts, filters and inspects aligned DNA sequencing data.
+  category: data-research
+  subcategory: biology
+  aliases:
+    - bam files
+    - sequencing data
+  repo: samtools/samtools
+
+- id: project.nextflow
+  type: tool
+  name: Nextflow
+  summary: Runs scientific steps in order on a laptop, cluster or cloud, and can resume.
+  category: data-research
+  subcategory: biology
+  aliases:
+    - bioinformatics pipeline
+    - repeatable analysis pipeline
+  repo: nextflow-io/nextflow
+  limitations:
+    - Cloud runs cost money. Set a limit
+  relations:
+    alternative_to:
+      - project.snakemake
+
+- id: project.snakemake
+  type: tool
+  name: Snakemake
+  summary: Runs analysis steps from rules in a Python style and repeats only what changed.
+  category: data-research
+  subcategory: biology
+  aliases:
+    - reproducible science workflow
+    - rerun only changed steps
+  repo: snakemake/snakemake
+  relations:
+    alternative_to:
+      - project.nextflow
+
+- id: project.nf-core-rnaseq
+  type: tool
+  name: nf-core/rnaseq
+  summary: Ready pipeline that turns RNA sequencing files into gene counts and quality reports.
+  category: data-research
+  subcategory: biology
+  aliases:
+    - rna sequencing
+    - gene expression analysis
+  repo: nf-core/rnaseq
+  limitations:
+    - Needs Nextflow, containers and a strong computer
+  relations:
+    related_to:
+      - project.nextflow
+
+- id: project.colabfold
+  type: tool
+  name: ColabFold
+  summary: Predicts protein shapes in a notebook without your own large computer.
+  category: data-research
+  subcategory: biology
+  aliases:
+    - protein structure
+    - protein folding
+    - alphafold in browser
+  repo: sokrypton/ColabFold
+  limitations:
+    - It can send sequences to a shared public server. Do not send confidential ones
+    - A prediction is not an experiment
+
+- id: project.molstar
+  type: library
+  name: Mol*
+  summary: Shows proteins and other large molecules in 3D in the browser.
+  category: data-research
+  subcategory: biology
+  aliases:
+    - show a protein in 3d
+    - molecule viewer
+  repo: molstar/molstar
+
+- id: project.cellpose
+  type: tool
+  name: Cellpose
+  summary: Finds the outline of each cell in microscope images.
+  category: data-research
+  subcategory: biology
+  aliases:
+    - count cells
+    - microscope images
+    - cell segmentation
+  repo: MouseLand/cellpose
+  limitations:
+    - Check the outlines by eye. Models may have their own license
+
+- id: project.napari
+  type: tool
+  name: napari
+  summary: Fast viewer for large scientific images in Python.
+  category: data-research
+  subcategory: biology
+  aliases:
+    - view microscope images
+    - scientific image viewer
+  repo: napari/napari
+
+- id: project.rdkit
+  type: library
+  name: RDKit
+  summary: Reads, draws and compares molecules in Python.
+  category: data-research
+  subcategory: chemistry
+  aliases:
+    - chemistry in python
+    - molecules
+    - draw chemical structure
+  repo: rdkit/rdkit
+
+- id: project.monai
+  type: framework
+  name: MONAI
+  summary: Deep learning framework for medical images, based on PyTorch.
+  category: data-research
+  subcategory: medical-imaging
+  aliases:
+    - medical imaging
+    - machine learning for medical images
+    - train on mri scans
+  repo: Project-MONAI/MONAI
+  limitations:
+    - Not for diagnosis or treatment without approval as a medical device
+    - Remove patient names and follow privacy law
+
+- id: project.nnunet
+  type: framework
+  name: nnU-Net
+  summary: Sets itself up to mark organs or tumors in a new set of scans.
+  category: data-research
+  subcategory: medical-imaging
+  aliases:
+    - medical image segmentation
+    - mark tumors in scans
+  repo: MIC-DKFZ/nnUNet
+  limitations:
+    - Not for diagnosis or treatment without approval as a medical device
+    - Needs labeled scans and a strong graphics card
+  relations:
+    related_to:
+      - project.monai
+
+- id: project.totalsegmentator
+  type: tool
+  name: TotalSegmentator
+  summary: Marks more than 100 body structures in CT and MR scans without training.
+  category: data-research
+  subcategory: medical-imaging
+  aliases:
+    - segment organs in ct
+    - find organs in a scan
+  repo: wasserth/TotalSegmentator
+  limitations:
+    - Not a medical device and not for clinical use
+    - Some extra parts need a license
+
+- id: project.3d-slicer
+  type: tool
+  name: 3D Slicer
+  summary: Desktop program for viewing, measuring and marking medical scans.
+  category: data-research
+  subcategory: medical-imaging
+  aliases:
+    - view mri scans
+    - open ct scan
+    - medical scan to 3d model
+  repo: Slicer/Slicer
+  limitations:
+    - Not for diagnosis or treatment without approval as a medical device
+
+- id: project.ohif-viewer
+  type: tool
+  name: OHIF Viewer
+  summary: Medical image viewer that runs in the browser.
+  category: data-research
+  subcategory: medical-imaging
+  aliases:
+    - dicom viewer
+    - show scans in web app
+    - radiology viewer
+  repo: OHIF/Viewers
+  limitations:
+    - Remove patient names and follow privacy law
+    - Your product may still need its own medical approval
+
+- id: project.pydicom
+  type: library
+  name: pydicom
+  summary: Reads and changes DICOM scan files in Python.
+  category: data-research
+  subcategory: medical-imaging
+  aliases:
+    - read dicom
+    - dicom in python
+    - remove patient data from dicom
+  repo: pydicom/pydicom
+  limitations:
+    - Names can also be hidden in private fields or in the picture itself
+
+- id: project.nibabel
+  type: library
+  name: NiBabel
+  summary: Reads and writes brain scan files in Python.
+  category: data-research
+  subcategory: medical-imaging
+  aliases:
+    - nifti files
+    - brain scans in python
+  repo: nipy/nibabel
+
+- id: project.simpleitk
+  type: library
+  name: SimpleITK
+  summary: Filters, aligns and measures medical images in Python and other languages.
+  category: data-research
+  subcategory: medical-imaging
+  aliases:
+    - align two scans
+    - image registration
+  repo: SimpleITK/SimpleITK

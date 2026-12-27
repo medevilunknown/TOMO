@@ -6,7 +6,7 @@ Everything in TOMO, readable without installing anything.
 
 | Section | Entries |
 |---|---|
-| [Projects](projects/README.md) | 635 |
+| [Projects](projects/README.md) | 714 |
 | [Techniques](techniques/README.md) | 157 |
 | [Prompts](prompts/README.md) | 36 |
 | [Skills](skills/README.md) | 25 |
@@ -18,4 +18,4 @@ Everything in TOMO, readable without installing anything.
 | [Datasets](datasets/README.md) | 31 |
 | [Research papers](papers/README.md) | 13 |
 | [Migration guides](guides/README.md) | 25 |
-| [Collections](collections/README.md) | 23 |
+| [Collections](collections/README.md) | 31 |

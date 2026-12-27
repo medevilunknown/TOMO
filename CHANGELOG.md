@@ -18,6 +18,7 @@
 - 15 techniques, 8 terms and 11 research papers about cost and context
 - 60 agent harnesses and related tools, with collections for coding agents, several agents at once, personal agents and better harnesses
 - 62 projects that most apps need: payments, shops, email, notifications, background jobs, search, live features, editors, forms, content, maps, translation, documents, native apps and releases, with three collections
+- 79 projects for specialist areas: electronics and smart home, robots and drones, 3D parts and printing, forecasting, maps and satellites, biology and chemistry, medical images and blockchain, with a collection for each
 - A guide to [fewer tokens](docs/tokens.md) and a check for [bought stars](docs/stars.md)
 
 ### Fixed

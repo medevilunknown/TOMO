@@ -7,22 +7,30 @@
 - [Agent foundations](#collection-agent-foundations): Build agents that can be tested, watched and stopped.
 - [AI filmmaking](#collection-ai-filmmaking): Direct generated video with the language of cinema.
 - [App building blocks](#collection-app-building-blocks): One first choice for each common need of an app. Take only what you need.
+- [Biology and chemistry](#collection-biology-and-chemistry): DNA, cells, proteins, molecules and repeatable analysis.
+- [Blockchain apps](#collection-blockchain): Write, test and check smart contracts and connect wallets.
 - [Animation made with code](#collection-code-made-animation): Tools and skills that make 3D scenes, motion graphics and video from code instead of a video model.
 - [Coding agents](#collection-coding-agents): Programs that read, change and test code for you. Choose by model, license and permissions.
 - [Current code](#collection-current-code): Stop assistants from writing outdated code.
 - [Distinctive interfaces](#collection-distinctive-interfaces): Move away from the default template look.
 - [Create documents](#collection-documents-and-files): Libraries and servers that make or show PDF, Excel and Word files.
+- [Electronics and smart home](#collection-electronics-and-smart-home): Boards, sensors, circuit design and home automation.
 - [Fewer tokens](#collection-fewer-tokens): Reduce what agents read and what they cost.
+- [Forecasting](#collection-forecasting): Predict future values and find unusual ones.
 - [Game Feel](#collection-game-feel): Twenty-five techniques that make actions feel responsive and heavy.
 - [Harness engineering resources](#collection-harness-engineering): Learn, build, measure and improve the system around a model.
 - [Hindi and Indian languages](#collection-hindi-and-indian-languages): Speech, voice and translation resources for Indian languages.
 - [Image realism](#collection-image-realism): Make generated images look photographed.
 - [Local AI](#collection-local-ai): Run models on your own computer.
 - [Several agents at once](#collection-many-agents): Tools for running agents side by side in separate workspaces and reviewing the results.
+- [Map and satellite data](#collection-maps-and-satellites): Find, convert, analyze and show geographic data.
+- [Medical images](#collection-medical-imaging): Read, view and mark scans for research. Not for diagnosis.
 - [Mobile game performance](#collection-mobile-game-performance): Hold a steady frame rate on weak phones.
 - [Multiplayer games](#collection-multiplayer-games): Engines, networking and techniques for playing together.
 - [Sell online](#collection-online-business): Payments, billing, shops and newsletters.
+- [Design parts and 3D print them](#collection-parts-and-3d-printing): From a drawing or script to a printed part.
 - [Personal agents](#collection-personal-agents): Assistants that stay on and work through your chat apps. They need careful permissions.
+- [Robots and drones](#collection-robotics): Software, simulation, learning and data for robots and drones.
 - [Safer code](#collection-safer-code): Defensive habits for people who ship software.
 - [Ship with confidence](#collection-ship-with-confidence): Test, release and recover.
 - [Research on tokens and cost](#collection-token-research): Studies of what lowers the cost of AI agents, including ideas that made it worse.
@@ -89,6 +97,43 @@ One first choice for each common need of an app. Take only what you need.
 - [fastlane](../projects/development.md#project-fastlane): Automates building, signing and sending iOS and Android apps to the stores.
 
 <sub>`collection.app-building-blocks` · Unverified</sub>
+
+<a id="collection-biology-and-chemistry"></a>
+
+### Biology and chemistry
+
+DNA, cells, proteins, molecules and repeatable analysis.
+
+- [Biopython](../projects/data-research.md#project-biopython): Reads and analyzes DNA, RNA and protein data in Python.
+- [Scanpy](../projects/data-research.md#project-scanpy): Analyzes gene activity in many single cells.
+- [SAMtools](../projects/data-research.md#project-samtools): Sorts, filters and inspects aligned DNA sequencing data.
+- [Nextflow](../projects/data-research.md#project-nextflow): Runs scientific steps in order on a laptop, cluster or cloud, and can resume.
+- [Snakemake](../projects/data-research.md#project-snakemake): Runs analysis steps from rules in a Python style and repeats only what changed.
+- [nf-core/rnaseq](../projects/data-research.md#project-nf-core-rnaseq): Ready pipeline that turns RNA sequencing files into gene counts and quality reports.
+- [ColabFold](../projects/data-research.md#project-colabfold): Predicts protein shapes in a notebook without your own large computer.
+- [Mol*](../projects/data-research.md#project-molstar): Shows proteins and other large molecules in 3D in the browser.
+- [Cellpose](../projects/data-research.md#project-cellpose): Finds the outline of each cell in microscope images.
+- [napari](../projects/data-research.md#project-napari): Fast viewer for large scientific images in Python.
+- [RDKit](../projects/data-research.md#project-rdkit): Reads, draws and compares molecules in Python.
+
+<sub>`collection.biology-and-chemistry` · Unverified</sub>
+
+<a id="collection-blockchain"></a>
+
+### Blockchain apps
+
+Write, test and check smart contracts and connect wallets.
+
+- [OpenZeppelin Contracts](../projects/development.md#project-openzeppelin-contracts): Reviewed building blocks for tokens and access rules in smart contracts.
+- [Foundry](../projects/development.md#project-foundry): Fast tools for building, testing and deploying Ethereum contracts.
+- [Hardhat](../projects/development.md#project-hardhat): Ethereum development environment with TypeScript, tests and clear errors.
+- [Solidity](../projects/development.md#project-solidity): The main language for Ethereum contracts, and its compiler.
+- [viem](../projects/development.md#project-viem): Reads from and writes to Ethereum in TypeScript.
+- [wagmi](../projects/development.md#project-wagmi): React tools for connecting wallets and using contracts.
+- [Slither](../projects/development.md#project-slither): Finds common security mistakes in Solidity contracts.
+- [Anchor](../projects/development.md#project-anchor): Framework for writing programs on Solana with fewer security traps.
+
+<sub>`collection.blockchain` · Unverified</sub>
 
 <a id="collection-code-made-animation"></a>
 
@@ -190,6 +235,29 @@ Libraries and servers that make or show PDF, Excel and Word files.
 
 <sub>`collection.documents-and-files` · Unverified</sub>
 
+<a id="collection-electronics-and-smart-home"></a>
+
+### Electronics and smart home
+
+Boards, sensors, circuit design and home automation.
+
+- [Arduino CLI](../projects/development.md#project-arduino-cli): Builds and uploads Arduino programs from the command line, so agents can use it too.
+- [Arduino IDE](../projects/development.md#project-arduino-ide): Beginner-friendly program for writing and uploading Arduino code.
+- [PlatformIO](../projects/development.md#project-platformio): Builds, tests and uploads code for many boards, with fixed library versions.
+- [Arduino core for ESP32](../projects/development.md#project-arduino-esp32): Lets you program ESP32 boards with Arduino code, including WiFi and Bluetooth.
+- [MicroPython](../projects/development.md#project-micropython): Small Python that runs directly on microcontrollers.
+- [Zephyr](../projects/development.md#project-zephyr): Real-time operating system for small connected devices, for use in products.
+- [FastLED](../projects/development.md#project-fastled): Controls colored LED strips from Arduino and similar boards.
+- [GPIO Zero](../projects/development.md#project-gpiozero): Simple Python for buttons, lights and sensors on a Raspberry Pi.
+- [KiCad](../projects/development.md#project-kicad): Complete program for drawing circuits and designing circuit boards.
+- [tscircuit](../projects/development.md#project-tscircuit): Designs circuit boards with TypeScript and React code.
+- [Home Assistant](../projects/development.md#project-home-assistant): Controls smart home devices from one place that runs at home.
+- [ESPHome](../projects/development.md#project-esphome): Turns ESP boards into smart home devices from a short settings file.
+- [Node-RED](../projects/development.md#project-node-red): Connects devices and services by drawing lines between blocks.
+- [Eclipse Mosquitto](../projects/development.md#project-mosquitto): Small MQTT server that passes messages between devices.
+
+<sub>`collection.electronics-and-smart-home` · Unverified</sub>
+
 <a id="collection-fewer-tokens"></a>
 
 ### Fewer tokens
@@ -219,6 +287,21 @@ Reduce what agents read and what they cost.
 - [Prompt caching](../terminology/ai-agents.md#term-prompt-caching): Reusing the processed beginning of a prompt to save time and money.
 
 <sub>`collection.fewer-tokens` · Unverified</sub>
+
+<a id="collection-forecasting"></a>
+
+### Forecasting
+
+Predict future values and find unusual ones.
+
+- [StatsForecast](../projects/data-research.md#project-statsforecast): Quick classic forecasting methods for many series at once.
+- [Darts](../projects/data-research.md#project-darts): One simple interface for many forecasting methods, with testing on past data.
+- [Prophet](../projects/data-research.md#project-prophet): Forecasts daily data with seasons and holidays.
+- [Chronos](../projects/data-research.md#project-chronos): Pretrained models that forecast a new series without training.
+- [TimesFM](../projects/data-research.md#project-timesfm): Pretrained forecasting model from Google Research.
+- [PyOD](../projects/data-research.md#project-pyod): Finds unusual values in tables and time series with many methods.
+
+<sub>`collection.forecasting` · Unverified</sub>
 
 <a id="collection-game-feel"></a>
 
@@ -348,6 +431,45 @@ Tools for running agents side by side in separate workspaces and reviewing the r
 
 <sub>`collection.many-agents` · Unverified</sub>
 
+<a id="collection-maps-and-satellites"></a>
+
+### Map and satellite data
+
+Find, convert, analyze and show geographic data.
+
+- [QGIS](../projects/data-research.md#project-qgis): Complete desktop program for maps and geographic analysis.
+- [GeoPandas](../projects/data-research.md#project-geopandas): Works with places, borders and shapes as tables in Python.
+- [Rasterio](../projects/data-research.md#project-rasterio): Reads and writes satellite and height images in Python.
+- [GDAL](../projects/data-research.md#project-gdal): Converts almost any map or satellite file format.
+- [TorchGeo](../projects/data-research.md#project-torchgeo): Data, tools and models for machine learning on satellite images.
+- [leafmap](../projects/data-research.md#project-leafmap): Interactive maps in Python notebooks with little code.
+- [PySTAC Client](../projects/data-research.md#project-pystac-client): Searches open satellite catalogs by place and date.
+- [Xarray](../projects/data-research.md#project-xarray): Works with labeled data in many dimensions, such as climate and weather.
+- [PostGIS](../projects/data-research.md#project-postgis): Adds places, distances and areas to PostgreSQL.
+- [CesiumJS](../projects/data-research.md#project-cesiumjs): Shows a 3D globe and large 3D maps in the browser.
+- [Leaflet](../projects/development.md#project-leaflet): Small library for interactive maps on web pages.
+- [MapLibre GL JS](../projects/development.md#project-maplibre-gl-js): Smooth vector maps in the browser, drawn by the graphics card.
+- [OSRM](../projects/development.md#project-osrm): Finds fast routes by road from OpenStreetMap data.
+
+<sub>`collection.maps-and-satellites` · Unverified</sub>
+
+<a id="collection-medical-imaging"></a>
+
+### Medical images
+
+Read, view and mark scans for research. Not for diagnosis.
+
+- [MONAI](../projects/data-research.md#project-monai): Deep learning framework for medical images, based on PyTorch.
+- [nnU-Net](../projects/data-research.md#project-nnunet): Sets itself up to mark organs or tumors in a new set of scans.
+- [TotalSegmentator](../projects/data-research.md#project-totalsegmentator): Marks more than 100 body structures in CT and MR scans without training.
+- [3D Slicer](../projects/data-research.md#project-3d-slicer): Desktop program for viewing, measuring and marking medical scans.
+- [OHIF Viewer](../projects/data-research.md#project-ohif-viewer): Medical image viewer that runs in the browser.
+- [pydicom](../projects/data-research.md#project-pydicom): Reads and changes DICOM scan files in Python.
+- [NiBabel](../projects/data-research.md#project-nibabel): Reads and writes brain scan files in Python.
+- [SimpleITK](../projects/data-research.md#project-simpleitk): Filters, aligns and measures medical images in Python and other languages.
+
+<sub>`collection.medical-imaging` · Unverified</sub>
+
 <a id="collection-mobile-game-performance"></a>
 
 ### Mobile game performance
@@ -399,6 +521,24 @@ Payments, billing, shops and newsletters.
 
 <sub>`collection.online-business` · Unverified</sub>
 
+<a id="collection-parts-and-3d-printing"></a>
+
+### Design parts and 3D print them
+
+From a drawing or script to a printed part.
+
+- [FreeCAD](../projects/design.md#project-freecad): Free program for designing real parts with exact sizes.
+- [OpenSCAD](../projects/design.md#project-openscad): Makes solid 3D parts from a short script.
+- [build123d](../projects/design.md#project-build123d): Python library for exact 3D parts that export to CAD formats.
+- [CadQuery](../projects/design.md#project-cadquery): Python library for parametric 3D parts, with STEP and STL export.
+- [trimesh](../projects/design.md#project-trimesh): Loads, checks and repairs triangle models in Python.
+- [PrusaSlicer](../projects/design.md#project-prusaslicer): Prepares 3D models for printing on many printers.
+- [OrcaSlicer](../projects/design.md#project-orcaslicer): Prepares 3D models for printing, with calibration tests for many printers.
+- [Klipper](../projects/design.md#project-klipper): Printer firmware that uses a small computer for faster and cleaner printing.
+- [OctoPrint](../projects/design.md#project-octoprint): Watches and controls a 3D printer from the browser.
+
+<sub>`collection.parts-and-3d-printing` · Unverified</sub>
+
 <a id="collection-personal-agents"></a>
 
 ### Personal agents
@@ -412,6 +552,30 @@ Assistants that stay on and work through your chat apps. They need careful permi
 - [OpenHuman](../projects/ai-agents.md#project-openhuman): Desktop assistant and Rust library that loads features only when needed.
 
 <sub>`collection.personal-agents` · Unverified</sub>
+
+<a id="collection-robotics"></a>
+
+### Robots and drones
+
+Software, simulation, learning and data for robots and drones.
+
+- [ROS 2](../projects/development.md#project-ros2): Common base for robot software, with messages, drivers and many packages.
+- [Nav2](../projects/development.md#project-navigation2): Lets a mobile robot find its way and avoid obstacles with ROS 2.
+- [MoveIt 2](../projects/development.md#project-moveit2): Plans safe movements for robot arms with ROS 2.
+- [Gazebo](../projects/development.md#project-gazebo): Simulates robots, sensors and surroundings and works with ROS 2.
+- [MuJoCo](../projects/development.md#project-mujoco): Fast physics engine for robots that walk, grasp and touch things.
+- [Isaac Lab](../projects/development.md#project-isaac-lab): Trains robots in many simulations at once on graphics cards.
+- [LeRobot](../projects/development.md#project-lerobot): Teaches real robots from examples, with models, data and low-cost arms.
+- [PX4](../projects/development.md#project-px4): Autopilot for drones and other vehicles with a permissive license.
+- [ArduPilot](../projects/development.md#project-ardupilot): Autopilot for drones, planes, boats and rovers.
+- [PythonRobotics](../projects/development.md#project-python-robotics): Short Python examples and a textbook for robot algorithms.
+- [Rerun](../projects/development.md#project-rerun): Shows camera, 3D and sensor data from robots over time.
+- [Gymnasium](../projects/data-research.md#project-gymnasium): Standard worlds and interface for reinforcement learning.
+- [Stable-Baselines3](../projects/data-research.md#project-stable-baselines3): Reliable reinforcement learning methods in PyTorch.
+- [bullet3](../projects/gaming.md#project-bullet3): Collision detection and physics simulation, also used in robotics.
+- [BehaviorTree.CPP](../projects/gaming.md#project-behaviortree-cpp): Behavior trees in C++ for games and robots.
+
+<sub>`collection.robotics` · Unverified</sub>
 
 <a id="collection-safer-code"></a>
 

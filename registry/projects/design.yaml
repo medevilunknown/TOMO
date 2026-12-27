@@ -403,3 +403,137 @@
   repo: emilkowalski/skills
   limitations:
     - Reflects one designer's taste
+
+- id: project.freecad
+  type: tool
+  name: FreeCAD
+  summary: Free program for designing real parts with exact sizes.
+  category: design
+  subcategory: cad
+  aliases:
+    - fusion 360 alternative
+    - solidworks alternative
+    - cad program
+    - mechanical design
+  repo: FreeCAD/FreeCAD
+
+- id: project.openscad
+  type: tool
+  name: OpenSCAD
+  summary: Makes solid 3D parts from a short script.
+  category: design
+  subcategory: cad
+  aliases:
+    - 3d model from code
+    - design a part for 3d printing
+    - parametric part
+  repo: openscad/openscad
+  limitations:
+    - Rounded and organic shapes are difficult
+  relations:
+    alternative_to:
+      - project.build123d
+      - project.cadquery
+
+- id: project.build123d
+  type: library
+  name: build123d
+  summary: Python library for exact 3D parts that export to CAD formats.
+  category: design
+  subcategory: cad
+  aliases:
+    - cad in python
+    - python cad
+  repo: build123d/build123d
+  relations:
+    alternative_to:
+      - project.cadquery
+      - project.openscad
+
+- id: project.cadquery
+  type: library
+  name: CadQuery
+  summary: Python library for parametric 3D parts, with STEP and STL export.
+  category: design
+  subcategory: cad
+  aliases:
+    - parametric cad script
+    - step file from code
+  repo: CadQuery/cadquery
+  relations:
+    alternative_to:
+      - project.build123d
+      - project.openscad
+
+- id: project.trimesh
+  type: library
+  name: trimesh
+  summary: Loads, checks and repairs triangle models in Python.
+  category: design
+  subcategory: cad
+  aliases:
+    - repair stl file
+    - read stl in python
+    - mesh volume
+  repo: mikedh/trimesh
+
+- id: project.prusaslicer
+  type: tool
+  name: PrusaSlicer
+  summary: Prepares 3D models for printing on many printers.
+  category: design
+  subcategory: 3d-printing
+  aliases:
+    - 3d printing
+    - slice a model for printing
+    - 3d print slicer
+  repo: prusa3d/PrusaSlicer
+  limitations:
+    - AGPL-3.0 license
+  relations:
+    alternative_to:
+      - project.orcaslicer
+
+- id: project.orcaslicer
+  type: tool
+  name: OrcaSlicer
+  summary: Prepares 3D models for printing, with calibration tests for many printers.
+  category: design
+  subcategory: 3d-printing
+  aliases:
+    - slicer for bambu printer
+    - calibrate 3d printer
+  repo: OrcaSlicer/OrcaSlicer
+  limitations:
+    - AGPL-3.0 license
+    - Download it only from the repository or its official site
+  relations:
+    alternative_to:
+      - project.prusaslicer
+
+- id: project.klipper
+  type: tool
+  name: Klipper
+  summary: Printer firmware that uses a small computer for faster and cleaner printing.
+  category: design
+  subcategory: 3d-printing
+  aliases:
+    - 3d printer firmware
+    - faster 3d printing
+  repo: Klipper3d/klipper
+  limitations:
+    - GPL-3.0 license
+    - Wrong settings can overheat or damage a printer
+
+- id: project.octoprint
+  type: tool
+  name: OctoPrint
+  summary: Watches and controls a 3D printer from the browser.
+  category: design
+  subcategory: 3d-printing
+  aliases:
+    - control 3d printer remotely
+    - monitor 3d print
+  repo: OctoPrint/OctoPrint
+  limitations:
+    - Do not open it to the internet. Never leave a printer alone without fire protection

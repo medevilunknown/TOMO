@@ -39,6 +39,15 @@ budget: low cost
 phone: mobile
 smartphone: mobile
 iphone: ios mobile
+iot: device sensor
+pcb: circuit board
+crypto: blockchain wallet
+web3: blockchain wallet
+mri: medical scan
+x-ray: medical scan
+gis: geographic
+uav: drone
+quadcopter: drone
 ipad: ios mobile
 notebook pc: laptop
 macbook: macbook mac apple silicon

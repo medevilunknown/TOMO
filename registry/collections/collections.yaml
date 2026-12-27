@@ -519,3 +519,184 @@
     - project.saleor
     - project.listmonk
   verification_status: unverified
+
+- id: collection.electronics-and-smart-home
+  type: collection
+  name: Electronics and smart home
+  summary: Boards, sensors, circuit design and home automation.
+  category: development
+  subcategory: collection
+  aliases:
+    - arduino and electronics tools
+    - iot tools
+    - maker projects
+  items:
+    - project.arduino-cli
+    - project.arduino-ide
+    - project.platformio
+    - project.arduino-esp32
+    - project.micropython
+    - project.zephyr
+    - project.fastled
+    - project.gpiozero
+    - project.kicad
+    - project.tscircuit
+    - project.home-assistant
+    - project.esphome
+    - project.node-red
+    - project.mosquitto
+  verification_status: unverified
+
+- id: collection.robotics
+  type: collection
+  name: Robots and drones
+  summary: Software, simulation, learning and data for robots and drones.
+  category: development
+  subcategory: collection
+  aliases:
+    - robotics tools
+    - robotics
+  items:
+    - project.ros2
+    - project.navigation2
+    - project.moveit2
+    - project.gazebo
+    - project.mujoco
+    - project.isaac-lab
+    - project.lerobot
+    - project.px4
+    - project.ardupilot
+    - project.python-robotics
+    - project.rerun
+    - project.gymnasium
+    - project.stable-baselines3
+    - project.bullet3
+    - project.behaviortree-cpp
+  verification_status: unverified
+
+- id: collection.parts-and-3d-printing
+  type: collection
+  name: Design parts and 3D print them
+  summary: From a drawing or script to a printed part.
+  category: design
+  subcategory: collection
+  aliases:
+    - 3d printing tools
+    - cad tools
+  items:
+    - project.freecad
+    - project.openscad
+    - project.build123d
+    - project.cadquery
+    - project.trimesh
+    - project.prusaslicer
+    - project.orcaslicer
+    - project.klipper
+    - project.octoprint
+  verification_status: unverified
+
+- id: collection.forecasting
+  type: collection
+  name: Forecasting
+  summary: Predict future values and find unusual ones.
+  category: data-research
+  subcategory: collection
+  aliases:
+    - time series tools
+    - forecasting tools
+  items:
+    - project.statsforecast
+    - project.darts
+    - project.prophet
+    - project.chronos
+    - project.timesfm
+    - project.pyod
+  verification_status: unverified
+
+- id: collection.maps-and-satellites
+  type: collection
+  name: Map and satellite data
+  summary: Find, convert, analyze and show geographic data.
+  category: data-research
+  subcategory: collection
+  aliases:
+    - geospatial tools
+    - gis tools
+  items:
+    - project.qgis
+    - project.geopandas
+    - project.rasterio
+    - project.gdal
+    - project.torchgeo
+    - project.leafmap
+    - project.pystac-client
+    - project.xarray
+    - project.postgis
+    - project.cesiumjs
+    - project.leaflet
+    - project.maplibre-gl-js
+    - project.osrm
+  verification_status: unverified
+
+- id: collection.biology-and-chemistry
+  type: collection
+  name: Biology and chemistry
+  summary: DNA, cells, proteins, molecules and repeatable analysis.
+  category: data-research
+  subcategory: collection
+  aliases:
+    - bioinformatics tools
+    - biology tools
+  items:
+    - project.biopython
+    - project.scanpy
+    - project.samtools
+    - project.nextflow
+    - project.snakemake
+    - project.nf-core-rnaseq
+    - project.colabfold
+    - project.molstar
+    - project.cellpose
+    - project.napari
+    - project.rdkit
+  verification_status: unverified
+
+- id: collection.medical-imaging
+  type: collection
+  name: Medical images
+  summary: Read, view and mark scans for research. Not for diagnosis.
+  category: data-research
+  subcategory: collection
+  aliases:
+    - medical imaging tools
+    - radiology tools
+  items:
+    - project.monai
+    - project.nnunet
+    - project.totalsegmentator
+    - project.3d-slicer
+    - project.ohif-viewer
+    - project.pydicom
+    - project.nibabel
+    - project.simpleitk
+  verification_status: unverified
+
+- id: collection.blockchain
+  type: collection
+  name: Blockchain apps
+  summary: Write, test and check smart contracts and connect wallets.
+  category: development
+  subcategory: collection
+  aliases:
+    - web3 tools
+    - crypto development tools
+  items:
+    - project.openzeppelin-contracts
+    - project.foundry
+    - project.hardhat
+    - project.solidity
+    - project.viem
+    - project.wagmi
+    - project.slither
+    - project.anchor
+  verification_status: unverified
