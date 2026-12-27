@@ -1869,7 +1869,11 @@
     - glb low fps gpu mesh heavy
   tags:
     - 3d
-  problem: 'People describe this as: glb low fps gpu mesh heavy.'
+  problem: 'The scene is slow because distant objects cost as much as near ones.'
+  how:
+    - 'Measure first whether geometry is really the limit.'
+    - 'Create two or three simpler versions, each with about half the triangles.'
+    - 'Choose switching distances by size on screen and add some overlap to stop flicker.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Profile {{project}} by mesh, textures and draw calls. Compare three detail levels at fixed camera distances.

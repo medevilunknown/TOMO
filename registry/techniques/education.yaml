@@ -8,7 +8,12 @@
     - study revision exam recall
   tags:
     - education
-  problem: 'People describe this as: study revision exam recall.'
+  problem: 'Rereading feels productive, but the material is gone a few days later.'
+  how:
+    - 'Close the material and write down what you remember.'
+    - 'Check it, and mark only the gaps.'
+    - 'Repeat after a day, a few days and a week.'
+    - 'Mix older topics into each round.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Turn {{project}} into one worked example, two independent attempts and a delayed mixed quiz. Put answers

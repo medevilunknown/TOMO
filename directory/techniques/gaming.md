@@ -1846,7 +1846,13 @@ Works with: [tracy](../projects/gaming.md#project-tracy), [renderdoc](../project
 
 Distant objects can use cheaper representations.
 
-**Problem:** People describe this as: glb low fps gpu mesh heavy.
+**Problem:** The scene is slow because distant objects cost as much as near ones.
+
+**How**
+
+1. Measure first whether geometry is really the limit.
+2. Create two or three simpler versions, each with about half the triangles.
+3. Choose switching distances by size on screen and add some overlap to stop flicker.
 
 | Variable | What to put there |
 |---|---|

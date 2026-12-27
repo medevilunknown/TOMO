@@ -14,7 +14,13 @@
 
 Per-unit contribution reveals key cost drivers.
 
-**Problem:** People describe this as: startup pricing margin cost.
+**Problem:** Sales grow, but it is unclear whether one more customer earns or loses money.
+
+**How**
+
+1. Choose one unit, such as a customer or an order.
+2. List only the costs that grow with that unit, including payment fees and support.
+3. Calculate a low, base and high case and find the assumption that changes the answer most.
 
 | Variable | What to put there |
 |---|---|

@@ -39,7 +39,11 @@
     - iot esp32 jitter readings
   tags:
     - robotics
-  problem: 'People describe this as: iot esp32 jitter readings.'
+  problem: 'Sensor readings jump although the real value is steady.'
+  how:
+    - 'Record raw values while nothing changes and measure the noise.'
+    - 'Remove single spikes with a small median filter, then smooth with a moving or exponential average.'
+    - 'Measure the delay this adds and compare it with the reaction time you need.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Using recorded data for {{project}}, compare a moving average and exponential smoothing. Document sample
@@ -199,7 +203,11 @@
     - new languages compiler syntax mend blood experimental
   tags:
     - software
-  problem: 'People describe this as: new languages compiler syntax mend blood experimental.'
+  problem: 'An assistant invents syntax for a language it has seen little or nothing of.'
+  how:
+    - 'Give it the specification, the compiler version and a few programs that work.'
+    - 'Ask for small pieces and compile each one.'
+    - 'Save corrected mistakes as examples for the next session.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: For {{project}} locate the supplied grammar, supported compiler revision and fixtures. Distinguish implemented
@@ -220,7 +228,11 @@
     - find skills repo tools agent install
   tags:
     - software
-  problem: 'People describe this as: find skills repo tools agent install.'
+  problem: 'A task keeps going wrong because the assistant lacks a procedure that somebody has probably written already.'
+  how:
+    - 'Describe the missing ability as a result, not as a tool name.'
+    - 'Compare two or three skills by their instructions, scripts and permissions.'
+    - 'Try one on a harmless example before you keep it.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: List current capabilities for {{project}}. Identify the single missing workflow. Compare a local checklist
@@ -267,7 +279,12 @@
     - faster modern optimization new techniques performance proof
   tags:
     - software
-  problem: 'People describe this as: faster modern optimization new techniques performance proof.'
+  problem: 'A new method is said to be faster or better, and there is no proof for your own case.'
+  how:
+    - 'Write down the current number and how it was measured.'
+    - 'Change one thing and use the same data and machine.'
+    - 'Repeat enough times to see the normal variation.'
+    - 'Keep the old method if the gain is within that variation.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Evaluate {{project}} under the same inputs, build profile and device. Report correctness, repeated timings,
@@ -327,7 +344,12 @@
     - getting started onboarding come back tomorrow
   tags:
     - app-development
-  problem: 'People describe this as: getting started onboarding come back tomorrow.'
+  problem: 'New users open the product and leave before they get anything useful.'
+  how:
+    - 'Name the first useful result and count the steps to reach it.'
+    - 'Remove or postpone every step that is not needed for it.'
+    - 'Show progress with two to four tasks that do real work.'
+    - 'Give an honest reason to come back.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: For {{project}} — Design three to five optional steps ending in a saved result. Show the next useful action
@@ -355,7 +377,12 @@
     - 100000 users launch bugs release tomorrow
   tags:
     - app-development
-  problem: 'People describe this as: 100000 users launch bugs release tomorrow.'
+  problem: 'A large launch is planned, and nobody has practised what happens when something breaks.'
+  how:
+    - 'Choose the three most likely failures and write who does what.'
+    - 'Cause each one on purpose in a test environment.'
+    - 'Practise going back to the previous version and measure the time.'
+    - 'Fix what was unclear and repeat.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: For {{project}} — Map critical journeys. Test interrupted connections, duplicate taps and restarts in
@@ -382,7 +409,11 @@
     - competitor app store complaints reviews screenshot
   tags:
     - app-development
-  problem: 'People describe this as: competitor app store complaints reviews screenshot.'
+  problem: 'There are hundreds of low ratings, and it is unclear which complaint to fix first.'
+  how:
+    - 'Collect only reviews you may use, with date, version and rating.'
+    - 'Group them by the task that failed, not by the words used.'
+    - 'Count each group, keep example quotes and check whether it still happens.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: For {{project}} — Group authorized anonymized one and two star reviews into up to five themes. Deduplicate,
@@ -411,7 +442,11 @@
     - 10x performance bottleneck slow app
   tags:
     - app-development
-  problem: 'People describe this as: 10x performance bottleneck slow app.'
+  problem: 'The program is slow, and changes are based on guesses.'
+  how:
+    - 'Choose one slow action and measure it several times.'
+    - 'Record a profile of that action with production-like data.'
+    - 'Fix the largest cost only, then measure again.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: For {{project}} — Choose a repeatable workload. Record baseline timings and trace the critical path. Propose
@@ -438,7 +473,12 @@
     - flaky tests slow purge
   tags:
     - app-development
-  problem: 'People describe this as: flaky tests slow purge.'
+  problem: 'The test suite takes too long or fails at random, and people have started to ignore it.'
+  how:
+    - 'Record time and result for each test over many runs.'
+    - 'Separate random failures from slow tests, because the repairs differ.'
+    - 'Fix shared state, real clocks and network use first.'
+    - 'Remove a test only when another one covers the same behaviour.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: For {{project}} — Use CI history to rank duration and inconsistent outcomes at the same revision. Isolate
@@ -462,7 +502,12 @@
     - duplicate webhook retry repeated job
   tags:
     - automation
-  problem: 'People describe this as: duplicate webhook retry repeated job.'
+  problem: 'A request or event arrives more than once, and its effect happens more than once.'
+  how:
+    - 'Give every operation a unique key that the sender keeps when it repeats.'
+    - 'Store the key together with the result in one transaction.'
+    - 'Return the stored result when the key is seen again.'
+    - 'Expire keys only after the longest possible repeat.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Design {{project}} around an event identifier, durable status and safe retries. Define recovery after

@@ -8,7 +8,12 @@
     - campus ambassador growth signup
   tags:
     - marketing
-  problem: 'People describe this as: campus ambassador growth signup.'
+  problem: 'Total user numbers grow, but it is unclear whether people stay.'
+  how:
+    - 'Group people by the week they joined.'
+    - 'Define one action that counts as a real return.'
+    - 'Compare groups at the same age, for example in their fourth week.'
+    - 'Mark groups that are too young or too small to judge.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Plan {{project}} by recruitment channel. Define activation and week-one return. Keep incomplete cohorts

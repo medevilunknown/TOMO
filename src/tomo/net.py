@@ -18,7 +18,7 @@ from urllib.parse import urlsplit
 
 from . import __version__
 
-AGENT = "tomo-registry/%s (+https://github.com/medevilunknown/TOMO)" % __version__
+AGENT = "tomo-registry/%s" % __version__
 LIMIT = 3_000_000
 SYSTEM_CAS = ("/etc/ssl/cert.pem", "/etc/ssl/certs/ca-certificates.crt", "/etc/pki/tls/certs/ca-bundle.crt")
 

@@ -8,7 +8,12 @@
     - meeting notes tasks owner
   tags:
     - productivity
-  problem: 'People describe this as: meeting notes tasks owner.'
+  problem: 'After a meeting, people remember different decisions and nobody knows who does what.'
+  how:
+    - 'Write each decision as one sentence with a date and an owner.'
+    - 'Add the reason and the options that were rejected.'
+    - 'Keep open questions in a separate list.'
+    - 'When a decision changes, add a new entry that points to the old one.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Convert {{project}} into decisions, evidence, owners, dates and unresolved questions. Leave missing assignments

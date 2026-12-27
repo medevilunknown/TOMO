@@ -8,7 +8,11 @@
     - held poses anime timing smear
   tags:
     - anime
-  problem: 'People describe this as: held poses anime timing smear.'
+  problem: 'There is not enough time or budget to animate every part of every frame.'
+  how:
+    - 'Choose the one part that carries the meaning, such as eyes, mouth or a hand.'
+    - 'Hold strong poses and spend the drawings on the moments between them.'
+    - 'Use camera moves and layered backgrounds to keep a held frame alive.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Break {{project}} into anticipation, one decisive action and recovery. Assign holds to distinct silhouettes
@@ -29,7 +33,11 @@
     - building verticals lean interior render
   tags:
     - architecture
-  problem: 'People describe this as: building verticals lean interior render.'
+  problem: 'Walls and door frames lean in an interior or building picture.'
+  how:
+    - 'Keep the camera level and at about chest height.'
+    - 'Move back or shift the lens instead of tilting it up.'
+    - 'Correct any remaining lean by aligning known vertical edges.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Frame {{project}} with a level camera and lens shift for headroom. Include human-scale furniture and consistent
@@ -50,7 +58,12 @@
     - music too loud voice podcast
   tags:
     - audio
-  problem: 'People describe this as: music too loud voice podcast.'
+  problem: 'Music covers the voice, or the voice is only clear when the music is almost silent.'
+  how:
+    - 'Clean the voice and set its level first.'
+    - 'Lower the music by a few decibels whenever speech is present, with a quick start and a slow return.'
+    - 'Cut a little from the music where speech is strongest, roughly 1 to 4 kHz.'
+    - 'Listen on a phone speaker.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Mix {{project}} using speech-triggered attenuation. Compare gentle and moderate reduction with smooth
@@ -187,7 +200,11 @@
     - blur shift foreground background focus change
   tags:
     - cinema
-  problem: 'People describe this as: blur shift foreground background focus change.'
+  problem: 'Two subjects matter in the same shot, and the viewer does not know where to look.'
+  how:
+    - 'Place the subjects at clearly different distances.'
+    - 'Use a wide aperture or a long lens so that only one is sharp.'
+    - 'Move the focus on a cue, such as a look or a line of dialogue.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Stage {{project}} with two depth planes. Hold foreground for 2 s, pull focus over 1 s and settle on the
@@ -315,7 +332,11 @@
     - clothes outfit consistent folds
   tags:
     - fashion
-  problem: 'People describe this as: clothes outfit consistent folds.'
+  problem: 'A garment changes its seams, folds or length from one view to the next.'
+  how:
+    - 'Write a short list of landmarks: collar, closures, seams, hem and pattern direction.'
+    - 'Start every view from the same reference picture.'
+    - 'Compare the landmarks in each view before you judge the style.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Create a front, side and back breakdown for {{project}}. Mark closure, seams, pocket count, fabric weight
@@ -336,7 +357,11 @@
     - matte paint storybook handmade cozy art style
   tags:
     - illustration
-  problem: 'People describe this as: matte paint storybook handmade cozy art style.'
+  problem: 'A picture should feel hand painted, but it comes out glossy or digitally smooth.'
+  how:
+    - 'Build the picture from flat, opaque shapes with few colours.'
+    - 'Leave dry brush edges and slight unevenness inside the shapes.'
+    - 'Avoid shine, soft airbrush shading and fine outlines.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Illustrate {{project}} using five muted pigments, a single warm accent, opaque overlapping shapes and
@@ -651,7 +676,12 @@
     - ad bottle premium glossy product
   tags:
     - advertising
-  problem: 'People describe this as: ad bottle premium glossy product.'
+  problem: 'A product photo looks flat, and the label is hard to read.'
+  how:
+    - 'Decide what must be recognized first: shape, label or material.'
+    - 'Light from the side or behind to draw the edge, then add a soft light for the label.'
+    - 'Keep reflections long and simple by using large light surfaces.'
+    - 'Remove everything that does not support the message.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Storyboard {{project}} with a rim strip, broad soft key and clean label exposure. Preserve approved artwork
@@ -738,7 +768,11 @@
     - youtube creator intro retention
   tags:
     - content
-  problem: 'People describe this as: youtube creator intro retention.'
+  problem: 'The start of a short video does not give a reason to keep watching, or the end does not deliver what the start promised.'
+  how:
+    - 'Write the ending first, in one sentence.'
+    - 'Open with the question, result or problem that this ending answers.'
+    - 'Remove greetings and logos before the first point.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Draft three openings for {{project}} using a question, demonstration and contrast. Pair each with concrete
@@ -759,7 +793,12 @@
     - words pop captions beat lyrics text
   tags:
     - shorts
-  problem: 'People describe this as: words pop captions beat lyrics text.'
+  problem: 'Text on screen appears all at once and has no connection to the voice or music.'
+  how:
+    - 'Show only the words that carry the meaning.'
+    - 'Let each word appear with its sound, not before.'
+    - 'Use one movement style and keep every line readable for long enough.'
+    - 'Offer a version with less movement.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Time {{project}} to phrase boundaries. Highlight one keyword per beat, keep line breaks stable and prepare
@@ -784,7 +823,11 @@
     - cooking reel cut transition bhindi
   tags:
     - shorts
-  problem: 'People describe this as: cooking reel cut transition bhindi.'
+  problem: 'The cut between two shots of the same action feels like a jump.'
+  how:
+    - 'Film the whole action in both shots.'
+    - 'Cut in the middle of the movement, not before or after it.'
+    - 'Match direction, speed and the hand that is used.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Plan {{project}} as a 15 s vertical silent reel. Open on the finished result. Match hand motion across
@@ -858,7 +901,11 @@
     - god rays fog sun light forest
   tags:
     - vfx
-  problem: 'People describe this as: god rays fog sun light forest.'
+  problem: 'Light in the scene has no depth, and beams through windows or trees are missing.'
+  how:
+    - 'Add a thin medium, such as mist or dust, instead of brightening the light.'
+    - 'Place the light behind or beside the subject so that beams cross the view.'
+    - 'Keep the density low, and lower the quality on weak hardware first.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Stage {{project}} with one directional source, broken occlusion and sparse haze. Compare a baked effect
@@ -973,7 +1020,12 @@
     - video fake flicker morph face changes identity drift
   tags:
     - video
-  problem: 'People describe this as: video fake flicker morph face changes identity drift.'
+  problem: 'Faces, objects or textures change from frame to frame in a generated video.'
+  how:
+    - 'Start from an approved still picture.'
+    - 'Describe one subject and one movement for each clip.'
+    - 'Keep clips short and join them in an editor.'
+    - 'Check hands, face, text and background at half speed.'
   use_when:
     - Faces
     - clothes or props change during a generated shot

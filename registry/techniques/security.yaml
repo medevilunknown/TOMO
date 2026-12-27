@@ -206,7 +206,12 @@
     - safe project vulnerabilities secrets supabase rls deploy
   tags:
     - security
-  problem: 'People describe this as: safe project vulnerabilities secrets supabase rls deploy.'
+  problem: 'A release is close, and nobody has looked at access, secrets and settings together.'
+  how:
+    - 'List what is reachable from outside and what data it exposes.'
+    - 'Try each protected action as the wrong user in a test environment.'
+    - 'Check settings, dependencies and stored keys.'
+    - 'Write down each finding with its effect, owner and repair.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Review authorized settings and tests for {{project}}. Check secret handling, dependency advisories, access

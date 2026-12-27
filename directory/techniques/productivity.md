@@ -14,7 +14,14 @@
 
 A decision log distinguishes commitments from discussion.
 
-**Problem:** People describe this as: meeting notes tasks owner.
+**Problem:** After a meeting, people remember different decisions and nobody knows who does what.
+
+**How**
+
+1. Write each decision as one sentence with a date and an owner.
+2. Add the reason and the options that were rejected.
+3. Keep open questions in a separate list.
+4. When a decision changes, add a new entry that points to the old one.
 
 | Variable | What to put there |
 |---|---|

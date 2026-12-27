@@ -72,7 +72,11 @@
     - logo centered looks off graphic
   tags:
     - design
-  problem: 'People describe this as: logo centered looks off graphic.'
+  problem: 'An icon, triangle or logo is centred by the numbers but looks wrong.'
+  how:
+    - 'Align the visual weight, not the bounding box.'
+    - 'Move by a pixel or two and look at it small and mirrored.'
+    - 'Store the correction in the graphic itself so that every use is right.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Compare {{project}} on a strict grid and with small optical offsets. Preserve clear space and brand geometry.
@@ -126,7 +130,12 @@
     - card expands detail screen connected animation
   tags:
     - ui
-  problem: 'People describe this as: card expands detail screen connected animation.'
+  problem: 'A screen changes and people lose track of the item they selected.'
+  how:
+    - 'Choose one element that exists on both screens, such as the picture.'
+    - 'Animate its position and size, and fade everything else.'
+    - 'Make the way back the exact reverse.'
+    - 'Replace movement with a short fade when reduced motion is on.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: For {{project}} map the thumbnail to its destination, preserve aspect ratio and restore scroll on back.
@@ -274,7 +283,12 @@
     - scroll depth slower background website
   tags:
     - web
-  problem: 'People describe this as: scroll depth slower background website.'
+  problem: 'A page or scene feels flat although it has several layers.'
+  how:
+    - 'Give distant layers less movement than near ones.'
+    - 'Keep the difference small and move with transforms only.'
+    - 'Never move text that people are reading.'
+    - 'Turn it off when reduced motion is on.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Create {{project}} with two transform layers and native scrolling. Keep text stationary. Disable the effect
@@ -337,7 +351,11 @@
     - mac windows shortcut quick search
   tags:
     - desktop
-  problem: 'People describe this as: mac windows shortcut quick search.'
+  problem: 'Frequent users dig through menus for actions they know by name.'
+  how:
+    - 'List the actions people use most, with their everyday names as synonyms.'
+    - 'Open it with one shortcut and also with a visible button.'
+    - 'Show recent actions first and explain when nothing matches.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Specify {{project}} with scoped commands, shortcut hints, fuzzy matching and focus restoration. Separate

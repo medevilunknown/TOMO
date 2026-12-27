@@ -50,7 +50,13 @@ Related to: [Runtime profiling](development.md#development-quality-runtime-profi
 
 Filtering trades response speed for noise reduction.
 
-**Problem:** People describe this as: iot esp32 jitter readings.
+**Problem:** Sensor readings jump although the real value is steady.
+
+**How**
+
+1. Record raw values while nothing changes and measure the noise.
+2. Remove single spikes with a small median filter, then smooth with a moving or exponential average.
+3. Measure the delay this adds and compare it with the reaction time you need.
 
 | Variable | What to put there |
 |---|---|
@@ -221,7 +227,13 @@ Related to: [Version-aware coding](development.md#development-practice-version-a
 
 New or private languages need a versioned specification and examples.
 
-**Problem:** People describe this as: new languages compiler syntax mend blood experimental.
+**Problem:** An assistant invents syntax for a language it has seen little or nothing of.
+
+**How**
+
+1. Give it the specification, the compiler version and a few programs that work.
+2. Ask for small pieces and compile each one.
+3. Save corrected mistakes as examples for the next session.
 
 | Variable | What to put there |
 |---|---|
@@ -245,7 +257,13 @@ Sources: [github.com](https://github.com/tree-sitter/tree-sitter)
 
 Match a missing capability to a reusable instruction package.
 
-**Problem:** People describe this as: find skills repo tools agent install.
+**Problem:** A task keeps going wrong because the assistant lacks a procedure that somebody has probably written already.
+
+**How**
+
+1. Describe the missing ability as a result, not as a tool name.
+2. Compare two or three skills by their instructions, scripts and permissions.
+3. Try one on a harmless example before you keep it.
 
 | Variable | What to put there |
 |---|---|
@@ -296,7 +314,14 @@ Related to: [Codebase orientation](development.md#development-practice-codebase-
 
 Compare a new technique against the existing baseline on a representative workload.
 
-**Problem:** People describe this as: faster modern optimization new techniques performance proof.
+**Problem:** A new method is said to be faster or better, and there is no proof for your own case.
+
+**How**
+
+1. Write down the current number and how it was measured.
+2. Change one thing and use the same data and machine.
+3. Repeat enough times to see the normal variation.
+4. Keep the old method if the gain is within that variation.
 
 | Variable | What to put there |
 |---|---|
@@ -356,7 +381,14 @@ Sources: [context7.com](https://context7.com/)
 
 Lead users to a useful result and a reason to return.
 
-**Problem:** People describe this as: getting started onboarding come back tomorrow.
+**Problem:** New users open the product and leave before they get anything useful.
+
+**How**
+
+1. Name the first useful result and count the steps to reach it.
+2. Remove or postpone every step that is not needed for it.
+3. Show progress with two to four tasks that do real work.
+4. Give an honest reason to come back.
 
 | Variable | What to put there |
 |---|---|
@@ -382,7 +414,14 @@ Sources: [developer.apple.com](https://developer.apple.com/design/human-interfac
 
 Practice failure recovery before rollout.
 
-**Problem:** People describe this as: 100000 users launch bugs release tomorrow.
+**Problem:** A large launch is planned, and nobody has practised what happens when something breaks.
+
+**How**
+
+1. Choose the three most likely failures and write who does what.
+2. Cause each one on purpose in a test environment.
+3. Practise going back to the previous version and measure the time.
+4. Fix what was unclear and repeat.
 
 | Variable | What to put there |
 |---|---|
@@ -408,7 +447,13 @@ Sources: [sre.google](https://sre.google/sre-book/)
 
 Turn low ratings into product decisions.
 
-**Problem:** People describe this as: competitor app store complaints reviews screenshot.
+**Problem:** There are hundreds of low ratings, and it is unclear which complaint to fix first.
+
+**How**
+
+1. Collect only reviews you may use, with date, version and rating.
+2. Group them by the task that failed, not by the words used.
+3. Count each group, keep example quotes and check whether it still happens.
 
 | Variable | What to put there |
 |---|---|
@@ -434,7 +479,13 @@ Sources: [developer.apple.com](https://developer.apple.com/app-store/ratings-and
 
 Find the highest measured cost in one user flow.
 
-**Problem:** People describe this as: 10x performance bottleneck slow app.
+**Problem:** The program is slow, and changes are based on guesses.
+
+**How**
+
+1. Choose one slow action and measure it several times.
+2. Record a profile of that action with production-like data.
+3. Fix the largest cost only, then measure again.
 
 | Variable | What to put there |
 |---|---|
@@ -460,7 +511,14 @@ Sources: [developer.chrome.com](https://developer.chrome.com/docs/devtools/perfo
 
 Separate unstable tests from expensive ones.
 
-**Problem:** People describe this as: flaky tests slow purge.
+**Problem:** The test suite takes too long or fails at random, and people have started to ignore it.
+
+**How**
+
+1. Record time and result for each test over many runs.
+2. Separate random failures from slow tests, because the repairs differ.
+3. Fix shared state, real clocks and network use first.
+4. Remove a test only when another one covers the same behaviour.
 
 | Variable | What to put there |
 |---|---|
@@ -490,7 +548,14 @@ Sources: [docs.pytest.org](https://docs.pytest.org/en/stable/explanation/flaky.h
 
 Repeated deliveries produce one intended effect.
 
-**Problem:** People describe this as: duplicate webhook retry repeated job.
+**Problem:** A request or event arrives more than once, and its effect happens more than once.
+
+**How**
+
+1. Give every operation a unique key that the sender keeps when it repeats.
+2. Store the key together with the result in one transaction.
+3. Return the stored result when the key is seen again.
+4. Expire keys only after the longest possible repeat.
 
 | Variable | What to put there |
 |---|---|

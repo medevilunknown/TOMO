@@ -449,7 +449,7 @@ def cmd_update(a, c):
     except RegistryError:
         root = None
     if not root or not (root / ".git").exists():
-        return {"applied": False}, "TOMO is installed as a package. Update it with: python -m pip install --upgrade tomo-registry", 0
+        return {"applied": False}, "TOMO is installed as a package. To update it, get the newest copy from https://github.com/medevilunknown/TOMO and run there: python -m pip install .", 0
     command = ["git", "-C", str(root), "pull", "--ff-only"]
     if not c.apply:
         return {"command": command, "applied": False}, "Would run: %s\nNothing was changed. Add --yes to do this." % " ".join(map(shlex.quote, command)), 0
@@ -469,8 +469,9 @@ def cmd_export(a, c):
         text = "\n\n".join("## " + show_record(r) for r in rows) + "\n"
     else:
         text = json.dumps(rows, ensure_ascii=False, indent=1) + "\n"
-    if a.out:
-        out = Path(a.out)
+    # The explorer is a web page of several megabytes, so it always goes to a file.
+    if a.out or a.format == "explorer":
+        out = Path(a.out or "Explorer.html")
         if out.exists() and not c.apply:
             raise Stop("%s exists. Add --yes to replace it." % out)
         out.write_text(text, encoding="utf8")
@@ -487,7 +488,7 @@ def cmd_refresh(a, c):
     text = "%d projects and models read. %d changes, %d not found." % (out["checked"], len(out["changes"]), len(out["missing"]))
     text += "".join("\n  %(resource)s: %(field)s %(before)s -> %(after)s" % x for x in out["changes"]) + "".join("\n  %(resource)s: %(reason)s" % x for x in out["missing"])
     if a.report:
-        Path(a.report).write_text(freshness.report_markdown(out, None, freshness.stale(c.index.resources.values())), encoding="utf8")
+        Path(a.report).write_text(freshness.report_markdown(out, None, None), encoding="utf8")
     return out, text + ("" if c.apply else "\nNothing was changed. Add --yes to store the new facts."), 0
 
 

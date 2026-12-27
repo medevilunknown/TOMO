@@ -16,7 +16,13 @@
 
 Related observations can leak across splits.
 
-**Problem:** People describe this as: ml high accuracy same animal train test.
+**Problem:** A model scores very well in testing and poorly on new people, animals, machines or places.
+
+**How**
+
+1. Name what repeats in the data, such as patient or device.
+2. Keep all rows of one group on the same side of the split.
+3. Compare the score with the old split. A large drop confirms the leak.
 
 | Variable | What to put there |
 |---|---|
@@ -82,7 +88,13 @@ Sources: [RFC 9309, robots.txt](https://www.rfc-editor.org/rfc/rfc9309.html)
 
 Map each claim to evidence and limitations.
 
-**Problem:** People describe this as: papers research compare sources.
+**Problem:** Many sources have been read, but it is unclear which claims are supported and which conflict.
+
+**How**
+
+1. Write one claim per row and one source per column.
+2. Record what each source measured, not only its conclusion.
+3. Mark conflicts and gaps instead of averaging them away.
 
 | Variable | What to put there |
 |---|---|

@@ -171,5 +171,6 @@ def report_markdown(refreshed, checked, old):
         bad = [c for c in checked if c["state"] != "ok"]
         out += "\n## Links and quotes\n\n%d addresses opened, %d need a look.\n\n" % (len(checked), len(bad))
         out += "".join("- **%s** %s (%s) used by %s\n" % (c["state"], c["url"], c["detail"], ", ".join("`%s`" % i for i in c["ids"][:4])) for c in bad)
-    out += "\n## Not verified for 180 days\n\n" + ("".join("- `%s`: %s\n" % (o["id"], o["last_verified"]) for o in old[:60]) or "None.\n")
+    if old is not None:
+        out += "\n## Not verified for 180 days\n\n" + ("".join("- `%s`: %s\n" % (o["id"], o["last_verified"]) for o in old[:60]) or "None.\n")
     return out

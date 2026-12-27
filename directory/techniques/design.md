@@ -81,7 +81,13 @@ Related to: [Text contrast](design.md#design-accessibility-contrast)
 
 Visual mass may require an offset from geometric center.
 
-**Problem:** People describe this as: logo centered looks off graphic.
+**Problem:** An icon, triangle or logo is centred by the numbers but looks wrong.
+
+**How**
+
+1. Align the visual weight, not the bounding box.
+2. Move by a pixel or two and look at it small and mirrored.
+3. Store the correction in the graphic itself so that every use is right.
 
 | Variable | What to put there |
 |---|---|
@@ -143,7 +149,14 @@ Related to: [Spring interaction](design.md#design-interaction-spring-interaction
 
 A persistent element visually links two screens.
 
-**Problem:** People describe this as: card expands detail screen connected animation.
+**Problem:** A screen changes and people lose track of the item they selected.
+
+**How**
+
+1. Choose one element that exists on both screens, such as the picture.
+2. Animate its position and size, and fade everything else.
+3. Make the way back the exact reverse.
+4. Replace movement with a short fade when reduced motion is on.
 
 | Variable | What to put there |
 |---|---|
@@ -297,7 +310,14 @@ Related to: [Spring interaction](design.md#design-interaction-spring-interaction
 
 Layers move at distinct rates to suggest depth.
 
-**Problem:** People describe this as: scroll depth slower background website.
+**Problem:** A page or scene feels flat although it has several layers.
+
+**How**
+
+1. Give distant layers less movement than near ones.
+2. Keep the difference small and move with transforms only.
+3. Never move text that people are reading.
+4. Turn it off when reduced motion is on.
 
 | Variable | What to put there |
 |---|---|
@@ -363,7 +383,13 @@ Sources: [MDN scroll-driven animations](https://developer.mozilla.org/en-US/docs
 
 A keyboard launcher exposes indexed actions.
 
-**Problem:** People describe this as: mac windows shortcut quick search.
+**Problem:** Frequent users dig through menus for actions they know by name.
+
+**How**
+
+1. List the actions people use most, with their everyday names as synonyms.
+2. Open it with one shortcut and also with a visible button.
+3. Show recent actions first and explain when nothing matches.
 
 | Variable | What to put there |
 |---|---|

@@ -8,7 +8,12 @@
     - plan test repair loop deepagents runtime
   tags:
     - agents
-  problem: 'People describe this as: plan test repair loop deepagents runtime.'
+  problem: 'An agent works well in a demo but loses track, repeats itself or never stops on longer work.'
+  how:
+    - 'Write down the goal, the allowed tools and the stop condition before the first model call.'
+    - 'Keep state outside the conversation, in a file or a database.'
+    - 'Check each step with something other than the model''s own opinion, such as a test.'
+    - 'Limit retries, time and spending.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Map {{project}} to a bounded sequence of plan, action, check and report. Identify allowed tools, time
@@ -33,7 +38,12 @@
     - create my own skill contribute template
   tags:
     - agents
-  problem: 'People describe this as: create my own skill contribute template.'
+  problem: 'You explain the same procedure to an assistant again and again, and the result varies.'
+  how:
+    - 'Take one task that already went well and write its steps in order.'
+    - 'Describe in one sentence when the skill applies and when it does not.'
+    - 'Move long reference material into separate files that are read only when needed.'
+    - 'Try it in a new conversation with a request you did not use while writing.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Distill {{project}} into a private skill. Define inputs, exclusions, allowed actions, expected output
@@ -141,7 +151,12 @@
     - model changed prompt quality benchmark
   tags:
     - ai
-  problem: 'People describe this as: model changed prompt quality benchmark.'
+  problem: 'A prompt was edited or a model was replaced, and nobody can say whether results improved.'
+  how:
+    - 'Collect 20 or more real inputs, including the ones that failed before.'
+    - 'Write what a good answer must contain for each.'
+    - 'Run the old and new versions on the same inputs and compare case by case.'
+    - 'Keep the failures and add new ones over time.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Build a rubric for {{project}} with ordinary, ambiguous and missing-input cases. Compare two versions
@@ -163,10 +178,16 @@
   category: ai-agents
   subcategory: hugging-face
   aliases:
+    - hf datasets
+    - find a dataset
     - huggingface datasets hf corpus training
   tags:
     - hugging-face
-  problem: 'People describe this as: huggingface datasets hf corpus training.'
+  problem: 'There are many datasets for the topic, and it is unclear which one is suitable or permitted.'
+  how:
+    - 'Filter by task, language and size before you open anything.'
+    - 'Read the card for origin, consent, license and known gaps.'
+    - 'Look at a random sample of rows, not only the first page.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Find data candidates for {{project}}. Compare consent, splits, language, size, redistribution terms and
@@ -187,7 +208,11 @@
     - huggingface agent skills hf integration
   tags:
     - hugging-face
-  problem: 'People describe this as: huggingface agent skills hf integration.'
+  problem: 'An assistant uses the Hugging Face Hub from memory and gets commands or formats wrong.'
+  how:
+    - 'Pick the one skill that matches the task instead of adding all of them.'
+    - 'Read its instructions and scripts before use.'
+    - 'Give it a token with the least access that works.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Compare {{project}} with the available skill descriptions. Select the narrowest match and summarize permissions
@@ -208,7 +233,11 @@
     - huggingface models hf inference local weights
   tags:
     - hugging-face
-  problem: 'People describe this as: huggingface models hf inference local weights.'
+  problem: 'Thousands of models match the task, and the most downloaded one may not fit your computer, language or license.'
+  how:
+    - 'Write down the language, memory, license and speed you need.'
+    - 'Filter by those facts first and read the cards of three candidates.'
+    - 'Run the same ten inputs of your own through each.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: For {{project}} shortlist two model cards. Compare modality, license, hardware, missing evaluation data
@@ -229,7 +258,11 @@
     - huggingface spaces demo hf playground
   tags:
     - hugging-face
-  problem: 'People describe this as: huggingface spaces demo hf playground.'
+  problem: 'You want to try a model before spending time on installing it.'
+  how:
+    - 'Search Spaces for the task and prefer those from the model''s own authors.'
+    - 'Use invented or public input, because a Space may store what you send.'
+    - 'Check which model and settings the demo uses before you judge the result.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: Identify a demo related to {{project}} and describe a test using synthetic public input. Avoid uploading

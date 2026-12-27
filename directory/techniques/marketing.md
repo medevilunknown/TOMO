@@ -16,7 +16,14 @@
 
 Compare groups at equal time since joining.
 
-**Problem:** People describe this as: campus ambassador growth signup.
+**Problem:** Total user numbers grow, but it is unclear whether people stay.
+
+**How**
+
+1. Group people by the week they joined.
+2. Define one action that counts as a real return.
+3. Compare groups at the same age, for example in their fourth week.
+4. Mark groups that are too young or too small to judge.
 
 | Variable | What to put there |
 |---|---|

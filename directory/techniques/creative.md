@@ -16,7 +16,13 @@
 
 Selected parts move while other layers hold.
 
-**Problem:** People describe this as: held poses anime timing smear.
+**Problem:** There is not enough time or budget to animate every part of every frame.
+
+**How**
+
+1. Choose the one part that carries the meaning, such as eyes, mouth or a hand.
+2. Hold strong poses and spend the drawings on the moments between them.
+3. Use camera moves and layered backgrounds to keep a held frame alive.
 
 | Variable | What to put there |
 |---|---|
@@ -44,7 +50,13 @@ Sources: [opentoonz.github.io](https://opentoonz.github.io/e/)
 
 A level view keeps vertical edges parallel.
 
-**Problem:** People describe this as: building verticals lean interior render.
+**Problem:** Walls and door frames lean in an interior or building picture.
+
+**How**
+
+1. Keep the camera level and at about chest height.
+2. Move back or shift the lens instead of tilting it up.
+3. Correct any remaining lean by aligning known vertical edges.
 
 | Variable | What to put there |
 |---|---|
@@ -72,7 +84,14 @@ Sources: [blender.org](https://www.blender.org/)
 
 Background level drops while speech is present.
 
-**Problem:** People describe this as: music too loud voice podcast.
+**Problem:** Music covers the voice, or the voice is only clear when the music is almost silent.
+
+**How**
+
+1. Clean the voice and set its level first.
+2. Lower the music by a few decibels whenever speech is present, with a quick start and a slow return.
+3. Cut a little from the music where speech is strongest, roughly 1 to 4 kHz.
+4. Listen on a phone speaker.
 
 | Variable | What to put there |
 |---|---|
@@ -220,7 +239,13 @@ Sources: [docs.blender.org](https://docs.blender.org/manual/en/latest/)
 
 Focus moves between subjects within one shot.
 
-**Problem:** People describe this as: blur shift foreground background focus change.
+**Problem:** Two subjects matter in the same shot, and the viewer does not know where to look.
+
+**How**
+
+1. Place the subjects at clearly different distances.
+2. Use a wide aperture or a long lens so that only one is sharp.
+3. Move the focus on a cue, such as a look or a line of dialogue.
 
 | Variable | What to put there |
 |---|---|
@@ -358,7 +383,13 @@ Related to: [Camera movement language](creative.md#creative-video-generation-cam
 
 Seams and construction landmarks stay stable across views.
 
-**Problem:** People describe this as: clothes outfit consistent folds.
+**Problem:** A garment changes its seams, folds or length from one view to the next.
+
+**How**
+
+1. Write a short list of landmarks: collar, closures, seams, hem and pattern direction.
+2. Start every view from the same reference picture.
+3. Compare the landmarks in each view before you judge the style.
 
 | Variable | What to put there |
 |---|---|
@@ -386,7 +417,13 @@ Sources: [clo3d.com](https://www.clo3d.com/)
 
 Opaque paint forms broad shapes with visible dry edges.
 
-**Problem:** People describe this as: matte paint storybook handmade cozy art style.
+**Problem:** A picture should feel hand painted, but it comes out glossy or digitally smooth.
+
+**How**
+
+1. Build the picture from flat, opaque shapes with few colours.
+2. Leave dry brush edges and slight unevenness inside the shapes.
+3. Avoid shine, soft airbrush shading and fine outlines.
 
 | Variable | What to put there |
 |---|---|
@@ -727,7 +764,14 @@ Show freshness with side or back light, texture and one clear hero.
 
 Lighting isolates product shape and label.
 
-**Problem:** People describe this as: ad bottle premium glossy product.
+**Problem:** A product photo looks flat, and the label is hard to read.
+
+**How**
+
+1. Decide what must be recognized first: shape, label or material.
+2. Light from the side or behind to draw the edge, then add a soft light for the label.
+3. Keep reflections long and simple by using large light surfaces.
+4. Remove everything that does not support the message.
 
 | Variable | What to put there |
 |---|---|
@@ -821,7 +865,13 @@ Related to: [Kinetic typography](creative.md#creative-short-form-video-kinetic-t
 
 The opening sets a promise the ending delivers.
 
-**Problem:** People describe this as: youtube creator intro retention.
+**Problem:** The start of a short video does not give a reason to keep watching, or the end does not deliver what the start promised.
+
+**How**
+
+1. Write the ending first, in one sentence.
+2. Open with the question, result or problem that this ending answers.
+3. Remove greetings and logos before the first point.
 
 | Variable | What to put there |
 |---|---|
@@ -845,7 +895,14 @@ Sources: [blackmagicdesign.com](https://www.blackmagicdesign.com/products/davinc
 
 Text motion controls emphasis and reading rhythm.
 
-**Problem:** People describe this as: words pop captions beat lyrics text.
+**Problem:** Text on screen appears all at once and has no connection to the voice or music.
+
+**How**
+
+1. Show only the words that carry the meaning.
+2. Let each word appear with its sound, not before.
+3. Use one movement style and keep every line readable for long enough.
+4. Offer a version with less movement.
 
 | Variable | What to put there |
 |---|---|
@@ -871,7 +928,13 @@ Sources: [motioncanvas.io](https://motioncanvas.io/)
 
 A cut continues a movement across shots.
 
-**Problem:** People describe this as: cooking reel cut transition bhindi.
+**Problem:** The cut between two shots of the same action feels like a jump.
+
+**How**
+
+1. Film the whole action in both shots.
+2. Cut in the middle of the movement, not before or after it.
+3. Match direction, speed and the hand that is used.
 
 | Variable | What to put there |
 |---|---|
@@ -953,7 +1016,13 @@ Related to: [Hook and payoff](creative.md#creative-short-form-video-hook-and-pay
 
 Light scattering makes beams visible in a medium.
 
-**Problem:** People describe this as: god rays fog sun light forest.
+**Problem:** Light in the scene has no depth, and beams through windows or trees are missing.
+
+**How**
+
+1. Add a thin medium, such as mist or dust, instead of brightening the light.
+2. Place the light behind or beside the subject so that beams cross the view.
+3. Keep the density low, and lower the quality on weak hardware first.
 
 | Variable | What to put there |
 |---|---|
@@ -1075,12 +1144,19 @@ Related to: [Temporal consistency](creative.md#creative-video-generation-tempora
 
 Objects retain identity, shape and position over time.
 
-**Problem:** People describe this as: video fake flicker morph face changes identity drift.
+**Problem:** Faces, objects or textures change from frame to frame in a generated video.
 
 **Use when**
 
 - Faces
 - clothes or props change during a generated shot
+
+**How**
+
+1. Start from an approved still picture.
+2. Describe one subject and one movement for each clip.
+3. Keep clips short and join them in an editor.
+4. Check hands, face, text and background at half speed.
 
 | Variable | What to put there |
 |---|---|

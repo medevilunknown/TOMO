@@ -174,7 +174,7 @@ def from_pdf(data, where):
 
         from pypdf import PdfReader
     except ImportError:
-        raise ScoutError("Reading PDF files needs an extra package: python -m pip install 'tomo-registry[pdf]'. Or paste the text.")
+        raise ScoutError("Reading PDF files needs one extra package: python -m pip install pypdf. Or paste the text.")
     try:
         reader = PdfReader(io.BytesIO(data))
         text = "\n".join((p.extract_text() or "") for p in reader.pages[:60])

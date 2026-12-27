@@ -181,7 +181,8 @@ def validate(root):
 def _trust(where, r, facts):
     status, out = r.get("verification_status"), []
     checked = r.get("repo") in facts["github"] or r.get("hub_id") in facts["huggingface"]
-    if (r.get("repo") or r.get("hub_id")) and not checked:
+    # A contributor cannot read upstream facts without a token, so a submission may arrive without them.
+    if (r.get("repo") or r.get("hub_id")) and not checked and status != "community-submitted":
         out.append("%s: no upstream facts are recorded. Run: tomo refresh" % where)
     if status == "source-verified" and not checked and not any(s.get("quote") and s.get("checked") for s in r.get("sources") or []):
         out.append("%s: 'source-verified' needs a source with a quote and a checked date" % where)

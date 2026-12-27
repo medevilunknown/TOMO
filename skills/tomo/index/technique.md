@@ -6,7 +6,7 @@ ai-agents.agents.human-approval-gate | Human approval gate | Stop the agent befo
 ai-agents.context.progressive-disclosure | Progressive disclosure | Show an agent a short index first and details only on request. | too many instructions, large claude.md, skill too long
 ai-agents.context.token-budgeting | Token budgeting | Give the assistant only what the current step needs. | my ai agent consumes too many tokens, reduce token usage, context window full, ai cost too high
 ai-agents.evaluation.prompt-regression-evaluation | Prompt regression evaluation | A fixed example set helps isolate behavior changes. | model changed prompt quality benchmark
-ai-agents.hugging-face.dataset-discovery | Dataset discovery | Dataset cards describe provenance and intended use. | huggingface datasets hf corpus training
+ai-agents.hugging-face.dataset-discovery | Dataset discovery | Dataset cards describe provenance and intended use. | hf datasets, find a dataset, huggingface datasets hf corpus training
 ai-agents.hugging-face.hugging-face-skills | Hugging Face skills | A collection of agent instructions for Hub workflows. | huggingface agent skills hf integration
 ai-agents.hugging-face.model-discovery | Model discovery | A model card describes intended use, requirements and limits. | huggingface models hf inference local weights
 ai-agents.hugging-face.spaces-discovery | Spaces discovery | Spaces can showcase interactive model demos. | huggingface spaces demo hf playground

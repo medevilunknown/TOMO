@@ -14,7 +14,14 @@
 
 Learners recall before seeing a solution.
 
-**Problem:** People describe this as: study revision exam recall.
+**Problem:** Rereading feels productive, but the material is gone a few days later.
+
+**How**
+
+1. Close the material and write down what you remember.
+2. Check it, and mark only the gaps.
+3. Repeat after a day, a few days and a week.
+4. Mix older topics into each round.
 
 | Variable | What to put there |
 |---|---|

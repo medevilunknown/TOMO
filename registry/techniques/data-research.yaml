@@ -8,7 +8,11 @@
     - ml high accuracy same animal train test
   tags:
     - data-science
-  problem: 'People describe this as: ml high accuracy same animal train test.'
+  problem: 'A model scores very well in testing and poorly on new people, animals, machines or places.'
+  how:
+    - 'Name what repeats in the data, such as patient or device.'
+    - 'Keep all rows of one group on the same side of the split.'
+    - 'Compare the score with the old split. A large drop confirms the leak.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: For {{project}} identify repeated entities and label windows. Compare grouped and chronological validation.
@@ -63,7 +67,11 @@
     - papers research compare sources
   tags:
     - research
-  problem: 'People describe this as: papers research compare sources.'
+  problem: 'Many sources have been read, but it is unclear which claims are supported and which conflict.'
+  how:
+    - 'Write one claim per row and one source per column.'
+    - 'Record what each source measured, not only its conclusion.'
+    - 'Mark conflicts and gaps instead of averaging them away.'
   variables:
     project: Your task, project or scene in one or two sentences
   prompt: For {{project}} record population, method, result, uncertainty and source link. Flag inaccessible sources

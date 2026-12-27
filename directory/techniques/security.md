@@ -203,7 +203,14 @@ Sources: [OWASP secrets management](https://cheatsheetseries.owasp.org/cheatshee
 
 A defensive review checks configuration and existing safeguards.
 
-**Problem:** People describe this as: safe project vulnerabilities secrets supabase rls deploy.
+**Problem:** A release is close, and nobody has looked at access, secrets and settings together.
+
+**How**
+
+1. List what is reachable from outside and what data it exposes.
+2. Try each protected action as the wrong user in a test environment.
+3. Check settings, dependencies and stored keys.
+4. Write down each finding with its effect, owner and repair.
 
 | Variable | What to put there |
 |---|---|

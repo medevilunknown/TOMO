@@ -16,7 +16,14 @@
 
 A harness coordinates model calls, state, tools and stop conditions.
 
-**Problem:** People describe this as: plan test repair loop deepagents runtime.
+**Problem:** An agent works well in a demo but loses track, repeats itself or never stops on longer work.
+
+**How**
+
+1. Write down the goal, the allowed tools and the stop condition before the first model call.
+2. Keep state outside the conversation, in a file or a database.
+3. Check each step with something other than the model's own opinion, such as a test.
+4. Limit retries, time and spending.
 
 | Variable | What to put there |
 |---|---|
@@ -42,7 +49,14 @@ Sources: [github.com](https://github.com/langchain-ai/deepagents)
 
 A skill captures a repeatable procedure with explicit triggers.
 
-**Problem:** People describe this as: create my own skill contribute template.
+**Problem:** You explain the same procedure to an assistant again and again, and the result varies.
+
+**How**
+
+1. Take one task that already went well and write its steps in order.
+2. Describe in one sentence when the skill applies and when it does not.
+3. Move long reference material into separate files that are read only when needed.
+4. Try it in a new conversation with a request you did not use while writing.
 
 | Variable | What to put there |
 |---|---|
@@ -159,7 +173,14 @@ Related to: [Progressive disclosure](ai-agents.md#ai-agents-context-progressive-
 
 A fixed example set helps isolate behavior changes.
 
-**Problem:** People describe this as: model changed prompt quality benchmark.
+**Problem:** A prompt was edited or a model was replaced, and nobody can say whether results improved.
+
+**How**
+
+1. Collect 20 or more real inputs, including the ones that failed before.
+2. Write what a good answer must contain for each.
+3. Run the old and new versions on the same inputs and compare case by case.
+4. Keep the failures and add new ones over time.
 
 | Variable | What to put there |
 |---|---|
@@ -189,7 +210,13 @@ Sources: [github.com](https://github.com/f/prompts.chat-mcp)
 
 Dataset cards describe provenance and intended use.
 
-**Problem:** People describe this as: huggingface datasets hf corpus training.
+**Problem:** There are many datasets for the topic, and it is unclear which one is suitable or permitted.
+
+**How**
+
+1. Filter by task, language and size before you open anything.
+2. Read the card for origin, consent, license and known gaps.
+3. Look at a random sample of rows, not only the first page.
 
 | Variable | What to put there |
 |---|---|
@@ -213,7 +240,13 @@ Sources: [huggingface.co](https://huggingface.co/datasets)
 
 A collection of agent instructions for Hub workflows.
 
-**Problem:** People describe this as: huggingface agent skills hf integration.
+**Problem:** An assistant uses the Hugging Face Hub from memory and gets commands or formats wrong.
+
+**How**
+
+1. Pick the one skill that matches the task instead of adding all of them.
+2. Read its instructions and scripts before use.
+3. Give it a token with the least access that works.
 
 | Variable | What to put there |
 |---|---|
@@ -237,7 +270,13 @@ Sources: [github.com](https://github.com/huggingface/skills)
 
 A model card describes intended use, requirements and limits.
 
-**Problem:** People describe this as: huggingface models hf inference local weights.
+**Problem:** Thousands of models match the task, and the most downloaded one may not fit your computer, language or license.
+
+**How**
+
+1. Write down the language, memory, license and speed you need.
+2. Filter by those facts first and read the cards of three candidates.
+3. Run the same ten inputs of your own through each.
 
 | Variable | What to put there |
 |---|---|
@@ -261,7 +300,13 @@ Sources: [huggingface.co](https://huggingface.co/models)
 
 Spaces can showcase interactive model demos.
 
-**Problem:** People describe this as: huggingface spaces demo hf playground.
+**Problem:** You want to try a model before spending time on installing it.
+
+**How**
+
+1. Search Spaces for the task and prefer those from the model's own authors.
+2. Use invented or public input, because a Space may store what you send.
+3. Check which model and settings the demo uses before you judge the result.
 
 | Variable | What to put there |
 |---|---|
