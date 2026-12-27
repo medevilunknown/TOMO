@@ -34,7 +34,7 @@ Last updated on 2026-12-27. This page lists only what exists and what was actual
 | Revim, commit 1863762 | Suggestions applied to a real map, which stayed valid |
 | Explorer in a headless browser | Desktop and phone width, light and dark, no errors |
 | Workflow files | No findings from actionlint |
-| Harness, 60 unseen requests | Independent judge: 22 of 49 helpers useful, 17 neutral, 10 wrong. See [the harness](harness.md) |
+| Harness, 60 unseen requests | When the assistant chooses: 26 of 29 helpers useful, none wrong. By matching words: 9 of 18 useful, 5 wrong. See [the harness](harness.md) |
 | Scrapling 0.5.4 and OpenBB MCP 2.0.1, macOS | Each answered an MCP client and listed its tools. No website was opened and no data was requested |
 | Search benchmark | Held-out questions: 70% useful first, 77% in the first five. See [search quality](search.md) |
 
@@ -43,6 +43,7 @@ Last updated on 2026-12-27. This page lists only what exists and what was actual
 - Codex, Cursor, VS Code and Claude Code connecting to the server. Only the printed settings were compared with their documentation
 - Scrapling and OpenBB inside a real assistant, and on Windows or Linux
 - Whether harness plans lead to better work
+- The [coding benchmark](../evals/coding/protocol.md) is incomplete. 25 of 48 runs finished before a usage limit, and they show no clear difference with TOMO
 - PDF files and screenshots in Scout
 - The weekly report and website workflows on GitHub
 - `refresh` with a real `TOMO_GITHUB_TOKEN`

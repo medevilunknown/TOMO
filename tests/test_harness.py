@@ -139,13 +139,31 @@ class Connect(HomeCase):
 
 
 class Everywhere(HomeCase):
-    def test_server_gives_the_same_plan(self):
-        s = Server(INDEX)
-        a = {"request": "my game hits feel weak", "intent": "improve", "areas": ["gaming"], "terms": ["hit stop"]}
-        r = s.handle({"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "tomo_compose_harness", "arguments": a, "_meta": {"io.modelcontextprotocol/protocolVersion": "2026-07-28", "io.modelcontextprotocol/clientCapabilities": {}, "io.modelcontextprotocol/clientInfo": {"name": "t", "version": "1"}}}})
-        text = json.dumps(r)
-        self.assertIn("gaming.game-feel.hit-stop", text)
-        self.assertNotIn('"isError": true', text)
+    def call(self, **more):
+        a = dict({"request": "my game hits feel weak", "intent": "improve", "areas": ["gaming"], "terms": ["hit stop"]}, **more)
+        meta = {"io.modelcontextprotocol/protocolVersion": "2026-07-28", "io.modelcontextprotocol/clientCapabilities": {}, "io.modelcontextprotocol/clientInfo": {"name": "t", "version": "1"}}
+        return Server(INDEX).handle({"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "tomo_compose_harness", "arguments": a, "_meta": meta}})["result"]
+
+    def test_the_assistant_chooses_before_there_is_a_plan(self):
+        first = self.call()["structuredContent"]
+        self.assertEqual(first["state"], "choose")
+        self.assertNotIn("checks", first)
+        self.assertIn("gaming.game-feel.hit-stop", [c["id"] for c in first["candidates"]])
+        self.assertLessEqual(len(first["candidates"]), 8)
+        plan = self.call(helpers=["gaming.game-feel.hit-stop"])["structuredContent"]
+        self.assertEqual(plan["state"], "ready")
+        self.assertIn("gaming.game-feel.hit-stop", plan["instructions"])
+        others = [c["id"] for c in first["candidates"] if c["id"] != "gaming.game-feel.hit-stop"]
+        self.assertFalse([i for i in others if i in plan["instructions"]], "TOMO added a helper that nobody chose")
+
+    def test_choosing_nothing_or_something_unknown(self):
+        self.assertEqual(self.call(helpers=[])["structuredContent"]["state"], "no_match")
+        self.assertTrue(self.call(helpers=["no.such.entry"])["isError"])
+
+    def test_a_choice_cannot_break_what_the_user_asked(self):
+        p = harness.compose(INDEX, "animate my page", meaning={"intent": "build", "areas": ["design"], "terms": ["motion"], "avoid": ["GSAP"]}, keep=["project.gsap", "design.interaction.spring-interaction"])
+        self.assertEqual([i["id"] for i in every(p)], ["design.interaction.spring-interaction"])
+        self.assertEqual([r["id"] for r in p["rejected"]], ["project.gsap"])
 
     def test_copied_skill_folder_works_alone(self):
         shutil.copytree(ROOT / "skills" / "tomo", self.tmp / "copy")

@@ -94,7 +94,7 @@ More about [the MCP server](docs/mcp.md).
 tomo harness compose "Improve combat in my Unity game, hits feel weak"
 ```
 
-TOMO picks one method and a few helpers, lists what needs your permission and says how to check the result. It runs nothing itself. In a blind test an independent judge found 22 of 49 helpers useful and 10 wrong, so read the plan before you follow it. See [the harness](docs/harness.md).
+TOMO picks one method and a few helpers, lists what needs your permission and says how to check the result. It runs nothing itself. In the terminal it picks helpers by matching words, so read the plan before you follow it. A connected assistant chooses them itself, which is more accurate: 26 of 29 were useful in a [small blind test](docs/harness.md#how-good-is-it), against 9 of 18. See [the harness](docs/harness.md).
 
 ## Browse
 

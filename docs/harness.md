@@ -62,7 +62,12 @@ The answer is `validating`, `failed` or `completed`. A pass without evidence sta
 
 ## With an assistant
 
-Through the [MCP server](mcp.md), the assistant uses `tomo_compose_harness` and later `tomo_check_result`. It must say what it understood: the kind of work, the field and a few professional terms. This matters, because an assistant reads a request much better than the word rules that the terminal uses.
+Through the [MCP server](mcp.md), planning takes two calls of `tomo_compose_harness`:
+
+1. The assistant says what it understood: the kind of work, the field and a few professional terms. TOMO shows up to eight candidates that respect what the user wants to avoid.
+2. The assistant keeps the ones that fit, often none, and gets the plan. TOMO adds no helper that was not chosen.
+
+Later, `tomo_check_result` decides from the evidence whether the work is done. The terminal has no assistant, so there TOMO picks by matching words. That is less accurate.
 
 ## Connect outside tools
 
@@ -84,26 +89,22 @@ No website was opened and no market data was requested in these tests. Scrapling
 
 ## How good is it?
 
-A separate AI agent wrote 60 requests. TOMO's rules were frozen before they were scored on them, once.
+The first version picked helpers by matching words, even with an assistant. An independent AI judged 49 of them on 60 unseen requests: 22 useful, 17 neutral and 10 wrong. So the assistant now chooses.
 
-| | Word rules, as in the terminal | Meaning from an assistant |
+Then a new AI without access to this project wrote 60 fresh requests. The code was frozen, and both ways ran on them once. A separate AI judged all helpers in one mixed list, without knowing which way had picked them:
+
+| | TOMO picks by words | The assistant chooses |
 |---|---:|---:|
-| Right kind of work | 26 of 48 | 47 of 48 |
-| Right field | 40 of 48 | 48 of 48 |
-| Understood what to avoid | 6 of 16 | 12 of 16 |
-| Offered a plan | 7 of 48 | 28 of 48 |
-| Stayed silent outside its fields | 12 of 12 | 12 of 12 |
+| Useful helpers | 9 of 18 | 26 of 29 |
+| Related, but no real help | 4 of 18 | 3 of 29 |
+| Wrong helpers | 5 of 18 | 0 of 29 |
+| Requests with a useful helper | 7 of 48 | 16 of 48 |
+| Silent outside TOMO's fields | 12 of 12 | 12 of 12 |
 
-Most of the gain comes from the assistant, not from TOMO. Another AI agent then judged the 28 plans, without knowing how TOMO works:
+Zero wrong in 29 does not mean that it is never wrong. TOMO still has nothing to offer for most requests: 29 of 48 got no helper.
 
-| Helpers | Count |
-|---|---:|
-| Useful | 22 of 49 |
-| Related, but no real help | 17 of 49 |
-| Wrong | 10 of 49 |
+Limits of this test: the writer, the assistant (Claude Sonnet) and the judge were all Claude models, there was one judge, and both columns used the assistant's understanding of the request. Whether these plans lead to better work was not tested. An earlier [test of advice](usefulness.md) went against TOMO.
 
-19 of the 28 plans had at least one useful helper and 8 had a wrong one. All 25 plans with a method had a fitting one. The usual mistake is the right field but the wrong problem, such as combat advice for a jump. The plan now tells the assistant to drop helpers that do not fit. That line was added after the judging, and its effect was not measured.
+Word rules alone, as in the terminal, understood the kind of work in 26 of 48 unseen requests and offered 7 plans. With an assistant it was 47 of 48.
 
-Limits of this test: every writer and judge was an AI, there was one judge, and the agent that wrote the requests could see this repository's rules for agents. Whether these plans lead to better work was not tested. An earlier [test of advice](usefulness.md) went against TOMO.
-
-Repeat it with `python3 evals/harness/run.py --misses`. The requests and verdicts are in [evals/harness](../evals/harness). Do not tune the rules on the second set.
+Repeat the understanding scores with `python3 evals/harness/run.py --misses`. The requests and verdicts are in [evals/harness](../evals/harness). Do not tune the rules on the second or third set.

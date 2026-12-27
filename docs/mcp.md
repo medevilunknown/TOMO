@@ -25,7 +25,7 @@ Tested with the official Python SDK, version 2.4.1. The printed settings for eac
 | `tomo_find_skill`, `tomo_find_repository`, `tomo_find_tool`, `tomo_find_model`, `tomo_find_setup` | Find one kind of resource |
 | `tomo_explain_term` | Explain an effect or a term |
 | `tomo_recommend_workflow` | Split a broad goal into parts |
-| `tomo_compose_harness` | Turn a request into a [small plan](harness.md). The assistant says what it understood |
+| `tomo_compose_harness` | Turn a request into a [small plan](harness.md). The assistant says what it understood, then chooses from candidates |
 | `tomo_check_result` | Decide from evidence whether the plan is finished |
 | `tomo_get_harness` | Read one ready-made plan with checks and stop rules |
 | `tomo_get_related` | Follow connections |

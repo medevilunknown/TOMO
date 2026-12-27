@@ -1,0 +1,387 @@
+{
+ "note": "One AI judged all helpers in one mixed list, without knowing which way each was picked. Items name the picks of both ways",
+ "judged": [
+  {
+   "request": "I inherited a VB6 program that runs the weighbridge at a quarry. It talks to the scale over a serial port and writes to an Access file. The PC is dying. I need to move this onto something current in stages, because the trucks can't stop for even one day. Please no 'rewrite everything from scratch' advice.",
+   "words_only": [
+    "guide.sqlalchemy-select"
+   ],
+   "assistant_chooses": [
+    "prompt.development.legacy-migration-step"
+   ],
+   "verdicts": {
+    "guide.sqlalchemy-select": [
+     "wrong",
+     "Python ORM syntax upgrade; the program is VB6 with Access"
+    ],
+    "prompt.development.legacy-migration-step": [
+     "useful",
+     "Small behaviour-preserving steps are exactly the staged move asked for"
+    ]
+   }
+  },
+  {
+   "request": "Can you tell me how to go over a 2,300 line pull request from a contractor who leaves on Friday? It touches payment retries and I'm the only one left who knows Go. I want to find what could charge someone twice, not argue about naming.",
+   "words_only": [],
+   "assistant_chooses": [
+    "development.reliability.idempotency"
+   ],
+   "verdicts": {
+    "development.reliability.idempotency": [
+     "useful",
+     "Missing idempotency on retries is the main double-charge cause to look for"
+    ]
+   }
+  },
+  {
+   "request": "bhai 2 saal se react likh raha hu but jab koi puchta hai ki browser screen pe cheez kaise dikhata hai to blank ho jata hu. andar kya hota hai wo samajhna hai, videos nahi chahiye, kuch karke seekhna hai",
+   "words_only": [
+    "development.quality.runtime-profiling"
+   ],
+   "assistant_chooses": [],
+   "verdicts": {
+    "development.quality.runtime-profiling": [
+     "neutral",
+     "Touches the performance panel, but finds slow spots rather than teaching the render pipeline"
+    ]
+   }
+  },
+  {
+   "request": "people keep telling me my booking page looks 'cheap' but nobody can say why. the colours are from our logo and i used only 2 fonts. how do i make it feel like a place that charges 200 a night",
+   "words_only": [
+    "design.systems.type-scale"
+   ],
+   "assistant_chooses": [
+    "design.systems.distinctive-visual-direction",
+    "design.systems.type-scale"
+   ],
+   "verdicts": {
+    "design.systems.distinctive-visual-direction": [
+     "useful",
+     "Sets the premium feel before tweaking parts"
+    ],
+    "design.systems.type-scale": [
+     "useful",
+     "Disciplined sizes and hierarchy are a common fix for a cheap look"
+    ]
+   }
+  },
+  {
+   "request": "Before we hand this to engineering: 14 Figma screens for a pill reminder app, users mostly over 70, some with shaky hands. How would you go through them to catch what will trip those people up? We have no budget to recruit testers this month.",
+   "words_only": [],
+   "assistant_chooses": [
+    "skill.accessibility-review"
+   ],
+   "verdicts": {
+    "skill.accessibility-review": [
+     "useful",
+     "Structured review without testers; covers access needs, though tremor and target size need adding"
+    ]
+   }
+  },
+  {
+   "request": "Our internal admin tool has 9 different blues, 5 kinds of dropdown and every team copy pastes its own buttons. Want to bring it to one consistent look over the next two quarters without freezing feature work. It's Angular, about 180 screens.",
+   "words_only": [],
+   "assistant_chooses": [
+    "design.systems.color-roles",
+    "project.storybook"
+   ],
+   "verdicts": {
+    "design.systems.color-roles": [
+     "useful",
+     "Direct fix for nine blues"
+    ],
+    "project.storybook": [
+     "useful",
+     "Supports Angular; standard place to build shared components gradually"
+    ]
+   }
+  },
+  {
+   "request": "I want to make a 90 second film where my grandmother's old embroidery patterns come alive and turn into the village she grew up in. I have scans of 22 pieces and a laptop with no graphics card. I don't want that shiny AI look where everything melts.",
+   "words_only": [
+    "creative.short-form-video.match-on-action"
+   ],
+   "assistant_chooses": [
+    "design.motion.parallax",
+    "creative.cinematography.storyboarding"
+   ],
+   "verdicts": {
+    "creative.cinematography.storyboarding": [
+     "useful",
+     "Plans 90 seconds and the transformations before costly work"
+    ],
+    "creative.short-form-video.match-on-action": [
+     "neutral",
+     "An editing detail; does not shape the embroidery-to-village approach"
+    ],
+    "design.motion.parallax": [
+     "useful",
+     "Layered scans give depth without a GPU or AI melting"
+    ]
+   }
+  },
+  {
+   "request": "Need to turn 11 hours of Marathi oral history recordings into text with who said what. Speakers interrupt each other constantly. The families did not agree to anything being uploaded, so it stays on my M2 MacBook Air, 16GB. Which model is worth trying?",
+   "words_only": [
+    "project.whisper-cpp",
+    "model.qwen3-asr-1-7b"
+   ],
+   "assistant_chooses": [
+    "model.speaker-diarization-community-1",
+    "project.whisper",
+    "project.whisper-cpp"
+   ],
+   "verdicts": {
+    "model.qwen3-asr-1-7b": [
+     "wrong",
+     "Marathi is not among its supported languages as far as I know"
+    ],
+    "model.speaker-diarization-community-1": [
+     "useful",
+     "Local diarization answers who said what"
+    ],
+    "project.whisper": [
+     "useful",
+     "Supports Marathi and can run locally"
+    ],
+    "project.whisper-cpp": [
+     "useful",
+     "Runs offline and fast on Apple silicon"
+    ]
+   }
+  },
+  {
+   "request": "Want to build a couch co-op game for my two kids where one draws the path with a finger and the other drives along it with a gamepad. I've only ever written Excel macros. One iPad, one cheap Bluetooth controller, and I'd like something playable by the end of the school holidays. No ads, no accounts.",
+   "words_only": [],
+   "assistant_chooses": [
+    "project.littlejs"
+   ],
+   "verdicts": {
+    "project.littlejs": [
+     "useful",
+     "Small browser engine with touch and gamepad input; no store, ads or accounts"
+    ]
+   }
+  },
+  {
+   "request": "how do games make those endless caves that look natural but you can always reach the exit?? i can code a bit in python, want to understand the idea not copy a library",
+   "words_only": [
+    "gaming.world.seeded-generation"
+   ],
+   "assistant_chooses": [
+    "gaming.world.seeded-generation"
+   ],
+   "verdicts": {
+    "gaming.world.seeded-generation": [
+     "neutral",
+     "Explains repeatable worlds, not natural cave shapes or guaranteed exits"
+    ]
+   }
+  },
+  {
+   "request": "I'd like something that reads the supplier emails we get, checks each quoted price against our last order and drafts a reply for me to approve. It must never send by itself. About 70 mails a day, mixed German and English, PDFs attached half the time.",
+   "words_only": [
+    "ai-agents.agents.human-approval-gate",
+    "security.practice.least-privilege",
+    "ai-agents.safety.prompt-injection-isolation"
+   ],
+   "assistant_chooses": [
+    "ai-agents.agents.human-approval-gate",
+    "ai-agents.safety.prompt-injection-isolation",
+    "project.docling"
+   ],
+   "verdicts": {
+    "ai-agents.agents.human-approval-gate": [
+     "useful",
+     "Matches the approve-before-send rule"
+    ],
+    "ai-agents.safety.prompt-injection-isolation": [
+     "useful",
+     "Supplier mails and PDFs are untrusted input"
+    ],
+    "project.docling": [
+     "useful",
+     "Extracts quoted prices from PDF attachments locally"
+    ],
+    "security.practice.least-privilege": [
+     "useful",
+     "Withholding send permission enforces never sending"
+    ]
+   }
+  },
+  {
+   "request": "my bot does the first 5 or 6 steps great then forgets what it was asked and starts redoing step 2. happens more when the tool results are long. using langgraph, already tried a bigger model and it only got more expensive",
+   "words_only": [
+    "ai-agents.context.token-budgeting",
+    "skill.product-analytics"
+   ],
+   "assistant_chooses": [
+    "ai-agents.context.observation-masking"
+   ],
+   "verdicts": {
+    "ai-agents.context.observation-masking": [
+     "useful",
+     "Directly targets long tool results"
+    ],
+    "ai-agents.context.token-budgeting": [
+     "useful",
+     "Keeps the goal from being crowded out by long context"
+    ],
+    "skill.product-analytics": [
+     "wrong",
+     "Product event tracking has nothing to do with agent context loss"
+    ]
+   }
+  },
+  {
+   "request": "We're about to let an LLM assistant issue refunds of up to 50 euros on its own. Before switch-on I want someone to poke holes in the plan: what it can reach, what a cunning customer could talk it into, and how we'd even notice. What does a proper check look like for a team of four?",
+   "words_only": [
+    "ai-agents.safety.prompt-injection-isolation"
+   ],
+   "assistant_chooses": [
+    "prompt.security.threat-sketch",
+    "ai-agents.safety.prompt-injection-isolation"
+   ],
+   "verdicts": {
+    "ai-agents.safety.prompt-injection-isolation": [
+     "useful",
+     "Addresses customers talking the assistant into refunds"
+    ],
+    "prompt.security.threat-sketch": [
+     "useful",
+     "Structured way for a small team to find holes before launch"
+    ]
+   }
+  },
+  {
+   "request": "Mere paas ek purana gaming PC hai, RTX 3060 12GB. Usme apna khud ka coding assistant chalana hai jo VS Code se connect ho jaye. Internet yahan roz 3-4 ghante jaata hai aur monthly subscription nahi lena.",
+   "words_only": [
+    "project.vllm",
+    "project.aider"
+   ],
+   "assistant_chooses": [
+    "project.ollama",
+    "model.qwen2-5-coder-7b-instruct"
+   ],
+   "verdicts": {
+    "model.qwen2-5-coder-7b-instruct": [
+     "useful",
+     "Fits 12GB and works offline"
+    ],
+    "project.aider": [
+     "neutral",
+     "Works with local models but is a terminal tool, not the VS Code assistant asked for"
+    ],
+    "project.ollama": [
+     "useful",
+     "Simple offline local serving that VS Code extensions connect to"
+    ],
+    "project.vllm": [
+     "wrong",
+     "Multi-user Linux serving engine; poor fit for one user on a 12GB gaming PC"
+    ]
+   }
+  },
+  {
+   "request": "Our support answer bot pulls the right document around 60% of the time. When it misses, it's usually because customers say 'the clicky thing on the side' and the manual says 'lateral actuator'. 4,000 pages, pgvector. How do I raise that number, and how do I prove that it went up?",
+   "words_only": [],
+   "assistant_chooses": [
+    "ai-agents.evaluation.prompt-regression-evaluation"
+   ],
+   "verdicts": {
+    "ai-agents.evaluation.prompt-regression-evaluation": [
+     "neutral",
+     "Fixed test set idea helps, but it targets prompt changes, not retrieval recall or the vocabulary gap"
+    ]
+   }
+  },
+  {
+   "request": "my forecast was scary good on last years numbers, like 97%, and now its live its worse than just guessing last weeks value. what did i do wrong. sales per shop per day, xgboost",
+   "words_only": [],
+   "assistant_chooses": [
+    "project.darts"
+   ],
+   "verdicts": {
+    "project.darts": [
+     "neutral",
+     "Has backtesting, but a new library does not diagnose the leakage or bad split"
+    ]
+   }
+  },
+  {
+   "request": "I have 31 years of handwritten rainfall ledgers photographed on a phone, columns drawn by hand, some pages water stained. I want a clean table out of it, with doubtful cells flagged for me instead of quietly guessed. Volunteer project, no money at all.",
+   "words_only": [
+    "ai-agents.agents.human-approval-gate"
+   ],
+   "assistant_chooses": [],
+   "verdicts": {
+    "ai-agents.agents.human-approval-gate": [
+     "wrong",
+     "About blocking irreversible agent actions, not flagging doubtful transcribed cells"
+    ]
+   }
+  },
+  {
+   "request": "Our nightly reporting is 60-odd SAS scripts chained by a scheduler nobody dares to touch. The licence ends in September. We need to get to something open, and the finance numbers have to match to the cent while both run side by side.",
+   "words_only": [],
+   "assistant_chooses": [
+    "prompt.development.legacy-migration-step"
+   ],
+   "verdicts": {
+    "prompt.development.legacy-migration-step": [
+     "useful",
+     "Script-by-script conversion with unchanged behaviour suits the parallel run"
+    ]
+   }
+  },
+  {
+   "request": "6 person architecture office, everyone knows the same wifi password and the same login for the file server, and somebody just left on bad terms. how should this be arranged so that one person leaving isnt a drama every time? we have a synology and no IT guy",
+   "words_only": [],
+   "assistant_chooses": [
+    "security.practice.least-privilege"
+   ],
+   "verdicts": {
+    "security.practice.least-privilege": [
+     "useful",
+     "Per-person limited access is the core of the fix"
+    ]
+   }
+  },
+  {
+   "request": "I maintain a small npm package that suddenly gets 400k downloads a week. I'm on my own. Could you help me work out what someone would go after if they wanted to get at my users through me, and which gaps to close first? Evenings only.",
+   "words_only": [
+    "security.practice.dependency-hygiene"
+   ],
+   "assistant_chooses": [
+    "prompt.security.threat-sketch",
+    "security.practice.dependency-hygiene"
+   ],
+   "verdicts": {
+    "prompt.security.threat-sketch": [
+     "useful",
+     "Directly helps list what attackers would go after"
+    ],
+    "security.practice.dependency-hygiene": [
+     "useful",
+     "Dependencies are one real route to the package's users"
+    ]
+   }
+  },
+  {
+   "request": "I've been asked to turn my forklift safety talk into an online course and I've never taught online. Folks click through and remember nothing, I've seen it with the old one. What do I need to know about making things stick before I record anything?",
+   "words_only": [
+    "education.learning.retrieval-practice"
+   ],
+   "assistant_chooses": [
+    "education.learning.retrieval-practice"
+   ],
+   "verdicts": {
+    "education.learning.retrieval-practice": [
+     "useful",
+     "Best-supported technique for making learning stick"
+    ]
+   }
+  }
+ ]
+}

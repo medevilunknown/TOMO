@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """How well does the harness read a request? python3 evals/harness/run.py [--misses]
 
-Separate AI agents wrote both sets of 60 requests. The rules were tuned on `requests`, so only its first score was a fair test.
-`requests-2` was scored once, after the rules were frozen. Do not tune on it.
+Separate AI agents wrote the three sets of 60 requests. The rules were tuned on `requests`, so only its first score was a fair test.
+`requests-2` was scored once, after the rules were frozen. `requests-3` compares two ways to pick helpers, see its
+`.judged.json`. Do not tune on either.
 This checks understanding and restraint. It does not check whether the plan leads to better work: evals/coding does.
 """
 import json
@@ -10,7 +11,7 @@ import pathlib
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-SETS = ("requests", "requests-2")
+SETS = ("requests", "requests-2", "requests-3")
 sys.path.insert(0, str(HERE.parents[1] / "src"))
 from tomo import harness  # noqa: E402
 from tomo.engine import Index  # noqa: E402
