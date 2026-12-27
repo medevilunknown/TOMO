@@ -351,3 +351,103 @@
     - project.sculta
     - project.bob
   verification_status: unverified
+
+- id: collection.coding-agents
+  type: collection
+  name: Coding agents
+  summary: Programs that read, change and test code for you. Choose by model, license and permissions.
+  category: ai-agents
+  subcategory: collection
+  aliases:
+    - which coding agent should i use
+    - best coding agent
+    - claude code alternative
+  items:
+    - project.claude-code
+    - project.codex
+    - project.opencode
+    - project.gemini-cli
+    - project.qwen-code
+    - project.deepseek-harness
+    - project.pi
+    - project.crush
+    - project.goose
+    - project.cline
+    - project.kilo-code
+    - project.aider
+    - project.openhands
+    - project.kimi-code
+    - project.mistral-vibe
+    - project.copilot-cli
+    - project.open-interpreter
+    - project.codewhale
+    - project.letta-code
+  verification_status: unverified
+
+- id: collection.many-agents
+  type: collection
+  name: Several agents at once
+  summary: Tools for running agents side by side in separate workspaces and reviewing the results.
+  category: ai-agents
+  subcategory: collection
+  aliases:
+    - run agents in parallel
+    - manage several coding agents
+  items:
+    - project.claude-squad
+    - project.emdash
+    - project.agent-orchestrator
+    - project.omnigent
+    - project.ruflo
+    - project.oh-my-claudecode
+    - project.oh-my-openagent
+    - project.gastown
+    - project.beads
+    - project.symphony
+    - project.zeroshot
+  verification_status: unverified
+
+- id: collection.harness-engineering
+  type: collection
+  name: Harness engineering resources
+  summary: Learn, build, measure and improve the system around a model.
+  category: ai-agents
+  subcategory: collection
+  aliases:
+    - improve agent harness
+    - build an agent harness
+  items:
+    - project.learn-harness-engineering
+    - project.learn-claude-code
+    - project.12-factor-agents
+    - project.awesome-harness-engineering
+    - project.deepagents
+    - project.strands-harness-sdk
+    - project.claude-agent-sdk-python
+    - project.deer-flow
+    - project.trueforge
+    - project.harbor
+    - project.terminal-bench
+    - project.swe-bench
+    - project.better-harness
+    - project.harness2
+    - project.meta-harness
+    - project.openevolve
+  verification_status: unverified
+
+- id: collection.personal-agents
+  type: collection
+  name: Personal agents
+  summary: Assistants that stay on and work through your chat apps. They need careful permissions.
+  category: ai-agents
+  subcategory: collection
+  aliases:
+    - always on ai assistant
+    - personal assistant agent
+  items:
+    - project.openclaw
+    - project.hermes-agent
+    - project.nanobot
+    - project.nanoclaw
+    - project.openhuman
+  verification_status: unverified

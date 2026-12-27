@@ -55,6 +55,10 @@ class Search(unittest.TestCase):
         self.assertLessEqual(used, BUDGETS["minimal"])
         self.assertEqual(used, sum(estimate_tokens(brief(h)) for h in kept))
 
+    def test_exact_name_comes_first(self):
+        for name, rid in (("agent harness", "ai-agents.agents.agent-harness"), ("Pi", "project.pi"), ("react", "project.react")):
+            self.assertEqual(INDEX.search(name)[0]["id"], rid)
+
     def test_fill(self):
         self.assertEqual(fill("Make {{a}} for {{ b }}", {"a": "x {{b}}"}), ("Make x {{b}} for {{ b }}", ["b"]))
 

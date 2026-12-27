@@ -9,9 +9,11 @@
 - [The Complexity Trap](#paper-complexity-trap): Leaving out old tool results halved cost and solved as many tasks as summaries.
 - [Context Has a Price](#paper-context-has-a-price): More than 20,000 agent runs show that adding or removing context can raise cost when cached input is cheap.
 - [Evaluating AGENTS.md](#paper-evaluating-agents-md): Repository instruction files did not generally raise success and added over 20% cost.
+- [Harness²: Recursive Agent Harnessing for an Open World](#paper-harness2): An agent improves its own harness during a task and keeps the lessons, without changing the model.
 - [Whose turn is it? Context-guided model routing](#paper-history-aware-routing): A router for agents does better when it sees the session, because switching models has a cache cost.
 - [LLMs Get Lost In Multi-Turn Conversation](#paper-lost-in-multi-turn): Models did much worse when a task arrived in pieces than when it was stated at once.
 - [Mark Now, Sweep Later](#paper-mark-now-sweep-later): Shows when to remove old tool results so that breaking the cache pays off.
+- [Meta-Harness: End-to-End Optimization of Model Harnesses](#paper-meta-harness): Searching over harness code gave better results with fewer context tokens in one test.
 - [Silent and Costly](#paper-silent-and-costly): Prompt caching is often set up wrongly, and most of these mistakes show no error.
 - [SWELSP](#paper-swelsp): Symbol navigation for coding agents lowered cost and kept success the same.
 - [Where the Tokens Go](#paper-where-the-tokens-go): Measures what a production coding agent spends tokens on. Lower effort saved the most.
@@ -99,6 +101,23 @@ Sources: [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988)
 
 <sub>`paper.evaluating-agents-md` · Source verified · checked 2026-12-27</sub>
 
+<a id="paper-harness2"></a>
+
+### Harness²: Recursive Agent Harnessing for an Open World
+
+An agent improves its own harness during a task and keeps the lessons, without changing the model.
+
+**Limits**
+
+- Only the abstract was read for this entry
+- The authors measured their own system
+
+Related to: [Agent harness](../techniques/ai-agents.md#ai-agents-agents-agent-harness)
+
+Sources: [Harness^2](https://arxiv.org/abs/2610.14224)
+
+<sub>`paper.harness2` · Source verified · checked 2026-12-27</sub>
+
 <a id="paper-history-aware-routing"></a>
 
 ### Whose turn is it? Context-guided model routing
@@ -146,6 +165,23 @@ Related to: [Batched context edits](../techniques/ai-agents.md#ai-agents-context
 Sources: [Mark Now, Sweep Later](https://arxiv.org/abs/2612.28038)
 
 <sub>`paper.mark-now-sweep-later` · Source verified · checked 2026-12-27</sub>
+
+<a id="paper-meta-harness"></a>
+
+### Meta-Harness: End-to-End Optimization of Model Harnesses
+
+Searching over harness code gave better results with fewer context tokens in one test.
+
+**Limits**
+
+- Only the abstract was read for this entry
+- The authors measured their own system
+
+Related to: [Agent harness](../techniques/ai-agents.md#ai-agents-agents-agent-harness)
+
+Sources: [Meta-Harness](https://arxiv.org/abs/2603.28052)
+
+<sub>`paper.meta-harness` · Source verified · checked 2026-12-27</sub>
 
 <a id="paper-silent-and-costly"></a>
 

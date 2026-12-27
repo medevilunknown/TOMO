@@ -14,7 +14,7 @@ This needs the GitHub program `gh`, signed in. It reads public data only and loo
 |---|---|
 | The newest stars come from empty accounts | 60% or more, with at least 30 accounts |
 | Very few forks | fewer than 1 per 100 stars |
-| Almost no issues or pull requests | fewer than 1 per 200 stars, from 1,000 stars |
+| Almost no issues or pull requests | fewer than 1 per 200 stars, from 1,000 stars. Not used when a project has turned issues off |
 
 Two or more signs are reported as suspicious. One sign means look closer. Collections of skills often have few issues for harmless reasons.
 
@@ -28,6 +28,7 @@ The limits come from comparing eight long-established projects with seven obviou
 - People download it from npm or PyPI. The package must link back to the same repository.
 - Bugs are reported, answered and closed.
 - It had a release or a change recently.
+- Its README does not say that it has ended. Projects with tens of thousands of stars do shut down.
 
 Try a tool yourself only when that is safe: no network, no access to your files and no install scripts. Only then may an entry be marked `tested`.
 

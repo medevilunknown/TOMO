@@ -1,12 +1,15 @@
 # Repositories
 
+project.12-factor-agents | 12-Factor Agents | Twelve principles for agents that are reliable enough for customers. | principles for reliable agents, twelve factor agents
 project.3d-animator-lite | 3D Animator Lite | Agent skill that writes short looping 3D scenes in three.js and draws them on your computer. | 3d animation with claude, animation without video model, no credits 3d video
 project.agentskills | Agent Skills specification | Specification and documentation for the open Agent Skills format. | skill.md format, skill specification
 project.anthropic-skills | Anthropic skills | Example agent skills published by Anthropic, useful for studying how instructions, scripts and references are packaged. | claude skills examples, reusable agent instructions
 project.asvs | OWASP ASVS | Verification standard for application security requirements. | security checklist app
 project.awesome | Awesome lists | Index of curated topic lists across software and beyond. | find resource lists, awesome list
+project.awesome-claude-code | Awesome Claude Code | Hand-picked list of skills, plugins and tools for Claude Code. | best claude code plugins
 project.awesome-design-systems | awesome-design-systems | List of public design systems. | design system examples
 project.awesome-design-tools | Awesome-Design-Tools | List of design tools. | design tools
+project.awesome-harness-engineering | Awesome harness engineering | Curated list of articles, tools and patterns for agent harnesses. | harness engineering resources
 project.awesome-mcp-servers | awesome-mcp-servers | Large community list of MCP servers grouped by purpose. | find mcp server, mcp list
 project.blender-anything | blender-anything | Rebuilds a real place from a phone video as a Blender scene. | video of room to blender, rebuild a real place in 3d
 project.blender-skills | Blender skills | Skills and tools that let an agent build, animate, render and check Blender scenes. | blender skill for claude, agent uses blender
@@ -20,6 +23,7 @@ project.cpp-3d-styles | cpp-3d-styles | Recipes with code for short 3D films in 
 project.design-resources-for-developers | design-resources-for-developers | List of design resources for developers. | free design assets, stock photos
 project.developer-roadmap | developer-roadmap | Roadmaps and guides for developer roles and skills. | what to learn next developer
 project.emil-skills | Emil Kowalski skills | Skills that help an agent choose good interface animations and details. | ui animation skill, polish interface with ai
+project.everything-claude-code | ECC | Large collection of skills, agents, hooks and rules for coding agents. | everything claude code, claude code setup collection
 project.gltf | glTF | Specification for the glTF 3D asset format. | gltf, glb format
 project.google-fonts | Google Fonts | Font files served by Google Fonts. | free fonts
 project.govuk-frontend | govuk-frontend | Accessible components used on GOV.UK. | government design system, accessible forms
@@ -27,6 +31,8 @@ project.hugging-face-skills | Hugging Face skills | Agent skills for Hugging Fac
 project.img2threejs | img2threejs | Rebuilds an object from one photo as editable three.js code. | photo to 3d code, image to threejs
 project.inter | Inter | Typeface designed for screens. | ui font
 project.kinoglitch | KinoGlitch | Glitch image effects for Unity. | glitch effect unity
+project.learn-claude-code | Learn Claude Code | Builds a small coding agent step by step to show how a harness works. | build my own claude code, how do coding agents work
+project.learn-harness-engineering | Learn harness engineering | Beginner course about instructions, state, checks and limits for coding agents. | harness engineering course, learn harness engineering
 project.lucide | lucide | Consistent open source icon set. | icons, svg icons
 project.magicui | magicui | Animated components and effects for landing pages. | animated components, landing page effects
 project.mcp-reference-servers | MCP reference servers | Reference MCP servers maintained by the protocol project, such as filesystem, fetch, git and memory. | official mcp servers, filesystem mcp
@@ -43,12 +49,15 @@ project.primer-css | Primer CSS | CSS implementation of GitHub's design system. 
 project.prompt-engineering-guide | Prompt-Engineering-Guide | Guides, papers and lessons on prompt and context engineering. | learn prompting
 project.prompts-chat | prompts.chat | Community collection of prompts, formerly Awesome ChatGPT Prompts. | prompt library, chatgpt prompts
 project.public-apis | public-apis | Community list of free and public APIs. | free api, find an api
+project.ralph | Ralph | Simple loop that starts a fresh agent for each open item until all are done. | ralph loop, run agent overnight
 project.react-bits | react-bits | Animated React components for text, backgrounds and interfaces. | text animation react, cool ui effects
 project.sapc-apca | SAPC-APCA | Research and code for the APCA contrast method. | text contrast
 project.shadcn-ui | shadcn/ui | Accessible components you copy into your project and own. | shadcn, ui looks generic, component library react
 project.superpowers | superpowers | Skill collection that gives coding agents a plan, test and review process. | agent workflow skills, tdd skills
+project.swe-bench | SWE-bench | Tests whether an agent can fix real GitHub issues. | swebench, benchmark for fixing bugs
 project.system-design-primer | system-design-primer | Study guide for designing large systems, with diagrams and exercises. | learn system design, scale application
 project.tabler-icons | tabler-icons | Large set of stroke icons. | free icons
+project.terminal-bench | Terminal-Bench | Set of difficult terminal tasks for measuring agents. | terminal benchmark
 project.thebookofshaders | thebookofshaders | Interactive introduction to fragment shaders. | learn shaders
 project.video-shotcraft | video-shotcraft | Skill that makes product videos from your own screens with tuned shots. | product promo from my website, launch video with claude
 project.wavefunctioncollapse | WaveFunctionCollapse | Generates tile maps and images that resemble an example. | procedural level, wfc

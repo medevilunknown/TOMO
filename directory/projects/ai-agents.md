@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Browser](#browser) · [Coding](#coding) · [Context](#context) · [Evaluation](#evaluation) · [Local inference](#local-inference) · [MCP](#mcp) · [Memory](#memory) · [Observability](#observability) · [Orchestration](#orchestration) · [Prompt optimization](#prompt-optimization) · [Prompts](#prompts) · [Sandbox](#sandbox) · [Skills](#skills) · [Tool calling](#tool-calling)
+[Browser](#browser) · [Coding](#coding) · [Context](#context) · [Evaluation](#evaluation) · [Harness engineering](#harness-engineering) · [Local inference](#local-inference) · [MCP](#mcp) · [Memory](#memory) · [Observability](#observability) · [Orchestration](#orchestration) · [Personal agents](#personal-agents) · [Prompt optimization](#prompt-optimization) · [Prompts](#prompts) · [Sandbox](#sandbox) · [Skills](#skills) · [Tool calling](#tool-calling)
 
 <a id="browser"></a>
 
@@ -24,15 +24,31 @@
 | <a id="project-aider"></a>[Aider](https://github.com/Aider-AI/aider) | Terminal pair programmer that edits a Git repository with many model providers, including local ones. | Tool | Apache-2.0 | 2026-05 |
 | <a id="project-claude-code"></a>[Claude Code](https://github.com/anthropics/claude-code) | Anthropic's agentic coding tool for the terminal, IDE and web. | Tool | unknown | 2026-12 |
 | <a id="project-cline"></a>[cline](https://github.com/cline/cline) | Coding agent inside VS Code that asks before each file change or command. | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-codewhale"></a>[Codewhale](https://github.com/codewhale-hq/Codewhale) | Coding agent for desktop and terminal that works with any model and can undo to a snapshot. | Tool | MIT | 2026-12 |
 | <a id="project-codex"></a>[Codex CLI](https://github.com/openai/codex) | OpenAI's coding agent for the terminal. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-continue"></a>[continue](https://github.com/continuedev/continue) | Open source coding assistant for editors and CI with configurable models. | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-crush"></a>[Crush](https://github.com/charmbracelet/crush) | Coding agent with a polished terminal interface and a choice of models. Functional Source License: you may not build a competing product. Each version becomes MIT later | Tool | other | 2026-12 |
+| <a id="project-deepcode"></a>[DeepCode](https://github.com/HKUDS/DeepCode) | Open coding agent that edits, runs tests and continues interrupted tasks. | Tool | MIT | 2026-12 |
+| <a id="project-deepseek-harness"></a>[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Open agent harness from DeepSeek in which every part is a plugin. Issues are turned off in the repository, so problems are reported elsewhere | Tool | MIT | 2026-12 |
+| <a id="project-freehand"></a>[Freehand](https://github.com/microsoft/FreeHand) | Research harness that gives a strong model one shell tool and very few instructions. Meant for strong models. Smaller ones often need more guidance New: created in November 2026 It can act without asking at each step. Limit its access and spending | Tool | MIT | 2026-12 |
 | <a id="project-gemini-cli"></a>[Gemini CLI](https://github.com/google-gemini/gemini-cli) | Google's open source terminal agent for Gemini models. | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-copilot-cli"></a>[GitHub Copilot CLI](https://github.com/github/copilot-cli) | GitHub Copilot as a coding agent in the terminal. Not open source. It has its own license and needs a Copilot plan | Tool | other | 2026-12 |
 | <a id="project-goose"></a>[goose](https://github.com/aaif-goose/goose) | Extensible local agent with desktop and command line versions. | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-grok-build"></a>[Grok Build](https://github.com/xai-org/grok-build) | Terminal coding agent for Grok models. Issues are turned off in the repository Little recent activity in the public code | Tool | Apache-2.0 | 2026-09 |
+| <a id="project-jcode"></a>[jcode](https://github.com/1jehuang/jcode) | Fast coding agent in Rust for running several agents at the same time. | Tool | MIT | 2026-12 |
+| <a id="project-kilo-code"></a>[Kilo Code](https://github.com/Kilo-Org/kilocode) | Open coding agent for editors and the terminal with many model providers. | Tool | MIT | 2026-12 |
+| <a id="project-kimi-code"></a>[Kimi Code](https://github.com/MoonshotAI/kimi-code) | Terminal coding agent from Moonshot AI, made for Kimi models and open to others. | Tool | MIT | 2026-12 |
+| <a id="project-letta-code"></a>[Letta Code](https://github.com/letta-ai/letta-code) | Agent harness whose agents keep memory and improve their own skills over time. Some features need a Letta account An agent that rewrites its own instructions needs regular review | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-mini-swe-agent"></a>[mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | Minimal software engineering agent, good for studying how an agent loop works. | Tool | MIT | 2026-12 |
+| <a id="project-mistral-vibe"></a>[Mistral Vibe](https://github.com/mistralai/mistral-vibe) | Terminal coding agent from Mistral that asks before risky steps. Telemetry is on until you turn it off in the settings | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-oh-my-pi"></a>[oh-my-pi](https://github.com/can1357/oh-my-pi) | Coding agent based on Pi with editor features such as code navigation built in. | Tool | MIT | 2026-12 |
+| <a id="project-open-interpreter"></a>[Open Interpreter](https://github.com/openinterpreter/openinterpreter) | Coding agent tuned for low-cost open models. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-opencode"></a>[OpenCode](https://github.com/anomalyco/opencode) | Open source terminal coding agent that works with many providers. | Tool | MIT | 2026-12 |
 | <a id="project-openhands"></a>[OpenHands](https://github.com/OpenHands/OpenHands) | Platform for software development agents that run in a sandbox. | Tool | MIT | 2026-12 |
+| <a id="project-pi"></a>[Pi](https://github.com/earendil-works/pi) | Small coding agent that you extend with your own tools, skills and prompts. Helper agents and a plan mode need an extension | Tool | MIT | 2026-12 |
 | <a id="project-qwen-code"></a>[qwen-code](https://github.com/QwenLM/qwen-code) | Terminal coding agent tuned for Qwen models. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-spec-kit"></a>[spec-kit](https://github.com/github/spec-kit) | Toolkit for spec-driven development with coding agents. | Tool | MIT | 2026-12 |
+| <a id="project-swe-agent"></a>[SWE-agent](https://github.com/SWE-agent/SWE-agent) | Research agent that tries to fix a GitHub issue by itself. The authors now work mainly on mini-swe-agent, which replaces it | Tool | MIT | 2026-12 |
 | <a id="project-zed"></a>[zed](https://github.com/zed-industries/zed) | Fast collaborative code editor written in Rust with agent support. | Tool | other | 2026-12 |
 | <a id="project-tabby"></a>[tabby](https://github.com/TabbyML/tabby) | Self-hosted coding assistant server with completion and chat. **Archived upstream.** Repository is archived | Tool | other | 2026-06 |
 
@@ -71,10 +87,30 @@
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
 | <a id="project-deepeval"></a>[deepeval](https://github.com/confident-ai/deepeval) | Unit-test style evaluation framework for language model output. | Framework | Apache-2.0 | 2026-12 |
+| <a id="project-harbor"></a>[Harbor](https://github.com/harbor-framework/harbor) | Runs agents on tasks in containers to compare and improve them. Needs Docker or a cloud provider Full benchmarks can cost a lot in model use | Framework | Apache-2.0 | 2026-12 |
 | <a id="project-inspect-ai"></a>[inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | Evaluation framework from the UK AI Security Institute. | Framework | MIT | 2026-12 |
 | <a id="project-lm-evaluation-harness"></a>[lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | Standard harness for running language model benchmarks. | Tool | MIT | 2026-12 |
 | <a id="project-promptfoo"></a>[promptfoo](https://github.com/promptfoo/promptfoo) | Tests and compares prompts, agents and models from config files, including red-team checks. | Tool | MIT | 2026-12 |
 | <a id="project-ragas"></a>[ragas](https://github.com/vibrantlabsai/ragas) | Metrics and test generation for retrieval-augmented applications. | Library | Apache-2.0 | 2026-11 |
+| <a id="project-swe-bench"></a>[SWE-bench](https://github.com/SWE-bench/SWE-bench) | Tests whether an agent can fix real GitHub issues. Public tasks may be part of model training data | Repository | MIT | 2026-09 |
+| <a id="project-terminal-bench"></a>[Terminal-Bench](https://github.com/harbor-framework/terminal-bench) | Set of difficult terminal tasks for measuring agents. A score belongs to one model and one harness together | Repository | Apache-2.0 | 2026-12 |
+
+<a id="harness-engineering"></a>
+
+## Harness engineering
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-12-factor-agents"></a>[12-Factor Agents](https://github.com/humanlayer/12-factor-agents) | Twelve principles for agents that are reliable enough for customers. Little recent activity | Repository | other | 2025-09 |
+| <a id="project-agentic-harness-engineering"></a>[Agentic Harness Engineering](https://github.com/china-qijizhifeng/agentic-harness-engineering) | Research code that improves a coding harness from the records of its runs. Research code Every round runs an evaluation and costs tokens | Framework | MIT | 2026-10 |
+| <a id="project-awesome-claude-code"></a>[Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) | Hand-picked list of skills, plugins and tools for Claude Code. The list may not be changed or used commercially. Linked projects have their own licenses | Repository | other | 2026-12 |
+| <a id="project-awesome-harness-engineering"></a>[Awesome harness engineering](https://github.com/ai-boost/awesome-harness-engineering) | Curated list of articles, tools and patterns for agent harnesses. A list. Check each project yourself | Repository | other | 2026-12 |
+| <a id="project-better-harness"></a>[Better Harness](https://github.com/QoderAI/better-harness) | Reviews your project and agent sessions and suggests what to improve first. | Tool | MIT | 2026-11 |
+| <a id="project-harness2"></a>[Harness²](https://github.com/google-research/harness2) | Research framework that improves the harness around a fixed model, task by task. Needs Linux and Python 3.12. Real runs need paid models Gains are the authors' own results on three benchmarks | Framework | Apache-2.0 | 2026-11 |
+| <a id="project-learn-claude-code"></a>[Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) | Builds a small coding agent step by step to show how a harness works. | Repository | MIT | 2026-11 |
+| <a id="project-learn-harness-engineering"></a>[Learn harness engineering](https://github.com/walkinglabs/learn-harness-engineering) | Beginner course about instructions, state, checks and limits for coding agents. | Repository | MIT | 2026-11 |
+| <a id="project-meta-harness"></a>[Meta-Harness](https://github.com/stanford-iris-lab/meta-harness) | Searches for better harness code for one kind of task by learning from earlier runs. Research code Every round runs an evaluation and costs tokens | Framework | MIT | 2026-12 |
+| <a id="project-openevolve"></a>[OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve) | Improves programs through many rounds of changes and automatic scoring. Needs a fast and honest score Many rounds can be expensive | Framework | Apache-2.0 | 2026-12 |
 
 <a id="local-inference"></a>
 
@@ -143,6 +179,7 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-beads"></a>[Beads](https://github.com/gastownhall/beads) | Task list with dependencies that agents can read and update across sessions. Needs the Dolt database | Tool | MIT | 2026-12 |
 | <a id="project-claude-mem"></a>[Claude-Mem](https://github.com/thedotmack/claude-mem) | Takes notes during a session and starts the next one with a short index. Usage analytics are on by default A second agent writes the notes and uses tokens too | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-cognee"></a>[cognee](https://github.com/topoteretes/cognee) | Turns documents and conversations into a queryable memory graph. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-graphiti"></a>[graphiti](https://github.com/getzep/graphiti) | Builds temporal knowledge graphs for agent memory. | Library | Apache-2.0 | 2026-12 |
@@ -173,25 +210,54 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-agent-client-protocol"></a>[Agent Client Protocol](https://github.com/agentclientprotocol/agent-client-protocol) | Open standard that connects any code editor to any coding agent. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-adk-python"></a>[Agent Development Kit for Python](https://github.com/google/adk-python) | Google's code-first Python toolkit for building, evaluating and deploying agents. | Framework | Apache-2.0 | 2026-12 |
+| <a id="project-agent-orchestrator"></a>[Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | Plans work, gives each part to an agent and follows it to a pull request. Collects limited usage data with an installation id and your GitHub name | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-agent-framework"></a>[agent-framework](https://github.com/microsoft/agent-framework) | Microsoft framework for building and orchestrating agents in Python and .NET. | Framework | MIT | 2026-12 |
 | <a id="project-bifrost"></a>[Bifrost](https://github.com/maximhq/bifrost) | Gateway for many model providers with fallback, balancing and caching. Some features belong to a paid edition | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-claude-agent-sdk-python"></a>[Claude Agent SDK for Python](https://github.com/anthropics/claude-agent-sdk-python) | Uses the Claude Code harness from your own Python program. It gives access to file and shell tools unless you restrict them Claude models only | Library | MIT | 2026-12 |
 | <a id="project-claude-code-router"></a>[Claude Code Router](https://github.com/musistudio/claude-code-router) | Local gateway that sends coding agent requests to the models you choose. Switching models in a session loses the prompt cache Check that each provider allows this use Many open issues | Tool | MIT | 2026-12 |
+| <a id="project-claude-squad"></a>[Claude Squad](https://github.com/smtg-ai/claude-squad) | Terminal app that runs several coding agents in separate workspaces. AGPL-3.0 license | Tool | AGPL-3.0 | 2026-11 |
 | <a id="project-crewai"></a>[crewAI](https://github.com/crewAIInc/crewAI) | Python framework for role-based groups of agents and event-driven flows. | Framework | MIT | 2026-12 |
 | <a id="project-deepagents"></a>[deepagents](https://github.com/langchain-ai/deepagents) | Agent harness with planning, subagents and a file system built on LangGraph. | Framework | MIT | 2026-12 |
+| <a id="project-deer-flow"></a>[DeerFlow](https://github.com/bytedance/deer-flow) | Harness for long tasks such as research and coding, with sandboxes, memory and helpers. It can act without asking at each step. Limit its access and spending | Framework | MIT | 2026-12 |
+| <a id="project-emdash"></a>[Emdash](https://github.com/generalaction/emdash) | Desktop app for running coding agents side by side and reviewing their changes. Telemetry can be turned off in the settings | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-gastown"></a>[Gas Town](https://github.com/gastownhall/gastown) | Workspace manager for many agents with lasting records of their work. A heavy setup for experienced users | Tool | MIT | 2026-12 |
 | <a id="project-gptcache"></a>[GPTCache](https://github.com/zilliztech/GPTCache) | Reuses an earlier answer when a new question means the same. A near match can return a wrong answer Last release was in 2024 | Library | MIT | 2026-12 |
 | <a id="project-haystack"></a>[haystack](https://github.com/deepset-ai/haystack) | Python framework for search, retrieval and agent pipelines. | Framework | Apache-2.0 | 2026-12 |
 | <a id="project-langgraph"></a>[langgraph](https://github.com/langchain-ai/langgraph) | Library for building stateful agents as graphs with persistence and human approval steps. | Framework | MIT | 2026-12 |
 | <a id="project-llama-index"></a>[llama_index](https://github.com/run-llama/llama_index) | Framework for connecting documents and data to language model applications. | Framework | MIT | 2026-12 |
 | <a id="project-mastra"></a>[mastra](https://github.com/mastra-ai/mastra) | TypeScript framework for agents, workflows and evaluation. | Framework | other | 2026-12 |
+| <a id="project-oh-my-claudecode"></a>[oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | Plugin that coordinates teams of agents in Claude Code. Many agents at once use many tokens | Tool | other | 2026-12 |
+| <a id="project-oh-my-openagent"></a>[oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | Ready-made team of agents and commands, first built for OpenCode. Sustainable Use License: limits on commercial use Many agents at once use many tokens | Tool | other | 2026-12 |
+| <a id="project-omnigent"></a>[Omnigent](https://github.com/omnigent-ai/omnigent) | One layer above Claude Code, Codex and others, so that you can combine or swap them. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-openai-agents-python"></a>[OpenAI Agents SDK for Python](https://github.com/openai/openai-agents-python) | Lightweight Python SDK for multi-agent workflows with handoffs, guardrails and tracing. | Framework | MIT | 2026-12 |
+| <a id="project-openharness"></a>[OpenHarness](https://github.com/HKUDS/OpenHarness) | Readable Python harness with tools, skills, memory and several agents. | Framework | MIT | 2026-11 |
 | <a id="project-pydantic-ai"></a>[pydantic-ai](https://github.com/pydantic/pydantic-ai) | Python agent framework with typed, validated outputs. | Framework | MIT | 2026-12 |
+| <a id="project-qm"></a>[QM](https://github.com/yc-software/qm) | Agent for teams in Slack and the web, with separate memory and files for each channel. Its authors call it early and experimental | Tool | MIT | 2026-12 |
 | <a id="project-routellm"></a>[RouteLLM](https://github.com/lm-sys/RouteLLM) | Research framework that sends easy questions to a cheaper model. No package release for a long time Results are for single questions, not long agent sessions | Framework | Apache-2.0 | 2024-08 |
+| <a id="project-ruflo"></a>[ruflo](https://github.com/ruvnet/ruflo) | Adds agent teams, memory and hooks to Claude Code and Codex. Adds many agents and tools. Measure whether they help your work | Tool | MIT | 2026-12 |
 | <a id="project-semantic-router"></a>[Semantic Router](https://github.com/aurelio-labs/semantic-router) | Chooses a route by meaning in milliseconds instead of asking a large model. Needs example sentences and testing for each route | Library | MIT | 2026-12 |
 | <a id="project-semantic-kernel"></a>[semantic-kernel](https://github.com/microsoft/semantic-kernel) | SDK for adding model calls and plugins to C#, Python and Java apps. | Framework | MIT | 2026-12 |
 | <a id="project-smolagents"></a>[smolagents](https://github.com/huggingface/smolagents) | Small library for agents that write their actions as code. | Framework | Apache-2.0 | 2026-12 |
+| <a id="project-strands-harness-sdk"></a>[Strands Agents](https://github.com/strands-agents/harness-sdk) | Kit for building agents in Python and TypeScript with tools, memory and sessions. | Framework | Apache-2.0 | 2026-12 |
+| <a id="project-symphony"></a>[Symphony](https://github.com/openai/symphony) | Specification and sample that turn tickets into separate agent runs with proof of work. Its authors call it an engineering preview for trusted environments | Tool | Apache-2.0 | 2026-09 |
+| <a id="project-trueforge"></a>[TrueForge](https://github.com/truefoundry/trueforge) | Runs the agent loop for you with tools, sandbox, approvals and saved sessions. Local mode has no login. Do not put it on the internet | Framework | MIT | 2026-12 |
 | <a id="project-vercel-ai-sdk"></a>[Vercel AI SDK](https://github.com/vercel/ai) | TypeScript toolkit for streaming model output, tool calls and chat interfaces. | Library | other | 2026-12 |
+| <a id="project-zeroshot"></a>[zeroshot](https://github.com/the-open-engine/zeroshot) | Fixed workflow around coding agents with separate writers, reviewers and tests. Several agents per task use more tokens | Tool | MIT | 2026-12 |
 | <a id="project-autogen"></a>[autogen](https://github.com/microsoft/autogen) | Microsoft Research framework for conversational multi-agent programs. **Archived upstream.** No longer maintained. Microsoft points to Agent Framework | Framework | CC-BY-4.0 | 2026-11 |
+
+<a id="personal-agents"></a>
+
+## Personal agents
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-hermes-agent"></a>[Hermes Agent](https://github.com/NousResearch/hermes-agent) | Personal agent that remembers preferences and turns solved tasks into skills. It can act without asking at each step. Limit its access and spending | Tool | other | 2026-12 |
+| <a id="project-nanobot"></a>[nanobot](https://github.com/HKUDS/nanobot) | Light self-hosted personal agent for browser, terminal and chat apps. It can act without asking at each step. Limit its access and spending | Tool | MIT | 2026-12 |
+| <a id="project-nanoclaw"></a>[NanoClaw](https://github.com/nanocoai/nanoclaw) | Personal assistant that runs each agent in its own container. Containers limit damage, but connected accounts are still at risk | Tool | MIT | 2026-12 |
+| <a id="project-openclaw"></a>[OpenClaw](https://github.com/openclaw/openclaw) | Personal assistant that runs on your computer and answers in your chat apps. It can reach messages, files and commands. Start with few permissions and trusted contacts only Daily update checks are on by default | Tool | MIT | 2026-12 |
+| <a id="project-openhuman"></a>[OpenHuman](https://github.com/tinyhumansai/openhuman) | Desktop assistant and Rust library that loads features only when needed. GPL-3.0 license Speed and cost claims come from the author | Tool | GPL-3.0 | 2026-12 |
 
 <a id="prompt-optimization"></a>
 
@@ -231,13 +297,21 @@
 |---|---|---|---|---|
 | <a id="project-agentskills"></a>[Agent Skills specification](https://github.com/agentskills/agentskills) | Specification and documentation for the open Agent Skills format. | Repository | Apache-2.0 | 2026-11 |
 | <a id="project-anthropic-skills"></a>[Anthropic skills](https://github.com/anthropics/skills) | Example agent skills published by Anthropic, useful for studying how instructions, scripts and references are packaged. | Repository | unknown | 2026-12 |
+| <a id="project-bmad-method"></a>[BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | Agile way of working with agents, from idea and plan to story and code. Many documents for small tasks. Use its short path for those | Framework | other | 2026-12 |
 | <a id="project-book-to-skill"></a>[book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turns a book or documents into a skill that loads one chapter at a time. Use only books that you may copy for this purpose | Tool | MIT | 2026-12 |
+| <a id="project-cc-sdd"></a>[cc-sdd](https://github.com/gotalab/cc-sdd) | Skills that turn an approved specification into longer independent work with reviews. | Tool | MIT | 2026-10 |
 | <a id="project-claude-code-best-practice"></a>[Claude Code best practice](https://github.com/shanraisshan/claude-code-best-practice) | Collected examples and tips for commands, agents, skills and rules in Claude Code. Tips age quickly. Check them against the official documentation | Repository | MIT | 2026-12 |
+| <a id="project-everything-claude-code"></a>[ECC](https://github.com/affaan-m/ECC) | Large collection of skills, agents, hooks and rules for coding agents. Very large. Install only the parts that you need Install from the official sources that it lists | Repository | MIT | 2026-12 |
+| <a id="project-revfactory-harness"></a>[Harness for Claude Code](https://github.com/revfactory/harness) | Plugin that designs a team of agents and skills for your project. Claude Code only Review the generated instructions before use | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-hugging-face-skills"></a>[Hugging Face skills](https://github.com/huggingface/skills) | Agent skills for Hugging Face Hub workflows such as datasets, training and evaluation. | Repository | Apache-2.0 | 2026-12 |
 | <a id="project-openai-skills"></a>[OpenAI skills](https://github.com/openai/skills) | Skill catalog for OpenAI Codex. | Repository | unknown | 2026-10 |
+| <a id="project-openspec"></a>[OpenSpec](https://github.com/Fission-AI/OpenSpec) | Agree on a short written specification with the agent before it writes code. Telemetry is on until you turn it off | Tool | MIT | 2026-12 |
+| <a id="project-ouroboros"></a>[Ouroboros](https://github.com/Q00/ouroboros) | Asks questions first, then builds in checked stages with your coding agent. | Tool | MIT | 2026-12 |
 | <a id="project-planning-with-files"></a>[Planning with files](https://github.com/OthmanAdi/planning-with-files) | Skill that keeps the goal, decisions and test results in three Markdown files. The files are read again, so keep them short | Tool | MIT | 2026-12 |
+| <a id="project-ralph"></a>[Ralph](https://github.com/snarktank/ralph) | Simple loop that starts a fresh agent for each open item until all are done. Needs small items with automatic checks, and a spending limit No changes since February 2026 | Repository | MIT | 2026-02 |
 | <a id="project-skills-cli"></a>[Skills CLI](https://github.com/vercel-labs/skills) | Command line tool for finding and installing agent skills from Git repositories. | Tool | MIT | 2026-12 |
 | <a id="project-superpowers"></a>[superpowers](https://github.com/obra/superpowers) | Skill collection that gives coding agents a plan, test and review process. | Repository | MIT | 2026-12 |
+| <a id="project-trellis-coding"></a>[Trellis for coding agents](https://github.com/mindfold-ai/Trellis) | Keeps specifications, tasks and memory in your repository for any coding agent. AGPL-3.0 license | Tool | AGPL-3.0 | 2026-09 |
 
 <a id="tool-calling"></a>
 

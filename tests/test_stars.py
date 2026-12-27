@@ -21,6 +21,7 @@ class Stars(unittest.TestCase):
         self.assertEqual(self.signs(empty=65), 1)
         self.assertEqual(self.signs(forks_per_100_stars=0.2), 1)
         self.assertEqual(self.signs(issues_and_prs=5), 1)
+        self.assertEqual(self.signs(issues_and_prs=0, issues_on=False), 0)
         self.assertEqual(self.signs(empty=90, forks_per_100_stars=0.0, issues_and_prs=0), 3)
 
     def test_small_samples_and_small_projects_are_not_judged(self):

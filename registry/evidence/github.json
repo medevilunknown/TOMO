@@ -1,4 +1,13 @@
 {
+ "1jehuang/jcode": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Rust",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "1jehuang/jcode",
+  "release": "v1.12.0"
+ },
  "567-labs/instructor": {
   "archived": false,
   "checked": "2026-12-27",
@@ -48,7 +57,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Python",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "other",
   "name": "Arize-ai/phoenix",
   "release": "arize-phoenix-v23.3.0"
@@ -229,6 +238,15 @@
   "license": "other",
   "name": "FFmpeg/FFmpeg"
  },
+ "Fission-AI/OpenSpec": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-26",
+  "license": "MIT",
+  "name": "Fission-AI/OpenSpec",
+  "release": "v2.4.2"
+ },
  "FlowiseAI/Flowise": {
   "archived": true,
   "checked": "2026-12-27",
@@ -281,6 +299,15 @@
   "license": "Apache-2.0",
   "name": "GraphiteEditor/Graphite"
  },
+ "HKUDS/DeepCode": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-26",
+  "license": "MIT",
+  "name": "HKUDS/DeepCode",
+  "release": "v2.5.0"
+ },
  "HKUDS/Game-Anything": {
   "archived": false,
   "checked": "2026-12-27",
@@ -299,6 +326,15 @@
   "name": "HKUDS/LightRAG",
   "release": "v1.5.9rc2"
  },
+ "HKUDS/OpenHarness": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-11-23",
+  "license": "MIT",
+  "name": "HKUDS/OpenHarness",
+  "release": "v0.1.9"
+ },
  "HKUDS/TokenWise": {
   "archived": false,
   "checked": "2026-12-27",
@@ -307,6 +343,15 @@
   "license": "MIT",
   "name": "HKUDS/TokenWise",
   "release": "v2.0.0"
+ },
+ "HKUDS/nanobot": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "HKUDS/nanobot",
+  "release": "v0.5.1"
  },
  "Helicone/helicone": {
   "archived": false,
@@ -414,6 +459,15 @@
   "name": "KilledByAPixel/LittleJS",
   "release": "v1.31.0"
  },
+ "Kilo-Org/kilocode": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "Kilo-Org/kilocode",
+  "release": "v7.11.3"
+ },
  "LMCache/LMCache": {
   "archived": false,
   "checked": "2026-12-27",
@@ -483,6 +537,15 @@
   "name": "MonoGame/MonoGame",
   "release": "v3.8.6.1"
  },
+ "MoonshotAI/kimi-code": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "MoonshotAI/kimi-code",
+  "release": "kimi-code-desktop@1.8.1"
+ },
  "Myndex/SAPC-APCA": {
   "archived": false,
   "checked": "2026-12-27",
@@ -525,6 +588,15 @@
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "NVlabs/nanolize"
+ },
+ "NousResearch/hermes-agent": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "NousResearch/hermes-agent",
+  "release": "v1.1.1"
  },
  "OHF-Voice/piper1-gpl": {
   "archived": false,
@@ -570,6 +642,15 @@
   "name": "Orama-Interactive/Pixelorama",
   "release": "v1.2.5"
  },
+ "OrchestratorInc/agent-orchestrator": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "Apache-2.0",
+  "name": "OrchestratorInc/agent-orchestrator",
+  "release": "v0.16.2"
+ },
  "OthmanAdi/planning-with-files": {
   "archived": false,
   "checked": "2026-12-27",
@@ -577,7 +658,7 @@
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "OthmanAdi/planning-with-files",
-  "release": "v3.36.1"
+  "release": "v3.36.2"
  },
  "PaddlePaddle/PaddleOCR": {
   "archived": false,
@@ -606,6 +687,24 @@
   "name": "PrefectHQ/fastmcp",
   "release": "v4.2.11"
  },
+ "Q00/ouroboros": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "Q00/ouroboros",
+  "release": "v0.65.10"
+ },
+ "QoderAI/better-harness": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "JavaScript",
+  "last_push": "2026-11-11",
+  "license": "MIT",
+  "name": "QoderAI/better-harness",
+  "release": "v0.4.1"
+ },
  "QwenLM/qwen-code": {
   "archived": false,
   "checked": "2026-12-27",
@@ -624,6 +723,15 @@
   "name": "QwinkleTee/fastsh",
   "release": "v2.0.3"
  },
+ "SWE-agent/SWE-agent": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-21",
+  "license": "MIT",
+  "name": "SWE-agent/SWE-agent",
+  "release": "v1.1.0"
+ },
  "SWE-agent/mini-swe-agent": {
   "archived": false,
   "checked": "2026-12-27",
@@ -632,6 +740,14 @@
   "license": "MIT",
   "name": "SWE-agent/mini-swe-agent",
   "release": "v3.1.0"
+ },
+ "SWE-bench/SWE-bench": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-09-18",
+  "license": "MIT",
+  "name": "SWE-bench/SWE-bench"
  },
  "SYSTRAN/faster-whisper": {
   "archived": false,
@@ -808,6 +924,15 @@
   "name": "WyattBlue/auto-editor",
   "release": "31.13.0"
  },
+ "Yeachan-Heo/oh-my-claudecode": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "Yeachan-Heo/oh-my-claudecode",
+  "release": "v5.29.2"
+ },
  "Zulko/moviepy": {
   "archived": false,
   "checked": "2026-12-27",
@@ -871,6 +996,24 @@
   "name": "adobe/react-spectrum",
   "release": "react-aria-components@1.23.0"
  },
+ "affaan-m/ECC": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "JavaScript",
+  "last_push": "2026-12-23",
+  "license": "MIT",
+  "name": "affaan-m/ECC",
+  "release": "v2.2.3"
+ },
+ "agentclientprotocol/agent-client-protocol": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Rust",
+  "last_push": "2026-12-26",
+  "license": "Apache-2.0",
+  "name": "agentclientprotocol/agent-client-protocol",
+  "release": "schema-v1.39.1"
+ },
  "agentskills/agentskills": {
   "archived": false,
   "checked": "2026-12-27",
@@ -896,6 +1039,14 @@
   "license": "GPL-3.0",
   "name": "ahujasid/mcp-for-blender"
  },
+ "ai-boost/awesome-harness-engineering": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "ai-boost/awesome-harness-engineering"
+ },
  "airbnb/lottie-web": {
   "archived": false,
   "checked": "2026-12-27",
@@ -910,6 +1061,15 @@
   "last_push": "2026-11-13",
   "license": "Unlicense",
   "name": "alexpate/awesome-design-systems"
+ },
+ "algorithmicsuperintelligence/openevolve": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "Apache-2.0",
+  "name": "algorithmicsuperintelligence/openevolve",
+  "release": "v0.4.2"
  },
  "alicevision/Meshroom": {
   "archived": false,
@@ -955,6 +1115,15 @@
   "license": "MIT",
   "name": "ant-design/ant-design",
   "release": "6.7.5"
+ },
+ "anthropics/claude-agent-sdk-python": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-24",
+  "license": "MIT",
+  "name": "anthropics/claude-agent-sdk-python",
+  "release": "v0.2.205"
  },
  "anthropics/claude-code": {
   "archived": false,
@@ -1047,7 +1216,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Python",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "assafelovic/gpt-researcher",
   "release": "v3.9.0"
@@ -1184,6 +1353,15 @@
   "license": "other",
   "name": "blender/blender"
  },
+ "bmad-code-org/BMAD-METHOD": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "bmad-code-org/BMAD-METHOD",
+  "release": "v7.3.0"
+ },
  "bradtraversy/design-resources-for-developers": {
   "archived": false,
   "checked": "2026-12-27",
@@ -1225,7 +1403,16 @@
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "bytebase/dbhub",
-  "release": "v2.7.2"
+  "release": "v2.8.0"
+ },
+ "bytedance/deer-flow": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "bytedance/deer-flow",
+  "release": "v2.2.0"
  },
  "cBournhonesque/lightyear": {
   "archived": false,
@@ -1244,6 +1431,15 @@
   "license": "MIT",
   "name": "calcom/cal.diy",
   "release": "v6.2.0"
+ },
+ "can1357/oh-my-pi": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "can1357/oh-my-pi",
+  "release": "v19.8.14"
  },
  "carbon-design-system/carbon": {
   "archived": false,
@@ -1271,6 +1467,23 @@
   "license": "MIT",
   "name": "chakra-ui/chakra-ui",
   "release": "@chakra-ui/panda-preset@3.38.0"
+ },
+ "charmbracelet/crush": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Go",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "charmbracelet/crush",
+  "release": "v1.2.1"
+ },
+ "china-qijizhifeng/agentic-harness-engineering": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-10-30",
+  "license": "MIT",
+  "name": "china-qijizhifeng/agentic-harness-engineering"
  },
  "chroma-core/chroma": {
   "archived": false,
@@ -1308,6 +1521,15 @@
   "name": "cloudflare/mcp-server-cloudflare",
   "release": "docs-ai-search@0.5.0"
  },
+ "code-yeongyu/oh-my-openagent": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "code-yeongyu/oh-my-openagent",
+  "release": "v5.1.196"
+ },
  "codecrafters-io/build-your-own-x": {
   "archived": false,
   "checked": "2026-12-27",
@@ -1333,6 +1555,15 @@
   "license": "other",
   "name": "codesiddhant/3d-animator-lite",
   "release": "v1.0.1"
+ },
+ "codewhale-hq/Codewhale": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Rust",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "codewhale-hq/Codewhale",
+  "release": "v0.10.5"
  },
  "colbymchenry/codegraph": {
   "archived": false,
@@ -1494,6 +1725,14 @@
   "name": "deepnight/ldtk",
   "release": "v1.5.3"
  },
+ "deepseek-ai/deepseek-harness": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-26",
+  "license": "MIT",
+  "name": "deepseek-ai/deepseek-harness"
+ },
  "deepset-ai/haystack": {
   "archived": false,
   "checked": "2026-12-27",
@@ -1507,7 +1746,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "C++",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "other",
   "name": "defold/defold",
   "release": "1.14.2"
@@ -1541,7 +1780,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "C++",
-  "last_push": "2026-12-23",
+  "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "dmlc/xgboost",
   "release": "v3.5.0"
@@ -1615,6 +1854,15 @@
   "license": "Apache-2.0",
   "name": "e2b-dev/E2B",
   "release": "@e2b/acp-python@0.1.5"
+ },
+ "earendil-works/pi": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-26",
+  "license": "MIT",
+  "name": "earendil-works/pi",
+  "release": "v1.12.0"
  },
  "effekseer/Effekseer": {
   "archived": false,
@@ -1826,6 +2074,33 @@
   "name": "formkit/auto-animate",
   "release": "v0.11.0"
  },
+ "gastownhall/beads": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Go",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "gastownhall/beads",
+  "release": "v1.4.2"
+ },
+ "gastownhall/gastown": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Go",
+  "last_push": "2026-12-18",
+  "license": "MIT",
+  "name": "gastownhall/gastown",
+  "release": "v1.2.1"
+ },
+ "generalaction/emdash": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "Apache-2.0",
+  "name": "generalaction/emdash",
+  "release": "v1.2.28"
+ },
  "gepa-ai/gepa": {
   "archived": false,
   "checked": "2026-12-27",
@@ -1915,6 +2190,15 @@
   "license": "MIT",
   "name": "github/codeql"
  },
+ "github/copilot-cli": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-26",
+  "license": "other",
+  "name": "github/copilot-cli",
+  "release": "v1.0.129"
+ },
  "github/github-mcp-server": {
   "archived": false,
   "checked": "2026-12-27",
@@ -1977,6 +2261,14 @@
   "name": "google-gemini/gemini-cli",
   "release": "v0.74.1"
  },
+ "google-research/harness2": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-11-02",
+  "license": "Apache-2.0",
+  "name": "google-research/harness2"
+ },
  "google/adk-python": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2029,6 +2321,15 @@
   "license": "Apache-2.0",
   "name": "googleforgames/open-match",
   "release": "v1.8.1"
+ },
+ "gotalab/cc-sdd": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-10-22",
+  "license": "MIT",
+  "name": "gotalab/cc-sdd",
+  "release": "v3.1.0"
  },
  "gradio-app/gradio": {
   "archived": false,
@@ -2110,6 +2411,24 @@
   "name": "guillaumeblanc/ozz-animation",
   "release": "0.17.0"
  },
+ "harbor-framework/harbor": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-25",
+  "license": "Apache-2.0",
+  "name": "harbor-framework/harbor",
+  "release": "v0.31.0"
+ },
+ "harbor-framework/terminal-bench": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-22",
+  "license": "Apache-2.0",
+  "name": "harbor-framework/terminal-bench",
+  "release": "v4.1.0"
+ },
  "hashicorp/terraform-mcp-server": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2137,6 +2456,14 @@
   "name": "heroiclabs/nakama",
   "release": "v3.43.1"
  },
+ "hesreallyhim/awesome-claude-code": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "hesreallyhim/awesome-claude-code"
+ },
  "hexgrad/kokoro": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2152,13 +2479,13 @@
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "heygen-com/hyperframes",
-  "release": "v0.10.77"
+  "release": "v0.10.78"
  },
  "honojs/hono": {
   "archived": false,
   "checked": "2026-12-27",
   "language": "TypeScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "honojs/hono",
   "release": "v5.0.6"
@@ -2233,6 +2560,14 @@
   "license": "Apache-2.0",
   "name": "huggingface/trl",
   "release": "v1.20.0"
+ },
+ "humanlayer/12-factor-agents": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2025-09-21",
+  "license": "other",
+  "name": "humanlayer/12-factor-agents"
  },
  "iart-ai/motion-skills": {
   "archived": false,
@@ -2465,6 +2800,15 @@
   "name": "letta-ai/letta",
   "release": "0.16.8"
  },
+ "letta-ai/letta-code": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "Apache-2.0",
+  "name": "letta-ai/letta-code",
+  "release": "v0.34.125"
+ },
  "libgdx/libgdx": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2660,6 +3004,14 @@
   "name": "meta/jscodeshift",
   "release": "v17.3.0"
  },
+ "microsoft/FreeHand": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "microsoft/FreeHand"
+ },
  "microsoft/LLMLingua": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2767,6 +3119,14 @@
   "name": "microsoft/semantic-kernel",
   "release": "python-1.48.0"
  },
+ "mindfold-ai/Trellis": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-09-29",
+  "license": "AGPL-3.0",
+  "name": "mindfold-ai/Trellis"
+ },
  "mirabase/mirabase": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2775,6 +3135,15 @@
   "license": "Apache-2.0",
   "name": "mirabase/mirabase",
   "release": "v0.12.0"
+ },
+ "mistralai/mistral-vibe": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-23",
+  "license": "Apache-2.0",
+  "name": "mistralai/mistral-vibe",
+  "release": "v3.2.9"
  },
  "mksglu/context-mode": {
   "archived": false,
@@ -2904,7 +3273,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "JavaScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "mrdoob/three.js",
   "release": "r188"
@@ -2971,6 +3340,15 @@
   "license": "other",
   "name": "n8n-io/n8n",
   "release": "n8n@3.7.6"
+ },
+ "nanocoai/nanoclaw": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-26",
+  "license": "MIT",
+  "name": "nanocoai/nanoclaw",
+  "release": "v2026.11.0"
  },
  "nektos/act": {
   "archived": false,
@@ -3125,6 +3503,15 @@
   "name": "ollama/ollama",
   "release": "v0.40.26"
  },
+ "omnigent-ai/omnigent": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "Apache-2.0",
+  "name": "omnigent-ai/omnigent",
+  "release": "v0.27.0"
+ },
  "onnx/onnx": {
   "archived": false,
   "checked": "2026-12-27",
@@ -3194,6 +3581,15 @@
   "license": "unknown",
   "name": "openai/skills"
  },
+ "openai/symphony": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Elixir",
+  "last_push": "2026-09-15",
+  "license": "Apache-2.0",
+  "name": "openai/symphony",
+  "release": "v0.0.3"
+ },
  "openai/whisper": {
   "archived": false,
   "checked": "2026-12-27",
@@ -3203,6 +3599,15 @@
   "name": "openai/whisper",
   "release": "v20250625"
  },
+ "openclaw/openclaw": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "openclaw/openclaw",
+  "release": "v2026.12.21"
+ },
  "opendatalab/MinerU": {
   "archived": false,
   "checked": "2026-12-27",
@@ -3211,6 +3616,15 @@
   "license": "other",
   "name": "opendatalab/MinerU",
   "release": "mineru-4.5.6-released"
+ },
+ "openinterpreter/openinterpreter": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Rust",
+  "last_push": "2026-12-27",
+  "license": "Apache-2.0",
+  "name": "openinterpreter/openinterpreter",
+  "release": "rust-v0.0.71"
  },
  "openrewrite/rewrite": {
   "archived": false,
@@ -3356,7 +3770,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Clojure",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "MPL-2.0",
   "name": "penpot/penpot",
   "release": "2.20.0"
@@ -3757,7 +4171,7 @@
   "last_push": "2026-12-27",
   "license": "AGPL-3.0",
   "name": "renovatebot/renovate",
-  "release": "45.55.1"
+  "release": "45.56.0"
  },
  "resemble-ai/chatterbox": {
   "archived": false,
@@ -3767,6 +4181,15 @@
   "license": "MIT",
   "name": "resemble-ai/chatterbox",
   "release": "v0.1.2"
+ },
+ "revfactory/harness": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "JavaScript",
+  "last_push": "2026-12-15",
+  "license": "Apache-2.0",
+  "name": "revfactory/harness",
+  "release": "v2.2.0"
  },
  "rive-app/rive-runtime": {
   "archived": false,
@@ -3810,6 +4233,15 @@
   "license": "MIT",
   "name": "run-llama/llama_index",
   "release": "v0.14.26"
+ },
+ "ruvnet/ruflo": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "ruvnet/ruflo",
+  "release": "v3.88.1"
  },
  "saadeghi/daisyui": {
   "archived": false,
@@ -3869,7 +4301,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "TypeScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "shadcn-ui/ui",
   "release": "shadcn@4.24.1"
@@ -3881,6 +4313,14 @@
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "shanraisshan/claude-code-best-practice"
+ },
+ "shareAI-lab/learn-claude-code": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-11-15",
+  "license": "MIT",
+  "name": "shareAI-lab/learn-claude-code"
  },
  "sharkdp/hyperfine": {
   "archived": false,
@@ -3915,6 +4355,23 @@
   "license": "MIT",
   "name": "skypjack/entt",
   "release": "v4.0.0"
+ },
+ "smtg-ai/claude-squad": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Go",
+  "last_push": "2026-11-13",
+  "license": "AGPL-3.0",
+  "name": "smtg-ai/claude-squad",
+  "release": "v1.0.20"
+ },
+ "snarktank/ralph": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-02-02",
+  "license": "MIT",
+  "name": "snarktank/ralph"
  },
  "software-mansion/react-native-gesture-handler": {
   "archived": false,
@@ -3970,6 +4427,14 @@
   "name": "squidfunk/mkdocs-material",
   "release": "9.8.3"
  },
+ "stanford-iris-lab/meta-harness": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-26",
+  "license": "MIT",
+  "name": "stanford-iris-lab/meta-harness"
+ },
  "stanford-oval/storm": {
   "archived": false,
   "checked": "2026-12-27",
@@ -3996,6 +4461,15 @@
   "license": "MIT",
   "name": "storybookjs/storybook",
   "release": "v11.1.0"
+ },
+ "strands-agents/harness-sdk": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-25",
+  "license": "Apache-2.0",
+  "name": "strands-agents/harness-sdk",
+  "release": "typescript/v1.30.0"
  },
  "streamlit/streamlit": {
   "archived": false,
@@ -4055,7 +4529,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "JavaScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "sverweij/dependency-cruiser",
   "release": "v18.9.1"
@@ -4149,6 +4623,15 @@
   "name": "testing-library/react-testing-library",
   "release": "v16.3.3"
  },
+ "the-open-engine/zeroshot": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Rust",
+  "last_push": "2026-12-25",
+  "license": "MIT",
+  "name": "the-open-engine/zeroshot",
+  "release": "v19.0.0"
+ },
  "theatre-js/theatre": {
   "archived": false,
   "checked": "2026-12-27",
@@ -4174,6 +4657,15 @@
   "license": "MIT",
   "name": "tigerless-labs/cost-xray",
   "release": "v0.1.0"
+ },
+ "tinyhumansai/openhuman": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Rust",
+  "last_push": "2026-12-15",
+  "license": "GPL-3.0",
+  "name": "tinyhumansai/openhuman",
+  "release": "v0.64.15"
  },
  "tirth8205/code-review-graph": {
   "archived": false,
@@ -4237,6 +4729,15 @@
   "license": "Apache-2.0",
   "name": "treeverse/dvc",
   "release": "3.68.0"
+ },
+ "truefoundry/trueforge": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-25",
+  "license": "MIT",
+  "name": "truefoundry/trueforge",
+  "release": "@truefoundry/trueforge-ui@0.191.0"
  },
  "trufflesecurity/trufflehog": {
   "archived": false,
@@ -4400,6 +4901,14 @@
   "name": "vuejs/vitepress",
   "release": "v2.0.0-alpha.21"
  },
+ "walkinglabs/learn-harness-engineering": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-11-24",
+  "license": "MIT",
+  "name": "walkinglabs/learn-harness-engineering"
+ },
  "withastro/astro": {
   "archived": false,
   "checked": "2026-12-27",
@@ -4426,6 +4935,14 @@
   "license": "GPL-3.0",
   "name": "wrong-nebula/sculta",
   "release": "v0.5.1"
+ },
+ "xai-org/grok-build": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Rust",
+  "last_push": "2026-09-29",
+  "license": "Apache-2.0",
+  "name": "xai-org/grok-build"
  },
  "xikhar/pixelcore": {
   "archived": false,
@@ -4462,6 +4979,15 @@
   "license": "MIT",
   "name": "yamadashy/repomix",
   "release": "v1.19.0"
+ },
+ "yc-software/qm": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "yc-software/qm",
+  "release": "desktop-v0.1.16"
  },
  "yvgude/lean-ctx": {
   "archived": false,

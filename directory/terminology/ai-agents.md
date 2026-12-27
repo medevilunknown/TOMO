@@ -14,6 +14,8 @@
 
 <a id="term-guardrail"></a>**Guardrail**: A check that limits what a model may receive or do. See [Prompt injection isolation](../techniques/ai-agents.md#ai-agents-safety-prompt-injection-isolation).
 
+<a id="term-harness-engineering"></a>**Harness engineering**: Improving what surrounds a model: instructions, tools, memory, limits and checks. See [Agent harness](../techniques/ai-agents.md#ai-agents-agents-agent-harness).
+
 <a id="term-model-context-protocol"></a>**Model Context Protocol**: An open standard for connecting assistants to tools and data. See [Agent harness](../techniques/ai-agents.md#ai-agents-agents-agent-harness).
 
 <a id="term-prompt-caching"></a>**Prompt caching**: Reusing the processed beginning of a prompt to save time and money. See [Token budgeting](../techniques/ai-agents.md#ai-agents-context-token-budgeting).

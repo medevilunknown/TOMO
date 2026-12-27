@@ -98,8 +98,11 @@ function tomoSearch(rows, synonyms, C) {
       if (row.status === 'archived' || row.status === 'deprecated') score *= 0.35;
       scored.push({ row, score, coverage, phrase, hit });
     }
-    scored.sort((a, b) => b.score - a.score || (a.row.id < b.row.id ? -1 : 1));
-    return scored.filter(s => s.score >= scored[0].score * 0.3 && (s.coverage >= 0.2 || s.phrase)).slice(0, limit).map(s => ({
+    // An entry whose name is the whole query comes first. Its score stays the same.
+    const top = scored.reduce((m, s) => Math.max(m, s.score), 0);
+    const named = s => { const n = phrases.get(s.row.id)[0][0]; return n.size === said.size && [...n].every(t => said.has(t)) ? 0 : 1; };
+    scored.sort((a, b) => named(a) - named(b) || b.score - a.score || (a.row.id < b.row.id ? -1 : 1));
+    return scored.filter(s => s.score >= top * 0.3 && (s.coverage >= 0.2 || s.phrase)).slice(0, limit).map(s => ({
       row: s.row, score: s.score, notes, confidence: s.phrase || s.coverage >= 0.6 ? 'strong' : s.coverage >= 0.35 ? 'partial' : 'weak',
       why: s.phrase ? `Matches “${s.phrase[1]}”` : 'Matches ' + s.hit.join(', ') }));
   }

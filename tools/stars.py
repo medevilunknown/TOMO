@@ -16,7 +16,7 @@ from datetime import datetime
 
 PAGES = 3  # of 100 events each, the most that GitHub keeps
 ENOUGH = 30  # accounts. With fewer, the accounts are not judged
-FACTS = """{owner{login} name stargazerCount forkCount createdAt pushedAt isArchived watchers{totalCount}
+FACTS = """{owner{login} name stargazerCount forkCount createdAt pushedAt isArchived hasIssuesEnabled watchers{totalCount}
  issues{totalCount} pullRequests{totalCount} releases{totalCount} mentionableUsers{totalCount} licenseInfo{spdxId}}"""
 USER = "{createdAt followers{totalCount} following{totalCount} repositories(ownerAffiliations:OWNER){totalCount} starredRepositories{totalCount}}"
 
@@ -73,7 +73,8 @@ def judge(out):
         signs.append("most newest stars come from empty accounts")
     if out["forks_per_100_stars"] < 1:
         signs.append("very few forks")
-    if out["stars"] >= 1000 and out["issues_and_prs"] < out["stars"] / 200:
+    # A project can turn issues off. Then the count says nothing.
+    if out.get("issues_on", True) and out["stars"] >= 1000 and out["issues_and_prs"] < out["stars"] / 200:
         signs.append("almost no issues or pull requests")
     return signs
 
@@ -98,7 +99,7 @@ def look(repo):
            # Real use leaves other traces.
            "forks_per_100_stars": round(100 * r["forkCount"] / max(stars, 1), 1), "watchers": r["watchers"]["totalCount"],
            "issues_and_prs": r["issues"]["totalCount"] + r["pullRequests"]["totalCount"], "people": r["mentionableUsers"]["totalCount"],
-           "releases": r["releases"]["totalCount"], "last_push": r["pushedAt"][:10], "archived": r["isArchived"], "license": (r["licenseInfo"] or {}).get("spdxId")}
+           "releases": r["releases"]["totalCount"], "last_push": r["pushedAt"][:10], "archived": r["isArchived"], "issues_on": r["hasIssuesEnabled"], "license": (r["licenseInfo"] or {}).get("spdxId")}
     signs = judge(out)
     out["signs"], out["reading"] = signs, "suspicious" if len(signs) >= 2 else "look closer" if signs else "no warning signs"
     return out
