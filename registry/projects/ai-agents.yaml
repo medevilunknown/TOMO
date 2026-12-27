@@ -1870,3 +1870,1042 @@
   relations:
     related_to:
       - ai-agents.context.token-budgeting
+
+- id: project.deepseek-harness
+  type: tool
+  name: DeepSeek Harness
+  summary: Open agent harness from DeepSeek in which every part is a plugin.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - dsh
+    - deepseek coding agent
+  tags:
+    - harness
+  repo: deepseek-ai/deepseek-harness
+  limitations:
+    - Issues are turned off in the repository, so problems are reported elsewhere
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.pi
+  type: tool
+  name: Pi
+  summary: Small coding agent that you extend with your own tools, skills and prompts.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - pi coding agent
+    - minimal agent harness
+  tags:
+    - harness
+  repo: earendil-works/pi
+  limitations:
+    - Helper agents and a plan mode need an extension
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.oh-my-pi
+  type: tool
+  name: oh-my-pi
+  summary: Coding agent based on Pi with editor features such as code navigation built in.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - pi with batteries included
+  tags:
+    - harness
+  repo: can1357/oh-my-pi
+  relations:
+    related_to:
+      - project.pi
+
+- id: project.crush
+  type: tool
+  name: Crush
+  summary: Coding agent with a polished terminal interface and a choice of models.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - charm coding agent
+  tags:
+    - harness
+  repo: charmbracelet/crush
+  limitations:
+    - 'Functional Source License: you may not build a competing product. Each version becomes MIT later'
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.kilo-code
+  type: tool
+  name: Kilo Code
+  summary: Open coding agent for editors and the terminal with many model providers.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - kilocode
+    - roo code alternative
+  tags:
+    - harness
+  repo: Kilo-Org/kilocode
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.kimi-code
+  type: tool
+  name: Kimi Code
+  summary: Terminal coding agent from Moonshot AI, made for Kimi models and open to others.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - kimi cli
+  tags:
+    - harness
+  repo: MoonshotAI/kimi-code
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.mistral-vibe
+  type: tool
+  name: Mistral Vibe
+  summary: Terminal coding agent from Mistral that asks before risky steps.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - mistral coding agent
+  tags:
+    - harness
+  repo: mistralai/mistral-vibe
+  limitations:
+    - Telemetry is on until you turn it off in the settings
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.grok-build
+  type: tool
+  name: Grok Build
+  summary: Terminal coding agent for Grok models.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - grok coding agent
+  tags:
+    - harness
+  repo: xai-org/grok-build
+  limitations:
+    - Issues are turned off in the repository
+    - Little recent activity in the public code
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.copilot-cli
+  type: tool
+  name: GitHub Copilot CLI
+  summary: GitHub Copilot as a coding agent in the terminal.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - copilot in terminal
+  tags:
+    - harness
+  repo: github/copilot-cli
+  limitations:
+    - Not open source. It has its own license and needs a Copilot plan
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.open-interpreter
+  type: tool
+  name: Open Interpreter
+  summary: Coding agent tuned for low-cost open models.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - coding agent for open models
+    - cheap coding agent
+  tags:
+    - harness
+  repo: openinterpreter/openinterpreter
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.codewhale
+  type: tool
+  name: Codewhale
+  summary: Coding agent for desktop and terminal that works with any model and can undo to a snapshot.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - open source coding agent desktop
+  tags:
+    - harness
+  repo: codewhale-hq/Codewhale
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.jcode
+  type: tool
+  name: jcode
+  summary: Fast coding agent in Rust for running several agents at the same time.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - rust coding agent
+  tags:
+    - harness
+  repo: 1jehuang/jcode
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.deepcode
+  type: tool
+  name: DeepCode
+  summary: Open coding agent that edits, runs tests and continues interrupted tasks.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - resume interrupted coding task
+  tags:
+    - harness
+  repo: HKUDS/DeepCode
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.letta-code
+  type: tool
+  name: Letta Code
+  summary: Agent harness whose agents keep memory and improve their own skills over time.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - agent that remembers and learns
+    - stateful coding agent
+  tags:
+    - harness
+  repo: letta-ai/letta-code
+  limitations:
+    - Some features need a Letta account
+    - An agent that rewrites its own instructions needs regular review
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.freehand
+  type: tool
+  name: Freehand
+  summary: Research harness that gives a strong model one shell tool and very few instructions.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - harness with few instructions
+    - bitter lesson harness
+  tags:
+    - harness
+  repo: microsoft/FreeHand
+  limitations:
+    - Meant for strong models. Smaller ones often need more guidance
+    - 'New: created in November 2026'
+    - It can act without asking at each step. Limit its access and spending
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.openclaw
+  type: tool
+  name: OpenClaw
+  summary: Personal assistant that runs on your computer and answers in your chat apps.
+  category: ai-agents
+  subcategory: personal-agents
+  aliases:
+    - clawdbot
+    - ai assistant in whatsapp
+    - personal ai agent
+  tags:
+    - harness
+  repo: openclaw/openclaw
+  limitations:
+    - It can reach messages, files and commands. Start with few permissions and trusted contacts only
+    - Daily update checks are on by default
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.hermes-agent
+  type: tool
+  name: Hermes Agent
+  summary: Personal agent that remembers preferences and turns solved tasks into skills.
+  category: ai-agents
+  subcategory: personal-agents
+  aliases:
+    - self improving agent
+    - agent with long memory
+  tags:
+    - harness
+  repo: NousResearch/hermes-agent
+  limitations:
+    - It can act without asking at each step. Limit its access and spending
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.nanobot
+  type: tool
+  name: nanobot
+  summary: Light self-hosted personal agent for browser, terminal and chat apps.
+  category: ai-agents
+  subcategory: personal-agents
+  aliases:
+    - small openclaw alternative
+  tags:
+    - harness
+  repo: HKUDS/nanobot
+  limitations:
+    - It can act without asking at each step. Limit its access and spending
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.nanoclaw
+  type: tool
+  name: NanoClaw
+  summary: Personal assistant that runs each agent in its own container.
+  category: ai-agents
+  subcategory: personal-agents
+  aliases:
+    - personal agent in container
+    - safer openclaw
+  tags:
+    - harness
+  repo: nanocoai/nanoclaw
+  limitations:
+    - Containers limit damage, but connected accounts are still at risk
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.openhuman
+  type: tool
+  name: OpenHuman
+  summary: Desktop assistant and Rust library that loads features only when needed.
+  category: ai-agents
+  subcategory: personal-agents
+  aliases:
+    - many agents on small server
+  tags:
+    - harness
+  repo: tinyhumansai/openhuman
+  limitations:
+    - GPL-3.0 license
+    - Speed and cost claims come from the author
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.deer-flow
+  type: framework
+  name: DeerFlow
+  summary: Harness for long tasks such as research and coding, with sandboxes, memory and helpers.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - deep research agent
+    - long running agent harness
+  tags:
+    - harness
+  repo: bytedance/deer-flow
+  limitations:
+    - It can act without asking at each step. Limit its access and spending
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.strands-harness-sdk
+  type: framework
+  name: Strands Agents
+  summary: Kit for building agents in Python and TypeScript with tools, memory and sessions.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - aws agent sdk
+    - strands
+  tags:
+    - harness
+  repo: strands-agents/harness-sdk
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.claude-agent-sdk-python
+  type: library
+  name: Claude Agent SDK for Python
+  summary: Uses the Claude Code harness from your own Python program.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - claude code from python
+    - claude agent sdk
+  tags:
+    - harness
+  repo: anthropics/claude-agent-sdk-python
+  limitations:
+    - It gives access to file and shell tools unless you restrict them
+    - Claude models only
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.trueforge
+  type: framework
+  name: TrueForge
+  summary: Runs the agent loop for you with tools, sandbox, approvals and saved sessions.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - agent runtime with approvals
+    - managed agent alternative
+  tags:
+    - harness
+  repo: truefoundry/trueforge
+  limitations:
+    - Local mode has no login. Do not put it on the internet
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.openharness
+  type: framework
+  name: OpenHarness
+  summary: Readable Python harness with tools, skills, memory and several agents.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - study an agent harness
+  tags:
+    - harness
+  repo: HKUDS/OpenHarness
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.qm
+  type: tool
+  name: QM
+  summary: Agent for teams in Slack and the web, with separate memory and files for each channel.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - team agent in slack
+    - shared agent for company
+  tags:
+    - harness
+  repo: yc-software/qm
+  limitations:
+    - Its authors call it early and experimental
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.agent-client-protocol
+  type: library
+  name: Agent Client Protocol
+  summary: Open standard that connects any code editor to any coding agent.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - acp
+    - use an agent in my editor
+  tags:
+    - harness
+  repo: agentclientprotocol/agent-client-protocol
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.omnigent
+  type: tool
+  name: Omnigent
+  summary: One layer above Claude Code, Codex and others, so that you can combine or swap them.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - meta harness
+    - combine claude code and codex
+  tags:
+    - harness
+  repo: omnigent-ai/omnigent
+  relations:
+    related_to:
+      - ai-agents.context.subagent-isolation
+
+- id: project.ruflo
+  type: tool
+  name: ruflo
+  summary: Adds agent teams, memory and hooks to Claude Code and Codex.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - claude flow
+    - agent swarm
+  tags:
+    - harness
+  repo: ruvnet/ruflo
+  limitations:
+    - Adds many agents and tools. Measure whether they help your work
+  relations:
+    related_to:
+      - ai-agents.context.subagent-isolation
+
+- id: project.oh-my-openagent
+  type: tool
+  name: oh-my-openagent
+  summary: Ready-made team of agents and commands, first built for OpenCode.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - oh my opencode
+    - omo
+  tags:
+    - harness
+  repo: code-yeongyu/oh-my-openagent
+  limitations:
+    - 'Sustainable Use License: limits on commercial use'
+    - Many agents at once use many tokens
+  relations:
+    related_to:
+      - ai-agents.context.subagent-isolation
+
+- id: project.oh-my-claudecode
+  type: tool
+  name: oh-my-claudecode
+  summary: Plugin that coordinates teams of agents in Claude Code.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - claude code agent team
+  tags:
+    - harness
+  repo: Yeachan-Heo/oh-my-claudecode
+  limitations:
+    - Many agents at once use many tokens
+  relations:
+    related_to:
+      - ai-agents.context.subagent-isolation
+
+- id: project.claude-squad
+  type: tool
+  name: Claude Squad
+  summary: Terminal app that runs several coding agents in separate workspaces.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - run several claude code sessions
+  tags:
+    - harness
+  repo: smtg-ai/claude-squad
+  limitations:
+    - AGPL-3.0 license
+  relations:
+    related_to:
+      - ai-agents.context.subagent-isolation
+
+- id: project.agent-orchestrator
+  type: tool
+  name: Agent Orchestrator
+  summary: Plans work, gives each part to an agent and follows it to a pull request.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - fleet of coding agents
+  tags:
+    - harness
+  repo: OrchestratorInc/agent-orchestrator
+  limitations:
+    - Collects limited usage data with an installation id and your GitHub name
+  relations:
+    related_to:
+      - ai-agents.context.subagent-isolation
+
+- id: project.emdash
+  type: tool
+  name: Emdash
+  summary: Desktop app for running coding agents side by side and reviewing their changes.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - parallel agents desktop app
+  tags:
+    - harness
+  repo: generalaction/emdash
+  limitations:
+    - Telemetry can be turned off in the settings
+  relations:
+    related_to:
+      - ai-agents.context.subagent-isolation
+
+- id: project.gastown
+  type: tool
+  name: Gas Town
+  summary: Workspace manager for many agents with lasting records of their work.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - manage twenty agents
+  tags:
+    - harness
+  repo: gastownhall/gastown
+  limitations:
+    - A heavy setup for experienced users
+  relations:
+    related_to:
+      - project.beads
+
+- id: project.beads
+  type: tool
+  name: Beads
+  summary: Task list with dependencies that agents can read and update across sessions.
+  category: ai-agents
+  subcategory: memory
+  aliases:
+    - task tracker for agents
+    - agent forgets what is next
+  tags:
+    - harness
+  repo: gastownhall/beads
+  limitations:
+    - Needs the Dolt database
+  relations:
+    related_to:
+      - ai-agents.context.fresh-session
+
+- id: project.symphony
+  type: tool
+  name: Symphony
+  summary: Specification and sample that turn tickets into separate agent runs with proof of work.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - agent works on tickets
+  tags:
+    - harness
+  repo: openai/symphony
+  limitations:
+    - Its authors call it an engineering preview for trusted environments
+  relations:
+    related_to:
+      - ai-agents.context.subagent-isolation
+
+- id: project.zeroshot
+  type: tool
+  name: zeroshot
+  summary: Fixed workflow around coding agents with separate writers, reviewers and tests.
+  category: ai-agents
+  subcategory: orchestration
+  aliases:
+    - agent checks its own work
+    - independent reviewer agent
+  tags:
+    - harness
+  repo: the-open-engine/zeroshot
+  limitations:
+    - Several agents per task use more tokens
+  relations:
+    related_to:
+      - ai-agents.context.subagent-isolation
+
+- id: project.everything-claude-code
+  type: repository
+  name: ECC
+  summary: Large collection of skills, agents, hooks and rules for coding agents.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - everything claude code
+    - claude code setup collection
+  tags:
+    - harness
+  repo: affaan-m/ECC
+  limitations:
+    - Very large. Install only the parts that you need
+    - Install from the official sources that it lists
+  relations:
+    related_to:
+      - ai-agents.context.short-instruction-files
+
+- id: project.openspec
+  type: tool
+  name: OpenSpec
+  summary: Agree on a short written specification with the agent before it writes code.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - spec driven development
+    - openspec
+  tags:
+    - harness
+  repo: Fission-AI/OpenSpec
+  limitations:
+    - Telemetry is on until you turn it off
+  relations:
+    related_to:
+      - harness.plan-and-implement
+
+- id: project.bmad-method
+  type: framework
+  name: BMAD Method
+  summary: Agile way of working with agents, from idea and plan to story and code.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - bmad
+    - agile with ai agents
+  tags:
+    - harness
+  repo: bmad-code-org/BMAD-METHOD
+  limitations:
+    - Many documents for small tasks. Use its short path for those
+  relations:
+    related_to:
+      - harness.plan-and-implement
+
+- id: project.cc-sdd
+  type: tool
+  name: cc-sdd
+  summary: Skills that turn an approved specification into longer independent work with reviews.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - spec to implementation agent
+  tags:
+    - harness
+  repo: gotalab/cc-sdd
+  relations:
+    related_to:
+      - harness.plan-and-implement
+
+- id: project.trellis-coding
+  type: tool
+  name: Trellis for coding agents
+  summary: Keeps specifications, tasks and memory in your repository for any coding agent.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - share agent rules with team
+  tags:
+    - harness
+  repo: mindfold-ai/Trellis
+  limitations:
+    - AGPL-3.0 license
+  relations:
+    related_to:
+      - harness.plan-and-implement
+
+- id: project.ralph
+  type: repository
+  name: Ralph
+  summary: Simple loop that starts a fresh agent for each open item until all are done.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - ralph loop
+    - run agent overnight
+  tags:
+    - harness
+  repo: snarktank/ralph
+  limitations:
+    - Needs small items with automatic checks, and a spending limit
+    - No changes since February 2026
+  relations:
+    related_to:
+      - ai-agents.context.fresh-session
+
+- id: project.ouroboros
+  type: tool
+  name: Ouroboros
+  summary: Asks questions first, then builds in checked stages with your coding agent.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - agent interviews me before coding
+  tags:
+    - harness
+  repo: Q00/ouroboros
+  relations:
+    related_to:
+      - harness.plan-and-implement
+
+- id: project.revfactory-harness
+  type: tool
+  name: Harness for Claude Code
+  summary: Plugin that designs a team of agents and skills for your project.
+  category: ai-agents
+  subcategory: skills
+  aliases:
+    - build a harness for my project
+  tags:
+    - harness
+  repo: revfactory/harness
+  limitations:
+    - Claude Code only
+    - Review the generated instructions before use
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.harness2
+  type: framework
+  name: Harness²
+  summary: Research framework that improves the harness around a fixed model, task by task.
+  category: ai-agents
+  subcategory: harness-engineering
+  aliases:
+    - harness2
+    - harness squared
+    - recursive agent harnessing
+    - improve agent without training
+  tags:
+    - harness
+  repo: google-research/harness2
+  limitations:
+    - Needs Linux and Python 3.12. Real runs need paid models
+    - Gains are the authors' own results on three benchmarks
+  relations:
+    related_to:
+      - paper.harness2
+
+- id: project.meta-harness
+  type: framework
+  name: Meta-Harness
+  summary: Searches for better harness code for one kind of task by learning from earlier runs.
+  category: ai-agents
+  subcategory: harness-engineering
+  aliases:
+    - optimize harness automatically
+  tags:
+    - harness
+  repo: stanford-iris-lab/meta-harness
+  limitations:
+    - Research code
+    - Every round runs an evaluation and costs tokens
+  relations:
+    related_to:
+      - paper.meta-harness
+
+- id: project.agentic-harness-engineering
+  type: framework
+  name: Agentic Harness Engineering
+  summary: Research code that improves a coding harness from the records of its runs.
+  category: ai-agents
+  subcategory: harness-engineering
+  aliases:
+    - evolve coding agent harness
+  tags:
+    - harness
+  repo: china-qijizhifeng/agentic-harness-engineering
+  limitations:
+    - Research code
+    - Every round runs an evaluation and costs tokens
+  relations:
+    related_to:
+      - project.meta-harness
+
+- id: project.better-harness
+  type: tool
+  name: Better Harness
+  summary: Reviews your project and agent sessions and suggests what to improve first.
+  category: ai-agents
+  subcategory: harness-engineering
+  aliases:
+    - improve my agent setup
+    - why does my agent fail
+  tags:
+    - harness
+  repo: QoderAI/better-harness
+  relations:
+    related_to:
+      - ai-agents.evaluation.whole-session-cost
+
+- id: project.openevolve
+  type: framework
+  name: OpenEvolve
+  summary: Improves programs through many rounds of changes and automatic scoring.
+  category: ai-agents
+  subcategory: harness-engineering
+  aliases:
+    - alphaevolve open source
+    - evolve an algorithm
+  tags:
+    - harness
+  repo: algorithmicsuperintelligence/openevolve
+  limitations:
+    - Needs a fast and honest score
+    - Many rounds can be expensive
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.harbor
+  type: framework
+  name: Harbor
+  summary: Runs agents on tasks in containers to compare and improve them.
+  category: ai-agents
+  subcategory: evaluation
+  aliases:
+    - compare coding agents
+    - benchmark my agent
+  tags:
+    - harness
+  repo: harbor-framework/harbor
+  limitations:
+    - Needs Docker or a cloud provider
+    - Full benchmarks can cost a lot in model use
+  relations:
+    related_to:
+      - ai-agents.evaluation.whole-session-cost
+
+- id: project.terminal-bench
+  type: repository
+  name: Terminal-Bench
+  summary: Set of difficult terminal tasks for measuring agents.
+  category: ai-agents
+  subcategory: evaluation
+  aliases:
+    - terminal benchmark
+  tags:
+    - harness
+  repo: harbor-framework/terminal-bench
+  limitations:
+    - A score belongs to one model and one harness together
+  relations:
+    related_to:
+      - project.harbor
+
+- id: project.swe-bench
+  type: repository
+  name: SWE-bench
+  summary: Tests whether an agent can fix real GitHub issues.
+  category: ai-agents
+  subcategory: evaluation
+  aliases:
+    - swebench
+    - benchmark for fixing bugs
+  tags:
+    - harness
+  repo: SWE-bench/SWE-bench
+  limitations:
+    - Public tasks may be part of model training data
+  relations:
+    related_to:
+      - project.harbor
+
+- id: project.swe-agent
+  type: tool
+  name: SWE-agent
+  summary: Research agent that tries to fix a GitHub issue by itself.
+  category: ai-agents
+  subcategory: coding
+  aliases:
+    - fix github issue automatically
+  tags:
+    - harness
+  repo: SWE-agent/SWE-agent
+  limitations:
+    - The authors now work mainly on mini-swe-agent, which replaces it
+  relations:
+    related_to:
+      - project.mini-swe-agent
+
+- id: project.learn-claude-code
+  type: repository
+  name: Learn Claude Code
+  summary: Builds a small coding agent step by step to show how a harness works.
+  category: ai-agents
+  subcategory: harness-engineering
+  aliases:
+    - build my own claude code
+    - how do coding agents work
+  tags:
+    - harness
+  repo: shareAI-lab/learn-claude-code
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.learn-harness-engineering
+  type: repository
+  name: Learn harness engineering
+  summary: Beginner course about instructions, state, checks and limits for coding agents.
+  category: ai-agents
+  subcategory: harness-engineering
+  aliases:
+    - harness engineering course
+    - learn harness engineering
+  tags:
+    - harness
+  repo: walkinglabs/learn-harness-engineering
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.12-factor-agents
+  type: repository
+  name: 12-Factor Agents
+  summary: Twelve principles for agents that are reliable enough for customers.
+  category: ai-agents
+  subcategory: harness-engineering
+  aliases:
+    - principles for reliable agents
+    - twelve factor agents
+  tags:
+    - harness
+  repo: humanlayer/12-factor-agents
+  limitations:
+    - Little recent activity
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.awesome-harness-engineering
+  type: repository
+  name: Awesome harness engineering
+  summary: Curated list of articles, tools and patterns for agent harnesses.
+  category: ai-agents
+  subcategory: harness-engineering
+  aliases:
+    - harness engineering resources
+  tags:
+    - harness
+  repo: ai-boost/awesome-harness-engineering
+  limitations:
+    - A list. Check each project yourself
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+
+- id: project.awesome-claude-code
+  type: repository
+  name: Awesome Claude Code
+  summary: Hand-picked list of skills, plugins and tools for Claude Code.
+  category: ai-agents
+  subcategory: harness-engineering
+  aliases:
+    - best claude code plugins
+  tags:
+    - harness
+  repo: hesreallyhim/awesome-claude-code
+  limitations:
+    - The list may not be changed or used commercially. Linked projects have their own licenses
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness

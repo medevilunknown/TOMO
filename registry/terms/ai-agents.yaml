@@ -355,3 +355,24 @@
     related_to:
       - ai-agents.context.symbol-level-retrieval
   verification_status: unverified
+
+- id: term.harness-engineering
+  type: terminology
+  name: Harness engineering
+  summary: 'Improving what surrounds a model: instructions, tools, memory, limits and checks.'
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - same model different results
+    - what is an agent harness
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+  sources:
+    - url: https://arxiv.org/abs/2603.28052
+      title: Meta-Harness
+      quote: The performance of large language model (LLM) systems depends not only on model weights, but also on
+        their harness
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'

@@ -55,6 +55,7 @@ term.golden-hour | Golden hour | The time near sunrise and sunset with low, warm
 term.guardrail | Guardrail | A check that limits what a model may receive or do. | stop ai doing bad things
 term.guidance-scale | Guidance scale | How strongly an image model follows the prompt. | cfg, image too saturated
 term.hallucination | Hallucination | Confident output that is not supported by facts. | ai makes things up, ai lies
+term.harness-engineering | Harness engineering | Improving what surrounds a model: instructions, tools, memory, limits and checks. | same model different results, what is an agent harness
 term.hitbox | Hitbox | The invisible area of an attack that can hit something. | attack area
 term.hurtbox | Hurtbox | The invisible area of a character that can be hit. | damage area
 term.hydration | Hydration | Attaching scripts to HTML that the server already produced. | hydration mismatch error

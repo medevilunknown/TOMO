@@ -7,15 +7,19 @@
 - [Agent foundations](#collection-agent-foundations): Build agents that can be tested, watched and stopped.
 - [AI filmmaking](#collection-ai-filmmaking): Direct generated video with the language of cinema.
 - [Animation made with code](#collection-code-made-animation): Tools and skills that make 3D scenes, motion graphics and video from code instead of a video model.
+- [Coding agents](#collection-coding-agents): Programs that read, change and test code for you. Choose by model, license and permissions.
 - [Current code](#collection-current-code): Stop assistants from writing outdated code.
 - [Distinctive interfaces](#collection-distinctive-interfaces): Move away from the default template look.
 - [Fewer tokens](#collection-fewer-tokens): Reduce what agents read and what they cost.
 - [Game Feel](#collection-game-feel): Twenty-five techniques that make actions feel responsive and heavy.
+- [Harness engineering resources](#collection-harness-engineering): Learn, build, measure and improve the system around a model.
 - [Hindi and Indian languages](#collection-hindi-and-indian-languages): Speech, voice and translation resources for Indian languages.
 - [Image realism](#collection-image-realism): Make generated images look photographed.
 - [Local AI](#collection-local-ai): Run models on your own computer.
+- [Several agents at once](#collection-many-agents): Tools for running agents side by side in separate workspaces and reviewing the results.
 - [Mobile game performance](#collection-mobile-game-performance): Hold a steady frame rate on weak phones.
 - [Multiplayer games](#collection-multiplayer-games): Engines, networking and techniques for playing together.
+- [Personal agents](#collection-personal-agents): Assistants that stay on and work through your chat apps. They need careful permissions.
 - [Safer code](#collection-safer-code): Defensive habits for people who ship software.
 - [Ship with confidence](#collection-ship-with-confidence): Test, release and recover.
 - [Research on tokens and cost](#collection-token-research): Studies of what lowers the cost of AI agents, including ideas that made it worse.
@@ -78,6 +82,34 @@ Tools and skills that make 3D scenes, motion graphics and video from code instea
 - [Bob](../projects/creative.md#project-bob): Single small program that models, lights and renders 3D scenes from a script.
 
 <sub>`collection.code-made-animation` · Unverified</sub>
+
+<a id="collection-coding-agents"></a>
+
+### Coding agents
+
+Programs that read, change and test code for you. Choose by model, license and permissions.
+
+- [Claude Code](../projects/ai-agents.md#project-claude-code): Anthropic's agentic coding tool for the terminal, IDE and web.
+- [Codex CLI](../projects/ai-agents.md#project-codex): OpenAI's coding agent for the terminal.
+- [OpenCode](../projects/ai-agents.md#project-opencode): Open source terminal coding agent that works with many providers.
+- [Gemini CLI](../projects/ai-agents.md#project-gemini-cli): Google's open source terminal agent for Gemini models.
+- [qwen-code](../projects/ai-agents.md#project-qwen-code): Terminal coding agent tuned for Qwen models.
+- [DeepSeek Harness](../projects/ai-agents.md#project-deepseek-harness): Open agent harness from DeepSeek in which every part is a plugin.
+- [Pi](../projects/ai-agents.md#project-pi): Small coding agent that you extend with your own tools, skills and prompts.
+- [Crush](../projects/ai-agents.md#project-crush): Coding agent with a polished terminal interface and a choice of models.
+- [goose](../projects/ai-agents.md#project-goose): Extensible local agent with desktop and command line versions.
+- [cline](../projects/ai-agents.md#project-cline): Coding agent inside VS Code that asks before each file change or command.
+- [Kilo Code](../projects/ai-agents.md#project-kilo-code): Open coding agent for editors and the terminal with many model providers.
+- [Aider](../projects/ai-agents.md#project-aider): Terminal pair programmer that edits a Git repository with many model providers, including local ones.
+- [OpenHands](../projects/ai-agents.md#project-openhands): Platform for software development agents that run in a sandbox.
+- [Kimi Code](../projects/ai-agents.md#project-kimi-code): Terminal coding agent from Moonshot AI, made for Kimi models and open to others.
+- [Mistral Vibe](../projects/ai-agents.md#project-mistral-vibe): Terminal coding agent from Mistral that asks before risky steps.
+- [GitHub Copilot CLI](../projects/ai-agents.md#project-copilot-cli): GitHub Copilot as a coding agent in the terminal.
+- [Open Interpreter](../projects/ai-agents.md#project-open-interpreter): Coding agent tuned for low-cost open models.
+- [Codewhale](../projects/ai-agents.md#project-codewhale): Coding agent for desktop and terminal that works with any model and can undo to a snapshot.
+- [Letta Code](../projects/ai-agents.md#project-letta-code): Agent harness whose agents keep memory and improve their own skills over time.
+
+<sub>`collection.coding-agents` · Unverified</sub>
 
 <a id="collection-current-code"></a>
 
@@ -177,6 +209,31 @@ Twenty-five techniques that make actions feel responsive and heavy.
 
 <sub>`collection.game-feel` · Unverified</sub>
 
+<a id="collection-harness-engineering"></a>
+
+### Harness engineering resources
+
+Learn, build, measure and improve the system around a model.
+
+- [Learn harness engineering](../projects/ai-agents.md#project-learn-harness-engineering): Beginner course about instructions, state, checks and limits for coding agents.
+- [Learn Claude Code](../projects/ai-agents.md#project-learn-claude-code): Builds a small coding agent step by step to show how a harness works.
+- [12-Factor Agents](../projects/ai-agents.md#project-12-factor-agents): Twelve principles for agents that are reliable enough for customers.
+- [Awesome harness engineering](../projects/ai-agents.md#project-awesome-harness-engineering): Curated list of articles, tools and patterns for agent harnesses.
+- [deepagents](../projects/ai-agents.md#project-deepagents): Agent harness with planning, subagents and a file system built on LangGraph.
+- [Strands Agents](../projects/ai-agents.md#project-strands-harness-sdk): Kit for building agents in Python and TypeScript with tools, memory and sessions.
+- [Claude Agent SDK for Python](../projects/ai-agents.md#project-claude-agent-sdk-python): Uses the Claude Code harness from your own Python program.
+- [DeerFlow](../projects/ai-agents.md#project-deer-flow): Harness for long tasks such as research and coding, with sandboxes, memory and helpers.
+- [TrueForge](../projects/ai-agents.md#project-trueforge): Runs the agent loop for you with tools, sandbox, approvals and saved sessions.
+- [Harbor](../projects/ai-agents.md#project-harbor): Runs agents on tasks in containers to compare and improve them.
+- [Terminal-Bench](../projects/ai-agents.md#project-terminal-bench): Set of difficult terminal tasks for measuring agents.
+- [SWE-bench](../projects/ai-agents.md#project-swe-bench): Tests whether an agent can fix real GitHub issues.
+- [Better Harness](../projects/ai-agents.md#project-better-harness): Reviews your project and agent sessions and suggests what to improve first.
+- [Harness²](../projects/ai-agents.md#project-harness2): Research framework that improves the harness around a fixed model, task by task.
+- [Meta-Harness](../projects/ai-agents.md#project-meta-harness): Searches for better harness code for one kind of task by learning from earlier runs.
+- [OpenEvolve](../projects/ai-agents.md#project-openevolve): Improves programs through many rounds of changes and automatic scoring.
+
+<sub>`collection.harness-engineering` · Unverified</sub>
+
 <a id="collection-hindi-and-indian-languages"></a>
 
 ### Hindi and Indian languages
@@ -225,6 +282,26 @@ Run models on your own computer.
 
 <sub>`collection.local-ai` · Unverified</sub>
 
+<a id="collection-many-agents"></a>
+
+### Several agents at once
+
+Tools for running agents side by side in separate workspaces and reviewing the results.
+
+- [Claude Squad](../projects/ai-agents.md#project-claude-squad): Terminal app that runs several coding agents in separate workspaces.
+- [Emdash](../projects/ai-agents.md#project-emdash): Desktop app for running coding agents side by side and reviewing their changes.
+- [Agent Orchestrator](../projects/ai-agents.md#project-agent-orchestrator): Plans work, gives each part to an agent and follows it to a pull request.
+- [Omnigent](../projects/ai-agents.md#project-omnigent): One layer above Claude Code, Codex and others, so that you can combine or swap them.
+- [ruflo](../projects/ai-agents.md#project-ruflo): Adds agent teams, memory and hooks to Claude Code and Codex.
+- [oh-my-claudecode](../projects/ai-agents.md#project-oh-my-claudecode): Plugin that coordinates teams of agents in Claude Code.
+- [oh-my-openagent](../projects/ai-agents.md#project-oh-my-openagent): Ready-made team of agents and commands, first built for OpenCode.
+- [Gas Town](../projects/ai-agents.md#project-gastown): Workspace manager for many agents with lasting records of their work.
+- [Beads](../projects/ai-agents.md#project-beads): Task list with dependencies that agents can read and update across sessions.
+- [Symphony](../projects/ai-agents.md#project-symphony): Specification and sample that turn tickets into separate agent runs with proof of work.
+- [zeroshot](../projects/ai-agents.md#project-zeroshot): Fixed workflow around coding agents with separate writers, reviewers and tests.
+
+<sub>`collection.many-agents` · Unverified</sub>
+
 <a id="collection-mobile-game-performance"></a>
 
 ### Mobile game performance
@@ -260,6 +337,20 @@ Engines, networking and techniques for playing together.
 - [Multiplayer mobile game](../workflows/README.md#workflow-multiplayer-mobile-game): Go from core loop to a tested online build for phones.
 
 <sub>`collection.multiplayer-games` · Unverified</sub>
+
+<a id="collection-personal-agents"></a>
+
+### Personal agents
+
+Assistants that stay on and work through your chat apps. They need careful permissions.
+
+- [OpenClaw](../projects/ai-agents.md#project-openclaw): Personal assistant that runs on your computer and answers in your chat apps.
+- [Hermes Agent](../projects/ai-agents.md#project-hermes-agent): Personal agent that remembers preferences and turns solved tasks into skills.
+- [nanobot](../projects/ai-agents.md#project-nanobot): Light self-hosted personal agent for browser, terminal and chat apps.
+- [NanoClaw](../projects/ai-agents.md#project-nanoclaw): Personal assistant that runs each agent in its own container.
+- [OpenHuman](../projects/ai-agents.md#project-openhuman): Desktop assistant and Rust library that loads features only when needed.
+
+<sub>`collection.personal-agents` · Unverified</sub>
 
 <a id="collection-safer-code"></a>
 

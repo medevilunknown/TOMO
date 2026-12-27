@@ -10,17 +10,17 @@ Full records are in resources.jsonl, one JSON object per line. Search it for `"i
 | [Prompts](prompt.md) | 36 | creative 10, development 6, gaming 5, ai-agents 3, design 3, business 2, data-research 2, security 2, education 1, marketing 1, productivity 1 |
 | [Skills](skill.md) | 25 | development 14, business 3, design 2, creative 2, gaming 1, data-research 1, security 1, ai-agents 1 |
 | [Harnesses](harness.md) | 22 | development 12, ai-agents 4, creative 2, data-research 2, design 1, gaming 1 |
-| [Repositories](repository.md) | 52 | design 16, ai-agents 12, creative 10, development 5, gaming 5, security 3, data-research 1 |
-| [Tools](tool.md) | 212 | ai-agents 68, development 50, creative 30, data-research 27, gaming 11, security 9, productivity 8, business 6, design 3 |
-| [Libraries](library.md) | 135 | gaming 31, data-research 28, development 24, ai-agents 20, design 17, creative 14, security 1 |
-| [Frameworks](framework.md) | 75 | development 30, ai-agents 21, gaming 16, data-research 5, creative 3 |
+| [Repositories](repository.md) | 61 | ai-agents 21, design 16, creative 10, development 5, gaming 5, security 3, data-research 1 |
+| [Tools](tool.md) | 251 | ai-agents 107, development 50, creative 30, data-research 27, gaming 11, security 9, productivity 8, business 6, design 3 |
+| [Libraries](library.md) | 137 | gaming 31, data-research 28, development 24, ai-agents 22, design 17, creative 14, security 1 |
+| [Frameworks](framework.md) | 85 | ai-agents 31, development 30, gaming 16, data-research 5, creative 3 |
 | [Techniques](technique.md) | 157 | gaming 40, creative 38, ai-agents 27, design 18, development 18, security 7, data-research 4, marketing 2, business 1, education 1, productivity 1 |
 | [Models](model.md) | 64 | creative 33, ai-agents 31 |
 | [Datasets](dataset.md) | 31 | data-research 30, creative 1 |
 | [MCP servers](mcp-server.md) | 26 | ai-agents 24, gaming 1, creative 1 |
 | [AI setups](setup.md) | 21 | ai-agents 9, development 5, creative 3, design 1, gaming 1, data-research 1, education 1 |
 | [Workflows](workflow.md) | 8 | ai-agents 2, development 2, creative 2, design 1, gaming 1 |
-| [Terminology](terminology.md) | 148 | creative 36, development 31, gaming 27, ai-agents 24, design 13, security 6, business 4, data-research 4, marketing 2, education 1 |
-| [Research papers](research-paper.md) | 11 | ai-agents 11 |
-| [Collections](collection.md) | 16 | ai-agents 4, creative 3, gaming 3, development 2, design 2, data-research 1, security 1 |
+| [Terminology](terminology.md) | 149 | creative 36, development 31, gaming 27, ai-agents 25, design 13, security 6, business 4, data-research 4, marketing 2, education 1 |
+| [Research papers](research-paper.md) | 13 | ai-agents 13 |
+| [Collections](collection.md) | 20 | ai-agents 8, creative 3, gaming 3, development 2, design 2, data-research 1, security 1 |
 | [Migration guides](migration-guide.md) | 25 | development 25 |

@@ -2,17 +2,20 @@
 
 project.adk-python | Agent Development Kit for Python | Google's code-first Python toolkit for building, evaluating and deploying agents. | google agent development kit, gemini agents
 project.agent-framework | agent-framework | Microsoft framework for building and orchestrating agents in Python and .NET. | autogen successor, semantic kernel agents, dotnet agents
+project.agentic-harness-engineering | Agentic Harness Engineering | Research code that improves a coding harness from the records of its runs. | evolve coding agent harness
 project.angular | angular | Full framework for web applications, maintained by Google. | angular
 project.astro | astro | Framework for content-heavy sites that sends little JavaScript by default. | fast website, blog framework, static site
 project.axum | axum | Rust web framework built on Tokio and Tower. | rust api
 project.babylon-js | Babylon.js | 3D engine for games and scenes in the browser. | web 3d engine
 project.bevy | Bevy | Data-driven game engine in Rust built around an ECS. | rust game engine
+project.bmad-method | BMAD Method | Agile way of working with agents, from idea and plan to story and code. | bmad, agile with ai agents
 project.capacitor | capacitor | Runs web apps as native mobile apps. | web app to mobile
 project.colyseus | Colyseus | Server framework for real-time multiplayer games in Node.js. | multiplayer server, game rooms
 project.compose-multiplatform | compose-multiplatform | Shares Kotlin user interfaces across Android, iOS, desktop and web. | kotlin multiplatform ui
 project.crewai | crewAI | Python framework for role-based groups of agents and event-driven flows. | multi agent team, role playing agents
 project.deepagents | deepagents | Agent harness with planning, subagents and a file system built on LangGraph. | deep agent, agent harness
 project.deepeval | deepeval | Unit-test style evaluation framework for language model output. | evaluate llm, pytest for llm
+project.deer-flow | DeerFlow | Harness for long tasks such as research and coding, with sandboxes, memory and helpers. | deep research agent, long running agent harness
 project.defold | defold | Lightweight engine for 2D and mobile games with Lua scripts. | small mobile game engine
 project.django | django | Full-featured Python web framework. | python website, admin panel
 project.dspy | dspy | Programs language models with typed modules and optimizes prompts against a metric. | automatic prompt optimization
@@ -30,6 +33,8 @@ project.game-anything | Game-Anything | Builds learning games with an agent and 
 project.gin | gin | Popular HTTP framework for Go. | go api, golang web
 project.godot | Godot | Free 2D and 3D game engine with its own editor and GDScript or C# scripting. | make a game free, 2d game engine
 project.gradio | gradio | Builds demos and interfaces for models in Python. | model demo ui
+project.harbor | Harbor | Runs agents on tasks in containers to compare and improve them. | compare coding agents, benchmark my agent
+project.harness2 | Harness² | Research framework that improves the harness around a fixed model, task by task. | harness2, harness squared, recursive agent harnessing, improve agent without training
 project.haystack | haystack | Python framework for search, retrieval and agent pipelines. | rag pipeline
 project.hono | hono | Small web framework that runs on many JavaScript runtimes. | edge api, cloudflare workers api
 project.hyperframes | HyperFrames | Writes videos as web pages that people and agents can edit down to a frame. | video from html, ai edits my video
@@ -42,6 +47,7 @@ project.littlejs | LittleJS | Very small 2D engine for browser games. | tiny gam
 project.llama-index | llama_index | Framework for connecting documents and data to language model applications. | rag framework, chat with documents
 project.love2d | LÖVE | 2D game framework scripted in Lua. | lua game
 project.mastra | mastra | TypeScript framework for agents, workflows and evaluation. | typescript agents
+project.meta-harness | Meta-Harness | Searches for better harness code for one kind of task by learning from earlier runs. | optimize harness automatically
 project.monogame | MonoGame | C# framework for cross-platform games. | xna, c# game
 project.nerfstudio | nerfstudio | Toolkit for creating and viewing neural radiance fields and splats. | 3d scan from photos
 project.nest | nest | Structured Node.js framework for server applications. | nestjs, enterprise node
@@ -49,6 +55,8 @@ project.next-js | Next.js | React framework with routing, server rendering and s
 project.o3de | o3de | Open 3D engine for games and simulations. | open 3d engine
 project.open-match | open-match | Framework for building matchmaking systems. | custom matchmaking
 project.openai-agents-python | OpenAI Agents SDK for Python | Lightweight Python SDK for multi-agent workflows with handoffs, guardrails and tracing. | openai agents sdk
+project.openevolve | OpenEvolve | Improves programs through many rounds of changes and automatic scoring. | alphaevolve open source, evolve an algorithm
+project.openharness | OpenHarness | Readable Python harness with tools, skills, memory and several agents. | study an agent harness
 project.phaser | phaser | 2D game framework for browsers. | html5 game, browser game 2d
 project.phoenix-elixir | phoenix | Elixir web framework with real-time features. | elixir web, live view
 project.playcanvas-engine | PlayCanvas engine | WebGL and WebGPU runtime for 3D games and scenes. | browser 3d game
@@ -67,10 +75,12 @@ project.skillopt | SkillOpt | Improves agent skills through repeated trials and 
 project.smolagents | smolagents | Small library for agents that write their actions as code. | simple agent library, code agent
 project.spring-boot | spring-boot | Framework for standalone Java applications. | java backend
 project.stagehand | stagehand | Browser automation framework mixing code with natural language steps. | ai browser testing
+project.strands-harness-sdk | Strands Agents | Kit for building agents in Python and TypeScript with tools, memory and sessions. | aws agent sdk, strands
 project.streamlit | streamlit | Turns Python scripts into data apps. | python dashboard
 project.svelte | svelte | Compiler-based framework that ships little runtime code. | svelte 5
 project.tailwindcss | tailwindcss | Utility-first CSS framework. | tailwind, css utility classes
 project.tauri | tauri | Builds small desktop and mobile apps with a web interface and Rust core. | electron alternative, desktop app web
 project.tensorflow | tensorflow | End-to-end machine learning platform. | tensorflow
+project.trueforge | TrueForge | Runs the agent loop for you with tools, sandbox, approvals and saved sessions. | agent runtime with approvals, managed agent alternative
 project.vitest | vitest | Test runner that shares configuration with Vite. | unit test javascript, jest alternative
 project.vue | Vue | Progressive framework for building web interfaces. | vue 3

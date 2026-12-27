@@ -191,10 +191,11 @@ class Index:
             if r.get("status") in ("archived", "deprecated"):
                 score *= 0.35
             scored.append((score, coverage, rid, matched, phrase))
-        scored.sort(key=lambda s: (-s[0], s[2]))
         if not scored:
             return []
-        top, hits = scored[0][0], []
+        top, hits = max(s[0] for s in scored), []
+        # An entry whose name is the whole query comes first. Its score stays the same, so nothing else is cut off.
+        scored.sort(key=lambda s: (self.phrases[s[2]][0][0] != said, -s[0], s[2]))
         for score, coverage, rid, matched, phrase in scored:
             if score < top * 0.3 or (coverage < 0.2 and not phrase):
                 continue

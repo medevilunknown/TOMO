@@ -247,3 +247,50 @@
       checked: '2026-12-27'
   verification_status: source-verified
   last_verified: '2026-12-27'
+
+- id: paper.harness2
+  type: research-paper
+  name: 'Harness²: Recursive Agent Harnessing for an Open World'
+  summary: An agent improves its own harness during a task and keeps the lessons, without changing the model.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - recursive harness paper
+  url: https://arxiv.org/abs/2610.14224
+  limitations:
+    - Only the abstract was read for this entry
+    - The authors measured their own system
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+  sources:
+    - url: https://arxiv.org/abs/2610.14224
+      title: Harness^2
+      quote: a single step consistently improves GLM-5 and Gemini 3.5 Flash over their base harnesses
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'
+
+- id: paper.meta-harness
+  type: research-paper
+  name: 'Meta-Harness: End-to-End Optimization of Model Harnesses'
+  summary: Searching over harness code gave better results with fewer context tokens in one test.
+  category: ai-agents
+  subcategory: agents
+  aliases:
+    - harness optimization paper
+  url: https://arxiv.org/abs/2603.28052
+  limitations:
+    - Only the abstract was read for this entry
+    - The authors measured their own system
+  relations:
+    related_to:
+      - ai-agents.agents.agent-harness
+  sources:
+    - url: https://arxiv.org/abs/2603.28052
+      title: Meta-Harness
+      quote: improves over a state-of-the-art context management system by 7.7 points while using 4x fewer context
+        tokens
+      checked: '2026-12-27'
+  verification_status: source-verified
+  last_verified: '2026-12-27'

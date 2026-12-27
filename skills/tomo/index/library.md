@@ -1,5 +1,6 @@
 # Libraries
 
+project.agent-client-protocol | Agent Client Protocol | Open standard that connects any code editor to any coding agent. | acp, use an agent in my editor
 project.anime-js | Anime.js | Lightweight JavaScript animation engine. | animejs
 project.ant-design | ant-design | Enterprise component library for React. | antd, admin dashboard components
 project.audiocraft | audiocraft | Research library for audio and music generation. | generate music
@@ -16,6 +17,7 @@ project.bullet3 | bullet3 | Collision detection and physics simulation, also use
 project.cannon-es | cannon-es | Lightweight 3D physics in JavaScript. | threejs physics
 project.chakra-ui | chakra-ui | Component system for React. | chakra
 project.chroma-js | chroma.js | JavaScript color conversion and scales. | color scale
+project.claude-agent-sdk-python | Claude Agent SDK for Python | Uses the Claude Code harness from your own Python program. | claude code from python, claude agent sdk
 project.cleanlab | cleanlab | Finds label errors in datasets. | bad labels
 project.cognee | cognee | Turns documents and conversations into a queryable memory graph. | ai memory graph
 project.com-unity-netcode-gameobjects | com.unity.netcode.gameobjects | Unity's networking library for GameObjects. | unity netcode
