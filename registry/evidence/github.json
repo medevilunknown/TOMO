@@ -62,6 +62,15 @@
   "name": "AppFlowy-IO/AppFlowy",
   "release": "0.16.0"
  },
+ "ArduPilot/ardupilot": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-27",
+  "license": "GPL-3.0",
+  "name": "ArduPilot/ardupilot",
+  "release": "Plane-4.7.3"
+ },
  "Arize-ai/phoenix": {
   "archived": false,
   "checked": "2026-12-27",
@@ -70,6 +79,14 @@
   "license": "other",
   "name": "Arize-ai/phoenix",
   "release": "arize-phoenix-v23.3.0"
+ },
+ "AtsushiSakai/PythonRobotics": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-21",
+  "license": "other",
+  "name": "AtsushiSakai/PythonRobotics"
  },
  "Auburn/FastNoiseLite": {
   "archived": false,
@@ -143,6 +160,24 @@
   "name": "BurntSushi/ripgrep",
   "release": "16.0.0"
  },
+ "CadQuery/cadquery": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-21",
+  "license": "other",
+  "name": "CadQuery/cadquery",
+  "release": "v2.8.0"
+ },
+ "CesiumGS/cesium": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "JavaScript",
+  "last_push": "2026-12-25",
+  "license": "Apache-2.0",
+  "name": "CesiumGS/cesium",
+  "release": "1.148.1"
+ },
  "ChromeDevTools/chrome-devtools-mcp": {
   "archived": false,
   "checked": "2026-12-27",
@@ -186,6 +221,15 @@
   "license": "BSD-3-Clause",
   "name": "D4Vinci/Scrapling",
   "release": "v0.5.4"
+ },
+ "DLR-RM/stable-baselines3": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-11",
+  "license": "MIT",
+  "name": "DLR-RM/stable-baselines3",
+  "release": "v2.9.2"
  },
  "DavidHDev/react-bits": {
   "archived": false,
@@ -247,6 +291,24 @@
   "license": "other",
   "name": "FFmpeg/FFmpeg"
  },
+ "Farama-Foundation/Gymnasium": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "Farama-Foundation/Gymnasium",
+  "release": "v1.4.0"
+ },
+ "FastLED/FastLED": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "FastLED/FastLED",
+  "release": "3.10.10"
+ },
  "Fission-AI/OpenSpec": {
   "archived": false,
   "checked": "2026-12-27",
@@ -264,6 +326,15 @@
   "license": "other",
   "name": "FlowiseAI/Flowise",
   "release": "flowise@3.1.4"
+ },
+ "FreeCAD/FreeCAD": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-27",
+  "license": "LGPL-2.1",
+  "name": "FreeCAD/FreeCAD",
+  "release": "26.3"
  },
  "GLips/Figma-Context-MCP": {
   "archived": false,
@@ -459,6 +530,15 @@
   "name": "KhronosGroup/glTF",
   "release": "v1.0-draft2"
  },
+ "KiCad/kicad-source-mirror": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-27",
+  "license": "GPL-3.0",
+  "name": "KiCad/kicad-source-mirror",
+  "release": "10.0.9"
+ },
  "KilledByAPixel/LittleJS": {
   "archived": false,
   "checked": "2026-12-27",
@@ -476,6 +556,14 @@
   "license": "MIT",
   "name": "Kilo-Org/kilocode",
   "release": "v7.11.3"
+ },
+ "Klipper3d/klipper": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C",
+  "last_push": "2026-12-27",
+  "license": "GPL-3.0",
+  "name": "Klipper3d/klipper"
  },
  "Kozea/WeasyPrint": {
   "archived": false,
@@ -537,6 +625,15 @@
   "license": "MIT",
   "name": "LottieFiles/motion-design-skill"
  },
+ "MIC-DKFZ/nnUNet": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-25",
+  "license": "Apache-2.0",
+  "name": "MIC-DKFZ/nnUNet",
+  "release": "v2.9.2"
+ },
  "ManimCommunity/manim": {
   "archived": false,
   "checked": "2026-12-27",
@@ -582,6 +679,15 @@
   "name": "MoonshotAI/kimi-code",
   "release": "kimi-code-desktop@1.8.1"
  },
+ "MouseLand/cellpose": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-22",
+  "license": "BSD-3-Clause",
+  "name": "MouseLand/cellpose",
+  "release": "v4.3"
+ },
  "Myndex/SAPC-APCA": {
   "archived": false,
   "checked": "2026-12-27",
@@ -625,6 +731,24 @@
   "license": "Apache-2.0",
   "name": "NVlabs/nanolize"
  },
+ "Nixtla/statsforecast": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-23",
+  "license": "Apache-2.0",
+  "name": "Nixtla/statsforecast",
+  "release": "v2.1.1"
+ },
+ "NomicFoundation/hardhat": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-26",
+  "license": "other",
+  "name": "NomicFoundation/hardhat",
+  "release": "hardhat@3.25.0"
+ },
  "NousResearch/hermes-agent": {
   "archived": false,
   "checked": "2026-12-27",
@@ -643,6 +767,24 @@
   "name": "OHF-Voice/piper1-gpl",
   "release": "v1.9.2"
  },
+ "OHIF/Viewers": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-25",
+  "license": "MIT",
+  "name": "OHIF/Viewers",
+  "release": "v3.14.0"
+ },
+ "OSGeo/gdal": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-26",
+  "license": "other",
+  "name": "OSGeo/gdal",
+  "release": "v3.13.4"
+ },
  "OWASP/ASVS": {
   "archived": false,
   "checked": "2026-12-27",
@@ -660,6 +802,15 @@
   "license": "CC-BY-SA-4.0",
   "name": "OWASP/CheatSheetSeries"
  },
+ "OctoPrint/OctoPrint": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-16",
+  "license": "AGPL-3.0",
+  "name": "OctoPrint/OctoPrint",
+  "release": "2.0.3"
+ },
  "OpenHands/OpenHands": {
   "archived": false,
   "checked": "2026-12-27",
@@ -669,6 +820,15 @@
   "name": "OpenHands/OpenHands",
   "release": "v1.60.0"
  },
+ "OpenZeppelin/openzeppelin-contracts": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Solidity",
+  "last_push": "2026-12-25",
+  "license": "MIT",
+  "name": "OpenZeppelin/openzeppelin-contracts",
+  "release": "v5.7.0"
+ },
  "Orama-Interactive/Pixelorama": {
   "archived": false,
   "checked": "2026-12-27",
@@ -677,6 +837,15 @@
   "license": "MIT",
   "name": "Orama-Interactive/Pixelorama",
   "release": "v1.2.5"
+ },
+ "OrcaSlicer/OrcaSlicer": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-27",
+  "license": "AGPL-3.0",
+  "name": "OrcaSlicer/OrcaSlicer",
+  "release": "v2.5.4"
  },
  "OrchestratorInc/agent-orchestrator": {
   "archived": false,
@@ -695,6 +864,15 @@
   "license": "MIT",
   "name": "OthmanAdi/planning-with-files",
   "release": "v3.36.2"
+ },
+ "PX4/PX4-Autopilot": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-27",
+  "license": "BSD-3-Clause",
+  "name": "PX4/PX4-Autopilot",
+  "release": "v1.18.0"
  },
  "PaddlePaddle/PaddleOCR": {
   "archived": false,
@@ -722,6 +900,15 @@
   "license": "Apache-2.0",
   "name": "PrefectHQ/fastmcp",
   "release": "v4.2.11"
+ },
+ "Project-MONAI/MONAI": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-20",
+  "license": "Apache-2.0",
+  "name": "Project-MONAI/MONAI",
+  "release": "1.6.2"
  },
  "Project-OSRM/osrm-backend": {
   "archived": false,
@@ -828,6 +1015,23 @@
   "license": "MIT",
   "name": "Shopify/flash-list",
   "release": "v2.3.3"
+ },
+ "SimpleITK/SimpleITK": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-25",
+  "license": "Apache-2.0",
+  "name": "SimpleITK/SimpleITK",
+  "release": "v2.6.0"
+ },
+ "Slicer/Slicer": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-25",
+  "license": "other",
+  "name": "Slicer/Slicer"
  },
  "TabbyML/tabby": {
   "archived": true,
@@ -1161,6 +1365,15 @@
   "name": "amannn/next-intl",
   "release": "next-intl@4.17.5"
  },
+ "amazon-science/chronos-forecasting": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-22",
+  "license": "Apache-2.0",
+  "name": "amazon-science/chronos-forecasting",
+  "release": "v3.0.0"
+ },
  "angular/angular": {
   "archived": false,
   "checked": "2026-12-27",
@@ -1257,6 +1470,24 @@
   "name": "aquasecurity/trivy",
   "release": "v0.77.0"
  },
+ "arduino/arduino-cli": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Go",
+  "last_push": "2026-12-27",
+  "license": "GPL-3.0",
+  "name": "arduino/arduino-cli",
+  "release": "v1.6.1"
+ },
+ "arduino/arduino-ide": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-24",
+  "license": "AGPL-3.0",
+  "name": "arduino/arduino-ide",
+  "release": "2.3.11"
+ },
  "argilla-io/argilla": {
   "archived": false,
   "checked": "2026-12-27",
@@ -1265,6 +1496,15 @@
   "license": "Apache-2.0",
   "name": "argilla-io/argilla",
   "release": "v2.8.0"
+ },
+ "argotorg/solidity": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-23",
+  "license": "GPL-3.0",
+  "name": "argotorg/solidity",
+  "release": "v0.9.0"
  },
  "aseprite/aseprite": {
   "archived": false,
@@ -1299,7 +1539,7 @@
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "assafelovic/gpt-researcher",
-  "release": "v3.9.0"
+  "release": "v3.9.1"
  },
  "ast-grep/ast-grep": {
   "archived": false,
@@ -1314,7 +1554,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Rust",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "astral-sh/ruff",
   "release": "0.17.8"
@@ -1332,7 +1572,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "C++",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-27",
   "license": "other",
   "name": "audacity/audacity",
   "release": "Audacity-4.0.2"
@@ -1427,6 +1667,14 @@
   "name": "biomejs/biome",
   "release": "@biomejs/biome@2.6.12"
  },
+ "biopython/biopython": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-26",
+  "license": "other",
+  "name": "biopython/biopython"
+ },
  "bkaradzic/bgfx": {
   "archived": false,
   "checked": "2026-12-27",
@@ -1484,6 +1732,15 @@
   "license": "MIT",
   "name": "browserbase/stagehand",
   "release": "@browserbasehq/stagehand@4.5.0"
+ },
+ "build123d/build123d": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-23",
+  "license": "Apache-2.0",
+  "name": "build123d/build123d",
+  "release": "v0.15.0"
  },
  "bulletphysics/bullet3": {
   "archived": false,
@@ -1771,6 +2028,15 @@
   "name": "crystaldba/postgres-mcp",
   "release": "v0.4.0"
  },
+ "crytic/slither": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-24",
+  "license": "AGPL-3.0",
+  "name": "crytic/slither",
+  "release": "0.11.6"
+ },
  "cytoscape/cytoscape.js": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2034,6 +2300,14 @@
   "name": "earendil-works/pi",
   "release": "v1.12.0"
  },
+ "eclipse-mosquitto/mosquitto": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C",
+  "last_push": "2026-12-10",
+  "license": "other",
+  "name": "eclipse-mosquitto/mosquitto"
+ },
  "effekseer/Effekseer": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2068,6 +2342,24 @@
   "license": "MIT",
   "name": "erincatto/box2d",
   "release": "v3.2.0"
+ },
+ "esphome/esphome": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "esphome/esphome",
+  "release": "2026.12.2"
+ },
+ "espressif/arduino-esp32": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-27",
+  "license": "LGPL-2.1",
+  "name": "espressif/arduino-esp32",
+  "release": "4.0.0"
  },
  "evilmartians/oklch-picker": {
   "archived": false,
@@ -2158,7 +2450,7 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Python",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "fastapi/fastapi",
   "release": "0.168.5"
@@ -2253,6 +2545,15 @@
   "name": "formkit/auto-animate",
   "release": "v0.11.0"
  },
+ "foundry-rs/foundry": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Rust",
+  "last_push": "2026-12-27",
+  "license": "Apache-2.0",
+  "name": "foundry-rs/foundry",
+  "release": "v1.11.0"
+ },
  "gastownhall/beads": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2271,6 +2572,15 @@
   "name": "gastownhall/gastown",
   "release": "v1.2.1"
  },
+ "gazebosim/gz-sim": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-27",
+  "license": "Apache-2.0",
+  "name": "gazebosim/gz-sim",
+  "release": "gz-sim10_10.0.0"
+ },
  "generalaction/emdash": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2279,6 +2589,15 @@
   "license": "Apache-2.0",
   "name": "generalaction/emdash",
   "release": "v1.2.28"
+ },
+ "geopandas/geopandas": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-26",
+  "license": "BSD-3-Clause",
+  "name": "geopandas/geopandas",
+  "release": "v1.2.1"
  },
  "gepa-ai/gepa": {
   "archived": false,
@@ -2440,6 +2759,15 @@
   "name": "godotengine/godot",
   "release": "4.8-stable"
  },
+ "google-deepmind/mujoco": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-23",
+  "license": "Apache-2.0",
+  "name": "google-deepmind/mujoco",
+  "release": "4.2.0"
+ },
  "google-gemini/gemini-cli": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2456,6 +2784,15 @@
   "last_push": "2026-11-02",
   "license": "Apache-2.0",
   "name": "google-research/harness2"
+ },
+ "google-research/timesfm": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-17",
+  "license": "Apache-2.0",
+  "name": "google-research/timesfm",
+  "release": "v3.0.0"
  },
  "google/adk-python": {
   "archived": false,
@@ -2527,6 +2864,14 @@
   "license": "MIT",
   "name": "gotenberg/gotenberg",
   "release": "v9.17.1"
+ },
+ "gpiozero/gpiozero": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-11-29",
+  "license": "BSD-3-Clause",
+  "name": "gpiozero/gpiozero"
  },
  "gradio-app/gradio": {
   "archived": false,
@@ -2678,6 +3023,15 @@
   "name": "heygen-com/hyperframes",
   "release": "v0.10.78"
  },
+ "home-assistant/core": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "Apache-2.0",
+  "name": "home-assistant/core",
+  "release": "2026.12.3"
+ },
  "honojs/hono": {
   "archived": false,
   "checked": "2026-12-27",
@@ -2704,6 +3058,15 @@
   "license": "Apache-2.0",
   "name": "huggingface/diffusers",
   "release": "v0.43.0"
+ },
+ "huggingface/lerobot": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "Apache-2.0",
+  "name": "huggingface/lerobot",
+  "release": "v0.7.1"
  },
  "huggingface/peft": {
   "archived": false,
@@ -2818,6 +3181,15 @@
   "license": "MIT",
   "name": "ionic-team/capacitor",
   "release": "8.7.2"
+ },
+ "isaac-sim/IsaacLab": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-25",
+  "license": "other",
+  "name": "isaac-sim/IsaacLab",
+  "release": "v3.1.0"
  },
  "janhq/jan": {
   "archived": false,
@@ -3234,7 +3606,7 @@
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "medevilunknown/revim",
-  "release": "v0.1.1798371569"
+  "release": "v0.1.1798374790"
  },
  "medusajs/medusa": {
   "archived": false,
@@ -3298,6 +3670,24 @@
   "license": "MIT",
   "name": "meta/lexical",
   "release": "v0.54.0"
+ },
+ "meta/prophet": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-07",
+  "license": "MIT",
+  "name": "meta/prophet",
+  "release": "v1.6.0"
+ },
+ "micropython/micropython": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "micropython/micropython",
+  "release": "v1.29.0"
  },
  "microsoft/FreeHand": {
   "archived": false,
@@ -3423,6 +3813,15 @@
   "name": "microsoft/semantic-kernel",
   "release": "python-1.48.0"
  },
+ "mikedh/trimesh": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-22",
+  "license": "MIT",
+  "name": "mikedh/trimesh",
+  "release": "5.2.6"
+ },
  "mindfold-ai/Trellis": {
   "archived": false,
   "checked": "2026-12-27",
@@ -3530,6 +3929,15 @@
   "name": "modelcontextprotocol/typescript-sdk",
   "release": "v2.6.0"
  },
+ "molstar/molstar": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-26",
+  "license": "MIT",
+  "name": "molstar/molstar",
+  "release": "v5.14.0"
+ },
  "mongodb-js/mongodb-mcp-server": {
   "archived": false,
   "checked": "2026-12-27",
@@ -3555,6 +3963,14 @@
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "motiondivision/motion"
+ },
+ "moveit/moveit2": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-25",
+  "license": "BSD-3-Clause",
+  "name": "moveit/moveit2"
  },
  "mozilla-ai/llamafile": {
   "archived": false,
@@ -3663,6 +4079,15 @@
   "name": "nanocoai/nanoclaw",
   "release": "v2026.11.0"
  },
+ "napari/napari": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-26",
+  "license": "BSD-3-Clause",
+  "name": "napari/napari",
+  "release": "v0.10.1"
+ },
  "nektos/act": {
   "archived": false,
   "checked": "2026-12-27",
@@ -3717,6 +4142,15 @@
   "name": "nextauthjs/next-auth",
   "release": "next-auth@4.24.15"
  },
+ "nextflow-io/nextflow": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Groovy",
+  "last_push": "2026-12-24",
+  "license": "Apache-2.0",
+  "name": "nextflow-io/nextflow",
+  "release": "v26.10.9"
+ },
  "nexu-io/openmotion": {
   "archived": false,
   "checked": "2026-12-27",
@@ -3725,6 +4159,15 @@
   "license": "Apache-2.0",
   "name": "nexu-io/openmotion",
   "release": "v0.2.1"
+ },
+ "nf-core/rnaseq": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Nextflow",
+  "last_push": "2026-12-15",
+  "license": "MIT",
+  "name": "nf-core/rnaseq",
+  "release": "3.28.0"
  },
  "nicobailon/pi-mcp-adapter": {
   "archived": false,
@@ -3743,6 +4186,24 @@
   "license": "other",
   "name": "nilbuild/developer-roadmap",
   "release": "4.0"
+ },
+ "nipy/nibabel": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-22",
+  "license": "other",
+  "name": "nipy/nibabel",
+  "release": "5.5.0"
+ },
+ "node-red/node-red": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "JavaScript",
+  "last_push": "2026-12-23",
+  "license": "Apache-2.0",
+  "name": "node-red/node-red",
+  "release": "5.0.12"
  },
  "nodemailer/nodemailer": {
   "archived": false,
@@ -3948,6 +4409,15 @@
   "name": "opendatalab/MinerU",
   "release": "mineru-4.5.6-released"
  },
+ "opengeos/leafmap": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-24",
+  "license": "MIT",
+  "name": "opengeos/leafmap",
+  "release": "v0.64.8"
+ },
  "openinterpreter/openinterpreter": {
   "archived": false,
   "checked": "2026-12-27",
@@ -3965,6 +4435,15 @@
   "license": "Apache-2.0",
   "name": "openrewrite/rewrite",
   "release": "v8.145.0"
+ },
+ "openscad/openscad": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "openscad/openscad",
+  "release": "openscad-2021.01"
  },
  "opensearch-project/OpenSearch": {
   "archived": false,
@@ -4035,6 +4514,15 @@
   "last_push": "2026-12-26",
   "license": "MIT",
   "name": "ostris/ai-toolkit"
+ },
+ "otter-sec/anchor": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Rust",
+  "last_push": "2026-12-26",
+  "license": "Apache-2.0",
+  "name": "otter-sec/anchor",
+  "release": "v1.2.2"
  },
  "oven-sh/bun": {
   "archived": false,
@@ -4177,6 +4665,15 @@
   "name": "pixijs/pixijs",
   "release": "v8.24.0"
  },
+ "platformio/platformio-core": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-24",
+  "license": "Apache-2.0",
+  "name": "platformio/platformio-core",
+  "release": "v6.2.0"
+ },
  "plausible/analytics": {
   "archived": false,
   "checked": "2026-12-27",
@@ -4311,6 +4808,14 @@
   "license": "MIT",
   "name": "pond3r/ggpo"
  },
+ "postgis/postgis": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C",
+  "last_push": "2026-12-27",
+  "license": "GPL-2.0",
+  "name": "postgis/postgis"
+ },
  "postgres/postgres": {
   "archived": false,
   "checked": "2026-12-27",
@@ -4373,6 +4878,15 @@
   "name": "promptfoo/promptfoo",
   "release": "0.128.0"
  },
+ "prusa3d/PrusaSlicer": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-16",
+  "license": "AGPL-3.0",
+  "name": "prusa3d/PrusaSlicer",
+  "release": "version_2.9.8"
+ },
  "public-apis/public-apis": {
   "archived": false,
   "checked": "2026-12-27",
@@ -4414,6 +4928,24 @@
   "license": "MIT",
   "name": "pydantic/pydantic-ai",
   "release": "v2.84.0"
+ },
+ "pydata/xarray": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-24",
+  "license": "Apache-2.0",
+  "name": "pydata/xarray",
+  "release": "v2026.12.0"
+ },
+ "pydicom/pydicom": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-18",
+  "license": "other",
+  "name": "pydicom/pydicom",
+  "release": "v2.4.5"
  },
  "pytest-dev/pytest": {
   "archived": false,
@@ -4460,6 +4992,15 @@
   "name": "qdrant/qdrant",
   "release": "v1.21.0"
  },
+ "qgis/QGIS": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-27",
+  "license": "GPL-2.0",
+  "name": "qgis/QGIS",
+  "release": "final-3_44_17"
+ },
  "rabbitmq/rabbitmq-server": {
   "archived": false,
   "checked": "2026-12-27",
@@ -4486,6 +5027,15 @@
   "name": "rails/rails",
   "release": "v8.1.4.1"
  },
+ "rasterio/rasterio": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-22",
+  "license": "other",
+  "name": "rasterio/rasterio",
+  "release": "1.5.2"
+ },
  "raysan5/raylib": {
   "archived": false,
   "checked": "2026-12-27",
@@ -4494,6 +5044,15 @@
   "license": "Zlib",
   "name": "raysan5/raylib",
   "release": "6.2"
+ },
+ "rdkit/rdkit": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "HTML",
+  "last_push": "2026-12-25",
+  "license": "BSD-3-Clause",
+  "name": "rdkit/rdkit",
+  "release": "Release_2026_09_3"
  },
  "react-hook-form/react-hook-form": {
   "archived": false,
@@ -4585,6 +5144,15 @@
   "name": "renovatebot/renovate",
   "release": "45.56.0"
  },
+ "rerun-io/rerun": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Rust",
+  "last_push": "2026-12-24",
+  "license": "Apache-2.0",
+  "name": "rerun-io/rerun",
+  "release": "0.47.0"
+ },
  "resemble-ai/chatterbox": {
   "archived": false,
   "checked": "2026-12-27",
@@ -4628,6 +5196,23 @@
   "last_push": "2026-12-26",
   "license": "MIT",
   "name": "rive-app/rive-runtime"
+ },
+ "ros-navigation/navigation2": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C++",
+  "last_push": "2026-12-23",
+  "license": "other",
+  "name": "ros-navigation/navigation2",
+  "release": "1.5.4"
+ },
+ "ros2/ros2": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "last_push": "2026-12-17",
+  "license": "unknown",
+  "name": "ros2/ros2",
+  "release": "release-lyrical-20260807"
  },
  "rrousselGit/riverpod": {
   "archived": false,
@@ -4691,6 +5276,15 @@
   "name": "saleor/saleor",
   "release": "3.23.56"
  },
+ "samtools/samtools": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C",
+  "last_push": "2026-12-17",
+  "license": "other",
+  "name": "samtools/samtools",
+  "release": "1.25"
+ },
  "scikit-learn/scikit-learn": {
   "archived": false,
   "checked": "2026-12-27",
@@ -4717,6 +5311,15 @@
   "license": "BSD-3-Clause",
   "name": "scrapy/scrapy",
   "release": "2.20.0"
+ },
+ "scverse/scanpy": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-24",
+  "license": "BSD-3-Clause",
+  "name": "scverse/scanpy",
+  "release": "1.13.1"
  },
  "semantic-release/semantic-release": {
   "archived": false,
@@ -4813,6 +5416,15 @@
   "name": "smtg-ai/claude-squad",
   "release": "v1.0.20"
  },
+ "snakemake/snakemake": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "snakemake/snakemake",
+  "release": "v9.27.2"
+ },
  "snarktank/ralph": {
   "archived": false,
   "checked": "2026-12-27",
@@ -4847,6 +5459,15 @@
   "license": "MIT",
   "name": "software-mansion/react-native-reanimated",
   "release": "4.9.0"
+ },
+ "sokrypton/ColabFold": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Jupyter Notebook",
+  "last_push": "2026-12-09",
+  "license": "MIT",
+  "name": "sokrypton/ColabFold",
+  "release": "v1.6.3"
  },
  "solidjs/solid": {
   "archived": false,
@@ -4883,6 +5504,15 @@
   "license": "MIT",
   "name": "squidfunk/mkdocs-material",
   "release": "9.8.3"
+ },
+ "stac-utils/pystac-client": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-07",
+  "license": "other",
+  "name": "stac-utils/pystac-client",
+  "release": "v0.9.1"
  },
  "stanford-iris-lab/meta-harness": {
   "archived": false,
@@ -5196,11 +5826,20 @@
   "name": "topoteretes/cognee",
   "release": "v1.6.19"
  },
+ "torchgeo/torchgeo": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-26",
+  "license": "MIT",
+  "name": "torchgeo/torchgeo",
+  "release": "v0.10.1"
+ },
  "traceloop/openllmetry": {
   "archived": false,
   "checked": "2026-12-27",
   "language": "Python",
-  "last_push": "2026-12-24",
+  "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "traceloop/openllmetry",
   "release": "0.64.2"
@@ -5259,6 +5898,14 @@
   "name": "trufflesecurity/trufflehog",
   "release": "v3.101.0"
  },
+ "tscircuit/tscircuit": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-26",
+  "license": "MIT",
+  "name": "tscircuit/tscircuit"
+ },
  "typesense/typesense": {
   "archived": false,
   "checked": "2026-12-27",
@@ -5312,6 +5959,15 @@
   "license": "Apache-2.0",
   "name": "unclecode/crawl4ai",
   "release": "v0.9.7"
+ },
+ "unit8co/darts": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-25",
+  "license": "Apache-2.0",
+  "name": "unit8co/darts",
+  "release": "0.48.1"
  },
  "unslothai/unsloth": {
   "archived": false,
@@ -5447,6 +6103,15 @@
   "license": "MIT",
   "name": "walkinglabs/learn-harness-engineering"
  },
+ "wasserth/TotalSegmentator": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-22",
+  "license": "Apache-2.0",
+  "name": "wasserth/TotalSegmentator",
+  "release": "v2.5.0-weights"
+ },
  "web-push-libs/web-push": {
   "archived": false,
   "checked": "2026-12-27",
@@ -5455,6 +6120,24 @@
   "license": "other",
   "name": "web-push-libs/web-push",
   "release": "v4.0.0"
+ },
+ "wevm/viem": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "wevm/viem",
+  "release": "viem@2.58.15"
+ },
+ "wevm/wagmi": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "TypeScript",
+  "last_push": "2026-12-17",
+  "license": "MIT",
+  "name": "wevm/wagmi",
+  "release": "@wagmi/vue@0.5.35"
  },
  "withastro/astro": {
   "archived": false,
@@ -5549,10 +6232,19 @@
   "archived": false,
   "checked": "2026-12-27",
   "language": "Rust",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "yvgude/lean-ctx",
   "release": "v3.12.29"
+ },
+ "yzhao062/pyod": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "Python",
+  "last_push": "2026-12-19",
+  "license": "BSD-2-Clause",
+  "name": "yzhao062/pyod",
+  "release": "v3.6.10"
  },
  "zai-org/CogVideo": {
   "archived": false,
@@ -5571,6 +6263,15 @@
   "license": "other",
   "name": "zed-industries/zed",
   "release": "v1.33.0"
+ },
+ "zephyrproject-rtos/zephyr": {
+  "archived": false,
+  "checked": "2026-12-27",
+  "language": "C",
+  "last_push": "2026-12-26",
+  "license": "Apache-2.0",
+  "name": "zephyrproject-rtos/zephyr",
+  "release": "v4.5.1"
  },
  "zeux/meshoptimizer": {
   "archived": false,

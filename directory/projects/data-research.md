@@ -4,7 +4,32 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Data management](#data-management) · [Data science](#data-science) · [Datasets](#datasets) · [Document processing](#document-processing) · [Knowledge graphs](#knowledge-graphs) · [Machine learning](#machine-learning) · [Research discovery](#research-discovery) · [Scientific computing](#scientific-computing) · [Visualization](#visualization) · [Web extraction](#web-extraction)
+[Biology](#biology) · [Chemistry](#chemistry) · [Data management](#data-management) · [Data science](#data-science) · [Datasets](#datasets) · [Document processing](#document-processing) · [Forecasting](#forecasting) · [Geospatial](#geospatial) · [Knowledge graphs](#knowledge-graphs) · [Machine learning](#machine-learning) · [Medical imaging](#medical-imaging) · [Research discovery](#research-discovery) · [Scientific computing](#scientific-computing) · [Visualization](#visualization) · [Web extraction](#web-extraction)
+
+<a id="biology"></a>
+
+## Biology
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-biopython"></a>[Biopython](https://github.com/biopython/biopython) | Reads and analyzes DNA, RNA and protein data in Python. | Library | other | 2026-12 |
+| <a id="project-cellpose"></a>[Cellpose](https://github.com/MouseLand/cellpose) | Finds the outline of each cell in microscope images. Check the outlines by eye. Models may have their own license | Tool | BSD-3-Clause | 2026-12 |
+| <a id="project-colabfold"></a>[ColabFold](https://github.com/sokrypton/ColabFold) | Predicts protein shapes in a notebook without your own large computer. It can send sequences to a shared public server. Do not send confidential ones A prediction is not an experiment | Tool | MIT | 2026-12 |
+| <a id="project-molstar"></a>[Mol*](https://github.com/molstar/molstar) | Shows proteins and other large molecules in 3D in the browser. | Library | MIT | 2026-12 |
+| <a id="project-napari"></a>[napari](https://github.com/napari/napari) | Fast viewer for large scientific images in Python. | Tool | BSD-3-Clause | 2026-12 |
+| <a id="project-nextflow"></a>[Nextflow](https://github.com/nextflow-io/nextflow) | Runs scientific steps in order on a laptop, cluster or cloud, and can resume. Cloud runs cost money. Set a limit | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-nf-core-rnaseq"></a>[nf-core/rnaseq](https://github.com/nf-core/rnaseq) | Ready pipeline that turns RNA sequencing files into gene counts and quality reports. Needs Nextflow, containers and a strong computer | Tool | MIT | 2026-12 |
+| <a id="project-samtools"></a>[SAMtools](https://github.com/samtools/samtools) | Sorts, filters and inspects aligned DNA sequencing data. | Tool | other | 2026-12 |
+| <a id="project-scanpy"></a>[Scanpy](https://github.com/scverse/scanpy) | Analyzes gene activity in many single cells. Large data needs much memory | Library | BSD-3-Clause | 2026-12 |
+| <a id="project-snakemake"></a>[Snakemake](https://github.com/snakemake/snakemake) | Runs analysis steps from rules in a Python style and repeats only what changed. | Tool | MIT | 2026-12 |
+
+<a id="chemistry"></a>
+
+## Chemistry
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-rdkit"></a>[RDKit](https://github.com/rdkit/rdkit) | Reads, draws and compares molecules in Python. | Library | BSD-3-Clause | 2026-12 |
 
 <a id="data-management"></a>
 
@@ -56,6 +81,36 @@
 | <a id="project-pandoc"></a>[pandoc](https://github.com/jgm/pandoc) | Converts between markup and document formats. | Tool | GPL-2.0 | 2026-12 |
 | <a id="project-tesseract"></a>[tesseract](https://github.com/tesseract-ocr/tesseract) | Optical character recognition engine. | Tool | Apache-2.0 | 2026-12 |
 
+<a id="forecasting"></a>
+
+## Forecasting
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-chronos"></a>[Chronos](https://github.com/amazon-science/chronos-forecasting) | Pretrained models that forecast a new series without training. Downloads a model. Compare it with simple methods on your data | Library | Apache-2.0 | 2026-12 |
+| <a id="project-darts"></a>[Darts](https://github.com/unit8co/darts) | One simple interface for many forecasting methods, with testing on past data. | Library | Apache-2.0 | 2026-12 |
+| <a id="project-prophet"></a>[Prophet](https://github.com/meta/prophet) | Forecasts daily data with seasons and holidays. In maintenance mode since 2026. It gets fixes but no new features | Library | MIT | 2026-12 |
+| <a id="project-pyod"></a>[PyOD](https://github.com/yzhao062/pyod) | Finds unusual values in tables and time series with many methods. Unusual does not mean wrong. Check results with a person | Library | BSD-2-Clause | 2026-12 |
+| <a id="project-statsforecast"></a>[StatsForecast](https://github.com/Nixtla/statsforecast) | Quick classic forecasting methods for many series at once. Compare with a simple repeat of last season first | Library | Apache-2.0 | 2026-12 |
+| <a id="project-timesfm"></a>[TimesFM](https://github.com/google-research/timesfm) | Pretrained forecasting model from Google Research. The code is Apache-2.0, but the TimesFM 3.0 model may not be used commercially or in production | Library | Apache-2.0 | 2026-12 |
+
+<a id="geospatial"></a>
+
+## Geospatial
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-cesiumjs"></a>[CesiumJS](https://github.com/CesiumGS/cesium) | Shows a 3D globe and large 3D maps in the browser. Some map data comes from paid services with their own terms | Library | Apache-2.0 | 2026-12 |
+| <a id="project-gdal"></a>[GDAL](https://github.com/OSGeo/gdal) | Converts almost any map or satellite file format. | Tool | other | 2026-12 |
+| <a id="project-geopandas"></a>[GeoPandas](https://github.com/geopandas/geopandas) | Works with places, borders and shapes as tables in Python. Check that all layers use the same coordinate system | Library | BSD-3-Clause | 2026-12 |
+| <a id="project-leafmap"></a>[leafmap](https://github.com/opengeos/leafmap) | Interactive maps in Python notebooks with little code. | Library | MIT | 2026-12 |
+| <a id="project-postgis"></a>[PostGIS](https://github.com/postgis/postgis) | Adds places, distances and areas to PostgreSQL. The GitHub repository is a mirror | Tool | GPL-2.0 | 2026-12 |
+| <a id="project-pystac-client"></a>[PySTAC Client](https://github.com/stac-utils/pystac-client) | Searches open satellite catalogs by place and date. | Library | other | 2026-12 |
+| <a id="project-qgis"></a>[QGIS](https://github.com/qgis/QGIS) | Complete desktop program for maps and geographic analysis. GPL-2.0 license | Tool | GPL-2.0 | 2026-12 |
+| <a id="project-rasterio"></a>[Rasterio](https://github.com/rasterio/rasterio) | Reads and writes satellite and height images in Python. | Library | other | 2026-12 |
+| <a id="project-torchgeo"></a>[TorchGeo](https://github.com/torchgeo/torchgeo) | Data, tools and models for machine learning on satellite images. Each dataset and model has its own license | Library | MIT | 2026-12 |
+| <a id="project-xarray"></a>[Xarray](https://github.com/pydata/xarray) | Works with labeled data in many dimensions, such as climate and weather. | Library | Apache-2.0 | 2026-12 |
+
 <a id="knowledge-graphs"></a>
 
 ## Knowledge graphs
@@ -74,6 +129,7 @@
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
 | <a id="project-axolotl"></a>[axolotl](https://github.com/axolotl-ai-cloud/axolotl) | Configurable fine-tuning for language models. | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-gymnasium"></a>[Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | Standard worlds and interface for reinforcement learning. | Library | MIT | 2026-12 |
 | <a id="project-jax"></a>[jax](https://github.com/jax-ml/jax) | Differentiable array computing with compilation to accelerators. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-onnx"></a>[onnx](https://github.com/onnx/onnx) | Open format for exchanging models. | Repository | Apache-2.0 | 2026-12 |
 | <a id="project-onnxruntime"></a>[onnxruntime](https://github.com/microsoft/onnxruntime) | Cross-platform inference for ONNX models. | Library | MIT | 2026-12 |
@@ -81,12 +137,28 @@
 | <a id="project-pytorch"></a>[pytorch](https://github.com/pytorch/pytorch) | Tensor and deep learning framework for Python. | Framework | other | 2026-12 |
 | <a id="project-scikit-learn"></a>[scikit-learn](https://github.com/scikit-learn/scikit-learn) | Classic machine learning in Python. | Library | BSD-3-Clause | 2026-12 |
 | <a id="project-sentence-transformers"></a>[sentence-transformers](https://github.com/huggingface/sentence-transformers) | Embedding and reranking models for search. | Library | Apache-2.0 | 2026-12 |
+| <a id="project-stable-baselines3"></a>[Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3) | Reliable reinforcement learning methods in PyTorch. | Library | MIT | 2026-12 |
 | <a id="project-tensorflow"></a>[tensorflow](https://github.com/tensorflow/tensorflow) | End-to-end machine learning platform. | Framework | Apache-2.0 | 2026-12 |
 | <a id="project-transformers"></a>[Transformers](https://github.com/huggingface/transformers) | Model definitions for text, vision, audio and multimodal work. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-trl"></a>[trl](https://github.com/huggingface/trl) | Post-training of language models with SFT, DPO and related methods. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-ultralytics"></a>[ultralytics](https://github.com/ultralytics/ultralytics) | YOLO models for detection, segmentation and tracking. AGPL licensed. AGPL or a paid licence | Library | AGPL-3.0 | 2026-12 |
 | <a id="project-unsloth"></a>[unsloth](https://github.com/unslothai/unsloth) | Fine-tunes open models with lower memory use. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-xgboost"></a>[xgboost](https://github.com/dmlc/xgboost) | Gradient boosting for tabular data. | Library | Apache-2.0 | 2026-12 |
+
+<a id="medical-imaging"></a>
+
+## Medical imaging
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-3d-slicer"></a>[3D Slicer](https://github.com/Slicer/Slicer) | Desktop program for viewing, measuring and marking medical scans. Not for diagnosis or treatment without approval as a medical device | Tool | other | 2026-12 |
+| <a id="project-monai"></a>[MONAI](https://github.com/Project-MONAI/MONAI) | Deep learning framework for medical images, based on PyTorch. Not for diagnosis or treatment without approval as a medical device Remove patient names and follow privacy law | Framework | Apache-2.0 | 2026-12 |
+| <a id="project-nibabel"></a>[NiBabel](https://github.com/nipy/nibabel) | Reads and writes brain scan files in Python. | Library | other | 2026-12 |
+| <a id="project-nnunet"></a>[nnU-Net](https://github.com/MIC-DKFZ/nnUNet) | Sets itself up to mark organs or tumors in a new set of scans. Not for diagnosis or treatment without approval as a medical device Needs labeled scans and a strong graphics card | Framework | Apache-2.0 | 2026-12 |
+| <a id="project-ohif-viewer"></a>[OHIF Viewer](https://github.com/OHIF/Viewers) | Medical image viewer that runs in the browser. Remove patient names and follow privacy law Your product may still need its own medical approval | Tool | MIT | 2026-12 |
+| <a id="project-pydicom"></a>[pydicom](https://github.com/pydicom/pydicom) | Reads and changes DICOM scan files in Python. Names can also be hidden in private fields or in the picture itself | Library | other | 2026-12 |
+| <a id="project-simpleitk"></a>[SimpleITK](https://github.com/SimpleITK/SimpleITK) | Filters, aligns and measures medical images in Python and other languages. | Library | Apache-2.0 | 2026-12 |
+| <a id="project-totalsegmentator"></a>[TotalSegmentator](https://github.com/wasserth/TotalSegmentator) | Marks more than 100 body structures in CT and MR scans without training. Not a medical device and not for clinical use Some extra parts need a license | Tool | Apache-2.0 | 2026-12 |
 
 <a id="research-discovery"></a>
 

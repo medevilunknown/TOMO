@@ -4,7 +4,30 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Color](#color) · [Components](#components) · [Design systems](#design-systems) · [Icons](#icons) · [Lists](#lists) · [Motion](#motion) · [Typography](#typography)
+[3D printing](#3d-printing) · [Cad](#cad) · [Color](#color) · [Components](#components) · [Design systems](#design-systems) · [Icons](#icons) · [Lists](#lists) · [Motion](#motion) · [Typography](#typography)
+
+<a id="3d-printing"></a>
+
+## 3D printing
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-klipper"></a>[Klipper](https://github.com/Klipper3d/klipper) | Printer firmware that uses a small computer for faster and cleaner printing. GPL-3.0 license Wrong settings can overheat or damage a printer | Tool | GPL-3.0 | 2026-12 |
+| <a id="project-octoprint"></a>[OctoPrint](https://github.com/OctoPrint/OctoPrint) | Watches and controls a 3D printer from the browser. Do not open it to the internet. Never leave a printer alone without fire protection | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-orcaslicer"></a>[OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | Prepares 3D models for printing, with calibration tests for many printers. AGPL-3.0 license Download it only from the repository or its official site | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-prusaslicer"></a>[PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) | Prepares 3D models for printing on many printers. AGPL-3.0 license | Tool | AGPL-3.0 | 2026-12 |
+
+<a id="cad"></a>
+
+## Cad
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-build123d"></a>[build123d](https://github.com/build123d/build123d) | Python library for exact 3D parts that export to CAD formats. | Library | Apache-2.0 | 2026-12 |
+| <a id="project-cadquery"></a>[CadQuery](https://github.com/CadQuery/cadquery) | Python library for parametric 3D parts, with STEP and STL export. | Library | other | 2026-12 |
+| <a id="project-freecad"></a>[FreeCAD](https://github.com/FreeCAD/FreeCAD) | Free program for designing real parts with exact sizes. | Tool | LGPL-2.1 | 2026-12 |
+| <a id="project-openscad"></a>[OpenSCAD](https://github.com/openscad/openscad) | Makes solid 3D parts from a short script. Rounded and organic shapes are difficult | Tool | other | 2026-12 |
+| <a id="project-trimesh"></a>[trimesh](https://github.com/mikedh/trimesh) | Loads, checks and repairs triangle models in Python. | Library | MIT | 2026-12 |
 
 <a id="color"></a>
 

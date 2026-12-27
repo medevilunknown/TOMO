@@ -2088,3 +2088,513 @@
   relations:
     related_to:
       - project.act
+
+- id: project.arduino-cli
+  type: tool
+  name: Arduino CLI
+  summary: Builds and uploads Arduino programs from the command line, so agents can use it too.
+  category: development
+  subcategory: electronics
+  aliases:
+    - arduino from terminal
+    - upload arduino sketch
+    - arduino project
+  repo: arduino/arduino-cli
+  limitations:
+    - GPL-3.0 license
+  relations:
+    alternative_to:
+      - project.platformio
+
+- id: project.arduino-ide
+  type: tool
+  name: Arduino IDE
+  summary: Beginner-friendly program for writing and uploading Arduino code.
+  category: development
+  subcategory: electronics
+  aliases:
+    - start with arduino
+    - learn arduino
+  repo: arduino/arduino-ide
+  relations:
+    alternative_to:
+      - project.platformio
+
+- id: project.platformio
+  type: tool
+  name: PlatformIO
+  summary: Builds, tests and uploads code for many boards, with fixed library versions.
+  category: development
+  subcategory: electronics
+  aliases:
+    - embedded development
+    - program a microcontroller
+    - arduino in vscode
+  repo: platformio/platformio-core
+  limitations:
+    - Collects usage data unless you turn it off
+  relations:
+    alternative_to:
+      - project.arduino-cli
+
+- id: project.arduino-esp32
+  type: library
+  name: Arduino core for ESP32
+  summary: Lets you program ESP32 boards with Arduino code, including WiFi and Bluetooth.
+  category: development
+  subcategory: electronics
+  aliases:
+    - esp32
+    - esp32 with arduino
+    - wifi sensor
+  repo: espressif/arduino-esp32
+  relations:
+    related_to:
+      - project.arduino-cli
+      - project.platformio
+
+- id: project.micropython
+  type: tool
+  name: MicroPython
+  summary: Small Python that runs directly on microcontrollers.
+  category: development
+  subcategory: electronics
+  aliases:
+    - python on esp32
+    - python on raspberry pi pico
+    - python for microcontroller
+  repo: micropython/micropython
+  limitations:
+    - Slower and needs more memory than C++
+
+- id: project.zephyr
+  type: framework
+  name: Zephyr
+  summary: Real-time operating system for small connected devices, for use in products.
+  category: development
+  subcategory: electronics
+  aliases:
+    - rtos
+    - firmware for a product
+    - real time operating system
+  repo: zephyrproject-rtos/zephyr
+  limitations:
+    - Much to learn. Arduino is easier for a first project
+
+- id: project.fastled
+  type: library
+  name: FastLED
+  summary: Controls colored LED strips from Arduino and similar boards.
+  category: development
+  subcategory: electronics
+  aliases:
+    - led strip
+    - neopixel
+    - addressable leds
+  repo: FastLED/FastLED
+  limitations:
+    - Large strips need their own power supply
+
+- id: project.gpiozero
+  type: library
+  name: GPIO Zero
+  summary: Simple Python for buttons, lights and sensors on a Raspberry Pi.
+  category: development
+  subcategory: electronics
+  aliases:
+    - raspberry pi gpio
+    - raspberry pi button and led
+  repo: gpiozero/gpiozero
+
+- id: project.kicad
+  type: tool
+  name: KiCad
+  summary: Complete program for drawing circuits and designing circuit boards.
+  category: development
+  subcategory: electronics
+  aliases:
+    - circuit board design
+    - pcb design
+    - draw a schematic
+  repo: KiCad/kicad-source-mirror
+  limitations:
+    - The GitHub repository is a mirror. Work happens on GitLab
+    - Have a design checked before ordering, above all with mains power
+  relations:
+    alternative_to:
+      - project.tscircuit
+
+- id: project.tscircuit
+  type: tool
+  name: tscircuit
+  summary: Designs circuit boards with TypeScript and React code.
+  category: development
+  subcategory: electronics
+  aliases:
+    - circuit board from code
+    - pcb as code
+  repo: tscircuit/tscircuit
+  limitations:
+    - Check the exported files before ordering boards
+  relations:
+    alternative_to:
+      - project.kicad
+
+- id: project.home-assistant
+  type: tool
+  name: Home Assistant
+  summary: Controls smart home devices from one place that runs at home.
+  category: development
+  subcategory: home-automation
+  aliases:
+    - smart home
+    - home automation
+    - automate my house
+    - control lights and heating
+  repo: home-assistant/core
+  limitations:
+    - It can control locks and heating. Protect access to it
+
+- id: project.esphome
+  type: tool
+  name: ESPHome
+  summary: Turns ESP boards into smart home devices from a short settings file.
+  category: development
+  subcategory: home-automation
+  aliases:
+    - diy smart home sensor
+    - make my own smart sensor
+  repo: esphome/esphome
+  relations:
+    related_to:
+      - project.home-assistant
+
+- id: project.node-red
+  type: tool
+  name: Node-RED
+  summary: Connects devices and services by drawing lines between blocks.
+  category: development
+  subcategory: home-automation
+  aliases:
+    - connect devices without code
+    - iot automation
+    - visual automation
+  repo: node-red/node-red
+  limitations:
+    - Set a password before others can reach it
+
+- id: project.mosquitto
+  type: tool
+  name: Eclipse Mosquitto
+  summary: Small MQTT server that passes messages between devices.
+  category: development
+  subcategory: home-automation
+  aliases:
+    - mqtt broker
+    - iot messages
+    - send sensor data
+  repo: eclipse-mosquitto/mosquitto
+  limitations:
+    - Set passwords and encryption before opening it to a network
+  relations:
+    related_to:
+      - term.message-queue
+
+- id: project.ros2
+  type: framework
+  name: ROS 2
+  summary: Common base for robot software, with messages, drivers and many packages.
+  category: development
+  subcategory: robotics
+  aliases:
+    - robot operating system
+    - robot software
+    - build a robot
+  repo: ros2/ros2
+  limitations:
+    - This repository only links the parts together. Follow its documentation to install
+    - Much to learn
+
+- id: project.navigation2
+  type: framework
+  name: Nav2
+  summary: Lets a mobile robot find its way and avoid obstacles with ROS 2.
+  category: development
+  subcategory: robotics
+  aliases:
+    - robot navigation
+    - robot avoids obstacles
+    - autonomous mobile robot
+  repo: ros-navigation/navigation2
+  limitations:
+    - Test in simulation first. Moving machines can hurt people
+    - Its parts have different licenses
+  relations:
+    related_to:
+      - project.ros2
+
+- id: project.moveit2
+  type: framework
+  name: MoveIt 2
+  summary: Plans safe movements for robot arms with ROS 2.
+  category: development
+  subcategory: robotics
+  aliases:
+    - robot arm
+    - move a robot arm
+    - motion planning
+  repo: moveit/moveit2
+  limitations:
+    - Test in simulation first. Moving machines can hurt people
+  relations:
+    related_to:
+      - project.ros2
+
+- id: project.gazebo
+  type: tool
+  name: Gazebo
+  summary: Simulates robots, sensors and surroundings and works with ROS 2.
+  category: development
+  subcategory: robotics
+  aliases:
+    - robot simulator
+    - simulate a robot
+    - test robot without hardware
+  repo: gazebosim/gz-sim
+  limitations:
+    - A robot that works in simulation can still fail in reality
+  relations:
+    alternative_to:
+      - project.mujoco
+    related_to:
+      - project.ros2
+
+- id: project.mujoco
+  type: library
+  name: MuJoCo
+  summary: Fast physics engine for robots that walk, grasp and touch things.
+  category: development
+  subcategory: robotics
+  aliases:
+    - physics for robots
+    - contact physics simulation
+  repo: google-deepmind/mujoco
+  limitations:
+    - A robot that works in simulation can still fail in reality
+  relations:
+    alternative_to:
+      - project.gazebo
+      - project.bullet3
+
+- id: project.isaac-lab
+  type: framework
+  name: Isaac Lab
+  summary: Trains robots in many simulations at once on graphics cards.
+  category: development
+  subcategory: robotics
+  aliases:
+    - train a robot in simulation
+    - sim to real
+  repo: isaac-sim/IsaacLab
+  limitations:
+    - Made for NVIDIA graphics cards
+  relations:
+    related_to:
+      - project.mujoco
+
+- id: project.lerobot
+  type: framework
+  name: LeRobot
+  summary: Teaches real robots from examples, with models, data and low-cost arms.
+  category: development
+  subcategory: robotics
+  aliases:
+    - teach a robot by showing
+    - robot learning
+    - cheap robot arm
+  repo: huggingface/lerobot
+  limitations:
+    - Test in simulation first. Moving machines can hurt people
+
+- id: project.px4
+  type: tool
+  name: PX4
+  summary: Autopilot for drones and other vehicles with a permissive license.
+  category: development
+  subcategory: robotics
+  aliases:
+    - drone
+    - drone autopilot
+    - drone software
+  repo: PX4/PX4-Autopilot
+  limitations:
+    - Drones can hurt people. Test in simulation and follow local flight rules
+  relations:
+    alternative_to:
+      - project.ardupilot
+
+- id: project.ardupilot
+  type: tool
+  name: ArduPilot
+  summary: Autopilot for drones, planes, boats and rovers.
+  category: development
+  subcategory: robotics
+  aliases:
+    - autopilot for boat or rover
+    - plane autopilot
+  repo: ArduPilot/ardupilot
+  limitations:
+    - Drones can hurt people. Test in simulation and follow local flight rules
+    - GPL-3.0 license
+  relations:
+    alternative_to:
+      - project.px4
+
+- id: project.python-robotics
+  type: repository
+  name: PythonRobotics
+  summary: Short Python examples and a textbook for robot algorithms.
+  category: development
+  subcategory: robotics
+  aliases:
+    - learn robotics
+    - robot path planning example
+    - kalman filter example
+  repo: AtsushiSakai/PythonRobotics
+  limitations:
+    - For learning, not for real robots
+
+- id: project.rerun
+  type: tool
+  name: Rerun
+  summary: Shows camera, 3D and sensor data from robots over time.
+  category: development
+  subcategory: robotics
+  aliases:
+    - view robot data
+    - visualize lidar and camera
+  repo: rerun-io/rerun
+  limitations:
+    - Its interface still changes between versions
+
+- id: project.openzeppelin-contracts
+  type: library
+  name: OpenZeppelin Contracts
+  summary: Reviewed building blocks for tokens and access rules in smart contracts.
+  category: development
+  subcategory: blockchain
+  aliases:
+    - smart contract
+    - create a token
+    - erc20
+    - nft contract
+  repo: OpenZeppelin/openzeppelin-contracts
+  limitations:
+    - Mistakes can lose real money for good. Use a test network and get an independent review
+    - Use a release marked as audited
+
+- id: project.foundry
+  type: tool
+  name: Foundry
+  summary: Fast tools for building, testing and deploying Ethereum contracts.
+  category: development
+  subcategory: blockchain
+  aliases:
+    - test smart contracts
+    - ethereum development
+    - fuzz a smart contract
+  repo: foundry-rs/foundry
+  limitations:
+    - Mistakes can lose real money for good. Use a test network and get an independent review
+  relations:
+    alternative_to:
+      - project.hardhat
+
+- id: project.hardhat
+  type: tool
+  name: Hardhat
+  summary: Ethereum development environment with TypeScript, tests and clear errors.
+  category: development
+  subcategory: blockchain
+  aliases:
+    - ethereum app
+    - deploy smart contract with javascript
+  repo: NomicFoundation/hardhat
+  limitations:
+    - Mistakes can lose real money for good. Use a test network and get an independent review
+  relations:
+    alternative_to:
+      - project.foundry
+
+- id: project.solidity
+  type: tool
+  name: Solidity
+  summary: The main language for Ethereum contracts, and its compiler.
+  category: development
+  subcategory: blockchain
+  aliases:
+    - smart contract language
+    - learn solidity
+  repo: argotorg/solidity
+  limitations:
+    - GPL-3.0 license
+
+- id: project.viem
+  type: library
+  name: viem
+  summary: Reads from and writes to Ethereum in TypeScript.
+  category: development
+  subcategory: blockchain
+  aliases:
+    - read blockchain data
+    - ethereum in typescript
+    - ethers alternative
+  repo: wevm/viem
+  limitations:
+    - Never put a private key in website code
+
+- id: project.wagmi
+  type: library
+  name: wagmi
+  summary: React tools for connecting wallets and using contracts.
+  category: development
+  subcategory: blockchain
+  aliases:
+    - connect crypto wallet
+    - web3 react
+    - wallet login
+  repo: wevm/wagmi
+  limitations:
+    - Show people clearly what they sign
+  relations:
+    related_to:
+      - project.viem
+
+- id: project.slither
+  type: tool
+  name: Slither
+  summary: Finds common security mistakes in Solidity contracts.
+  category: development
+  subcategory: blockchain
+  aliases:
+    - smart contract security
+    - audit a smart contract
+    - check solidity code
+  repo: crytic/slither
+  limitations:
+    - AGPL-3.0 license
+    - It does not replace a review by people
+
+- id: project.anchor
+  type: framework
+  name: Anchor
+  summary: Framework for writing programs on Solana with fewer security traps.
+  category: development
+  subcategory: blockchain
+  aliases:
+    - solana program
+    - solana smart contract
+  repo: otter-sec/anchor
+  limitations:
+    - Mistakes can lose real money for good. Use a test network and get an independent review
+    - The repository moved from solana-foundation/anchor

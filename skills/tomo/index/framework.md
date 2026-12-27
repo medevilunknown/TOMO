@@ -3,6 +3,7 @@
 project.adk-python | Agent Development Kit for Python | Google's code-first Python toolkit for building, evaluating and deploying agents. | google agent development kit, gemini agents
 project.agent-framework | agent-framework | Microsoft framework for building and orchestrating agents in Python and .NET. | autogen successor, semantic kernel agents, dotnet agents
 project.agentic-harness-engineering | Agentic Harness Engineering | Research code that improves a coding harness from the records of its runs. | evolve coding agent harness
+project.anchor | Anchor | Framework for writing programs on Solana with fewer security traps. | solana program, solana smart contract
 project.angular | angular | Full framework for web applications, maintained by Google. | angular
 project.astro | astro | Framework for content-heavy sites that sends little JavaScript by default. | fast website, blog framework, static site
 project.axum | axum | Rust web framework built on Tokio and Tower. | rust api
@@ -40,8 +41,10 @@ project.haystack | haystack | Python framework for search, retrieval and agent p
 project.hono | hono | Small web framework that runs on many JavaScript runtimes. | edge api, cloudflare workers api
 project.hyperframes | HyperFrames | Writes videos as web pages that people and agents can edit down to a frame. | video from html, ai edits my video
 project.inspect-ai | inspect_ai | Evaluation framework from the UK AI Security Institute. | model evaluation framework
+project.isaac-lab | Isaac Lab | Trains robots in many simulations at once on graphics cards. | train a robot in simulation, sim to real
 project.langgraph | langgraph | Library for building stateful agents as graphs with persistence and human approval steps. | agent graph, stateful agent workflow
 project.laravel | laravel | Application starter for the Laravel PHP framework. | php framework
+project.lerobot | LeRobot | Teaches real robots from examples, with models, data and low-cost arms. | teach a robot by showing, robot learning, cheap robot arm
 project.letta | letta | Platform for stateful agents that manage their own memory, formerly MemGPT. | memgpt, persistent agent
 project.libgdx | libgdx | Java framework for desktop, Android and web games. | java game
 project.littlejs | LittleJS | Very small 2D engine for browser games. | tiny game engine, game jam js
@@ -50,10 +53,14 @@ project.love2d | LÖVE | 2D game framework scripted in Lua. | lua game
 project.mastra | mastra | TypeScript framework for agents, workflows and evaluation. | typescript agents
 project.medusa | Medusa | Building blocks in TypeScript for a custom online shop with cart, orders and admin. | online store, build an online shop, ecommerce backend, shopify alternative
 project.meta-harness | Meta-Harness | Searches for better harness code for one kind of task by learning from earlier runs. | optimize harness automatically
+project.monai | MONAI | Deep learning framework for medical images, based on PyTorch. | medical imaging, machine learning for medical images, train on mri scans
 project.monogame | MonoGame | C# framework for cross-platform games. | xna, c# game
+project.moveit2 | MoveIt 2 | Plans safe movements for robot arms with ROS 2. | robot arm, move a robot arm, motion planning
+project.navigation2 | Nav2 | Lets a mobile robot find its way and avoid obstacles with ROS 2. | robot navigation, robot avoids obstacles, autonomous mobile robot
 project.nerfstudio | nerfstudio | Toolkit for creating and viewing neural radiance fields and splats. | 3d scan from photos
 project.nest | nest | Structured Node.js framework for server applications. | nestjs, enterprise node
 project.next-js | Next.js | React framework with routing, server rendering and server components. | nextjs, react ssr
+project.nnunet | nnU-Net | Sets itself up to mark organs or tumors in a new set of scans. | medical image segmentation, mark tumors in scans
 project.o3de | o3de | Open 3D engine for games and simulations. | open 3d engine
 project.open-match | open-match | Framework for building matchmaking systems. | custom matchmaking
 project.openai-agents-python | OpenAI Agents SDK for Python | Lightweight Python SDK for multi-agent workflows with handoffs, guardrails and tracing. | openai agents sdk
@@ -71,6 +78,7 @@ project.rails | Ruby on Rails | Full-stack Ruby web framework. | ruby on rails
 project.react-native | React Native | Builds native mobile apps with React. | react native app
 project.react-router | react-router | Router for React that can also act as a full-stack framework. | remix, react routes
 project.remotion | Remotion | Makes videos with React code. Check its company licence terms. | programmatic video, video with code
+project.ros2 | ROS 2 | Common base for robot software, with messages, drivers and many packages. | robot operating system, robot software, build a robot
 project.routellm | RouteLLM | Research framework that sends easy questions to a cheaper model. | cheaper model for easy questions
 project.saleor | Saleor | Online shop server in Python that your own storefront uses through GraphQL. | headless commerce, ecommerce api
 project.scrapy | scrapy | Framework for large crawling projects in Python. | crawler framework
@@ -89,3 +97,4 @@ project.tensorflow | tensorflow | End-to-end machine learning platform. | tensor
 project.trueforge | TrueForge | Runs the agent loop for you with tools, sandbox, approvals and saved sessions. | agent runtime with approvals, managed agent alternative
 project.vitest | vitest | Test runner that shares configuration with Vite. | unit test javascript, jest alternative
 project.vue | Vue | Progressive framework for building web interfaces. | vue 3
+project.zephyr | Zephyr | Real-time operating system for small connected devices, for use in products. | rtos, firmware for a product, real time operating system

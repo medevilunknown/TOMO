@@ -49,6 +49,7 @@ project.primer-css | Primer CSS | CSS implementation of GitHub's design system. 
 project.prompt-engineering-guide | Prompt-Engineering-Guide | Guides, papers and lessons on prompt and context engineering. | learn prompting
 project.prompts-chat | prompts.chat | Community collection of prompts, formerly Awesome ChatGPT Prompts. | prompt library, chatgpt prompts
 project.public-apis | public-apis | Community list of free and public APIs. | free api, find an api
+project.python-robotics | PythonRobotics | Short Python examples and a textbook for robot algorithms. | learn robotics, robot path planning example, kalman filter example
 project.ralph | Ralph | Simple loop that starts a fresh agent for each open item until all are done. | ralph loop, run agent overnight
 project.react-bits | react-bits | Animated React components for text, backgrounds and interfaces. | text animation react, cool ui effects
 project.sapc-apca | SAPC-APCA | Research and code for the APCA contrast method. | text contrast

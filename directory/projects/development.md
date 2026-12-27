@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Accessibility](#accessibility) · [Authentication](#authentication) · [Backend](#backend) · [Background jobs](#background-jobs) · [Code visualization](#code-visualization) · [Content management](#content-management) · [Databases](#databases) · [Desktop](#desktop) · [Devops](#devops) · [Documentation](#documentation) · [Editors](#editors) · [Email](#email) · [Files](#files) · [Forms](#forms) · [Frontend](#frontend) · [Fullstack](#fullstack) · [Lists](#lists) · [Maps](#maps) · [Message queues](#message-queues) · [Mobile](#mobile) · [Modernization](#modernization) · [Notifications](#notifications) · [Office files](#office-files) · [Performance](#performance) · [Productivity](#productivity) · [Realtime](#realtime) · [Releases](#releases) · [Search](#search) · [Testing](#testing) · [Translation](#translation) · [Validation](#validation)
+[Accessibility](#accessibility) · [Authentication](#authentication) · [Backend](#backend) · [Background jobs](#background-jobs) · [Blockchain](#blockchain) · [Code visualization](#code-visualization) · [Content management](#content-management) · [Databases](#databases) · [Desktop](#desktop) · [Devops](#devops) · [Documentation](#documentation) · [Editors](#editors) · [Electronics](#electronics) · [Email](#email) · [Files](#files) · [Forms](#forms) · [Frontend](#frontend) · [Fullstack](#fullstack) · [Home automation](#home-automation) · [Lists](#lists) · [Maps](#maps) · [Message queues](#message-queues) · [Mobile](#mobile) · [Modernization](#modernization) · [Notifications](#notifications) · [Office files](#office-files) · [Performance](#performance) · [Productivity](#productivity) · [Realtime](#realtime) · [Releases](#releases) · [Robotics](#robotics) · [Search](#search) · [Testing](#testing) · [Translation](#translation) · [Validation](#validation)
 
 <a id="accessibility"></a>
 
@@ -59,6 +59,21 @@
 | <a id="project-celery"></a>[Celery](https://github.com/celery/celery) | Runs Python work in the background on separate workers. Needs a message broker such as Redis or RabbitMQ The project does not support Windows | Library | other | 2026-12 |
 | <a id="project-temporal"></a>[Temporal](https://github.com/temporalio/temporal) | Runs processes with many steps so that they continue after a crash. Much to learn and run. A simple queue is enough for small jobs | Tool | MIT | 2026-12 |
 | <a id="project-trigger-dev"></a>[Trigger.dev](https://github.com/triggerdotdev/trigger.dev) | Runs long TypeScript jobs and agent work with retries and no time limit. Uses its cloud service unless you host it yourself | Tool | Apache-2.0 | 2026-12 |
+
+<a id="blockchain"></a>
+
+## Blockchain
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-anchor"></a>[Anchor](https://github.com/otter-sec/anchor) | Framework for writing programs on Solana with fewer security traps. Mistakes can lose real money for good. Use a test network and get an independent review The repository moved from solana-foundation/anchor | Framework | Apache-2.0 | 2026-12 |
+| <a id="project-foundry"></a>[Foundry](https://github.com/foundry-rs/foundry) | Fast tools for building, testing and deploying Ethereum contracts. Mistakes can lose real money for good. Use a test network and get an independent review | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-hardhat"></a>[Hardhat](https://github.com/NomicFoundation/hardhat) | Ethereum development environment with TypeScript, tests and clear errors. Mistakes can lose real money for good. Use a test network and get an independent review | Tool | other | 2026-12 |
+| <a id="project-openzeppelin-contracts"></a>[OpenZeppelin Contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | Reviewed building blocks for tokens and access rules in smart contracts. Mistakes can lose real money for good. Use a test network and get an independent review Use a release marked as audited | Library | MIT | 2026-12 |
+| <a id="project-slither"></a>[Slither](https://github.com/crytic/slither) | Finds common security mistakes in Solidity contracts. AGPL-3.0 license It does not replace a review by people | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-solidity"></a>[Solidity](https://github.com/argotorg/solidity) | The main language for Ethereum contracts, and its compiler. GPL-3.0 license | Tool | GPL-3.0 | 2026-12 |
+| <a id="project-viem"></a>[viem](https://github.com/wevm/viem) | Reads from and writes to Ethereum in TypeScript. Never put a private key in website code | Library | other | 2026-12 |
+| <a id="project-wagmi"></a>[wagmi](https://github.com/wevm/wagmi) | React tools for connecting wallets and using contracts. Show people clearly what they sign | Library | MIT | 2026-12 |
 
 <a id="code-visualization"></a>
 
@@ -149,6 +164,23 @@
 | <a id="project-monaco-editor"></a>[Monaco Editor](https://github.com/microsoft/monaco-editor) | The code editor of VS Code for web pages. Does not support mobile browsers Large download | Library | MIT | 2026-12 |
 | <a id="project-tiptap"></a>[Tiptap](https://github.com/ueberdosis/tiptap) | Rich text editor without a fixed look, for any web framework. You design the toolbar yourself Some extra services are paid | Library | MIT | 2026-12 |
 
+<a id="electronics"></a>
+
+## Electronics
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-arduino-cli"></a>[Arduino CLI](https://github.com/arduino/arduino-cli) | Builds and uploads Arduino programs from the command line, so agents can use it too. GPL-3.0 license | Tool | GPL-3.0 | 2026-12 |
+| <a id="project-arduino-esp32"></a>[Arduino core for ESP32](https://github.com/espressif/arduino-esp32) | Lets you program ESP32 boards with Arduino code, including WiFi and Bluetooth. | Library | LGPL-2.1 | 2026-12 |
+| <a id="project-arduino-ide"></a>[Arduino IDE](https://github.com/arduino/arduino-ide) | Beginner-friendly program for writing and uploading Arduino code. | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-fastled"></a>[FastLED](https://github.com/FastLED/FastLED) | Controls colored LED strips from Arduino and similar boards. Large strips need their own power supply | Library | MIT | 2026-12 |
+| <a id="project-gpiozero"></a>[GPIO Zero](https://github.com/gpiozero/gpiozero) | Simple Python for buttons, lights and sensors on a Raspberry Pi. | Library | BSD-3-Clause | 2026-11 |
+| <a id="project-kicad"></a>[KiCad](https://github.com/KiCad/kicad-source-mirror) | Complete program for drawing circuits and designing circuit boards. The GitHub repository is a mirror. Work happens on GitLab Have a design checked before ordering, above all with mains power | Tool | GPL-3.0 | 2026-12 |
+| <a id="project-micropython"></a>[MicroPython](https://github.com/micropython/micropython) | Small Python that runs directly on microcontrollers. Slower and needs more memory than C++ | Tool | other | 2026-12 |
+| <a id="project-platformio"></a>[PlatformIO](https://github.com/platformio/platformio-core) | Builds, tests and uploads code for many boards, with fixed library versions. Collects usage data unless you turn it off | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-tscircuit"></a>[tscircuit](https://github.com/tscircuit/tscircuit) | Designs circuit boards with TypeScript and React code. Check the exported files before ordering boards | Tool | MIT | 2026-12 |
+| <a id="project-zephyr"></a>[Zephyr](https://github.com/zephyrproject-rtos/zephyr) | Real-time operating system for small connected devices, for use in products. Much to learn. Arduino is easier for a first project | Framework | Apache-2.0 | 2026-12 |
+
 <a id="email"></a>
 
 ## Email
@@ -203,6 +235,17 @@
 |---|---|---|---|---|
 | <a id="project-next-js"></a>[Next.js](https://github.com/vercel/next.js) | React framework with routing, server rendering and server components. | Framework | MIT | 2026-12 |
 | <a id="project-react-router"></a>[react-router](https://github.com/remix-run/react-router) | Router for React that can also act as a full-stack framework. | Framework | MIT | 2026-12 |
+
+<a id="home-automation"></a>
+
+## Home automation
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-mosquitto"></a>[Eclipse Mosquitto](https://github.com/eclipse-mosquitto/mosquitto) | Small MQTT server that passes messages between devices. Set passwords and encryption before opening it to a network | Tool | other | 2026-12 |
+| <a id="project-esphome"></a>[ESPHome](https://github.com/esphome/esphome) | Turns ESP boards into smart home devices from a short settings file. | Tool | other | 2026-12 |
+| <a id="project-home-assistant"></a>[Home Assistant](https://github.com/home-assistant/core) | Controls smart home devices from one place that runs at home. It can control locks and heating. Protect access to it | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-node-red"></a>[Node-RED](https://github.com/node-red/node-red) | Connects devices and services by drawing lines between blocks. Set a password before others can reach it | Tool | Apache-2.0 | 2026-12 |
 
 <a id="lists"></a>
 
@@ -341,6 +384,24 @@
 | <a id="project-changesets"></a>[Changesets](https://github.com/changesets/changesets) | Collects notes for each change and updates versions and changelogs. Made for JavaScript packages | Tool | MIT | 2026-12 |
 | <a id="project-fastlane"></a>[fastlane](https://github.com/fastlane/fastlane) | Automates building, signing and sending iOS and Android apps to the stores. It uses signing keys and store access. Protect them | Tool | MIT | 2026-12 |
 | <a id="project-semantic-release"></a>[semantic-release](https://github.com/semantic-release/semantic-release) | Chooses the version, writes notes and publishes a package from commit messages. Needs a strict style of commit message It publishes without asking. Try its dry run first | Tool | MIT | 2026-12 |
+
+<a id="robotics"></a>
+
+## Robotics
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-ardupilot"></a>[ArduPilot](https://github.com/ArduPilot/ardupilot) | Autopilot for drones, planes, boats and rovers. Drones can hurt people. Test in simulation and follow local flight rules GPL-3.0 license | Tool | GPL-3.0 | 2026-12 |
+| <a id="project-gazebo"></a>[Gazebo](https://github.com/gazebosim/gz-sim) | Simulates robots, sensors and surroundings and works with ROS 2. A robot that works in simulation can still fail in reality | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-isaac-lab"></a>[Isaac Lab](https://github.com/isaac-sim/IsaacLab) | Trains robots in many simulations at once on graphics cards. Made for NVIDIA graphics cards | Framework | other | 2026-12 |
+| <a id="project-lerobot"></a>[LeRobot](https://github.com/huggingface/lerobot) | Teaches real robots from examples, with models, data and low-cost arms. Test in simulation first. Moving machines can hurt people | Framework | Apache-2.0 | 2026-12 |
+| <a id="project-moveit2"></a>[MoveIt 2](https://github.com/moveit/moveit2) | Plans safe movements for robot arms with ROS 2. Test in simulation first. Moving machines can hurt people | Framework | BSD-3-Clause | 2026-12 |
+| <a id="project-mujoco"></a>[MuJoCo](https://github.com/google-deepmind/mujoco) | Fast physics engine for robots that walk, grasp and touch things. A robot that works in simulation can still fail in reality | Library | Apache-2.0 | 2026-12 |
+| <a id="project-navigation2"></a>[Nav2](https://github.com/ros-navigation/navigation2) | Lets a mobile robot find its way and avoid obstacles with ROS 2. Test in simulation first. Moving machines can hurt people Its parts have different licenses | Framework | other | 2026-12 |
+| <a id="project-px4"></a>[PX4](https://github.com/PX4/PX4-Autopilot) | Autopilot for drones and other vehicles with a permissive license. Drones can hurt people. Test in simulation and follow local flight rules | Tool | BSD-3-Clause | 2026-12 |
+| <a id="project-python-robotics"></a>[PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) | Short Python examples and a textbook for robot algorithms. For learning, not for real robots | Repository | other | 2026-12 |
+| <a id="project-rerun"></a>[Rerun](https://github.com/rerun-io/rerun) | Shows camera, 3D and sensor data from robots over time. Its interface still changes between versions | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-ros2"></a>[ROS 2](https://github.com/ros2/ros2) | Common base for robot software, with messages, drivers and many packages. This repository only links the parts together. Follow its documentation to install Much to learn | Framework | unknown | 2026-12 |
 
 <a id="search"></a>
 
