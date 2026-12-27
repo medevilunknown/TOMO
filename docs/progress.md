@@ -24,6 +24,7 @@ Last updated on 2026-12-27. This page lists only what exists and what was actual
 |---|---|
 | All tests, macOS on Apple M2, Python 3.12 with extra packages | Passed |
 | All tests that need no packages, macOS, Python 3.9.6 | Passed |
+| GitHub Actions: Linux and Windows with Python 3.9 and 3.14, macOS with 3.14 | Passed |
 | Installed package in a clean Python 3.9 environment | Search, doctor and explorer export work |
 | Official MCP Python SDK 2.4.1 as the client | Connects with the old and new handshake |
 | Live `refresh` | 531 projects and models read, no differences. The GitHub request went through the `gh` program |
@@ -36,7 +37,6 @@ Last updated on 2026-12-27. This page lists only what exists and what was actual
 
 ## Not checked
 
-- Linux and Windows. The CI workflow covers both, but it has not run yet
 - Codex, Cursor, VS Code and Claude Code connecting to the server. Only the printed settings were compared with their documentation
 - PDF files and screenshots in Scout
 - The weekly report and website workflows on GitHub

@@ -5,7 +5,6 @@ What works today is in [docs/progress.md](docs/progress.md). Nothing on this pag
 ## Next
 
 - Choose a license
-- Run the tests on Linux and Windows through GitHub Actions
 - Publish the explorer as a website
 - Turn more entries from "unverified" into "source-verified" or "tested"
 - Fix the [known search misses](docs/search.md) with phrases from real users
