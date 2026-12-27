@@ -1,25 +1,20 @@
-import sys,json,tempfile
+"""Run every test: python3 tests.py. Parts run at the same time and need no packages; more tests run with '.[dev]'."""
+import re
+import subprocess
+import sys
 from pathlib import Path
-sys.dont_write_bytecode=True
-sys.path.insert(0,str(Path(__file__).parent/'skills/tomo'))
-import tomo
-rows=json.loads((tomo.base/'catalog.json').read_text())
-assert len(rows)==len(set(r['term'] for r in rows))==65
-assert all('[brief]' in r['prompt'] and r['reference'].startswith('https://') for r in rows)
-assert len(json.loads((tomo.base/'harnesses.json').read_text()))==8
-for q,t in [('hits feel weak','Combat game feel'),('flaky tests','Test suite triage'),('10x performance','Runtime profiling'),('macbook m2','MacBook Air M2 coding'),('legacy code','Version-aware coding'),('mend syntax','Emerging language support'),('feet sliding','Foot planting'),('pair phisal','Foot planting'),('background stretches','Dolly zoom'),('plastic face','Skin microtexture'),('supabase rls','Pre-release review'),('button bounce','Spring interaction'),('hf datasets','Dataset discovery'),('agent harness','Agent harness')]:
-    assert tomo.search(q)[0]['term']==t,q
-assert not tomo.search('xyz999')
-with tempfile.TemporaryDirectory() as d:
-    tomo.base=Path(d)
-    assert (Path(tomo.draft('shot-review'))/'SKILL.md').exists()
-    for n in ['shot-review','../outside','a--b']:
-        try: tomo.draft(n)
-        except (FileExistsError,ValueError): continue
-        raise AssertionError(n)
-print('Catalog, routing, no-match and draft checks passed')
-tomo.base=Path(__file__).parent/'skills/tomo'
-repos=json.loads((tomo.base/'repos.json').read_text())
-assert len(repos)==len(set(r['reference'] for r in repos))
-assert tomo.search('3D browser','repos')[0]['term']=='mrdoob/three.js'
-assert all(r['reference'] in Path('README.md').read_text() for r in repos)
+
+ROOT = Path(__file__).resolve().parent
+names = [p.stem for p in sorted((ROOT / "tests").glob("test_*.py")) if p.stem != "test_cli"]
+names += ["test_cli." + c for c in re.findall(r"^class (\w+)", (ROOT / "tests" / "test_cli.py").read_text(encoding="utf8"), re.M)]  # the slow part, split
+parts = {n: subprocess.Popen([sys.executable, "-m", "unittest", "tests." + n], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf8", errors="replace")
+         for n in names}
+failed = []
+for name, process in parts.items():
+    out = process.communicate()[0]
+    print("%-24s %s" % (name, " ".join(out.strip().splitlines()[-3:]).replace("-" * 70, "").strip()))
+    if process.returncode:
+        failed.append(name)
+        print(out)
+print("Failed: " + ", ".join(failed) if failed else "All parts passed")
+sys.exit(bool(failed))
