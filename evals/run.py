@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from tomo.engine import Index, brief, estimate_tokens  # noqa: E402
 
+SETS = ("required", "multilingual", "held_out", "goals", "goals_held_out", "goals_independent")
 FOLDER = ROOT / "skills" / "tomo" / "index"
 
 
@@ -33,8 +34,8 @@ def run():
     start = time.perf_counter()
     index = Index.load(FOLDER)
     load = time.perf_counter() - start
-    unknown = sorted({i for s in ("required", "multilingual", "held_out") for _, good in data[s] for i in good if i not in index.resources})
-    out = {s: score(index, data[s]) for s in ("required", "multilingual", "held_out")}
+    unknown = sorted({i for s in SETS for _, good in data[s] for i in good if i not in index.resources})
+    out = {s: score(index, data[s]) for s in SETS}
     queries = [q for s in out for q, _ in data[s]]
     times = []
     for _ in range(5):
@@ -43,7 +44,8 @@ def run():
             index.search(q)
             times.append((time.perf_counter() - t) * 1000)
     times.sort()
-    out.update(false_answers=[q for q in data["nothing"] if index.search(q)], entries=len(index.resources), index_bytes=sum(p.stat().st_size for p in FOLDER.iterdir()),
+    out.update(off_topic=len(data["off_topic"]), off_topic_answered=[q for q in data["off_topic"] if any(h["confidence"] != "weak" for h in index.search(q))],
+               false_answers=[q for q in data["nothing"] if index.search(q)], entries=len(index.resources), index_bytes=sum(p.stat().st_size for p in FOLDER.iterdir()),
                load_ms=round(load * 1000, 1), median_ms=round(times[len(times) // 2], 2), p95_ms=round(times[int(len(times) * .95)], 2), labels_not_in_registry=unknown)
     return out
 
@@ -53,11 +55,12 @@ if __name__ == "__main__":
     if "--json" in sys.argv:
         print(json.dumps(result, indent=1, ensure_ascii=False))
     else:
-        for s in ("required", "multilingual", "held_out"):
+        for s in SETS:
             r = result[s]
-            print("%-13s %2d queries  top result useful %.0f%%  useful in first five %.0f%%  MRR %.2f  about %d tokens" % (s, r["queries"], 100 * r["top_1"], 100 * r["success_at_5"], r["mrr"], r["tokens_per_answer"]))
+            print("%-17s %2d queries  top result useful %.0f%%  useful in first five %.0f%%  MRR %.2f  about %d tokens" % (s, r["queries"], 100 * r["top_1"], 100 * r["success_at_5"], r["mrr"], r["tokens_per_answer"]))
             for m in r["missed"]:
-                print("              missed: %s -> %s" % (m["query"], ", ".join(m["got"]) or "nothing"))
+                print("                  missed: %s -> %s" % (m["query"], ", ".join(m["got"]) or "nothing"))
         print("%(entries)d entries, load %(load_ms)s ms, median search %(median_ms)s ms, 95th percentile %(p95_ms)s ms, answers to nonsense: %(false_answers)s" % result)
+        print("%d of %d off-topic questions got an answer that looks useful: %s" % (len(result["off_topic_answered"]), result["off_topic"], ", ".join(result["off_topic_answered"]) or "none"))
         if result["labels_not_in_registry"]:
             print("Labels that do not exist:", ", ".join(result["labels_not_in_registry"]))

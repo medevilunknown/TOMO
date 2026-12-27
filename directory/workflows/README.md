@@ -4,14 +4,103 @@
 
 [All sections](../README.md)
 
+- [API and backend](#workflow-api-service): Give apps and other programs safe access to data.
+- [Booking site](#workflow-booking-site): Let people choose a free time, confirm it and remind them.
+- [Chat app](#workflow-chat-app): Let people send each other messages that arrive at once.
 - [Cinematic website](#workflow-cinematic-website): Build a landing page with a story, 3D and motion that stays fast and usable.
+- [Content website](#workflow-content-website): Publish pages, photos and articles that the owner can edit.
+- [Automatic data collector](#workflow-data-collector): Fetch data on a schedule, notice changes and tell someone.
+- [Data dashboard](#workflow-data-dashboard): Show the numbers that matter on one page and keep them fresh.
+- [Demand forecast](#workflow-demand-forecast): Estimate future sales, visitors or stock and know how wrong it can be.
 - [Assistant for your documents](#workflow-document-assistant): Build an assistant that answers from your own files with sources.
 - [Improve an existing codebase](#workflow-improve-codebase): Understand first, then fix what matters with tests in place.
 - [Launch an app](#workflow-launch-an-app): Prepare, release and watch a public launch.
+- [Learning app](#workflow-learning-app): Teach with short lessons, practice and progress.
 - [Local AI from zero](#workflow-local-ai-from-zero): Choose, install and test a local model that fits your computer.
+- [Mobile app](#workflow-mobile-app): Build one app for iPhone and Android, from first screen to the stores.
 - [Multiplayer mobile game](#workflow-multiplayer-mobile-game): Go from core loop to a tested online build for phones.
+- [App that works offline](#workflow-offline-app): Keep working without a network and join changes later.
+- [Online store](#workflow-online-store): Sell products with a cart, payment, orders and stock.
+- [Photo recognition app](#workflow-photo-recognition-app): Say what is in a photo, such as a plant, animal, product or defect.
 - [AI product commercial](#workflow-product-commercial): Make a cinematic product commercial from message to final cut.
 - [Short vertical video](#workflow-short-video): Plan, cut and caption a video for Reels, Shorts or TikTok.
+- [Smart device with sensors](#workflow-smart-device): Measure something in the real world and react to it.
+- [Subscription web app](#workflow-subscription-app): Build an online service with accounts, plans and monthly payment.
+- [Voice assistant](#workflow-voice-assistant): Listen, understand and answer by voice.
+
+<a id="workflow-api-service"></a>
+
+### API and backend
+
+Give apps and other programs safe access to data.
+
+**Use when**
+
+- A mobile app, website or partner needs data and actions from a server
+
+**Stages**
+
+1. **Contract**: Write the requests, answers and errors first
+2. **Build**: Use a framework that the team knows Use: [FastAPI](../projects/development.md#project-fastapi), [fastify](../projects/development.md#project-fastify), [nest](../projects/development.md#project-nest).
+3. **Check input**: Refuse wrong data at the door Use: [Pydantic](../projects/development.md#project-pydantic), [Zod](../projects/development.md#project-zod).
+4. **Access**: Check the user and the object on each request *Check:* One user cannot read the data of another Use: [Password and session handling](../techniques/security.md#security-practice-password-and-session-handling), [Object-level authorization](../techniques/security.md#security-practice-object-level-authorization).
+5. **Limits**: Add rate limits, pages and safe repeats Use: [Rate limiting](../terminology/development.md#term-rate-limiting), [Idempotency](../techniques/development.md#development-reliability-idempotency).
+6. **Test**: Test errors and load, not only the good case Use: [k6](../projects/development.md#project-k6), [pytest](../projects/development.md#project-pytest).
+7. **Run**: Record errors and practice a restore Use: [opentelemetry-collector](../projects/development.md#project-opentelemetry-collector), [sentry](../projects/development.md#project-sentry), [Backup and restore](../techniques/security.md#security-practice-backup-and-restore).
+
+**Done when**
+
+- Another person can use it from the documentation alone
+
+<sub>`workflow.api-service` · Unverified</sub>
+
+<a id="workflow-booking-site"></a>
+
+### Booking site
+
+Let people choose a free time, confirm it and remind them.
+
+**Use when**
+
+- A clinic, salon, restaurant, teacher or rental takes appointments or reservations
+
+**Stages**
+
+1. **Ready-made first**: Check whether a ready scheduling tool is enough before you build *Check:* You can name what the ready tool lacks Use: [Cal.diy](../projects/business.md#project-cal-diy).
+2. **Times**: Store opening hours, length, breaks and time zone Use: [PostgreSQL](../projects/development.md#project-postgres).
+3. **Reserve**: Let the database refuse overlapping times *Check:* Two requests for one time at the same moment give one booking Use: [PostgreSQL](../projects/development.md#project-postgres), [Idempotency](../techniques/development.md#development-reliability-idempotency).
+4. **Remind**: Send a confirmation and a reminder by email or SMS *Check:* A changed or cancelled booking gets no old reminder Use: [Nodemailer](../projects/development.md#project-nodemailer), [Novu](../projects/development.md#project-novu), [BullMQ](../projects/development.md#project-bullmq).
+5. **Protect**: Store little personal data and limit who can read it *Check:* One customer cannot open the booking of another Use: [Object-level authorization](../techniques/security.md#security-practice-object-level-authorization), [Backup and restore](../techniques/security.md#security-practice-backup-and-restore).
+
+**Done when**
+
+- Two people cannot take the same time, and a reminder arrives at the right hour
+
+<sub>`workflow.booking-site` · Unverified</sub>
+
+<a id="workflow-chat-app"></a>
+
+### Chat app
+
+Let people send each other messages that arrive at once.
+
+**Use when**
+
+- A club, team, class or community needs its own messages
+
+**Stages**
+
+1. **Ready-made first**: Check whether an existing messenger is enough
+2. **Messages**: Store messages before you send them on *Check:* No message is lost when the server restarts Use: [PostgreSQL](../projects/development.md#project-postgres).
+3. **Live**: Deliver messages over an open connection *Check:* A phone that was offline gets the missed ones Use: [Socket.IO](../projects/development.md#project-socket-io), [Centrifugo](../projects/development.md#project-centrifugo).
+4. **Notify**: Send a notification when the app is closed Use: [web-push](../projects/development.md#project-web-push), [Novu](../projects/development.md#project-novu).
+5. **Safety**: Add block, report, delete and rate limits *Check:* Only members can read a group Use: [Rate limiting](../terminology/development.md#term-rate-limiting), [Object-level authorization](../techniques/security.md#security-practice-object-level-authorization).
+
+**Done when**
+
+- Messages arrive once, in order, also after a lost connection
+
+<sub>`workflow.chat-app` · Unverified</sub>
 
 <a id="workflow-cinematic-website"></a>
 
@@ -33,6 +122,105 @@ Build a landing page with a story, 3D and motion that stays fast and usable.
 - The page is complete without scripts, fast on a phone and usable by keyboard
 
 <sub>`workflow.cinematic-website` · Unverified</sub>
+
+<a id="workflow-content-website"></a>
+
+### Content website
+
+Publish pages, photos and articles that the owner can edit.
+
+**Use when**
+
+- A person or small business wants to show work, news or contact details
+
+**Stages**
+
+1. **Content**: Collect texts, photos and the one action a visitor should take Use: [Positioning statement](../techniques/marketing.md#marketing-launch-positioning-statement).
+2. **Look**: Choose type, color and one signature idea Use: [Distinctive visual direction](../techniques/design.md#design-systems-distinctive-visual-direction).
+3. **Build**: Make a mostly static site *Check:* It works without JavaScript Use: [astro](../projects/development.md#project-astro).
+4. **Edit**: Add an editor that fits the owner Use: [Decap CMS](../projects/development.md#project-decap-cms), [Ghost](../projects/development.md#project-ghost), [Payload](../projects/development.md#project-payload-cms).
+5. **Images**: Resize photos and write alternative text Use: [sharp](../projects/development.md#project-sharp), [Alternative text](../terminology/design.md#term-alternative-text).
+6. **Check**: Test speed, contrast and search preview Use: [lighthouse](../projects/development.md#project-lighthouse), [axe-core](../projects/development.md#project-axe-core).
+
+**Done when**
+
+- The owner can change a page alone, and the site is quick on a phone
+
+<sub>`workflow.content-website` · Unverified</sub>
+
+<a id="workflow-data-collector"></a>
+
+### Automatic data collector
+
+Fetch data on a schedule, notice changes and tell someone.
+
+**Use when**
+
+- Prices, news, stock or public data must be collected again and again
+
+**Stages**
+
+1. **Allowed**: Look for an official feed or API and read the terms *Check:* You may collect this data Use: [Permitted web extraction](../techniques/data-research.md#data-research-extraction-permitted-web-extraction), [public-apis](../projects/development.md#project-public-apis).
+2. **Fetch**: Read slowly, save the original and set limits Use: [scrapy](../projects/data-research.md#project-scrapy), [trafilatura](../projects/data-research.md#project-trafilatura), [Retry with backoff](../techniques/development.md#development-reliability-retry-with-backoff).
+3. **Store**: Keep each value with its time and source Use: [PostgreSQL](../projects/development.md#project-postgres), [duckdb](../projects/development.md#project-duckdb).
+4. **Compare**: Find real changes and ignore small layout changes *Check:* An empty page does not count as a change
+5. **Tell**: Send one short message for each real change Use: [ntfy](../projects/development.md#project-ntfy), [Nodemailer](../projects/development.md#project-nodemailer).
+6. **Run**: Schedule it and warn when it has not run Use: [Celery](../projects/development.md#project-celery), [BullMQ](../projects/development.md#project-bullmq).
+
+**Done when**
+
+- A failed or changed source is reported and never hidden
+
+<sub>`workflow.data-collector` · Unverified</sub>
+
+<a id="workflow-data-dashboard"></a>
+
+### Data dashboard
+
+Show the numbers that matter on one page and keep them fresh.
+
+**Use when**
+
+- A team wants to see sales, costs or use at a glance
+
+**Stages**
+
+1. **Questions**: Write the three decisions that the page must help with Use: [Dashboard hierarchy](../techniques/design.md#design-layout-dashboard-hierarchy).
+2. **Data**: Bring the sources together in one database Use: [duckdb](../projects/development.md#project-duckdb), [PostgreSQL](../projects/development.md#project-postgres), [dbt](../projects/data-research.md#project-dbt).
+3. **Check**: Compare totals with the original system *Check:* A missing or late source is visible Use: [great_expectations](../projects/data-research.md#project-great-expectations).
+4. **Show**: Choose a simple chart for each question Use: [Chart choice](../techniques/data-research.md#data-research-visualization-chart-choice), [streamlit](../projects/data-research.md#project-streamlit), [echarts](../projects/data-research.md#project-echarts), [recharts](../projects/data-research.md#project-recharts).
+5. **Refresh**: Update on a schedule and limit who may see it Use: [dagster](../projects/data-research.md#project-dagster), [Object-level authorization](../techniques/security.md#security-practice-object-level-authorization).
+
+**Done when**
+
+- Each number matches its source, and the page shows its last update
+
+<sub>`workflow.data-dashboard` · Unverified</sub>
+
+<a id="workflow-demand-forecast"></a>
+
+### Demand forecast
+
+Estimate future sales, visitors or stock and know how wrong it can be.
+
+**Use when**
+
+- A shop, kitchen or team must plan stock, staff or money ahead
+
+**Stages**
+
+1. **Decision**: Write what will be ordered or planned with it *Check:* You know which mistake costs more: too much or too little
+2. **Data**: Collect past values, holidays, prices and days without stock Use: [pandas](../projects/data-research.md#project-pandas), [polars](../projects/data-research.md#project-polars).
+3. **Simple guess**: Repeat the same week of last year as a baseline
+4. **Forecast**: Try a few classic methods first Use: [StatsForecast](../projects/data-research.md#project-statsforecast), [Darts](../projects/data-research.md#project-darts).
+5. **Test**: Predict past months that the method has not seen *Check:* It is better than the simple guess Use: [Group leakage](../techniques/data-research.md#data-research-data-science-group-leakage).
+6. **Use**: Show a range and compare it with reality each month Use: [Data drift](../terminology/data-research.md#term-data-drift).
+
+**Done when**
+
+- It beats a simple guess on past data, and people see the range
+
+<sub>`workflow.demand-forecast` · Unverified</sub>
 
 <a id="workflow-document-assistant"></a>
 
@@ -97,6 +285,31 @@ Prepare, release and watch a public launch.
 
 <sub>`workflow.launch-an-app` · Unverified</sub>
 
+<a id="workflow-learning-app"></a>
+
+### Learning app
+
+Teach with short lessons, practice and progress.
+
+**Use when**
+
+- A teacher, school or company wants lessons, quizzes or daily practice
+
+**Stages**
+
+1. **Goal**: Write what a learner can do afterwards *Check:* It can be tested
+2. **Practice**: Ask before you explain, and repeat over days Use: [Retrieval practice](../techniques/education.md#education-learning-retrieval-practice), [Spaced repetition](../terminology/education.md#term-spaced-repetition), [Practice set](../prompts/education.md#prompt-education-practice-set).
+3. **Lessons**: Make short lessons with captions and text Use: [Decap CMS](../projects/development.md#project-decap-cms), [Payload](../projects/development.md#project-payload-cms).
+4. **Build**: Save progress and work well on phones Use: [Next.js](../projects/development.md#project-next-js), [supabase](../projects/development.md#project-supabase).
+5. **Review**: Have a teacher check content and wrong answers Use: [Accessibility review](../skills/README.md#skill-accessibility-review).
+6. **Children**: Follow the stricter privacy rules for young learners *Check:* Someone who knows the local rules has checked it
+
+**Done when**
+
+- Learners remember more after a week, not only right after the lesson
+
+<sub>`workflow.learning-app` · Unverified</sub>
+
 <a id="workflow-local-ai-from-zero"></a>
 
 ### Local AI from zero
@@ -116,6 +329,31 @@ Choose, install and test a local model that fits your computer.
 - The chosen model answers your five questions well enough without a connection
 
 <sub>`workflow.local-ai-from-zero` · Unverified</sub>
+
+<a id="workflow-mobile-app"></a>
+
+### Mobile app
+
+Build one app for iPhone and Android, from first screen to the stores.
+
+**Use when**
+
+- One team wants an app on both kinds of phone
+
+**Stages**
+
+1. **Need**: Check whether a website is enough *Check:* You can name a feature that needs an app
+2. **Choose**: Pick one framework that fits what the team knows Use: [Flutter](../projects/development.md#project-flutter), [expo](../projects/development.md#project-expo), [React Native](../projects/development.md#project-react-native).
+3. **Screens**: Draw and build the main journey first Use: [Empty states](../techniques/design.md#design-states-empty-states), [Loading states](../techniques/design.md#design-states-loading-states).
+4. **Server**: Add login and data only when needed Use: [supabase](../projects/development.md#project-supabase), [pocketbase](../projects/development.md#project-pocketbase), [API and backend](README.md#workflow-api-service).
+5. **Test**: Try real devices, large text and no network Use: [Accessibility review](../skills/README.md#skill-accessibility-review).
+6. **Publish**: Prepare store texts, privacy answers and signing *Check:* A test group has used the store build Use: [fastlane](../projects/development.md#project-fastlane), [Secret management](../techniques/security.md#security-practice-secret-management).
+
+**Done when**
+
+- The app works on a cheap old phone with a slow network
+
+<sub>`workflow.mobile-app` · Unverified</sub>
 
 <a id="workflow-multiplayer-mobile-game"></a>
 
@@ -138,6 +376,80 @@ Go from core loop to a tested online build for phones.
 - Two phones can finish a match on a poor connection within the frame budget
 
 <sub>`workflow.multiplayer-mobile-game` · Unverified</sub>
+
+<a id="workflow-offline-app"></a>
+
+### App that works offline
+
+Keep working without a network and join changes later.
+
+**Use when**
+
+- People use the app on a train, in the field or with bad reception
+
+**Stages**
+
+1. **Rules**: Decide what happens when two devices change the same thing *Check:* A person can explain the rule
+2. **Local first**: Save on the device first and show it at once Use: [Optimistic update](../terminology/design.md#term-optimistic-update).
+3. **Sync**: Send changes in order and join them *Check:* Sending twice changes nothing Use: [Yjs](../projects/development.md#project-yjs), [Idempotency](../techniques/development.md#development-reliability-idempotency).
+4. **Show**: Show what is saved, waiting or failed Use: [Loading states](../techniques/design.md#design-states-loading-states).
+5. **Test**: Cut the network in the middle of each step *Check:* Closing the app does not lose work Use: [Playwright](../projects/development.md#project-playwright).
+
+**Done when**
+
+- Two devices change the same item offline, and no work is lost
+
+<sub>`workflow.offline-app` · Unverified</sub>
+
+<a id="workflow-online-store"></a>
+
+### Online store
+
+Sell products with a cart, payment, orders and stock.
+
+**Use when**
+
+- A maker, bakery or brand wants to sell from its own website
+
+**Stages**
+
+1. **Ready-made first**: Compare a hosted shop with your own for cost and work
+2. **Products**: Set up products, stock, tax and delivery Use: [Medusa](../projects/business.md#project-medusa), [Saleor](../projects/business.md#project-saleor).
+3. **Pay**: Take payment on the page of a payment provider *Check:* Card numbers never reach your server Use: [Stripe for Node.js](../projects/business.md#project-stripe-node), [Secret management](../techniques/security.md#security-practice-secret-management).
+4. **Orders**: Mark an order as paid only from the message of the provider *Check:* The same payment message twice makes one order Use: [Idempotency](../techniques/development.md#development-reliability-idempotency).
+5. **Tell**: Send a receipt and delivery news Use: [Nodemailer](../projects/development.md#project-nodemailer), [React Email](../projects/development.md#project-react-email).
+6. **Rules**: Show price, returns, contact and privacy as local law asks *Check:* Someone who knows local rules has checked it
+
+**Done when**
+
+- A test order goes from product page to paid order and refund
+
+<sub>`workflow.online-store` · Unverified</sub>
+
+<a id="workflow-photo-recognition-app"></a>
+
+### Photo recognition app
+
+Say what is in a photo, such as a plant, animal, product or defect.
+
+**Use when**
+
+- An app must identify plants, animals, food, parts or damage with the camera
+
+**Stages**
+
+1. **Goal**: List what it must recognize and what a mistake costs
+2. **Try ready models**: Test a general vision model on 50 of your own photos *Check:* You know the share of right answers Use: [Qwen3-VL-8B-Instruct](../models/README.md#model-qwen3-vl-8b-instruct), [Florence-2-large](../models/README.md#model-florence-2-large).
+3. **Collect**: Gather and label photos taken like those of real users *Check:* You may use the photos Use: [label-studio](../projects/data-research.md#project-label-studio).
+4. **Train**: Train a small model only when the ready one is not enough *Check:* It is tested on photos from other places and people Use: [ultralytics](../projects/data-research.md#project-ultralytics), [pytorch](../projects/data-research.md#project-pytorch).
+5. **App**: Take the photo, show the best guesses and how sure they are Use: [expo](../projects/development.md#project-expo), [Flutter](../projects/development.md#project-flutter), [onnxruntime](../projects/data-research.md#project-onnxruntime).
+6. **Limits**: Warn where a mistake is dangerous, such as mushrooms, medicine or allergies *Check:* It never says that something is safe to eat
+
+**Done when**
+
+- Results on new photos are measured, and unsure cases say so
+
+<sub>`workflow.photo-recognition-app` · Unverified</sub>
 
 <a id="workflow-product-commercial"></a>
 
@@ -180,4 +492,79 @@ Plan, cut and caption a video for Reels, Shorts or TikTok.
 - The point is clear without sound and the promise of the opening is kept
 
 <sub>`workflow.short-video` · Unverified</sub>
+
+<a id="workflow-smart-device"></a>
+
+### Smart device with sensors
+
+Measure something in the real world and react to it.
+
+**Use when**
+
+- A greenhouse, room, garden or machine should be watched or controlled
+
+**Stages**
+
+1. **Safety**: Keep mains power, heat and water apart from the electronics *Check:* An expert has checked anything on mains power
+2. **Parts**: Choose a board, a sensor and a power supply Use: [Arduino core for ESP32](../projects/development.md#project-arduino-esp32), [MicroPython](../projects/development.md#project-micropython).
+3. **Read**: Read the sensor and remove noise *Check:* Values match a second instrument Use: [Sensor smoothing](../techniques/development.md#development-embedded-sensor-smoothing).
+4. **React**: Set limits, a longest running time and a manual stop *Check:* A broken sensor cannot keep a pump running Use: [ESPHome](../projects/development.md#project-esphome).
+5. **Send**: Send values and warnings Use: [Eclipse Mosquitto](../projects/development.md#project-mosquitto), [Home Assistant](../projects/development.md#project-home-assistant), [ntfy](../projects/development.md#project-ntfy).
+6. **Run**: Test it for a week before you rely on it
+
+**Done when**
+
+- It fails safely without power, network or a working sensor
+
+<sub>`workflow.smart-device` · Unverified</sub>
+
+<a id="workflow-subscription-app"></a>
+
+### Subscription web app
+
+Build an online service with accounts, plans and monthly payment.
+
+**Use when**
+
+- Users sign up, log in and pay monthly or yearly for a service
+
+**Stages**
+
+1. **Core**: Build the one thing that people pay for *Check:* Someone outside the team can use it alone Use: [Next.js](../projects/development.md#project-next-js), [django](../projects/development.md#project-django).
+2. **Accounts**: Use a proven login system Use: [better-auth](../projects/development.md#project-better-auth), [keycloak](../projects/development.md#project-keycloak), [Password and session handling](../techniques/security.md#security-practice-password-and-session-handling).
+3. **Data**: Keep the data of each customer apart *Check:* A test with two customers cannot mix data Use: [PostgreSQL](../projects/development.md#project-postgres), [Object-level authorization](../techniques/security.md#security-practice-object-level-authorization).
+4. **Pay**: Add plans, trial, failed payment and cancelling *Check:* Access follows the payment state Use: [Stripe for Node.js](../projects/business.md#project-stripe-node), [Lago](../projects/business.md#project-lago), [Idempotency](../techniques/development.md#development-reliability-idempotency).
+5. **Watch**: Record errors and a few product numbers Use: [sentry](../projects/development.md#project-sentry), [posthog](../projects/business.md#project-posthog), [umami](../projects/business.md#project-umami).
+6. **Launch**: Test backup, support and rollback Use: [Launch an app](README.md#workflow-launch-an-app), [Backup and restore](../techniques/security.md#security-practice-backup-and-restore).
+
+**Done when**
+
+- A new user can sign up, pay, use, cancel and delete the account
+
+<sub>`workflow.subscription-app` · Unverified</sub>
+
+<a id="workflow-voice-assistant"></a>
+
+### Voice assistant
+
+Listen, understand and answer by voice.
+
+**Use when**
+
+- Someone wants to use a program by speaking, also without a screen
+
+**Stages**
+
+1. **Tasks**: Choose three things it must do well *Check:* Each has a clear right answer
+2. **Listen**: Turn speech into text Use: [whisper.cpp](../projects/creative.md#project-whisper-cpp), [faster-whisper](../projects/creative.md#project-faster-whisper).
+3. **Think**: Answer with a language model and a few safe tools *Check:* It asks before it sends, buys or deletes Use: [Ollama](../projects/ai-agents.md#project-ollama), [Human approval gate](../techniques/ai-agents.md#ai-agents-agents-human-approval-gate).
+4. **Speak**: Read the answer aloud Use: [piper1-gpl](../projects/creative.md#project-piper1-gpl), [kokoro](../projects/creative.md#project-kokoro).
+5. **Live**: Connect it for calls or phones only when needed *Check:* The pause before an answer feels natural Use: [LiveKit](../projects/development.md#project-livekit).
+6. **Privacy**: Say when it listens and how long recordings stay
+
+**Done when**
+
+- It works with real voices and background noise, and can be interrupted
+
+<sub>`workflow.voice-assistant` · Unverified</sub>
 

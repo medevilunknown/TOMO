@@ -87,6 +87,7 @@ def main():
         out = search(a.value, "repos" if a.command == "repos" else "catalog", a.limit, a.budget)
     elif a.command == "plan":
         out = {g: [{"id": h["id"], "name": h["name"], "summary": h["summary"]} for h in hits] for g, hits in index().plan(a.value).items()}
+        out = out or {"note": "TOMO has no good match for this goal. Search for its parts, or answer from your own knowledge and say so."}
     elif a.command == "get":
         out = index().resources.get(a.value)
         if not out:

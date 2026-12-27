@@ -344,3 +344,707 @@
   done_when:
     - The point is clear without sound and the promise of the opening is kept
   verification_status: unverified
+
+- id: workflow.booking-site
+  type: workflow
+  name: Booking site
+  summary: Let people choose a free time, confirm it and remind them.
+  category: development
+  subcategory: workflow
+  aliases:
+    - booking site
+    - appointment booking
+    - online booking
+    - reserve a table or room
+    - let customers choose a time
+    - calendar for appointments
+  use_when:
+    - A clinic, salon, restaurant, teacher or rental takes appointments or reservations
+  stages:
+    - name: Ready-made first
+      do: Check whether a ready scheduling tool is enough before you build
+      check: You can name what the ready tool lacks
+      use:
+        - project.cal-diy
+    - name: Times
+      do: Store opening hours, length, breaks and time zone
+      use:
+        - project.postgres
+    - name: Reserve
+      do: Let the database refuse overlapping times
+      check: Two requests for one time at the same moment give one booking
+      use:
+        - project.postgres
+        - development.reliability.idempotency
+    - name: Remind
+      do: Send a confirmation and a reminder by email or SMS
+      check: A changed or cancelled booking gets no old reminder
+      use:
+        - project.nodemailer
+        - project.novu
+        - project.bullmq
+    - name: Protect
+      do: Store little personal data and limit who can read it
+      check: One customer cannot open the booking of another
+      use:
+        - security.practice.object-level-authorization
+        - security.practice.backup-and-restore
+  done_when:
+    - Two people cannot take the same time, and a reminder arrives at the right hour
+  verification_status: unverified
+
+- id: workflow.online-store
+  type: workflow
+  name: Online store
+  summary: Sell products with a cart, payment, orders and stock.
+  category: development
+  subcategory: workflow
+  aliases:
+    - online shop
+    - web shop
+    - sell products online
+    - sell things on my website
+    - ecommerce website
+  use_when:
+    - A maker, bakery or brand wants to sell from its own website
+  stages:
+    - name: Ready-made first
+      do: Compare a hosted shop with your own for cost and work
+    - name: Products
+      do: Set up products, stock, tax and delivery
+      use:
+        - project.medusa
+        - project.saleor
+    - name: Pay
+      do: Take payment on the page of a payment provider
+      check: Card numbers never reach your server
+      use:
+        - project.stripe-node
+        - security.practice.secret-management
+    - name: Orders
+      do: Mark an order as paid only from the message of the provider
+      check: The same payment message twice makes one order
+      use:
+        - development.reliability.idempotency
+    - name: Tell
+      do: Send a receipt and delivery news
+      use:
+        - project.nodemailer
+        - project.react-email
+    - name: Rules
+      do: Show price, returns, contact and privacy as local law asks
+      check: Someone who knows local rules has checked it
+  done_when:
+    - A test order goes from product page to paid order and refund
+  verification_status: unverified
+
+- id: workflow.photo-recognition-app
+  type: workflow
+  name: Photo recognition app
+  summary: Say what is in a photo, such as a plant, animal, product or defect.
+  category: development
+  subcategory: workflow
+  aliases:
+    - identify something from a photo
+    - recognize objects in a picture
+    - image recognition app
+    - what is in this picture
+    - camera app that recognizes things
+  use_when:
+    - An app must identify plants, animals, food, parts or damage with the camera
+  stages:
+    - name: Goal
+      do: List what it must recognize and what a mistake costs
+    - name: Try ready models
+      do: Test a general vision model on 50 of your own photos
+      check: You know the share of right answers
+      use:
+        - model.qwen3-vl-8b-instruct
+        - model.florence-2-large
+    - name: Collect
+      do: Gather and label photos taken like those of real users
+      check: You may use the photos
+      use:
+        - project.label-studio
+    - name: Train
+      do: Train a small model only when the ready one is not enough
+      check: It is tested on photos from other places and people
+      use:
+        - project.ultralytics
+        - project.pytorch
+    - name: App
+      do: Take the photo, show the best guesses and how sure they are
+      use:
+        - project.expo
+        - project.flutter
+        - project.onnxruntime
+    - name: Limits
+      do: Warn where a mistake is dangerous, such as mushrooms, medicine or allergies
+      check: It never says that something is safe to eat
+  done_when:
+    - Results on new photos are measured, and unsure cases say so
+  verification_status: unverified
+
+- id: workflow.data-dashboard
+  type: workflow
+  name: Data dashboard
+  summary: Show the numbers that matter on one page and keep them fresh.
+  category: data-research
+  subcategory: workflow
+  aliases:
+    - dashboard
+    - page with company numbers
+    - charts on one screen
+    - kpi overview
+    - sales report page
+  use_when:
+    - A team wants to see sales, costs or use at a glance
+  stages:
+    - name: Questions
+      do: Write the three decisions that the page must help with
+      use:
+        - design.layout.dashboard-hierarchy
+    - name: Data
+      do: Bring the sources together in one database
+      use:
+        - project.duckdb
+        - project.postgres
+        - project.dbt
+    - name: Check
+      do: Compare totals with the original system
+      check: A missing or late source is visible
+      use:
+        - project.great-expectations
+    - name: Show
+      do: Choose a simple chart for each question
+      use:
+        - data-research.visualization.chart-choice
+        - project.streamlit
+        - project.echarts
+        - project.recharts
+    - name: Refresh
+      do: Update on a schedule and limit who may see it
+      use:
+        - project.dagster
+        - security.practice.object-level-authorization
+  done_when:
+    - Each number matches its source, and the page shows its last update
+  verification_status: unverified
+
+- id: workflow.subscription-app
+  type: workflow
+  name: Subscription web app
+  summary: Build an online service with accounts, plans and monthly payment.
+  category: development
+  subcategory: workflow
+  aliases:
+    - saas
+    - subscription app
+    - online service with paid plans
+    - people pay every month
+    - free and paid plans
+    - membership site
+  use_when:
+    - Users sign up, log in and pay monthly or yearly for a service
+  stages:
+    - name: Core
+      do: Build the one thing that people pay for
+      check: Someone outside the team can use it alone
+      use:
+        - project.next-js
+        - project.django
+    - name: Accounts
+      do: Use a proven login system
+      use:
+        - project.better-auth
+        - project.keycloak
+        - security.practice.password-and-session-handling
+    - name: Data
+      do: Keep the data of each customer apart
+      check: A test with two customers cannot mix data
+      use:
+        - project.postgres
+        - security.practice.object-level-authorization
+    - name: Pay
+      do: Add plans, trial, failed payment and cancelling
+      check: Access follows the payment state
+      use:
+        - project.stripe-node
+        - project.lago
+        - development.reliability.idempotency
+    - name: Watch
+      do: Record errors and a few product numbers
+      use:
+        - project.sentry
+        - project.posthog
+        - project.umami
+    - name: Launch
+      do: Test backup, support and rollback
+      use:
+        - workflow.launch-an-app
+        - security.practice.backup-and-restore
+  done_when:
+    - A new user can sign up, pay, use, cancel and delete the account
+  verification_status: unverified
+
+- id: workflow.chat-app
+  type: workflow
+  name: Chat app
+  summary: Let people send each other messages that arrive at once.
+  category: development
+  subcategory: workflow
+  aliases:
+    - chat app
+    - messenger for a group
+    - members message each other
+    - live chat between people
+    - group chat
+  use_when:
+    - A club, team, class or community needs its own messages
+  stages:
+    - name: Ready-made first
+      do: Check whether an existing messenger is enough
+    - name: Messages
+      do: Store messages before you send them on
+      check: No message is lost when the server restarts
+      use:
+        - project.postgres
+    - name: Live
+      do: Deliver messages over an open connection
+      check: A phone that was offline gets the missed ones
+      use:
+        - project.socket-io
+        - project.centrifugo
+    - name: Notify
+      do: Send a notification when the app is closed
+      use:
+        - project.web-push
+        - project.novu
+    - name: Safety
+      do: Add block, report, delete and rate limits
+      check: Only members can read a group
+      use:
+        - term.rate-limiting
+        - security.practice.object-level-authorization
+  done_when:
+    - Messages arrive once, in order, also after a lost connection
+  verification_status: unverified
+
+- id: workflow.mobile-app
+  type: workflow
+  name: Mobile app
+  summary: Build one app for iPhone and Android, from first screen to the stores.
+  category: development
+  subcategory: workflow
+  aliases:
+    - app for iphone and android
+    - make a phone app
+    - my first mobile app
+    - cross platform app
+  use_when:
+    - One team wants an app on both kinds of phone
+  stages:
+    - name: Need
+      do: Check whether a website is enough
+      check: You can name a feature that needs an app
+    - name: Choose
+      do: Pick one framework that fits what the team knows
+      use:
+        - project.flutter
+        - project.expo
+        - project.react-native
+    - name: Screens
+      do: Draw and build the main journey first
+      use:
+        - design.states.empty-states
+        - design.states.loading-states
+    - name: Server
+      do: Add login and data only when needed
+      use:
+        - project.supabase
+        - project.pocketbase
+        - workflow.api-service
+    - name: Test
+      do: Try real devices, large text and no network
+      use:
+        - skill.accessibility-review
+    - name: Publish
+      do: Prepare store texts, privacy answers and signing
+      check: A test group has used the store build
+      use:
+        - project.fastlane
+        - security.practice.secret-management
+  done_when:
+    - The app works on a cheap old phone with a slow network
+  verification_status: unverified
+
+- id: workflow.content-website
+  type: workflow
+  name: Content website
+  summary: Publish pages, photos and articles that the owner can edit.
+  category: development
+  subcategory: workflow
+  aliases:
+    - personal website
+    - portfolio website
+    - website for my work
+    - blog
+    - website for a small business
+    - simple website with photos and articles
+  use_when:
+    - A person or small business wants to show work, news or contact details
+  stages:
+    - name: Content
+      do: Collect texts, photos and the one action a visitor should take
+      use:
+        - marketing.launch.positioning-statement
+    - name: Look
+      do: Choose type, color and one signature idea
+      use:
+        - design.systems.distinctive-visual-direction
+    - name: Build
+      do: Make a mostly static site
+      check: It works without JavaScript
+      use:
+        - project.astro
+    - name: Edit
+      do: Add an editor that fits the owner
+      use:
+        - project.decap-cms
+        - project.ghost
+        - project.payload-cms
+    - name: Images
+      do: Resize photos and write alternative text
+      use:
+        - project.sharp
+        - term.alternative-text
+    - name: Check
+      do: Test speed, contrast and search preview
+      use:
+        - project.lighthouse
+        - project.axe-core
+  done_when:
+    - The owner can change a page alone, and the site is quick on a phone
+  verification_status: unverified
+
+- id: workflow.data-collector
+  type: workflow
+  name: Automatic data collector
+  summary: Fetch data on a schedule, notice changes and tell someone.
+  category: data-research
+  subcategory: workflow
+  aliases:
+    - watch a website for changes
+    - price tracker
+    - collect data every day
+    - check a website every hour
+    - tell me when a price drops
+  use_when:
+    - Prices, news, stock or public data must be collected again and again
+  stages:
+    - name: Allowed
+      do: Look for an official feed or API and read the terms
+      check: You may collect this data
+      use:
+        - data-research.extraction.permitted-web-extraction
+        - project.public-apis
+    - name: Fetch
+      do: Read slowly, save the original and set limits
+      use:
+        - project.scrapy
+        - project.trafilatura
+        - development.reliability.retry-with-backoff
+    - name: Store
+      do: Keep each value with its time and source
+      use:
+        - project.postgres
+        - project.duckdb
+    - name: Compare
+      do: Find real changes and ignore small layout changes
+      check: An empty page does not count as a change
+    - name: Tell
+      do: Send one short message for each real change
+      use:
+        - project.ntfy
+        - project.nodemailer
+    - name: Run
+      do: Schedule it and warn when it has not run
+      use:
+        - project.celery
+        - project.bullmq
+  done_when:
+    - A failed or changed source is reported and never hidden
+  verification_status: unverified
+
+- id: workflow.voice-assistant
+  type: workflow
+  name: Voice assistant
+  summary: Listen, understand and answer by voice.
+  category: ai-agents
+  subcategory: workflow
+  aliases:
+    - voice assistant
+    - talk to my computer
+    - app that answers by voice
+    - voice helper
+    - voice bot
+  use_when:
+    - Someone wants to use a program by speaking, also without a screen
+  stages:
+    - name: Tasks
+      do: Choose three things it must do well
+      check: Each has a clear right answer
+    - name: Listen
+      do: Turn speech into text
+      use:
+        - project.whisper-cpp
+        - project.faster-whisper
+    - name: Think
+      do: Answer with a language model and a few safe tools
+      check: It asks before it sends, buys or deletes
+      use:
+        - project.ollama
+        - ai-agents.agents.human-approval-gate
+    - name: Speak
+      do: Read the answer aloud
+      use:
+        - project.piper1-gpl
+        - project.kokoro
+    - name: Live
+      do: Connect it for calls or phones only when needed
+      check: The pause before an answer feels natural
+      use:
+        - project.livekit
+    - name: Privacy
+      do: Say when it listens and how long recordings stay
+  done_when:
+    - It works with real voices and background noise, and can be interrupted
+  verification_status: unverified
+
+- id: workflow.demand-forecast
+  type: workflow
+  name: Demand forecast
+  summary: Estimate future sales, visitors or stock and know how wrong it can be.
+  category: data-research
+  subcategory: workflow
+  aliases:
+    - predict next month
+    - how much stock to order
+    - sales prediction
+    - how many will we sell
+    - estimate future demand
+  use_when:
+    - A shop, kitchen or team must plan stock, staff or money ahead
+  stages:
+    - name: Decision
+      do: Write what will be ordered or planned with it
+      check: 'You know which mistake costs more: too much or too little'
+    - name: Data
+      do: Collect past values, holidays, prices and days without stock
+      use:
+        - project.pandas
+        - project.polars
+    - name: Simple guess
+      do: Repeat the same week of last year as a baseline
+    - name: Forecast
+      do: Try a few classic methods first
+      use:
+        - project.statsforecast
+        - project.darts
+    - name: Test
+      do: Predict past months that the method has not seen
+      check: It is better than the simple guess
+      use:
+        - data-research.data-science.group-leakage
+    - name: Use
+      do: Show a range and compare it with reality each month
+      use:
+        - term.data-drift
+  done_when:
+    - It beats a simple guess on past data, and people see the range
+  verification_status: unverified
+
+- id: workflow.smart-device
+  type: workflow
+  name: Smart device with sensors
+  summary: Measure something in the real world and react to it.
+  category: development
+  subcategory: workflow
+  aliases:
+    - measure temperature and warn me
+    - automatic plant watering
+    - sensor that sends an alert
+    - diy smart device
+    - water plants when the soil is dry
+  use_when:
+    - A greenhouse, room, garden or machine should be watched or controlled
+  stages:
+    - name: Safety
+      do: Keep mains power, heat and water apart from the electronics
+      check: An expert has checked anything on mains power
+    - name: Parts
+      do: Choose a board, a sensor and a power supply
+      use:
+        - project.arduino-esp32
+        - project.micropython
+    - name: Read
+      do: Read the sensor and remove noise
+      check: Values match a second instrument
+      use:
+        - development.embedded.sensor-smoothing
+    - name: React
+      do: Set limits, a longest running time and a manual stop
+      check: A broken sensor cannot keep a pump running
+      use:
+        - project.esphome
+    - name: Send
+      do: Send values and warnings
+      use:
+        - project.mosquitto
+        - project.home-assistant
+        - project.ntfy
+    - name: Run
+      do: Test it for a week before you rely on it
+  done_when:
+    - It fails safely without power, network or a working sensor
+  verification_status: unverified
+
+- id: workflow.api-service
+  type: workflow
+  name: API and backend
+  summary: Give apps and other programs safe access to data.
+  category: development
+  subcategory: workflow
+  aliases:
+    - api for our data
+    - backend for my app
+    - give other programs access to our data
+    - server with user accounts
+    - rest api
+  use_when:
+    - A mobile app, website or partner needs data and actions from a server
+  stages:
+    - name: Contract
+      do: Write the requests, answers and errors first
+    - name: Build
+      do: Use a framework that the team knows
+      use:
+        - project.fastapi
+        - project.fastify
+        - project.nest
+    - name: Check input
+      do: Refuse wrong data at the door
+      use:
+        - project.pydantic
+        - project.zod
+    - name: Access
+      do: Check the user and the object on each request
+      check: One user cannot read the data of another
+      use:
+        - security.practice.password-and-session-handling
+        - security.practice.object-level-authorization
+    - name: Limits
+      do: Add rate limits, pages and safe repeats
+      use:
+        - term.rate-limiting
+        - development.reliability.idempotency
+    - name: Test
+      do: Test errors and load, not only the good case
+      use:
+        - project.k6
+        - project.pytest
+    - name: Run
+      do: Record errors and practice a restore
+      use:
+        - project.opentelemetry-collector
+        - project.sentry
+        - security.practice.backup-and-restore
+  done_when:
+    - Another person can use it from the documentation alone
+  verification_status: unverified
+
+- id: workflow.offline-app
+  type: workflow
+  name: App that works offline
+  summary: Keep working without a network and join changes later.
+  category: development
+  subcategory: workflow
+  aliases:
+    - offline app
+    - works without internet
+    - offline notes app
+    - sync later when online
+    - to do list that syncs
+  use_when:
+    - People use the app on a train, in the field or with bad reception
+  stages:
+    - name: Rules
+      do: Decide what happens when two devices change the same thing
+      check: A person can explain the rule
+    - name: Local first
+      do: Save on the device first and show it at once
+      use:
+        - term.optimistic-update
+    - name: Sync
+      do: Send changes in order and join them
+      check: Sending twice changes nothing
+      use:
+        - project.yjs
+        - development.reliability.idempotency
+    - name: Show
+      do: Show what is saved, waiting or failed
+      use:
+        - design.states.loading-states
+    - name: Test
+      do: Cut the network in the middle of each step
+      check: Closing the app does not lose work
+      use:
+        - project.playwright
+  done_when:
+    - Two devices change the same item offline, and no work is lost
+  verification_status: unverified
+
+- id: workflow.learning-app
+  type: workflow
+  name: Learning app
+  summary: Teach with short lessons, practice and progress.
+  category: education
+  subcategory: workflow
+  aliases:
+    - online course website
+    - app for learning a language
+    - lessons and quizzes
+    - teach people with exercises
+    - e-learning
+  use_when:
+    - A teacher, school or company wants lessons, quizzes or daily practice
+  stages:
+    - name: Goal
+      do: Write what a learner can do afterwards
+      check: It can be tested
+    - name: Practice
+      do: Ask before you explain, and repeat over days
+      use:
+        - education.learning.retrieval-practice
+        - term.spaced-repetition
+        - prompt.education.practice-set
+    - name: Lessons
+      do: Make short lessons with captions and text
+      use:
+        - project.decap-cms
+        - project.payload-cms
+    - name: Build
+      do: Save progress and work well on phones
+      use:
+        - project.next-js
+        - project.supabase
+    - name: Review
+      do: Have a teacher check content and wrong answers
+      use:
+        - skill.accessibility-review
+    - name: Children
+      do: Follow the stricter privacy rules for young learners
+      check: Someone who knows the local rules has checked it
+  done_when:
+    - Learners remember more after a week, not only right after the lesson
+  verification_status: unverified

@@ -12,7 +12,7 @@ CASES = json.loads((ROOT / "evals" / "queries.json").read_text(encoding="utf8"))
 
 class Search(unittest.TestCase):
     def test_required_queries(self):
-        for group in ("required", "multilingual"):
+        for group in ("required", "multilingual", "goals"):
             for query, good in CASES[group]:
                 with self.subTest(query):
                     self.assertTrue(set(good) & {h["id"] for h in INDEX.search(query, limit=5)})
@@ -24,6 +24,8 @@ class Search(unittest.TestCase):
     def test_benchmark_floor(self):
         r = json.loads(subprocess.run([sys.executable, str(ROOT / "evals" / "run.py"), "--json"], capture_output=True, text=True, encoding="utf8").stdout)
         self.assertGreaterEqual(r["held_out"]["success_at_5"], 0.7)
+        self.assertGreaterEqual(r["goals_independent"]["success_at_5"], 0.75)
+        self.assertLessEqual(len(r["off_topic_answered"]), 3)
         self.assertLess(r["p95_ms"], 100)
         self.assertEqual(r["labels_not_in_registry"], [])
 
@@ -74,6 +76,23 @@ class Search(unittest.TestCase):
                 self.assertEqual(INDEX.search(q)[0]["id"], "project.postgis")
         self.assertIn("5", INDEX.parse("gpt 5")[0])
 
+    def test_weak_matches_say_so(self):
+        for q in CASES["off_topic"]:
+            with self.subTest(q):
+                self.assertNotIn("exact", {h["confidence"] for h in INDEX.search(q)})
+        self.assertNotIn("project.book-to-skill", {h["id"] for h in INDEX.search("appointment booking")})
+        self.assertEqual({h["confidence"] for h in INDEX.search("my knee hurts when I run")} - {"weak"}, set())
+
+    def test_plan_for_something_else_stays_small(self):
+        empty = [q for q in CASES["off_topic"] if not INDEX.plan(q)]
+        self.assertGreaterEqual(len(empty), 0.8 * len(CASES["off_topic"]))
+
+    def test_workflow_leads_the_plan(self):
+        plan = INDEX.plan("Build a booking site for a small dental clinic with reminders by SMS")
+        self.assertEqual([h["id"] for h in plan["approach"]], ["workflow.booking-site"])
+        self.assertIn("project.cal-diy", [h["id"] for h in plan["projects"]])
+        self.assertNotIn("term.normal-map", [h["id"] for h in plan["techniques"]])
+
     def test_fill(self):
         self.assertEqual(fill("Make {{a}} for {{ b }}", {"a": "x {{b}}"}), ("Make x {{b}} for {{ b }}", ["b"]))
 
@@ -88,14 +107,14 @@ class Search(unittest.TestCase):
 class Explorer(unittest.TestCase):
     def test_browser_search_equals_python(self):
         from tomo.explorer import constants
-        queries = [q for g in ("required", "multilingual", "held_out") for q, _ in CASES[g]] + CASES["nothing"] + ["supabase rls", "c++ library", "project.revim", "find shops within 5 km", "Stores within 2,5KM", "10 miles away", "shops near me", "gpt 5"]
-        code = "const f=require(process.argv[1]);let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const d=JSON.parse(s),t=f(d.rows,d.syn,d.c);console.log(JSON.stringify(d.q.map(q=>t.search(q,5).map(h=>h.row.id))))})"
+        queries = [q for g in ("required", "multilingual", "held_out", "goals", "goals_held_out", "goals_independent") for q, _ in CASES[g]] + CASES["nothing"] + CASES["off_topic"] + ["supabase rls", "c++ library", "project.revim", "find shops within 5 km", "Stores within 2,5KM", "10 miles away", "shops near me", "gpt 5"]
+        code = "const f=require(process.argv[1]);let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const d=JSON.parse(s),t=f(d.rows,d.syn,d.c);console.log(JSON.stringify(d.q.map(q=>t.search(q,5).map(h=>[h.row.id,h.confidence]))))})"
         data = json.dumps({"rows": list(INDEX.resources.values()), "syn": INDEX.words, "c": constants(), "q": queries})
         r = subprocess.run(["node", "-e", code, str(ROOT / "src" / "tomo" / "web" / "search.js")], input=data, capture_output=True, text=True, encoding="utf8")
         self.assertEqual(r.returncode, 0, r.stderr)
         for q, ids in zip(queries, json.loads(r.stdout)):
             with self.subTest(q):
-                self.assertEqual(ids, [h["id"] for h in INDEX.search(q, limit=5)])
+                self.assertEqual(ids, [[h["id"], h["confidence"]] for h in INDEX.search(q, limit=5)])
 
     def test_page_is_self_contained_and_escaped(self):
         from tomo.explorer import page

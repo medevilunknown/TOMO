@@ -35,7 +35,7 @@ PROMPTS
     prompt.gaming.combat-feel-pass
 ```
 
-There are <!--total-->1283<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-27<!--/-->. Every entry shows how far it has been checked.
+There are <!--total-->1298<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-27<!--/-->. Every entry shows how far it has been checked.
 
 ## Quick start
 
@@ -104,21 +104,21 @@ More about [the MCP server](docs/mcp.md).
 | [Migration guides](directory/guides/README.md): old pattern to current one | <!--n-guides-->25<!--/--> |
 | [Harnesses](directory/harnesses/README.md): plans with stop rules | <!--n-harnesses-->22<!--/--> |
 | [AI setups](directory/setups/README.md): complete working environments | <!--n-setups-->21<!--/--> |
-| [Workflows](directory/workflows/README.md) | <!--n-workflows-->8<!--/--> |
+| [Workflows](directory/workflows/README.md) | <!--n-workflows-->23<!--/--> |
 
 | By category | Entries | Start with |
 |---|---:|---|
-| Development | <!--c-development-->319<!--/--> | [Projects](directory/projects/development.md), [techniques](directory/techniques/development.md) |
-| AI and agents | <!--c-ai-agents-->328<!--/--> | [Projects](directory/projects/ai-agents.md), [techniques](directory/techniques/ai-agents.md) |
+| Development | <!--c-development-->329<!--/--> | [Projects](directory/projects/development.md), [techniques](directory/techniques/development.md) |
+| AI and agents | <!--c-ai-agents-->329<!--/--> | [Projects](directory/projects/ai-agents.md), [techniques](directory/techniques/ai-agents.md) |
 | Gaming | <!--c-gaming-->143<!--/--> | [Projects](directory/projects/gaming.md), [techniques](directory/techniques/gaming.md) |
 | Creative | <!--c-creative-->188<!--/--> | [Projects](directory/projects/creative.md), [techniques](directory/techniques/creative.md) |
 | Design | <!--c-design-->87<!--/--> | [Projects](directory/projects/design.md), [techniques](directory/techniques/design.md) |
-| Data and research | <!--c-data-research-->147<!--/--> | [Projects](directory/projects/data-research.md), [techniques](directory/techniques/data-research.md) |
+| Data and research | <!--c-data-research-->150<!--/--> | [Projects](directory/projects/data-research.md), [techniques](directory/techniques/data-research.md) |
 | Security | <!--c-security-->30<!--/--> | [Projects](directory/projects/security.md), [techniques](directory/techniques/security.md) |
 | Business | <!--c-business-->22<!--/--> | [Projects](directory/projects/business.md), [prompts](directory/prompts/business.md) |
 | Productivity | <!--c-productivity-->10<!--/--> | [Projects](directory/projects/productivity.md), [prompts](directory/prompts/productivity.md) |
 | Marketing | <!--c-marketing-->5<!--/--> | [Techniques](directory/techniques/marketing.md), [prompts](directory/prompts/marketing.md) |
-| Education | <!--c-education-->4<!--/--> | [Techniques](directory/techniques/education.md), [prompts](directory/prompts/education.md) |
+| Education | <!--c-education-->5<!--/--> | [Techniques](directory/techniques/education.md), [prompts](directory/prompts/education.md) |
 
 | If you are a | Start here |
 |---|---|

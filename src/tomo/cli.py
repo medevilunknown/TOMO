@@ -70,7 +70,7 @@ def show_hits(hits, c, empty="Nothing matches. Describe the goal or the visible 
     if not hits:
         return empty
     notes = sorted({n for h in hits for n in h.get("notes", [])})
-    return "\n\n".join("\n".join(hit_lines(h, c.verbose)) for h in hits) + ("\n\n(" + "; ".join(notes) + ")" if notes else "") + "\n\nRead one: tomo get " + hits[0]["id"]
+    return ("TOMO has no clear match for this. These share a few words with it and may not fit:\n\n" if all(h["confidence"] == "weak" for h in hits) else "") + "\n\n".join("\n".join(hit_lines(h, c.verbose)) for h in hits) + ("\n\n(" + "; ".join(notes) + ")" if notes else "") + "\n\nRead one: tomo get " + hits[0]["id"]
 
 
 ORDER = ("summary", "problem", "objective", "why", "use_when", "avoid_when", "how", "goals", "context", "allowed", "approval", "stages", "hardware", "required_software", "optional_software", "install",
