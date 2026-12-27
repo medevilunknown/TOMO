@@ -68,6 +68,12 @@ class Search(unittest.TestCase):
                     self.assertTrue(found & good, found)
                     self.assertFalse(found & bad, found)
 
+    def test_distance_is_not_a_version_number(self):
+        for q in ("find shops within 5 km", "stores within 5km", "restaurants within 10 miles", "places 2.5 kilometres away", "shops near me"):
+            with self.subTest(q):
+                self.assertEqual(INDEX.search(q)[0]["id"], "project.postgis")
+        self.assertIn("5", INDEX.parse("gpt 5")[0])
+
     def test_fill(self):
         self.assertEqual(fill("Make {{a}} for {{ b }}", {"a": "x {{b}}"}), ("Make x {{b}} for {{ b }}", ["b"]))
 
@@ -82,7 +88,7 @@ class Search(unittest.TestCase):
 class Explorer(unittest.TestCase):
     def test_browser_search_equals_python(self):
         from tomo.explorer import constants
-        queries = [q for g in ("required", "multilingual", "held_out") for q, _ in CASES[g]] + CASES["nothing"] + ["supabase rls", "c++ library", "project.revim"]
+        queries = [q for g in ("required", "multilingual", "held_out") for q, _ in CASES[g]] + CASES["nothing"] + ["supabase rls", "c++ library", "project.revim", "find shops within 5 km", "Stores within 2,5KM", "10 miles away", "shops near me", "gpt 5"]
         code = "const f=require(process.argv[1]);let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const d=JSON.parse(s),t=f(d.rows,d.syn,d.c);console.log(JSON.stringify(d.q.map(q=>t.search(q,5).map(h=>h.row.id))))})"
         data = json.dumps({"rows": list(INDEX.resources.values()), "syn": INDEX.words, "c": constants(), "q": queries})
         r = subprocess.run(["node", "-e", code, str(ROOT / "src" / "tomo" / "web" / "search.js")], input=data, capture_output=True, text=True, encoding="utf8")

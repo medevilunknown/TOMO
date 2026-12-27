@@ -46,6 +46,12 @@ web3: blockchain wallet
 mri: medical scan
 x-ray: medical scan
 gis: geographic
+km: distance nearby
+kilometer: distance nearby
+kilometre: distance nearby
+mile: distance nearby
+near me: nearby
+nearest: nearby
 uav: drone
 quadcopter: drone
 ipad: ios mobile

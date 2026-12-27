@@ -10,6 +10,7 @@ function tomoSearch(rows, synonyms, C) {
     else if (w.length > 3 && w.endsWith('s') && !/(ss|us|is)$/.test(w)) w = w.slice(0, -1);
     return w.length > 4 && w.endsWith('e') ? w.slice(0, -1) : w;
   }
+  const DISTANCE = /\b[0-9]+(?:[.,][0-9]+)? *(?:km|kilomet(?:er|re)s?|miles?)\b/g;
   const tokens = s => (String(s).toLowerCase().match(WORD) || []).map(stem);
   const asText = v => v == null ? '' : Array.isArray(v) ? v.map(asText).join(' ') : typeof v === 'object' ? Object.values(v).map(asText).join(' ') : String(v);
   const byId = new Map(rows.map(r => [r.id, r])), weights = new Map(), where = new Map(), phrases = new Map(), df = new Map(), norm = new Map(), idf = new Map();
@@ -53,7 +54,7 @@ function tomoSearch(rows, synonyms, C) {
     return top && top[1];
   }
   function parse(query) {
-    const raw = tokens(query.slice(0, 600)), notes = [];
+    const raw = tokens(query.slice(0, 600).toLowerCase().replace(DISTANCE, 'km')), notes = [];
     let out = new Map(), i = 0;
     while (i < raw.length) {
       const n = [3, 2, 1].find(n => i + n <= raw.length && syn.has(raw.slice(i, i + n).join(' ')));
