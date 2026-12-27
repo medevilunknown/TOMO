@@ -1,11 +1,12 @@
-import base64
+"""Write Explorer.html, the offline page. Same as: tomo export --format explorer --out Explorer.html"""
+import sys
 from pathlib import Path
-import json
-base=Path('skills/tomo')
-s=Path('page.tpl').read_text(encoding='utf8')
-s=s.replace("COVER_DATA",base64.b64encode(Path("assets/tomo.jpg").read_bytes()).decode())
-s=s.replace("AVATAR_DATA",base64.b64encode(Path("assets/tomo.jpg").read_bytes()).decode()).replace("SETUPS_ICON",Path("assets/icons/setups.svg").read_text()).replace("HARNESS_ICON",Path("assets/icons/harnesses.svg").read_text())
-for key,file in [('ROWS','catalog'),('PLAYS','harnesses')]:
-    data=json.loads((base/(file+'.json')).read_text(encoding='utf8'))
-    s=s.replace('='+key,'='+json.dumps(data).replace('<',r'\u003c'),1)
-Path('Explorer.html').write_text(s,encoding='utf8')
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
+from tomo.engine import Index  # noqa: E402
+from tomo.explorer import page  # noqa: E402
+
+index = Index.load(ROOT / "skills" / "tomo" / "index")
+(ROOT / "Explorer.html").write_text(page(list(index.resources.values()), index.words), encoding="utf8")
+print("Wrote Explorer.html with %d entries. Open it in a browser." % len(index.resources))

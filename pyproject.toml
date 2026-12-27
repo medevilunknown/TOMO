@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tomo-registry"
+description = "One repo. A world of knowledge. Find techniques, tools, prompts, skills and AI setups by describing what you want."
+readme = "README.md"
+requires-python = ">=3.9"
+dynamic = ["version"]
+dependencies = []
+keywords = ["ai", "agents", "prompts", "skills", "mcp", "directory"]
+
+[project.optional-dependencies]
+dev = ["PyYAML>=6", "jsonschema>=4.18"]
+pdf = ["pypdf>=5"]
+
+[project.scripts]
+tomo = "tomo.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/medevilunknown/TOMO"
+
+[tool.hatch.version]
+path = "src/tomo/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tomo"]
+
+[tool.hatch.build.targets.wheel.force-include]
+# Named one by one, so that private skills and drafts can never end up in a package.
+"skills/creative" = "tomo/_data/skills/creative"
+"skills/design" = "tomo/_data/skills/design"
+"skills/engineering" = "tomo/_data/skills/engineering"
+"skills/product" = "tomo/_data/skills/product"
+"skills/quality" = "tomo/_data/skills/quality"
+"skills/research" = "tomo/_data/skills/research"
+"skills/tomo/SKILL.md" = "tomo/_data/skills/tomo/SKILL.md"
+"skills/tomo/tomo.py" = "tomo/_data/skills/tomo/tomo.py"
+"skills/tomo/engine.py" = "tomo/_data/skills/tomo/engine.py"
+"skills/tomo/mcp.py" = "tomo/_data/skills/tomo/mcp.py"
+"skills/tomo/index" = "tomo/_data/skills/tomo/index"
+"skills/tomo/personal/current-practice" = "tomo/_data/skills/tomo/personal/current-practice"
+"skills/tomo/personal/reel-continuity" = "tomo/_data/skills/tomo/personal/reel-continuity"
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "skills", "registry", "schemas", "tests", "evals", "README.md", "pyproject.toml"]
+exclude = ["skills/tomo/drafts", "skills/tomo/personal/*", "!skills/tomo/personal/current-practice", "!skills/tomo/personal/reel-continuity", "**/__pycache__"]

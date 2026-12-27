@@ -73,7 +73,7 @@ def as_text(value):
 def data_dir():
     """The compiled index: beside this file in the skill, or in the repository or wheel."""
     here = Path(__file__).resolve().parent
-    for candidate in (here / "index", here.parent.parent / "skills" / "tomo" / "index"):
+    for candidate in (here / "index", here.parent.parent / "skills" / "tomo" / "index", here / "_data" / "skills" / "tomo" / "index"):
         if (candidate / "resources.jsonl").is_file():
             return candidate
     raise FileNotFoundError("The TOMO index is missing. In a clone, run: python -m tomo build")
@@ -87,6 +87,7 @@ def estimate_tokens(text):
 class Index:
     def __init__(self, resources, synonyms=None):
         self.resources = {r["id"]: r for r in resources}
+        self.words = synonyms or {}
         self.synonyms = {tuple(tokens(k)): [stem(t) for t in str(v).lower().split()] for k, v in (synonyms or {}).items()}
         self.weights, self.where, self.phrases = {}, {}, {}
         df = Counter()
@@ -120,7 +121,7 @@ class Index:
 
     # -- query understanding -------------------------------------------------
     def parse(self, query):
-        """Return ({token: weight}, wanted types, notes about corrections)."""
+        """Return ({token: weight}, wanted types, notes about corrections, every token said)."""
         raw = tokens(str(query)[:600])
         out, notes, i = {}, [], 0
         while i < len(raw):
@@ -136,6 +137,7 @@ class Index:
                 out[raw[i]] = 1.0
             i += 1
         kinds = {k for w in list(out) for k in KIND_WORDS.get(w, KIND_WORDS.get({"librari": "library", "harnes": "harness"}.get(w, w), ()))}
+        said = set(out)  # phrases may contain kind words, as in "agent harness"
         content = {t: w for t, w in out.items() if t not in KIND_WORDS}
         if content:
             out = content
@@ -144,13 +146,13 @@ class Index:
             if t in self.idf or len(t) < 4:
                 final[t] = max(final.get(t, 0), w)
                 continue
-            near = difflib.get_close_matches(t, [v for v in self.idf if v[0] == t[0] and abs(len(v) - len(t)) < 3], 1, 0.78)
+            near = difflib.get_close_matches(t, [v for v in self.idf if v[0] == t[0] and abs(len(v) - len(t)) < 3], 1, 0.75)
             if near:
                 final[near[0]] = max(final.get(near[0], 0), 0.7)
                 notes.append("read '%s' as '%s'" % (t, near[0]))
             else:
                 final[t] = w
-        return final, kinds, notes
+        return final, kinds, notes, said | set(final)
 
     # -- search --------------------------------------------------------------
     def search(self, query, limit=5, **filters):
@@ -158,7 +160,7 @@ class Index:
         exact = self.resources.get(query)
         if exact and self._passes(exact, filters):
             return [self._hit(exact, 100.0, "exact", ["Exact identifier"], [])]
-        q, kinds, notes = self.parse(query)
+        q, kinds, notes, said = self.parse(query)
         if not q:
             if not any(v for v in filters.values()):
                 return []
@@ -178,7 +180,7 @@ class Index:
             score = sum(self.idf[t] * q[t] * w[t] for t in matched) * self.norm[rid] * (0.35 + coverage)
             phrase = None
             for words, text in self.phrases[rid]:
-                if words and words <= set(q) and (len(words) > 1 or len(q) == 1):
+                if words and words <= said and (len(words) > 1 or len(q) == 1):
                     if phrase is None or len(words) > phrase[0]:
                         phrase = (len(words), text)
             if phrase:
@@ -319,7 +321,81 @@ class Index:
             chosen = [h for _, h in sorted(ranked.values(), key=lambda x: (-x[0], x[1]["id"]))[:per_group]]
             if chosen:
                 out[group] = chosen
-        return out
+        # A matching workflow or harness names what its steps use. That finds help the words alone would miss.
+        lead = next((self.resources[h["id"]] for h in out.get("approach", []) if h["confidence"] == "strong" and h["type"] == "workflow"), None)
+        for stage in (lead or {}).get("stages", []):
+            for rid in stage.get("use", []):
+                r = self.resources.get(rid)
+                group = next((g for g, types in groups.items() if r and r["type"] in types), None)
+                if not group or r["type"] in exclude_types or r["category"] in exclude_categories or r["status"] != "active":
+                    continue
+                have = out.setdefault(group, [])
+                if len(have) < per_group and rid not in [h["id"] for h in have]:
+                    have.append(dict(self._hit(r, 0.0, "strong", ["Used in step '%s' of %s" % (stage["name"], lead["name"])], []), for_part=stage["name"]))
+        return {g: hits for g, hits in out.items() if hits}
+
+    # -- focused answers -------------------------------------------------------
+    def explain(self, term):
+        """The best technique or term for a word or description, with what to read next."""
+        hits = self.search(term, limit=3, types=("terminology", "technique"))
+        if not hits:
+            return None
+        r = self.resources[hits[0]["id"]]
+        keep = ("id", "name", "summary", "problem", "why", "how", "avoid_when", "engines", "performance", "accessibility", "checks", "sources", "verification_status")
+        return dict({k: r[k] for k in keep if r.get(k)}, confidence=hits[0]["confidence"], related=self.related(r["id"], limit=5),
+                    also=[{"id": h["id"], "name": h["name"]} for h in hits[1:]])
+
+    def current(self, technology="", code="", query=""):
+        """Migration guides for a technology or snippet. Never assumes which version is installed."""
+        want, out = set(tokens(technology)), []
+        for r in self.resources.values():
+            if r["type"] != "migration-guide":
+                continue
+            found = [d for d in r.get("detect", []) if code and re.search(d, str(code)[:20000])]
+            same = bool(want) and bool(want & set(tokens(r["technology"])))
+            if found or (same and not code):
+                out.append((not found, r["name"], r))
+        if not out and (query or code or technology):
+            out = [(True, h["name"], self.resources[h["id"]]) for h in self.search(query or technology or "", limit=3, types=("migration-guide",)) if h["confidence"] != "weak"]
+        keep = ("id", "name", "technology", "previous", "current", "introduced", "deprecated", "requires_version", "risks", "rollback", "sources", "last_verified", "verification_status")
+        return [dict({k: r[k] for k in keep if r.get(k)}, found_in_code=not miss) for miss, _, r in sorted(out, key=lambda x: x[:2])]
+
+    def compatibility(self, ids, platform="", version=""):
+        """What the registry knows about using resources together. Unknown stays unknown."""
+        rows, missing = [self.resources[i] for i in ids if i in self.resources], [i for i in ids if i not in self.resources]
+        problems, notes, chosen = [], [], {r["id"] for r in rows}
+        for r in rows:
+            rel = r.get("relations") or {}
+            problems += ["%s conflicts with %s" % (r["name"], self.resources[t]["name"]) for t in rel.get("conflicts_with", []) if t in chosen]
+            notes += ["%s and %s do similar work. You probably need one" % (r["name"], self.resources[t]["name"]) for t in rel.get("alternative_to", []) if t in chosen]
+            notes += ["%s also needs %s" % (r["name"], self.resources[t]["name"]) for k in ("requires", "depends_on") for t in rel.get(k, []) if t not in chosen]
+            if r.get("status") != "active":
+                problems.append("%s is %s" % (r["name"], r["status"]))
+            if str(r.get("license", "unknown")).lower() in ("unknown", "other"):
+                notes.append("Check the license of %s by hand" % r["name"])
+            if platform:
+                pool = [str(x).lower() for x in (r.get("platforms") or []) + (r.get("compatible_with") or []) + [r.get("language") or ""]]
+                known = any(platform.lower() in x or (x and x in platform.lower()) for x in pool)
+                notes.append("%s: %s is %s" % (r["name"], platform, "listed" if known else "not listed. That means unknown, not incompatible"))
+        if version:
+            notes.append("TOMO does not store a version matrix. Compare %s with the upstream release notes" % version)
+        return {"verdict": "conflict" if problems else "no known conflict", "problems": problems, "notes": notes, "missing": missing,
+                "links": {r["id"]: link(r) for r in rows}}
+
+    def generate(self, rid, values=None, version="detailed"):
+        """Fill a prompt. The agent version adds working rules for tools and proof."""
+        r = self.resources.get(rid)
+        if not r or not r.get("prompt"):
+            return None
+        body = r["short_prompt"] if version == "short" and r.get("short_prompt") else r["prompt"]
+        text, _ = fill(body, values)
+        open_names = sorted(set(re.findall(r"\{\{\s*([a-z][a-z0-9_]*)\s*\}\}", body)) - {k for k, v in (values or {}).items() if v not in (None, "")})
+        if version == "agent":
+            text = text.rstrip() + "\n\nWorking rules:\n- Read the existing project first and keep its conventions.\n" + "".join("- %s\n" % c for c in r.get("constraints") or []) \
+                + "- Ask before you spend money, publish, delete or install.\n- Check the result: " + " ".join(r.get("checks") or []) \
+                + "\n- Stop after two failed repairs and report what is unverified."
+        return {"id": rid, "name": r["name"], "version": version if version != "short" or r.get("short_prompt") else "detailed", "prompt": text.rstrip(), "missing": {k: (r.get("variables") or {}).get(k, "") for k in open_names},
+                "output": r.get("output"), "checks": r.get("checks"), "failure_cases": r.get("failure_cases"), "follow_ups": r.get("follow_ups")}
 
 
 def link(r):
