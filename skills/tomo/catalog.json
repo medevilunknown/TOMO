@@ -1,0 +1,599 @@
+[
+  {
+    "niche": "Gaming",
+    "term": "Foot planting",
+    "aliases": "feet sliding walking stiff legs pair phisal",
+    "meaning": "Feet stay anchored during the contact phase.",
+    "prompt": "Inspect [brief] frame by frame. Compare root displacement to stride length before adding IK. Mark heel strike and toe release. Blend foot locks only during stance.",
+    "check": "Scrub a turn and slope. Check for drift and knee pops.",
+    "reference": "https://docs.unity3d.com/Manual/InverseKinematics.html"
+  },
+  {
+    "niche": "Gaming",
+    "term": "Hit stop",
+    "aliases": "impact punch weak combat attack",
+    "meaning": "A brief pause emphasizes contact.",
+    "prompt": "Design impact feedback for [brief]. Compare 0, 40 and 70 ms local visual holds. Keep network simulation and input sampling active. Offer a low-motion version.",
+    "check": "Confirm one damage event and responsive input during the hold.",
+    "reference": "https://docs.godotengine.org/"
+  },
+  {
+    "niche": "Gaming",
+    "term": "Coyote time",
+    "aliases": "jump ledge missed late platformer",
+    "meaning": "A short grace period allows a jump after leaving a ledge.",
+    "prompt": "For [brief] compare a 90 ms grace period with queued jump input before landing. Consume each request once and exclude intentional drops.",
+    "check": "Test just inside and outside each window at two frame rates.",
+    "reference": "https://docs.godotengine.org/"
+  },
+  {
+    "niche": "Gaming",
+    "term": "HUD damage trail",
+    "aliases": "health bar delayed loss overlay",
+    "meaning": "A second fill trails the current health value.",
+    "prompt": "Design [brief] with immediate numeric updates and a trailing loss layer. Reset the trail on healing and handle rapid hits without restarting a long delay.",
+    "check": "Check zero, full, healing and three rapid hits.",
+    "reference": "https://rive.app/"
+  },
+  {
+    "niche": "Shorts",
+    "term": "Match on action",
+    "aliases": "cooking reel cut transition bhindi",
+    "meaning": "A cut continues a movement across shots.",
+    "prompt": "Plan [brief] as a 15 s vertical silent reel. Open on the finished result. Match hand motion across overhead and side shots. Reserve a clean final hold and caption safe area.",
+    "check": "Scrub both sides of each cut for direction and prop position.",
+    "reference": "https://www.remotion.dev/"
+  },
+  {
+    "niche": "Shorts",
+    "term": "Kinetic typography",
+    "aliases": "words pop captions beat lyrics text",
+    "meaning": "Text motion controls emphasis and reading rhythm.",
+    "prompt": "Time [brief] to phrase boundaries. Highlight one keyword per beat, keep line breaks stable and prepare a static caption track.",
+    "check": "Watch muted at phone size and check every phrase.",
+    "reference": "https://motioncanvas.io/"
+  },
+  {
+    "niche": "Cinema",
+    "term": "Dolly zoom",
+    "aliases": "background stretches face stays same camera zoom",
+    "meaning": "Camera travel and opposing focal length changes preserve subject size while perspective shifts.",
+    "prompt": "Design a 6 s shot for [brief]. Move away while zooming in. Lock focus on the eyes. Keep face height stable and use distinct near and far planes.",
+    "check": "Compare face height and background scale at start, midpoint and end.",
+    "reference": "https://docs.blender.org/manual/en/latest/"
+  },
+  {
+    "niche": "Cinema",
+    "term": "Rack focus",
+    "aliases": "blur shift foreground background focus change",
+    "meaning": "Focus moves between subjects within one shot.",
+    "prompt": "Stage [brief] with two depth planes. Hold foreground for 2 s, pull focus over 1 s and settle on the distant subject for 2 s. Keep framing fixed.",
+    "check": "Check that sharpness transfers without a camera cut.",
+    "reference": "https://www.blackmagicdesign.com/products/davinciresolve"
+  },
+  {
+    "niche": "Video",
+    "term": "Temporal consistency",
+    "aliases": "video fake flicker morph face changes identity drift",
+    "meaning": "Objects retain identity, shape and position over time.",
+    "prompt": "Turn [brief] into one 5 s shot. Fix wardrobe, key light, hand occupancy and background landmarks. Describe one action with physical contact. Use a reference frame only if supported.",
+    "check": "Compare first, middle, last and occlusion frames for disappearing props.",
+    "reference": "https://ffmpeg.org/"
+  },
+  {
+    "niche": "Photography",
+    "term": "Skin microtexture",
+    "aliases": "real portrait plastic face smooth ai natural",
+    "meaning": "Fine detail and coherent light help skin look believable.",
+    "prompt": "Photograph [brief] in diffuse window light. Preserve subtle local tone changes and fine texture. Use gentle contrast and restrained sharpening. Keep catchlights aligned with the window.",
+    "check": "Compare cheeks and eyes at native resolution for repeated texture and halos.",
+    "reference": "https://www.darktable.org/"
+  },
+  {
+    "niche": "Illustration",
+    "term": "Gouache",
+    "aliases": "matte paint storybook handmade cozy art style",
+    "meaning": "Opaque paint forms broad shapes with visible dry edges.",
+    "prompt": "Illustrate [brief] using five muted pigments, a single warm accent, opaque overlapping shapes and dry-brush edges. Reserve paper grain for midtones.",
+    "check": "Confirm the silhouette reads at thumbnail size.",
+    "reference": "https://krita.org/"
+  },
+  {
+    "niche": "Anime",
+    "term": "Limited animation",
+    "aliases": "held poses anime timing smear",
+    "meaning": "Selected parts move while other layers hold.",
+    "prompt": "Break [brief] into anticipation, one decisive action and recovery. Assign holds to distinct silhouettes and animate loose fabric after the torso settles.",
+    "check": "Read the action with effects layers disabled.",
+    "reference": "https://opentoonz.github.io/e/"
+  },
+  {
+    "niche": "UI",
+    "term": "Spring interaction",
+    "aliases": "button bounce premium smooth tap",
+    "meaning": "A damped return makes a pressed control feel responsive.",
+    "prompt": "Adapt [brief] using the current motion library or CSS. Show immediate press feedback and a short damped return. Preserve focus and touch target. Offer reduced motion.",
+    "check": "Rapidly tap and navigate by keyboard. Verify no layout shift.",
+    "reference": "https://motion.dev/"
+  },
+  {
+    "niche": "UI",
+    "term": "Shared element transition",
+    "aliases": "card expands detail screen connected animation",
+    "meaning": "A persistent element visually links two screens.",
+    "prompt": "For [brief] map the thumbnail to its destination, preserve aspect ratio and restore scroll on back. Provide an instant fallback and move focus to the heading.",
+    "check": "Test interrupted navigation and reduced motion.",
+    "reference": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API"
+  },
+  {
+    "niche": "Web",
+    "term": "Parallax",
+    "aliases": "scroll depth slower background website",
+    "meaning": "Layers move at distinct rates to suggest depth.",
+    "prompt": "Create [brief] with two transform layers and native scrolling. Keep text stationary. Disable the effect for reduced motion. Add a timeline library only for coordinated scenes.",
+    "check": "Profile low-end scrolling and check keyboard access.",
+    "reference": "https://gsap.com/"
+  },
+  {
+    "niche": "Mobile",
+    "term": "List virtualization",
+    "aliases": "flutter scrolling jank feed lag",
+    "meaning": "Only visible rows and a buffer need active views.",
+    "prompt": "Profile [brief] in a release-like build. Compare lazy rows, stable identity and sized image decoding one change at a time.",
+    "check": "Report frame time and memory before and after on the same device.",
+    "reference": "https://docs.flutter.dev/perf"
+  },
+  {
+    "niche": "Desktop",
+    "term": "Command palette",
+    "aliases": "mac windows shortcut quick search",
+    "meaning": "A keyboard launcher exposes indexed actions.",
+    "prompt": "Specify [brief] with scoped commands, shortcut hints, fuzzy matching and focus restoration. Separate destructive actions from navigation.",
+    "check": "Test keyboard only, duplicate names and empty results.",
+    "reference": "https://www.radix-ui.com/"
+  },
+  {
+    "niche": "Software",
+    "term": "Skill discovery",
+    "aliases": "find skills repo tools agent install",
+    "meaning": "Match a missing capability to a reusable instruction package.",
+    "prompt": "List current capabilities for [brief]. Identify the single missing workflow. Compare a local checklist against one external skill. Inspect source, permissions and maintenance before adoption.",
+    "check": "State why a dependency is needed or why to skip it.",
+    "reference": "https://github.com/vercel-labs/skills"
+  },
+  {
+    "niche": "Security",
+    "term": "Pre-release review",
+    "aliases": "safe project vulnerabilities secrets supabase rls deploy",
+    "meaning": "A defensive review checks configuration and existing safeguards.",
+    "prompt": "Review authorized settings and tests for [brief]. Check secret handling, dependency advisories, access policies, backup readiness and CI permissions. Redact sensitive values. Report evidence, owner, remediation and regression checks. Do not probe live systems.",
+    "check": "Separate confirmed configuration issues from unknowns and unrun tests.",
+    "reference": "https://owasp.org/www-project-application-security-verification-standard/"
+  },
+  {
+    "niche": "AI",
+    "term": "Prompt regression evaluation",
+    "aliases": "model changed prompt quality benchmark",
+    "meaning": "A fixed example set helps isolate behavior changes.",
+    "prompt": "Build a rubric for [brief] with ordinary, ambiguous and missing-input cases. Compare two versions blind on identical inputs. Record model versions, cost and failures.",
+    "check": "Report disagreements and preserve a held-out set.",
+    "reference": "https://github.com/f/prompts.chat-mcp"
+  },
+  {
+    "niche": "3D",
+    "term": "Level of detail",
+    "aliases": "glb low fps gpu mesh heavy",
+    "meaning": "Distant objects can use cheaper representations.",
+    "prompt": "Profile [brief] by mesh, textures and draw calls. Compare three detail levels at fixed camera distances. Preserve outline and material boundaries.",
+    "check": "Record frame time, memory and visible popping during a camera sweep.",
+    "reference": "https://gltf-transform.dev/"
+  },
+  {
+    "niche": "VFX",
+    "term": "Volumetric lighting",
+    "aliases": "god rays fog sun light forest",
+    "meaning": "Light scattering makes beams visible in a medium.",
+    "prompt": "Stage [brief] with one directional source, broken occlusion and sparse haze. Compare a baked effect against real-time scattering.",
+    "check": "Check silhouettes and cost at the intended output size.",
+    "reference": "https://docs.blender.org/manual/en/latest/"
+  },
+  {
+    "niche": "Design",
+    "term": "Optical alignment",
+    "aliases": "logo centered looks off graphic",
+    "meaning": "Visual mass may require an offset from geometric center.",
+    "prompt": "Compare [brief] on a strict grid and with small optical offsets. Preserve clear space and brand geometry.",
+    "check": "Review monochrome at 16, 32 and 128 px.",
+    "reference": "https://inkscape.org/"
+  },
+  {
+    "niche": "Architecture",
+    "term": "Two-point perspective",
+    "aliases": "building verticals lean interior render",
+    "meaning": "A level view keeps vertical edges parallel.",
+    "prompt": "Frame [brief] with a level camera and lens shift for headroom. Include human-scale furniture and consistent daylight direction.",
+    "check": "Inspect verticals and door proportions.",
+    "reference": "https://www.blender.org/"
+  },
+  {
+    "niche": "Fashion",
+    "term": "Garment continuity",
+    "aliases": "clothes outfit consistent folds",
+    "meaning": "Seams and construction landmarks stay stable across views.",
+    "prompt": "Create a front, side and back breakdown for [brief]. Mark closure, seams, pocket count, fabric weight and hem length.",
+    "check": "Compare seam endpoints and pocket placement across poses.",
+    "reference": "https://www.clo3d.com/"
+  },
+  {
+    "niche": "Advertising",
+    "term": "Product hero shot",
+    "aliases": "ad bottle premium glossy product",
+    "meaning": "Lighting isolates product shape and label.",
+    "prompt": "Storyboard [brief] with a rim strip, broad soft key and clean label exposure. Preserve approved artwork using a supplied overlay.",
+    "check": "Check typography against the master and exclude unverified claims.",
+    "reference": "https://www.blender.org/"
+  },
+  {
+    "niche": "Audio",
+    "term": "Dialogue ducking",
+    "aliases": "music too loud voice podcast",
+    "meaning": "Background level drops while speech is present.",
+    "prompt": "Mix [brief] using speech-triggered attenuation. Compare gentle and moderate reduction with smooth recovery after pauses.",
+    "check": "Listen on phone speakers for lost words or pumping.",
+    "reference": "https://www.audacityteam.org/"
+  },
+  {
+    "niche": "Content",
+    "term": "Hook and payoff",
+    "aliases": "youtube creator intro retention",
+    "meaning": "The opening sets a promise the ending delivers.",
+    "prompt": "Draft three openings for [brief] using a question, demonstration and contrast. Pair each with concrete evidence and a closing payoff.",
+    "check": "Remove promises unsupported by the actual footage.",
+    "reference": "https://www.blackmagicdesign.com/products/davinciresolve"
+  },
+  {
+    "niche": "Business",
+    "term": "Unit economics",
+    "aliases": "startup pricing margin cost",
+    "meaning": "Per-unit contribution reveals key cost drivers.",
+    "prompt": "For [brief] separate observed values from assumptions. Show revenue less variable cost per unit and a low, base and high usage scenario.",
+    "check": "Reconcile units and flag missing costs.",
+    "reference": "https://www.libreoffice.org/"
+  },
+  {
+    "niche": "Marketing",
+    "term": "Cohort retention",
+    "aliases": "campus ambassador growth signup",
+    "meaning": "Compare groups at equal time since joining.",
+    "prompt": "Plan [brief] by recruitment channel. Define activation and week-one return. Keep incomplete cohorts separate and report denominators.",
+    "check": "Check duplicate accounts and cohort maturity.",
+    "reference": "https://posthog.com/"
+  },
+  {
+    "niche": "Education",
+    "term": "Retrieval practice",
+    "aliases": "study revision exam recall",
+    "meaning": "Learners recall before seeing a solution.",
+    "prompt": "Turn [brief] into one worked example, two independent attempts and a delayed mixed quiz. Put answers after the questions.",
+    "check": "Include one transfer problem with changed assumptions.",
+    "reference": "https://apps.ankiweb.net/"
+  },
+  {
+    "niche": "Research",
+    "term": "Evidence matrix",
+    "aliases": "papers research compare sources",
+    "meaning": "Map each claim to evidence and limitations.",
+    "prompt": "For [brief] record population, method, result, uncertainty and source link. Flag inaccessible sources and contradictory results.",
+    "check": "Verify each central claim against the original work.",
+    "reference": "https://www.zotero.org/"
+  },
+  {
+    "niche": "Robotics",
+    "term": "Sensor smoothing",
+    "aliases": "iot esp32 jitter readings",
+    "meaning": "Filtering trades response speed for noise reduction.",
+    "prompt": "Using recorded data for [brief], compare a moving average and exponential smoothing. Document sample interval, missing readings and lag.",
+    "check": "Replay a known step and report settling time.",
+    "reference": "https://docs.platformio.org/"
+  },
+  {
+    "niche": "Data science",
+    "term": "Group leakage",
+    "aliases": "ml high accuracy same animal train test",
+    "meaning": "Related observations can leak across splits.",
+    "prompt": "For [brief] identify repeated entities and label windows. Compare grouped and chronological validation. Fit preprocessing on training only.",
+    "check": "Assert no prohibited entity overlap or future features.",
+    "reference": "https://scikit-learn.org/"
+  },
+  {
+    "niche": "Automation",
+    "term": "Idempotency",
+    "aliases": "duplicate webhook retry repeated job",
+    "meaning": "Repeated deliveries produce one intended effect.",
+    "prompt": "Design [brief] around an event identifier, durable status and safe retries. Define recovery after a crash between writes.",
+    "check": "Replay a duplicate and an out-of-order event on fixtures.",
+    "reference": "https://docs.n8n.io/"
+  },
+  {
+    "niche": "Productivity",
+    "term": "Decision log",
+    "aliases": "meeting notes tasks owner",
+    "meaning": "A decision log distinguishes commitments from discussion.",
+    "prompt": "Convert [brief] into decisions, evidence, owners, dates and unresolved questions. Leave missing assignments explicitly open.",
+    "check": "Trace each commitment to the supplied notes.",
+    "reference": "https://obsidian.md/"
+  },
+  {
+    "niche": "Agents",
+    "term": "Agent harness",
+    "aliases": "plan test repair loop deepagents runtime",
+    "meaning": "A harness coordinates model calls, state, tools and stop conditions.",
+    "prompt": "Map [brief] to a bounded sequence of plan, action, check and report. Identify allowed tools, time budget and what must wait for approval.",
+    "check": "Simulate a failed check and ensure the loop exits.",
+    "reference": "https://github.com/langchain-ai/deepagents"
+  },
+  {
+    "niche": "Agents",
+    "term": "Custom skill authoring",
+    "aliases": "create my own skill contribute template",
+    "meaning": "A skill captures a repeatable procedure with explicit triggers.",
+    "prompt": "Distill [brief] into a private skill. Define inputs, exclusions, allowed actions, expected output and two success cases.",
+    "check": "Run a negative case and remove identifying details.",
+    "reference": "https://agentskills.io/specification"
+  },
+  {
+    "niche": "Hugging Face",
+    "term": "Hugging Face skills",
+    "aliases": "huggingface agent skills hf integration",
+    "meaning": "A collection of agent instructions for Hub workflows.",
+    "prompt": "Compare [brief] with the available skill descriptions. Select the narrowest match and summarize permissions before use.",
+    "check": "Confirm the exact revision and inspect included scripts.",
+    "reference": "https://github.com/huggingface/skills"
+  },
+  {
+    "niche": "Hugging Face",
+    "term": "Model discovery",
+    "aliases": "huggingface models hf inference local weights",
+    "meaning": "A model card describes intended use, requirements and limits.",
+    "prompt": "For [brief] shortlist two model cards. Compare modality, license, hardware, missing evaluation data and gated access.",
+    "check": "Verify task fit and revision before downloading.",
+    "reference": "https://huggingface.co/models"
+  },
+  {
+    "niche": "Hugging Face",
+    "term": "Dataset discovery",
+    "aliases": "huggingface datasets hf corpus training",
+    "meaning": "Dataset cards describe provenance and intended use.",
+    "prompt": "Find data candidates for [brief]. Compare consent, splits, language, size, redistribution terms and limitations.",
+    "check": "Exclude unclear rights from the publishable set.",
+    "reference": "https://huggingface.co/datasets"
+  },
+  {
+    "niche": "Hugging Face",
+    "term": "Spaces discovery",
+    "aliases": "huggingface spaces demo hf playground",
+    "meaning": "Spaces can showcase interactive model demos.",
+    "prompt": "Identify a demo related to [brief] and describe a test using synthetic public input. Avoid uploading private samples.",
+    "check": "Record the demo owner, model and reproducibility limits.",
+    "reference": "https://huggingface.co/spaces"
+  },
+  {
+    "niche": "Software",
+    "term": "Version-aware coding",
+    "aliases": "modern latest legacy deprecated old code api migration",
+    "meaning": "A supported solution depends on the resolved toolchain and target.",
+    "prompt": "Compare [brief] against the installed version and current stable docs. Cite version ranges. Give a compatible patch and separate optional migration.",
+    "check": "Compile and test the smallest changed example using the actual target.",
+    "reference": "https://context7.com/"
+  },
+  {
+    "niche": "Software",
+    "term": "Emerging language support",
+    "aliases": "new languages compiler syntax mend blood experimental",
+    "meaning": "New or private languages need a versioned specification and examples.",
+    "prompt": "For [brief] locate the supplied grammar, supported compiler revision and fixtures. Distinguish implemented syntax from proposals.",
+    "check": "Run a minimal positive and negative fixture when tooling exists.",
+    "reference": "https://github.com/tree-sitter/tree-sitter"
+  },
+  {
+    "niche": "Software",
+    "term": "Technique benchmark",
+    "aliases": "faster modern optimization new techniques performance proof",
+    "meaning": "Compare a new technique against the existing baseline on a representative workload.",
+    "prompt": "Evaluate [brief] under the same inputs, build profile and device. Report correctness, repeated timings, peak memory and tradeoffs.",
+    "check": "Retain the baseline when apparent gains are smaller than run-to-run variation.",
+    "reference": "https://github.com/google/benchmark"
+  },
+  {
+    "niche": "AI Setups",
+    "term": "MacBook Air M2 coding",
+    "aliases": "local offline apple silicon programming",
+    "meaning": "Local · VS Code + Ollama + a small code model such as Qwen2.5-Coder 1.5B",
+    "prompt": "Adapt this candidate setup to [brief]. Use the modernize playbook. Check unified memory and free disk. Obtain an approved model revision, bind locally, then connect an editor client. Start with one file and disable remote fallback. List prerequisites, costs, privacy, fallback and rollback. Do not install anything.",
+    "check": "Run a fixture offline and record peak memory, latency and test result.",
+    "reference": "https://ollama.com/",
+    "harness": "modernize",
+    "steps": "Check unified memory and free disk. Obtain an approved model revision, bind locally, then connect an editor client. Start with one file and disable remote fallback."
+  },
+  {
+    "niche": "AI Setups",
+    "term": "Revim project reviewer",
+    "aliases": "github ai setup code review",
+    "meaning": "Local map + your approved coding assistant + Tomo",
+    "prompt": "Adapt this candidate setup to [brief]. Use the review playbook. Use a sample repo on a development laptop. Export a read-only Revim map. Select a module, redact paths and share only approved context. Check provider fees first. List prerequisites, costs, privacy, fallback and rollback. Do not install anything.",
+    "check": "Verify map bytes are unchanged and suggestions cite evidence.",
+    "reference": "https://github.com/medevilunknown/revim",
+    "harness": "review",
+    "steps": "Use a sample repo on a development laptop. Export a read-only Revim map. Select a module, redact paths and share only approved context. Check provider fees first."
+  },
+  {
+    "niche": "AI Setups",
+    "term": "Game development",
+    "aliases": "gaming godot prototype",
+    "meaning": "Godot + existing coding model + local profiler",
+    "prompt": "Adapt this candidate setup to [brief]. Use the build playbook. Use a machine that runs the target scene. Record a baseline, give the model a minimal movement script, then compare a single proposed fix in a copy. List prerequisites, costs, privacy, fallback and rollback. Do not install anything.",
+    "check": "Check foot sliding and frame time at two speeds.",
+    "reference": "https://godotengine.org/",
+    "harness": "build",
+    "steps": "Use a machine that runs the target scene. Record a baseline, give the model a minimal movement script, then compare a single proposed fix in a copy."
+  },
+  {
+    "niche": "AI Setups",
+    "term": "Local image studio",
+    "aliases": "gpu comfyui image generation",
+    "meaning": "ComfyUI + approved SDXL weights",
+    "prompt": "Adapt this candidate setup to [brief]. Use the create playbook. Check GPU support, available VRAM and model rights. Load a basic workflow without third-party nodes. Fix the seed and compare one lighting change at a time. List prerequisites, costs, privacy, fallback and rollback. Do not install anything.",
+    "check": "Log peak memory, time and settings for two outputs.",
+    "reference": "https://github.com/Comfy-Org/ComfyUI",
+    "harness": "create",
+    "steps": "Check GPU support, available VRAM and model rights. Load a basic workflow without third-party nodes. Fix the seed and compare one lighting change at a time."
+  },
+  {
+    "niche": "AI Setups",
+    "term": "Reels editor",
+    "aliases": "shorts video captions whisper",
+    "meaning": "Local Whisper + FFmpeg + reel-continuity skill",
+    "prompt": "Adapt this candidate setup to [brief]. Use the create playbook. Use a laptop with enough storage for source media. Transcribe a short owned clip, review timing and render a vertical preview from a copy. List prerequisites, costs, privacy, fallback and rollback. Do not install anything.",
+    "check": "Inspect captions on a phone and verify cut continuity.",
+    "reference": "https://github.com/openai/whisper",
+    "harness": "create",
+    "steps": "Use a laptop with enough storage for source media. Transcribe a short owned clip, review timing and render a vertical preview from a copy."
+  },
+  {
+    "niche": "AI Setups",
+    "term": "Research assistant",
+    "aliases": "papers hugging face ai setup",
+    "meaning": "Browser + Zotero + approved document model",
+    "prompt": "Adapt this candidate setup to [brief]. Use the research playbook. Use public papers and a browser-capable device. Save sources, provide selected passages to the model and request a claim matrix. Check hosted usage fees. List prerequisites, costs, privacy, fallback and rollback. Do not install anything.",
+    "check": "Verify each quotation and page against the original.",
+    "reference": "https://www.zotero.org/",
+    "harness": "research",
+    "steps": "Use public papers and a browser-capable device. Save sources, provide selected passages to the model and request a claim matrix. Check hosted usage fees."
+  },
+  {
+    "niche": "Gaming",
+    "term": "Combat game feel",
+    "aliases": "hits feel weak weightless juicy combat impact punch",
+    "meaning": "Compare the same 10-damage strike with feedback layers switched on individually.",
+    "prompt": "For [brief] — Record identical swings. Add anticipation, motion trail, hit stop, squash and stretch, screen shake, particles, layered sound, cosmetic knockback and finishing slow motion in sequence. Keep only layers that improve recognition. Supply a reduced-motion preset.",
+    "check": "Compare blind clips. Health drops exactly 10 once. Input and collision timing match.",
+    "reference": "https://docs.godotengine.org/"
+  },
+  {
+    "niche": "Gaming",
+    "term": "Anticipation",
+    "aliases": "windup telegraph",
+    "meaning": "A readable pose predicts the swing.",
+    "prompt": "For [brief] — Pull the weapon opposite the strike within the existing windup. Compare two silhouettes before contact.",
+    "check": "Can players predict direction with the final frames hidden?",
+    "reference": "https://docs.godotengine.org/"
+  },
+  {
+    "niche": "Gaming",
+    "term": "Motion trail",
+    "aliases": "weapon arc slash smear",
+    "meaning": "A fading ribbon traces the weapon path.",
+    "prompt": "For [brief] — Sample base and tip during the active swing. Fade older samples and clear on teleport.",
+    "check": "No ribbon bridges cuts or implies extra reach.",
+    "reference": "https://docs.godotengine.org/"
+  },
+  {
+    "niche": "Gaming",
+    "term": "Squash and stretch",
+    "aliases": "rubbery deformation",
+    "meaning": "A brief shape change conveys weight.",
+    "prompt": "For [brief] — Compress the visible target along impact, expand across it and settle. Keep colliders unchanged.",
+    "check": "Compare silhouette and verify scale resets on interruption.",
+    "reference": "https://docs.godotengine.org/"
+  },
+  {
+    "niche": "Gaming",
+    "term": "Screen shake",
+    "aliases": "camera kick",
+    "meaning": "A short camera impulse marks contact.",
+    "prompt": "For [brief] — Apply a damped directional offset to the view only. Cap overlapping impulses and offer zero shake.",
+    "check": "HUD stays fixed and aim remains stable.",
+    "reference": "https://docs.godotengine.org/"
+  },
+  {
+    "niche": "Gaming",
+    "term": "Impact particles",
+    "aliases": "sparks dust debris",
+    "meaning": "A burst locates contact.",
+    "prompt": "For [brief] — Emit a pooled burst at the contact point along the surface normal. Select dust or sparks by material.",
+    "check": "Profile repeated hits and keep enemy cues visible.",
+    "reference": "https://docs.godotengine.org/"
+  },
+  {
+    "niche": "Gaming",
+    "term": "Layered sound",
+    "aliases": "impact audio sfx",
+    "meaning": "Transient, body and tail give a hit texture.",
+    "prompt": "For [brief] — Align a sharp attack and low thump to confirmed contact. Add a short material tail. Limit concurrent voices.",
+    "check": "Compare at matched loudness and check clipping.",
+    "reference": "https://docs.godotengine.org/"
+  },
+  {
+    "niche": "Gaming",
+    "term": "Knockback",
+    "aliases": "recoil pushback",
+    "meaning": "The target visibly recoils away from the blow.",
+    "prompt": "For [brief] — Prototype a visual offset that returns to the root. Treat actual displacement as a separate balance change.",
+    "check": "Verify wall contacts and unchanged hitboxes.",
+    "reference": "https://docs.godotengine.org/"
+  },
+  {
+    "niche": "Gaming",
+    "term": "Finishing slow motion",
+    "aliases": "last hit finisher slo mo",
+    "meaning": "A time stretch emphasizes the final strike.",
+    "prompt": "For [brief] — Retime a local replay after confirmed defeat. Restore speed on skip and interruption.",
+    "check": "Verify live simulation never slows.",
+    "reference": "https://docs.godotengine.org/"
+  },
+  {
+    "niche": "App development",
+    "term": "Runtime profiling",
+    "aliases": "10x performance bottleneck slow app",
+    "meaning": "Find the highest measured cost in one user flow.",
+    "prompt": "For [brief] — Choose a repeatable workload. Record baseline timings and trace the critical path. Propose one reversible optimization. Repeat under identical conditions and report median, spread and memory.",
+    "check": "Report inconclusive results when variance hides the gain.",
+    "reference": "https://developer.chrome.com/docs/devtools/performance/"
+  },
+  {
+    "niche": "App development",
+    "term": "Launch rehearsal",
+    "aliases": "100000 users launch bugs release tomorrow",
+    "meaning": "Practice failure recovery before rollout.",
+    "prompt": "For [brief] — Map critical journeys. Test interrupted connections, duplicate taps and restarts in a local fixture. Separate total users from peak concurrency. Rank blockers and define rollback triggers.",
+    "check": "Give reproduction steps and distinguish untested capacity from measured results.",
+    "reference": "https://sre.google/sre-book/"
+  },
+  {
+    "niche": "App development",
+    "term": "Review mining",
+    "aliases": "competitor app store complaints reviews screenshot",
+    "meaning": "Turn low ratings into product decisions.",
+    "prompt": "For [brief] — Group authorized anonymized one and two star reviews into up to five themes. Deduplicate, count and state the sample window. For each theme check our flow. Draft a fix for gaps or a screenshot headline for verified strengths.",
+    "check": "Trace each claim to evidence and flag sampling bias.",
+    "reference": "https://developer.apple.com/app-store/ratings-and-reviews/"
+  },
+  {
+    "niche": "App development",
+    "term": "Test suite triage",
+    "aliases": "flaky tests slow purge",
+    "meaning": "Separate unstable tests from expensive ones.",
+    "prompt": "For [brief] — Use CI history to rank duration and inconsistent outcomes at the same revision. Isolate shared state and propose a minimal repair. Preserve unique assertions.",
+    "check": "Repeat in shuffled order. Never delete a test merely to improve timing.",
+    "reference": "https://docs.pytest.org/en/stable/explanation/flaky.html"
+  },
+  {
+    "niche": "App development",
+    "term": "First session checklist",
+    "aliases": "getting started onboarding come back tomorrow",
+    "meaning": "Lead users to a useful result and a reason to return.",
+    "prompt": "For [brief] — Design three to five optional steps ending in a saved result. Show the next useful action tomorrow. Define activation and next-day return events.",
+    "check": "Test skip, resume and completion with a fresh account.",
+    "reference": "https://developer.apple.com/design/human-interface-guidelines/onboarding"
+  }
+]

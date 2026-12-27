@@ -1,0 +1,130 @@
+[
+  {
+    "term": "anthropics/skills",
+    "niche": "Skills and agents",
+    "meaning": "Study reusable agent instructions",
+    "aliases": "Study reusable agent instructions",
+    "reference": "https://github.com/anthropics/skills",
+    "license": "unverified"
+  },
+  {
+    "term": "openai/skills",
+    "niche": "Skills and agents",
+    "meaning": "Find Codex skills",
+    "aliases": "Find Codex skills",
+    "reference": "https://github.com/openai/skills",
+    "license": "unverified"
+  },
+  {
+    "term": "punkpeye/awesome-mcp-servers",
+    "niche": "Skills and agents",
+    "meaning": "Discover MCP integrations",
+    "aliases": "Discover MCP integrations",
+    "reference": "https://github.com/punkpeye/awesome-mcp-servers",
+    "license": "unverified"
+  },
+  {
+    "term": "upstash/context7",
+    "niche": "Skills and agents",
+    "meaning": "Look up library documentation",
+    "aliases": "Look up library documentation",
+    "reference": "https://github.com/upstash/context7",
+    "license": "unverified"
+  },
+  {
+    "term": "medevilunknown/revim",
+    "niche": "Development and research",
+    "meaning": "Explore a codebase visually",
+    "aliases": "Explore a codebase visually",
+    "reference": "https://github.com/medevilunknown/revim",
+    "license": "unverified"
+  },
+  {
+    "term": "D4Vinci/Scrapling",
+    "niche": "Development and research",
+    "meaning": "Extract structured information from permitted web pages",
+    "aliases": "Extract structured information from permitted web pages",
+    "reference": "https://github.com/D4Vinci/Scrapling",
+    "license": "unverified"
+  },
+  {
+    "term": "sindresorhus/awesome",
+    "niche": "Development and research",
+    "meaning": "Find specialist resource lists",
+    "aliases": "Find specialist resource lists",
+    "reference": "https://github.com/sindresorhus/awesome",
+    "license": "unverified"
+  },
+  {
+    "term": "ossf/scorecard",
+    "niche": "Development and research",
+    "meaning": "Review open source project security practices",
+    "aliases": "Review open source project security practices",
+    "reference": "https://github.com/ossf/scorecard",
+    "license": "unverified"
+  },
+  {
+    "term": "godotengine/godot",
+    "niche": "Games and interfaces",
+    "meaning": "Build 2D and 3D games",
+    "aliases": "Build 2D and 3D games",
+    "reference": "https://github.com/godotengine/godot",
+    "license": "unverified"
+  },
+  {
+    "term": "mrdoob/three.js",
+    "niche": "Games and interfaces",
+    "meaning": "Render 3D scenes in a browser",
+    "aliases": "Render 3D scenes in a browser",
+    "reference": "https://github.com/mrdoob/three.js",
+    "license": "unverified"
+  },
+  {
+    "term": "motiondivision/motion",
+    "niche": "Games and interfaces",
+    "meaning": "Animate interface transitions",
+    "aliases": "Animate interface transitions",
+    "reference": "https://github.com/motiondivision/motion",
+    "license": "unverified"
+  },
+  {
+    "term": "greensock/GSAP",
+    "niche": "Games and interfaces",
+    "meaning": "Sequence complex web animations",
+    "aliases": "Sequence complex web animations",
+    "reference": "https://github.com/greensock/GSAP",
+    "license": "unverified"
+  },
+  {
+    "term": "huggingface/transformers",
+    "niche": "Models and creative tools",
+    "meaning": "Work with pretrained models",
+    "aliases": "Work with pretrained models",
+    "reference": "https://github.com/huggingface/transformers",
+    "license": "unverified"
+  },
+  {
+    "term": "huggingface/diffusers",
+    "niche": "Models and creative tools",
+    "meaning": "Explore image and video diffusion pipelines",
+    "aliases": "Explore image and video diffusion pipelines",
+    "reference": "https://github.com/huggingface/diffusers",
+    "license": "unverified"
+  },
+  {
+    "term": "Comfy-Org/ComfyUI",
+    "niche": "Models and creative tools",
+    "meaning": "Build visual generation workflows",
+    "aliases": "Build visual generation workflows",
+    "reference": "https://github.com/Comfy-Org/ComfyUI",
+    "license": "unverified"
+  },
+  {
+    "term": "remotion-dev/remotion",
+    "niche": "Models and creative tools",
+    "meaning": "Compose videos with React",
+    "aliases": "Compose videos with React",
+    "reference": "https://github.com/remotion-dev/remotion",
+    "license": "unverified"
+  }
+]

@@ -1,0 +1,6 @@
+skills/tomo/drafts/
+__pycache__/
+.env
+skills/tomo/personal/*
+!skills/tomo/personal/reel-continuity/
+!skills/tomo/personal/current-practice/
