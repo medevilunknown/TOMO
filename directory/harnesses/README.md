@@ -13,6 +13,7 @@
 - [Discover](#harness-discover): Name an unfamiliar effect or problem and offer one test.
 - [Document](#harness-document): Write documentation that a newcomer can follow.
 - [Game development](#harness-game-development): Build a playable improvement and test it with people.
+- [Improve instructions](#harness-improve-instructions): Make the instructions, skills or tools around an AI better by trying changes on the same tasks.
 - [Knowledge extraction](#harness-knowledge-extraction): Turn a source into original, attributed notes.
 - [Launch readiness](#harness-launch-readiness): Decide whether a release is ready, with evidence.
 - [Modernize](#harness-modernize): Move code to a supported pattern that fits the installed version.
@@ -441,6 +442,56 @@ Repair attempts: at most 3. Context: balanced.
 Works with: [Game feel review](../skills/README.md#skill-game-feel-review)
 
 <sub>`harness.game-development` · Unverified</sub>
+
+<a id="harness-improve-instructions"></a>
+
+### Improve instructions
+
+Make the instructions, skills or tools around an AI better by trying changes on the same tasks.
+
+**Objective:** Keep only the instruction changes that improve real results.
+
+**Required context**
+
+- The current instructions, skill or tool settings
+- Three to ten real tasks with a clear right answer
+
+**Allowed**
+
+- Read the instructions and earlier results
+- Run the tasks in a copy of the project
+
+**Ask a person first**
+
+- Paid or long test runs
+- Replacing the instructions that are in use
+
+**Stages**
+
+1. **Measure**: Run every task twice with the current instructions and store the scores *Check:* Each task has a score that does not depend on opinion
+2. **Propose**: Write two to four small changes. Give each one reason, taken from a failure that you saw
+3. **Probe**: Run the same tasks with each change alone *Check:* Every change has its own scores on the same tasks
+4. **Compose**: Join only the changes that helped and drop the ones that did nothing
+5. **Confirm**: Run the joined version on tasks that were not used before *Check:* The new tasks also improve or stay the same
+6. **Record**: Write down what helped, what did not and what it cost
+
+**Done when**
+
+- The new version beats the old one on tasks that were not used to write it, or the old version stays
+
+**Stop when**
+
+- Stop when two rounds bring no gain or the agreed cost is reached.
+
+Repair attempts: at most 2. Context: balanced.
+
+**Cost:** Every round runs all tasks again and uses tokens.
+
+Inspired by: [Harness²](../projects/ai-agents.md#project-harness2)
+
+Sources: [The propose, probe and compose steps](https://github.com/google-research/harness2)
+
+<sub>`harness.improve-instructions` · Unverified</sub>
 
 <a id="harness-knowledge-extraction"></a>
 

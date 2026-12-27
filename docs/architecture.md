@@ -10,6 +10,10 @@ flowchart TD
   B --> D[directory/]
   B --> N[skills/tomo/index/]
   N --> G[engine.py: search, plan, relations]
+  G --> H[harness.py: plans and evidence checks]
+  H --> CLI
+  H --> MCP
+  H --> SK
   G --> CLI[cli.py]
   G --> MCP[mcp.py]
   G --> SK[skills/tomo/tomo.py]
@@ -25,7 +29,7 @@ flowchart TD
 | `directory/`, `skills/tomo/index/` | Generated. Never edit these by hand |
 | `tests/`, `tests.py`, `evals/` | Tests and the search benchmark |
 
-`skills/tomo/engine.py` and `skills/tomo/mcp.py` are generated copies of the files in `src/tomo/`, so that the skill folder works after it is copied to another place. `tomo build` updates them, and a test fails when they differ.
+`skills/tomo/engine.py`, `skills/tomo/harness.py` and `skills/tomo/mcp.py` are generated copies of the files in `src/tomo/`, so that the skill folder works after it is copied to another place. `tomo build` updates them, and a test fails when they differ.
 
 ## Decisions
 
@@ -36,6 +40,8 @@ flowchart TD
 **Search in memory instead of SQLite FTS5.** The original plan suggested FTS5. With about a thousand entries, loading takes about 40 ms and a search about 1 ms. FTS5 is not in every Python build, cannot explain why something matched and does not handle misspellings by itself. A plain index also works the same in the browser. It is worth another look when loading becomes slow, probably well above ten thousand entries.
 
 **Explanations instead of a hidden score.** Every result says which words or phrases matched and what limits apply. Popularity is not part of the ranking.
+
+**The assistant understands, TOMO supplies.** Word rules read real requests badly, and the assistant reads them well. So the server asks the assistant for the kind of work, the field and the professional terms. TOMO adds entries, limits, permissions and checks. The rules stay for the terminal. The numbers are in [the harness](harness.md).
 
 **A read-only server.** The MCP server cannot reach files, the network or a shell. Actions that change something are only in the command, behind `--yes`.
 

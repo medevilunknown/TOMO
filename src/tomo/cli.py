@@ -7,7 +7,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from . import __version__, config, graph, hardware, hub, net, project, revim, scout, skills
+from . import __version__, config, graph, hardware, harness, hub, net, project, revim, scout, skills
 from .engine import BUDGETS, Index, data_dir, estimate_tokens, link
 from .registry import RegistryError, root_dir
 
@@ -75,7 +75,7 @@ def show_hits(hits, c, empty="Nothing matches. Describe the goal or the visible 
 
 ORDER = ("summary", "problem", "objective", "why", "use_when", "avoid_when", "how", "goals", "context", "allowed", "approval", "stages", "hardware", "required_software", "optional_software", "install",
          "config", "verify", "remove", "technology", "previous", "current", "introduced", "deprecated", "requires_version", "risks", "rollback", "variables", "prompt", "short_prompt", "output", "checks",
-         "done_when", "stop_when", "max_retries", "failure_cases", "follow_ups", "engines", "performance", "accessibility", "evaluate", "limitations", "cost_note", "items", "relations", "path", "license", "last_push", "release",
+         "done_when", "stop_when", "max_retries", "failure_cases", "follow_ups", "engines", "performance", "accessibility", "evaluate", "limitations", "integration", "cost_note", "items", "relations", "path", "license", "last_push", "release",
          "parameters", "gated", "sources", "verification_status", "last_verified", "status")
 
 
@@ -212,6 +212,75 @@ def cmd_kind(kind):
     return run
 
 
+def show_harness(p):
+    if p["state"] == "no_match":
+        return p["message"] + "".join("\n  left out: %s. %s" % (r["name"], r["reason"]) for r in p["rejected"])
+    why = [i for items in p["selected"].values() for i in items]
+    text = p["instructions"] + ("\n\nWhy these helpers\n" + "\n".join("  %s: %s. Checked: %s" % (i["name"], i["reason"], i["checked"]) for i in why) if why else "")
+    text += "\n\nPlan %s, about %d tokens. State: %s. Nothing was run or installed." % (p["plan_id"], p["estimated_tokens"], p["state"].replace("_", " "))
+    ready = [i["id"] for i in why if i.get("connect")]
+    return text + "".join("\nSee how to connect it: tomo connect %s" % rid.split(".", 1)[1] for rid in ready)
+
+
+def cmd_harness(a, c):
+    words = " ".join(a.words)
+    if a.action == "compose":
+        if not words:
+            raise Stop("Describe the work, for example: tomo harness compose \"my attacks feel weak\"", 2)
+        seen = None
+        if a.project:
+            try:
+                seen = project.inspect(a.project, c.index, False)
+            except ValueError as e:
+                raise Stop(str(e), 2)
+        p = harness.compose(c.index, words, seen, c.budget, **c.hide)
+        for items in p["selected"].values():
+            for i in items:
+                if (c.index.resources[i["id"]].get("integration") or {}).get("command"):
+                    i["connect"] = True
+        if a.out and p["state"] != "no_match":
+            Path(a.out).write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+        return p, show_harness(p), 0 if p["state"] != "no_match" else 1
+    if a.action == "compare":
+        if len(a.words) < 2:
+            raise Stop("Give two or more ids, for example: tomo harness compare project.superpowers project.spec-kit", 2)
+        out = harness.compare(c.index, [c.entry(w)["id"] for w in a.words])
+        text = "\n\n".join("%s  [%s]\n  %s\n  does: %s\n  works with TOMO at this level: %s\n  license: %s   last change: %s%s" % (
+            r["name"], r["type"], r["summary"], ", ".join(r["capabilities"]) or "not recorded", r["integration"], r["license"], r["last_push"], "".join("\n  note: " + x for x in r["limitations"])) for r in out["rows"])
+        return out, text + ("\n\nThey overlap in: %s. Use one of them for that." % ", ".join(out["overlap"]) if out["overlap"] else "") + "".join("\n  " + n for n in out["compatibility"]["problems"] + out["compatibility"]["notes"]), 0
+    if a.action == "check":
+        if len(a.words) != 2:
+            raise Stop("Give the plan and the evidence: tomo harness check plan.json evidence.json", 2)
+        try:
+            plan, evidence = (json.loads(Path(w).read_text(encoding="utf8")) for w in a.words)
+            out = harness.check(plan["checks"], evidence)
+        except (ValueError, KeyError, TypeError, AttributeError):
+            raise Stop("These files are not a plan and its evidence. Evidence looks like: {\"c1\": {\"passed\": true, \"evidence\": \"12 tests passed\"}}", 2)
+        return out, "State: %s\n%s\n%s" % (out["state"], "\n".join("  %-7s %s\n          %s" % (r["state"], r["text"], r["detail"]) for r in out["checks"]), out["note"]), 0 if out["state"] == "completed" else 1
+    return cmd_kind("harness")(a, c)
+
+
+def cmd_connect(a, c):
+    """Show how to connect an outside project. Prints only: TOMO never installs or connects one."""
+    able = sorted((r for r in c.index.resources.values() if (r.get("integration") or {}).get("command")), key=lambda r: r["id"])
+    if not a.name:
+        return [r["id"] for r in able], table([{"name": r["id"].split(".", 1)[1], "summary": r["summary"]} for r in able], "name", "summary"), 0
+    r = c.index.resources.get(a.name) or c.index.resources.get("project." + a.name.lower())
+    if not r:
+        c.entry(a.name)
+    i = r.get("integration") or {}
+    if not i.get("command"):
+        raise Stop("TOMO has no tested connection for %s. Follow its own instructions: %s%s" % (r["name"], i.get("docs") or link(r), "".join("\n  " + n for n in i.get("notes", []))))
+    name = r["id"].split(".", 1)[1]
+    text, entry = host_settings(name, i["command"], i.get("args", []), a.host)
+    out = {"id": r["id"], "host": a.host, "needs": i.get("needs", []), "install": i.get("install", []), "server": entry, "settings": text, "permissions": i.get("permissions", []), "notes": i.get("notes", []) + r.get("limitations", []),
+           "docs": i["docs"], "tested": i.get("tested", "Not tested by TOMO"), "applied": False}
+    show = lambda title, rows: "\n\n%s\n%s" % (title, "\n".join("  " + x for x in rows)) if rows else ""
+    return out, "%s: %s" % (r["name"], r["summary"]) + show("You need", out["needs"]) + show("1. Install it yourself, best in a new virtual environment", out["install"]) \
+        + "\n\n2. Connect it\n" + "\n".join("  " + x for x in text.splitlines()) + show("This will", out["permissions"]) + show("Good to know", out["notes"]) \
+        + "\n\nChecked by TOMO: %s\nOfficial guide: %s\nNothing was installed or changed. If the program is not found, use its full path." % (out["tested"], out["docs"]), 0
+
+
 def cmd_setup(a, c):
     if a.action != "recommend":
         return cmd_kind("setup")(a, c)
@@ -340,6 +409,16 @@ def cmd_scout(a, c):
 HOSTS = ("claude-code", "codex", "cursor", "vscode", "json")
 
 
+def host_settings(name, command, args, host):
+    entry = {"command": command, "args": args}
+    line = " ".join(shlex.quote(x) for x in [command] + args)
+    text = {"claude-code": "claude mcp add %s -- %s" % (name, line), "codex": "codex mcp add %s -- %s" % (name, line),
+            "cursor": "Put this in .cursor/mcp.json:\n" + json.dumps({"mcpServers": {name: entry}}, indent=2),
+            "vscode": "Put this in .vscode/mcp.json:\n" + json.dumps({"servers": {name: dict({"type": "stdio"}, **entry)}}, indent=2),
+            "json": json.dumps({"mcpServers": {name: entry}}, indent=2)}[host]
+    return text, entry
+
+
 def cmd_mcp(a, c):
     if a.action == "serve":
         from .mcp import Server, serve
@@ -348,12 +427,7 @@ def cmd_mcp(a, c):
     command, args = sys.executable, ["-m", "tomo", "mcp", "serve"]
     if not data_dir().parts[-4:-3] == ("_data",):
         args = [str(data_dir().parent / "tomo.py"), "mcp"]
-    entry = {"command": command, "args": args}
-    line = " ".join(shlex.quote(x) for x in [command] + args)
-    text = {"claude-code": "claude mcp add tomo -- " + line, "codex": "codex mcp add tomo -- " + line,
-            "cursor": "Put this in .cursor/mcp.json:\n" + json.dumps({"mcpServers": {"tomo": entry}}, indent=2),
-            "vscode": "Put this in .vscode/mcp.json:\n" + json.dumps({"servers": {"tomo": dict({"type": "stdio"}, **entry)}}, indent=2),
-            "json": json.dumps({"mcpServers": {"tomo": entry}}, indent=2)}[a.host]
+    text, entry = host_settings("tomo", command, args, a.host)
     return {"host": a.host, "server": entry, "instructions": text}, text, 0
 
 
@@ -579,10 +653,13 @@ def parser():
         s.add_argument(flag, action="append", help="repeat for several")
     yes(s)
     for kind, text in (("harness", "Working plans for agents, with checks and stop rules"), ("setup", "Complete AI setups, matched to this computer")):
-        s = add(kind, cmd_setup if kind == "setup" else cmd_kind(kind), text)
-        s.add_argument("action", choices=("list", "show", "search") + (("recommend",) if kind == "setup" else ()))
+        s = add(kind, cmd_setup if kind == "setup" else cmd_harness, text)
+        s.add_argument("action", choices=("list", "show", "search") + (("recommend",) if kind == "setup" else ("compose", "compare", "check")))
         s.add_argument("words", nargs="*")
         s.add_argument("--limit", type=int, default=3)
+        if kind == "harness":
+            s.add_argument("--project", metavar="FOLDER", help="read this project first, for compose")
+            s.add_argument("--out", metavar="FILE", help="save the plan as JSON, for compose")
         if kind == "setup":
             s.add_argument("--ram", type=float, help="memory in GB, instead of reading it")
             s.add_argument("--vram", type=float, help="video memory in GB")
@@ -614,6 +691,9 @@ def parser():
     s = add("mcp", cmd_mcp, "Run the local MCP server or show how to connect it")
     s.add_argument("action", nargs="?", choices=("serve", "config"), default="serve")
     s.add_argument("--host", choices=HOSTS, default="json")
+    s = add("connect", cmd_connect, "Show how to connect an outside tool to your assistant")
+    s.add_argument("name", nargs="?", help="for example scrapling. Leave out for a list")
+    s.add_argument("--host", choices=HOSTS, default="claude-code")
     s = add("sync", cmd_sync, "Add, update or remove the TOMO skill in your assistant")
     s.add_argument("target", help="claude, codex or a folder")
     s.add_argument("--project", action="store_true", help="only for the current project")

@@ -1,0 +1,792 @@
+[
+ {
+  "request": "my flutter app shows a yellow and black striped bar at the bottom whenever the keyboard opens. how do i get rid of it",
+  "intent": "fix",
+  "area": [
+   "development",
+   "design"
+  ],
+  "platform": "Flutter",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "The player falls through the floor in my Godot game but only sometimes, mostly when he's moving fast.",
+  "intent": "fix",
+  "area": [
+   "gaming",
+   "development"
+  ],
+  "platform": "Godot",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Customers say they got charged twice yesterday. Our checkout is a Django app and I can't see anything odd in the logs, please help, this is urgent",
+  "intent": "fix",
+  "area": [
+   "development",
+   "business"
+  ],
+  "platform": "Django",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "bhai mera chatbot baar baar same answer de raha hai, chahe kuch bhi pucho. kya gadbad hai isme",
+  "intent": "fix",
+  "area": [
+   "ai-agents",
+   "development"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "the totals in my sales sheet dont match what the bank says and i have no idea which rows are wrong. please dont make me use macros",
+  "intent": "fix",
+  "area": [
+   "data-research",
+   "business",
+   "productivity"
+  ],
+  "platform": null,
+  "avoid": [
+   "macros"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "someone is sending emails that look like they come from our company address. how do we stop this??",
+  "intent": "fix",
+  "area": [
+   "security",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "our site takes like 8 seconds to show anything on a phone. It's a WordPress shop with maybe 200 products",
+  "intent": "improve",
+  "area": [
+   "development",
+   "business"
+  ],
+  "platform": "WordPress",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "My landing page looks like every other startup page. It's fine, just... boring. I don't want purple gradients or stock photos.",
+  "intent": "improve",
+  "area": [
+   "design",
+   "marketing"
+  ],
+  "platform": null,
+  "avoid": [
+   "purple gradients",
+   "stock photos"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "We're spending almost $900 a month on the model behind our support assistant and most questions are really simple. Can we bring that down without the answers getting worse?",
+  "intent": "improve",
+  "area": [
+   "ai-agents",
+   "business",
+   "development"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "people quit my puzzle game around level 4. nobody says its bad they just stop playing",
+  "intent": "improve",
+  "area": [
+   "gaming",
+   "design"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "The voice on my podcast recordings sounds like I'm sitting in a bathroom. I already recorded 12 episodes so re-recording is not an option.",
+  "intent": "improve",
+  "area": [
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [
+   "re-recording"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I send a newsletter to 3,000 people and hardly anyone opens it anymore. What should I change?",
+  "intent": "improve",
+  "area": [
+   "marketing",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "i want to make a app where my tution students can see homework and parents get a message if its not done. never made an app before",
+  "intent": "build",
+  "area": [
+   "development",
+   "education"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I need a small tool for our warehouse that scans barcodes and counts stock. There's no internet in the building, so it has to work without it.",
+  "intent": "build",
+  "area": [
+   "development",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Can you help me make something that reads incoming supplier emails, pulls out the invoice amounts and puts them in a table? A person should approve each one before it's saved.",
+  "intent": "build",
+  "area": [
+   "ai-agents",
+   "productivity",
+   "business",
+   "development",
+   "data-research"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Mujhe ek chhota sa multiplayer ludo banana hai jo browser me chale, dosto ke saath khelne ke liye. Koi login nahi chahiye.",
+  "intent": "build",
+  "area": [
+   "gaming",
+   "development"
+  ],
+  "platform": null,
+  "avoid": [
+   "login"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I have a Raspberry Pi and a soil sensor lying around. I'd like it to water my balcony plants and show me a graph of how dry the soil was.",
+  "intent": "build",
+  "area": [
+   "development",
+   "data-research"
+  ],
+  "platform": "Raspberry Pi",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Need an internal page where the ops team can look up an order and issue a refund. We're on React and Postgres, and please no Firebase.",
+  "intent": "build",
+  "area": [
+   "development",
+   "business"
+  ],
+  "platform": "React",
+  "avoid": [
+   "Firebase"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "make me a 30 second video for my bakery's instagram, i have only phone clips and some photos of cakes",
+  "intent": "create",
+  "area": [
+   "creative",
+   "marketing"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I need cover art for a lo-fi album. Rainy city at night, but no anime style please, everyone does that.",
+  "intent": "create",
+  "area": [
+   "creative",
+   "design"
+  ],
+  "platform": null,
+  "avoid": [
+   "anime style"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Write a short, honest apology email to our customers about Tuesday's outage. Not corporate sounding.",
+  "intent": "create",
+  "area": [
+   "business",
+   "marketing",
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [
+   "corporate sounding"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "want some creepy background music and door creak sounds for my horror game, has to be free coz i have zero budget",
+  "intent": "create",
+  "area": [
+   "creative",
+   "gaming"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "We have a logo as a tiny blurry jpg from 2009. I need a sharp version that can go on a truck.",
+  "intent": "create",
+  "area": [
+   "design",
+   "creative",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "ek kids story chahiye with pictures, 10 page, about a hathi who is scared of water. will print it for my daughter's class",
+  "intent": "create",
+  "area": [
+   "creative",
+   "education"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "We still run a Python 2.7 script that does payroll every month. Nobody dares touch it. How do we get it onto something still supported, given that the machine is never allowed on the internet?",
+  "intent": "modernize",
+  "area": [
+   "development",
+   "business"
+  ],
+  "platform": "Python",
+  "avoid": [],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "our whole front end is jQuery from 2013, 40 or so pages. want to move to something newer bit by bit, not a full rewrite",
+  "intent": "modernize",
+  "area": [
+   "development"
+  ],
+  "platform": "jQuery",
+  "avoid": [
+   "full rewrite"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I inherited an Android app written in Java that won't even open in the new Android Studio. I'd like to get it to Kotlin and back on the Play Store.",
+  "intent": "modernize",
+  "area": [
+   "development"
+  ],
+  "platform": "Android",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "my unity project is from 2018 and i want to open it in the latest version without everything turning pink",
+  "intent": "modernize",
+  "area": [
+   "gaming",
+   "development"
+  ],
+  "platform": "Unity",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "The college's course site is plain old PHP pages with the database password typed in every file. Bring it up to today's standards please.",
+  "intent": "modernize",
+  "area": [
+   "development",
+   "security",
+   "education"
+  ],
+  "platform": "PHP",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "just got a new macbook, want to start coding in python. what do i install and in what order",
+  "intent": "setup",
+  "area": [
+   "development",
+   "education"
+  ],
+  "platform": "macOS",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I want to run a ChatGPT-like thing on my own PC, fully offline, because the documents are confidential. I have 16 GB of RAM and no fancy graphics card.",
+  "intent": "setup",
+  "area": [
+   "ai-agents",
+   "security",
+   "productivity"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "How do I get my coding assistant to follow our team's rules every time instead of me pasting them into each chat?",
+  "intent": "setup",
+  "area": [
+   "ai-agents",
+   "development",
+   "productivity"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "yaar windows pe docker install nahi ho raha theek se, virtualization ka kuch bol raha hai. step by step bata do",
+  "intent": "setup",
+  "area": [
+   "development"
+  ],
+  "platform": "Windows",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "New hire starts Monday and it takes us two days to get a laptop ready for our project. I want one command that does it all on Ubuntu.",
+  "intent": "setup",
+  "area": [
+   "development",
+   "productivity"
+  ],
+  "platform": "Ubuntu",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "want my notes, calender and to do list to talk to each other so the AI can plan my week. I use Notion.",
+  "intent": "setup",
+  "area": [
+   "productivity",
+   "ai-agents"
+  ],
+  "platform": "Notion",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "whats a good free program to edit videos on a old laptop? no watermark pls",
+  "intent": "choose",
+  "area": [
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [
+   "watermark"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "Should I use Shopify or build my own store? I sell about 30 handmade candles a week.",
+  "intent": "choose",
+  "area": [
+   "business",
+   "development",
+   "marketing"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Looking for a photo organiser that finds duplicates and faces but keeps everything on my computer. Nothing that uploads to the cloud.",
+  "intent": "choose",
+  "area": [
+   "productivity",
+   "creative",
+   "security"
+  ],
+  "platform": null,
+  "avoid": [
+   "the cloud"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Which engine makes sense for two people making a 2D farming game in their spare time? We don't want to pay royalties or licence fees.",
+  "intent": "choose",
+  "area": [
+   "gaming",
+   "development"
+  ],
+  "platform": null,
+  "avoid": [
+   "royalties",
+   "licence fees"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "We have 2 million survey answers in plain text and need to group them by topic. What tools do people actually use for that these days?",
+  "intent": "choose",
+  "area": [
+   "data-research",
+   "ai-agents"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "can someone explain what an API is like im 12, everyone at work keeps saying it",
+  "intent": "learn",
+  "area": [
+   "development",
+   "education"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I'm a chemistry teacher and I'd like to understand how these AI chat programs come up with answers, and why they sometimes make things up.",
+  "intent": "learn",
+  "area": [
+   "ai-agents",
+   "education"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "mujhe data analyst banna hai, excel aata hai thoda. free me kaha se shuru karu?",
+  "intent": "learn",
+  "area": [
+   "data-research",
+   "education"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "What makes some posters look expensive and others look cheap? I'd like to train my eye, I'm not going to art school.",
+  "intent": "learn",
+  "area": [
+   "design",
+   "education",
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [
+   "art school"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "how do hackers actually get into small company websites? want to understand it so i can explain to my boss why we need budget",
+  "intent": "learn",
+  "area": [
+   "security",
+   "business",
+   "education"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "We launch on Thursday. Can you go through our iOS app and tell me what Apple might reject it for?",
+  "intent": "review",
+  "area": [
+   "development",
+   "business",
+   "design"
+  ],
+  "platform": "iOS",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I built this site mostly with AI and it holds real people's addresses. is it safe to put online",
+  "intent": "review",
+  "area": [
+   "security",
+   "development"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "please check my thesis statistics, i ran the tests in R but im not sure i picked the right ones",
+  "intent": "review",
+  "area": [
+   "data-research",
+   "education"
+  ],
+  "platform": "R",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Take a look at our pitch deck before we send it to investors. Be harsh. Tell me which slides to cut.",
+  "intent": "review",
+  "area": [
+   "business",
+   "design",
+   "marketing"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "My aunt with bad eyesight couldn't use our booking page at all. Can you check what else is wrong for people like her? Has to be done with free tools, and on our machine since the page isn't public yet.",
+  "intent": "review",
+  "area": [
+   "design",
+   "development"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": true,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "Is it better to visit Kerala in december or february? going with my parents who cant walk much",
+  "intent": "choose",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "my knee hurts when i climb stairs since last week, what should i do",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Give me a paneer recipe for 6 people without onion or garlic.",
+  "intent": "create",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "onion",
+   "garlic"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "The kitchen tap keeps dripping even after I changed the washer. What else could it be?",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "why do cats knead blankets",
+  "intent": "learn",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "shaadi ke liye kaunsa colour ka sherwani lu, function shaam ko hai",
+  "intent": "choose",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "I've been running for two months and I'm still stuck at 7 minutes per km. How can I get faster?",
+  "intent": "improve",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "My landlord sent a new rental contract and one clause says he can enter any time. Is that normal?",
+  "intent": "review",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "how do i set up a tent alone when its windy, first time camping with no phone signal there",
+  "intent": "setup",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": true,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "How long should I wait before repotting a orchid after it flowers?",
+  "intent": "learn",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ }
+]

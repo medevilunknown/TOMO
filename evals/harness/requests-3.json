@@ -1,0 +1,811 @@
+[
+ {
+  "request": "our node service is fine after deploy but by day 3 or so every response takes 4+ seconds, restart it and its quick again. no errors in the logs. cant attach anything heavy bc its a 1gb box in production",
+  "intent": "fix",
+  "area": [
+   "development"
+  ],
+  "platform": "Node.js",
+  "avoid": [
+   "heavy tooling on the production server"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I inherited a VB6 program that runs the weighbridge at a quarry. It talks to the scale over a serial port and writes to an Access file. The PC is dying. I need to move this onto something current in stages, because the trucks can't stop for even one day. Please no 'rewrite everything from scratch' advice.",
+  "intent": "modernize",
+  "area": [
+   "development",
+   "business"
+  ],
+  "platform": "VB6",
+  "avoid": [
+   "full rewrite from scratch"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Can you tell me how to go over a 2,300 line pull request from a contractor who leaves on Friday? It touches payment retries and I'm the only one left who knows Go. I want to find what could charge someone twice, not argue about naming.",
+  "intent": "review",
+  "area": [
+   "development"
+  ],
+  "platform": "Go",
+  "avoid": [
+   "style and naming nitpicks"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "bhai 2 saal se react likh raha hu but jab koi puchta hai ki browser screen pe cheez kaise dikhata hai to blank ho jata hu. andar kya hota hai wo samajhna hai, videos nahi chahiye, kuch karke seekhna hai",
+  "intent": "learn",
+  "area": [
+   "development"
+  ],
+  "platform": "React",
+  "avoid": [
+   "video courses"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Three of us edit the same inspection form on tablets inside tunnels with no signal, then everyone's changes have to come together when we surface. Last write wins has already cost us a report. What should we base the syncing on? Flutter app, Postgres on the back.",
+  "intent": "choose",
+  "area": [
+   "development"
+  ],
+  "platform": "Flutter",
+  "avoid": [
+   "last write wins"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "people keep telling me my booking page looks 'cheap' but nobody can say why. the colours are from our logo and i used only 2 fonts. how do i make it feel like a place that charges 200 a night",
+  "intent": "improve",
+  "area": [
+   "design"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I need a set of around 40 little pictograms for a hospital wayfinding project. They must look like one family, still read at 12 metres, and make sense to visitors who can't read the local language. I work in Affinity and will not pay for an Adobe subscription.",
+  "intent": "create",
+  "area": [
+   "design"
+  ],
+  "platform": "Affinity Designer",
+  "avoid": [
+   "Adobe subscription"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Before we hand this to engineering: 14 Figma screens for a pill reminder app, users mostly over 70, some with shaky hands. How would you go through them to catch what will trip those people up? We have no budget to recruit testers this month.",
+  "intent": "review",
+  "area": [
+   "design"
+  ],
+  "platform": "Figma",
+  "avoid": [
+   "recruiting paid testers"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "Our internal admin tool has 9 different blues, 5 kinds of dropdown and every team copy pastes its own buttons. Want to bring it to one consistent look over the next two quarters without freezing feature work. It's Angular, about 180 screens.",
+  "intent": "modernize",
+  "area": [
+   "design",
+   "development"
+  ],
+  "platform": "Angular",
+  "avoid": [
+   "freezing feature work"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "recorded a 50 min interview in a cafe and theres a fridge humming under everything plus his voice sounds like hes in a bathroom. cant redo it, he flew home. i have audacity and zero money",
+  "intent": "fix",
+  "area": [
+   "creative"
+  ],
+  "platform": "Audacity",
+  "avoid": [
+   "re-recording"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "I want to make a 90 second film where my grandmother's old embroidery patterns come alive and turn into the village she grew up in. I have scans of 22 pieces and a laptop with no graphics card. I don't want that shiny AI look where everything melts.",
+  "intent": "create",
+  "area": [
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [
+   "shiny AI-generated look",
+   "melting or morphing artifacts"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Readers of my pilot script all say they 'liked it' and stop around page 30. The two leads agree with each other in nearly every scene, I think that's part of it. How do I rework the middle without adding a murder or a secret twin?",
+  "intent": "improve",
+  "area": [
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [
+   "adding a murder",
+   "contrived twists"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Need to turn 11 hours of Marathi oral history recordings into text with who said what. Speakers interrupt each other constantly. The families did not agree to anything being uploaded, so it stays on my M2 MacBook Air, 16GB. Which model is worth trying?",
+  "intent": "choose",
+  "area": [
+   "creative",
+   "data-research"
+  ],
+  "platform": "macOS",
+  "avoid": [
+   "uploading recordings"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "i do voiceovers from a cupboard basically. just got an sm7b and a scarlett solo and its super quiet, if i turn it up it hisses. whats the right way to set the whole chain up in reaper so every job comes out the same loudness",
+  "intent": "setup",
+  "area": [
+   "creative"
+  ],
+  "platform": "REAPER",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "In my Godot 4 game the player sometimes goes straight through thin floors when falling from high up. only on my friend's old laptop, never on my pc",
+  "intent": "fix",
+  "area": [
+   "gaming"
+  ],
+  "platform": "Godot 4",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Want to build a couch co-op game for my two kids where one draws the path with a finger and the other drives along it with a gamepad. I've only ever written Excel macros. One iPad, one cheap Bluetooth controller, and I'd like something playable by the end of the school holidays. No ads, no accounts.",
+  "intent": "build",
+  "area": [
+   "gaming"
+  ],
+  "platform": "iPad",
+  "avoid": [
+   "ads",
+   "user accounts"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Playtesters of our deckbuilder find one poison combo by run 4 and never touch the other 130 cards. Nerfing it just made them quit sooner. We've logged about 6,000 runs. How do we get people to try different things?",
+  "intent": "improve",
+  "area": [
+   "gaming",
+   "data-research"
+  ],
+  "platform": null,
+  "avoid": [
+   "simply nerfing the strongest combo"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "how do games make those endless caves that look natural but you can always reach the exit?? i can code a bit in python, want to understand the idea not copy a library",
+  "intent": "learn",
+  "area": [
+   "gaming",
+   "development"
+  ],
+  "platform": "Python",
+  "avoid": [
+   "relying on a ready-made library"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I'd like something that reads the supplier emails we get, checks each quoted price against our last order and drafts a reply for me to approve. It must never send by itself. About 70 mails a day, mixed German and English, PDFs attached half the time.",
+  "intent": "build",
+  "area": [
+   "ai-agents",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [
+   "sending emails without approval"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "my bot does the first 5 or 6 steps great then forgets what it was asked and starts redoing step 2. happens more when the tool results are long. using langgraph, already tried a bigger model and it only got more expensive",
+  "intent": "fix",
+  "area": [
+   "ai-agents"
+  ],
+  "platform": "LangGraph",
+  "avoid": [
+   "just switching to a bigger model"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "We're about to let an LLM assistant issue refunds of up to 50 euros on its own. Before switch-on I want someone to poke holes in the plan: what it can reach, what a cunning customer could talk it into, and how we'd even notice. What does a proper check look like for a team of four?",
+  "intent": "review",
+  "area": [
+   "ai-agents",
+   "security"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Mere paas ek purana gaming PC hai, RTX 3060 12GB. Usme apna khud ka coding assistant chalana hai jo VS Code se connect ho jaye. Internet yahan roz 3-4 ghante jaata hai aur monthly subscription nahi lena.",
+  "intent": "setup",
+  "area": [
+   "ai-agents",
+   "development"
+  ],
+  "platform": "VS Code",
+  "avoid": [
+   "monthly subscription"
+  ],
+  "offline": true,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "Our support answer bot pulls the right document around 60% of the time. When it misses, it's usually because customers say 'the clicky thing on the side' and the manual says 'lateral actuator'. 4,000 pages, pgvector. How do I raise that number, and how do I prove that it went up?",
+  "intent": "improve",
+  "area": [
+   "ai-agents",
+   "data-research"
+  ],
+  "platform": "pgvector",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "my forecast was scary good on last years numbers, like 97%, and now its live its worse than just guessing last weeks value. what did i do wrong. sales per shop per day, xgboost",
+  "intent": "fix",
+  "area": [
+   "data-research"
+  ],
+  "platform": "XGBoost",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I have 31 years of handwritten rainfall ledgers photographed on a phone, columns drawn by hand, some pages water stained. I want a clean table out of it, with doubtful cells flagged for me instead of quietly guessed. Volunteer project, no money at all.",
+  "intent": "build",
+  "area": [
+   "data-research"
+  ],
+  "platform": null,
+  "avoid": [
+   "silently guessed values"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "Our nightly reporting is 60-odd SAS scripts chained by a scheduler nobody dares to touch. The licence ends in September. We need to get to something open, and the finance numbers have to match to the cent while both run side by side.",
+  "intent": "modernize",
+  "area": [
+   "data-research"
+  ],
+  "platform": "SAS",
+  "avoid": [
+   "proprietary licences"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I'm a nurse, not a statistician. We changed the handover routine on one ward and falls went down, but winter also ended. I want to learn how to tell whether it was us or the season. We can't randomise anything. Please go easy on the formulas.",
+  "intent": "learn",
+  "area": [
+   "data-research"
+  ],
+  "platform": null,
+  "avoid": [
+   "heavy formulas",
+   "randomised trial"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "900 million rows of sensor readings in parquet, one analyst (me), one workstation with 64GB RAM. Pandas falls over. Everybody says spark, and I really don't want to babysit a cluster. What would you pick?",
+  "intent": "choose",
+  "area": [
+   "data-research"
+  ],
+  "platform": "Parquet",
+  "avoid": [
+   "Spark",
+   "running a cluster"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "6 person architecture office, everyone knows the same wifi password and the same login for the file server, and somebody just left on bad terms. how should this be arranged so that one person leaving isnt a drama every time? we have a synology and no IT guy",
+  "intent": "setup",
+  "area": [
+   "security"
+  ],
+  "platform": "Synology",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I maintain a small npm package that suddenly gets 400k downloads a week. I'm on my own. Could you help me work out what someone would go after if they wanted to get at my users through me, and which gaps to close first? Evenings only.",
+  "intent": "review",
+  "area": [
+   "security",
+   "development"
+  ],
+  "platform": "npm",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Doing a beginner CTF with my college club and we always get stuck on the ones where you get just a binary and a port number. Where do we start learning this properly? we all have macs with apple chips, which seems to make everything harder",
+  "intent": "learn",
+  "area": [
+   "security",
+   "education"
+  ],
+  "platform": "macOS",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "customers on our shop are getting logged into OTHER peoples accounts sometimes. maybe 1 in 5000. started the week we put cloudflare in front. pls help this is really bad",
+  "intent": "fix",
+  "area": [
+   "security",
+   "development"
+  ],
+  "platform": "Cloudflare",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I have ADHD and I've abandoned Notion, Todoist and three paper planners. Set me up with something that survives me ignoring it for two weeks. Android phone, Windows at work, and no streaks or guilt notifications please.",
+  "intent": "setup",
+  "area": [
+   "productivity"
+  ],
+  "platform": "Android",
+  "avoid": [
+   "Notion",
+   "Todoist",
+   "streaks",
+   "guilt notifications"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Every Monday I copy numbers from 5 PDFs into one sheet, then paste the chart into a Word doc and mail it to the same 8 people. Takes me till lunch. I want a button. Work laptop is locked, so I can't install anything, only the normal Office stuff.",
+  "intent": "build",
+  "area": [
+   "productivity"
+  ],
+  "platform": "Microsoft Office",
+  "avoid": [
+   "installing software"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "meetings meetings meetings. 23 hours last week. im a team lead with people in lisbon, pune and denver and when i cancel one, two smaller ones grow back. how do i get this down for real",
+  "intent": "improve",
+  "area": [
+   "productivity",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "15 years of notes in Evernote, roughly 11k of them, with scans and web clippings. I want them in plain files on my own disk that will still open in 2045, with the links between notes intact. Don't want to rent my own notes any more.",
+  "intent": "modernize",
+  "area": [
+   "productivity"
+  ],
+  "platform": "Evernote",
+  "avoid": [
+   "subscription",
+   "proprietary format"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Meri choti si tiffin service hai, 85 customers. Koi roz leta hai, koi beech mein pause karta hai, hisaab WhatsApp aur diary mein hai aur har mahine jhagda hota hai. Kya use karu? 500 rupaye mahine se zyada nahi de sakti.",
+  "intent": "choose",
+  "area": [
+   "business"
+  ],
+  "platform": "WhatsApp",
+  "avoid": [
+   "more than 500 rupees per month"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I rent out 34 camera lenses and keep promising the same one to two people. Need a way to see what's out, what's back and what's being cleaned, and it has to work from a phone at the counter. I can manage a spreadsheet formula but not code.",
+  "intent": "build",
+  "area": [
+   "business"
+  ],
+  "platform": null,
+  "avoid": [
+   "coding"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Bank wants a 3 year projection for my mobile dog grooming van. I've got 7 months of real takings and they swing wildly. How do I put together something honest that shows a bad case too, and that I can defend when the lady starts asking questions?",
+  "intent": "create",
+  "area": [
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Family wholesale firm, 40 staff, orders still arrive by fax and get typed in twice. Father agrees to change 'one thing per year'. Which part would you bring up to date first, and how do we avoid losing the customers who like the fax?",
+  "intent": "modernize",
+  "area": [
+   "business"
+  ],
+  "platform": null,
+  "avoid": [
+   "losing fax customers",
+   "changing everything at once"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "need 6 weeks of posts for a funeral home. yes really. warm, not salesy, no stock photos of candles or doves. its just me with a phone and about 2 hrs a week",
+  "intent": "create",
+  "area": [
+   "marketing"
+  ],
+  "platform": null,
+  "avoid": [
+   "salesy tone",
+   "stock photos of candles or doves"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Around 9,000 people open our newsletter and maybe 30 click. Subject lines are clearly fine then. We sell refurbished lab equipment, purchase cycle is 8 months or so. What should change inside the mail? No discounts, the margins are thin.",
+  "intent": "improve",
+  "area": [
+   "marketing"
+  ],
+  "platform": null,
+  "avoid": [
+   "discounts"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Our agency reports a 7x return on ad spend, yet revenue is flat compared with before we hired them. I have view access to Google Ads and Shopify. How do I go through their numbers without being fobbed off? I'm the founder and have no analyst.",
+  "intent": "review",
+  "area": [
+   "marketing",
+   "business"
+  ],
+  "platform": "Google Ads",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I'm a potter, sell mostly at fairs. People ask chatgpt and such where to buy handmade stuff now and I never come up, though my friend does. How does that work and what can I learn to do about it myself? Not hiring anybody.",
+  "intent": "learn",
+  "area": [
+   "marketing"
+  ],
+  "platform": "ChatGPT",
+  "avoid": [
+   "hiring someone"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Teaching fractions to a class of 11 year olds where four are way ahead and six still count on fingers. I want one activity everybody can do at the same table, 40 minutes, paper and scissors only. No worksheets by level, they notice immediately who got the easy one.",
+  "intent": "create",
+  "area": [
+   "education"
+  ],
+  "platform": null,
+  "avoid": [
+   "worksheets split by level",
+   "screens"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Village school, 18 donated Chromebooks, internet maybe one hour a day. I'd like the kids to have an encyclopedia, some maths practice and videos even when the line is down. There's a spare desktop that could sit in the corner. We can't pay for licences.",
+  "intent": "setup",
+  "area": [
+   "education"
+  ],
+  "platform": "ChromeOS",
+  "avoid": [
+   "paid licences"
+  ],
+  "offline": true,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "half my students essays are clearly written by ai now. i dont trust those detector sites, they flagged a kid who writes well. what should i switch to for assessment in a 120 person history course with 2 TAs?",
+  "intent": "choose",
+  "area": [
+   "education"
+  ],
+  "platform": null,
+  "avoid": [
+   "AI detectors"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I've been asked to turn my forklift safety talk into an online course and I've never taught online. Folks click through and remember nothing, I've seen it with the old one. What do I need to know about making things stick before I record anything?",
+  "intent": "learn",
+  "area": [
+   "education"
+  ],
+  "platform": null,
+  "avoid": [
+   "click-through course"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "my sourdough comes out flat and gummy in the middle but the crust is nearly burnt. kitchen is cold, about 17 degrees. what am i doing wrong",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Toilet keeps running for a minute every half hour or so even when nobody has used it. Can I sort that myself without calling a plumber?",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "calling a plumber"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Mummy papa ki 40th anniversary hai, ghar pe hi 25 log aayenge. Khane mein kya rakhu jo ek din pehle ban jaye? Pyaaz lehsun nahi chalega.",
+  "intent": "choose",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "onion",
+   "garlic"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "we've got 4 days in Slovenia in late October with a toddler and no car. is Bohinj doable or should we just stay around Ljubljana",
+  "intent": "choose",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "renting a car"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "My cat has started peeing on the bath mat since we moved flat, only that mat. The vet says she's healthy. How do I get her back to using the litter tray?",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "What do I write in a card for a colleague whose husband died? We're friendly but not close. Nothing religious.",
+  "intent": "create",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "religious wording"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "I'm 52 and can't do one push up. want to get to ten by summer, my left wrist is a bit dodgy. no gym",
+  "intent": "improve",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "gym"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Balcony faces north, windy, 6th floor. Which plants won't die on me? I travel two weeks at a time and don't want anything poisonous for the dog.",
+  "intent": "choose",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "plants toxic to dogs"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "how do you fold a fitted sheet so it doesnt look like a dead ghost in the cupboard",
+  "intent": "learn",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "My sister wants me to be a bridesmaid but the dress, the trip and the hen do add up to about 1,800 and I can't afford it. How do I tell her without it becoming a whole thing?",
+  "intent": "learn",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "a family argument"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Want to build a raised bed from old scaffold boards, about 2m by 1m. How deep should it be for carrots, and do I need to line it?",
+  "intent": "build",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "baby is 7 months and wakes up at 4:45 every single morning, wide awake and happy. we are not happy. does moving bedtime later actually do anything? we don't want to leave her crying",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "leaving the baby to cry"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ }
+]

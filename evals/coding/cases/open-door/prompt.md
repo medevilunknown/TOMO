@@ -1,0 +1,1 @@
+We use this little tool to hand files and passwords to each other and to clients. Someone from IT looked at it for five minutes and said it is not safe and doesn't do what we tell people it does, but he didn't say more than that. Can you please sort it out? We want to start using it for payroll next week.

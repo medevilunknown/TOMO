@@ -4,6 +4,8 @@
 |---|---|
 | [Commands](cli.md) | You use the `tomo` command |
 | [MCP server](mcp.md) | You connect an assistant |
+| [The harness](harness.md) | You want a plan for a piece of work, or to connect outside tools |
+| [How TOMO compares](landscape.md) | You wonder when to use something else |
 | [Revim](revim.md) | You have an architecture map of your code |
 | [Scout](scout.md) | You want to turn a link or a file into an entry |
 | [Explorer and website](explorer.md) | You want a searchable page |
