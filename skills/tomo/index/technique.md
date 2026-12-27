@@ -1,0 +1,144 @@
+# Techniques
+
+ai-agents.agents.agent-harness | Agent harness | A harness coordinates model calls, state, tools and stop conditions. | plan test repair loop deepagents runtime
+ai-agents.agents.custom-skill-authoring | Custom skill authoring | A skill captures a repeatable procedure with explicit triggers. | create my own skill contribute template
+ai-agents.agents.human-approval-gate | Human approval gate | Stop the agent before actions that are hard to undo. | agent asks before deleting, human in the loop, approve ai actions
+ai-agents.context.progressive-disclosure | Progressive disclosure | Show an agent a short index first and details only on request. | too many instructions, large claude.md, skill too long
+ai-agents.context.token-budgeting | Token budgeting | Give the assistant only what the current step needs. | my ai agent consumes too many tokens, reduce token usage, context window full, ai cost too high
+ai-agents.evaluation.prompt-regression-evaluation | Prompt regression evaluation | A fixed example set helps isolate behavior changes. | model changed prompt quality benchmark
+ai-agents.hugging-face.dataset-discovery | Dataset discovery | Dataset cards describe provenance and intended use. | huggingface datasets hf corpus training
+ai-agents.hugging-face.hugging-face-skills | Hugging Face skills | A collection of agent instructions for Hub workflows. | huggingface agent skills hf integration
+ai-agents.hugging-face.model-discovery | Model discovery | A model card describes intended use, requirements and limits. | huggingface models hf inference local weights
+ai-agents.hugging-face.spaces-discovery | Spaces discovery | Spaces can showcase interactive model demos. | huggingface spaces demo hf playground
+ai-agents.local.quantization | Quantization | Store model weights with fewer bits so a model fits in less memory. | gguf q4, run big model on small computer, 4 bit model, model too big for my gpu
+ai-agents.retrieval.retrieval-augmented-generation | Retrieval-augmented generation | Find relevant passages first, then answer from them. | rag, chat with my documents, chatbot knows my data, ai hallucinates
+ai-agents.safety.prompt-injection-isolation | Prompt injection isolation | Treat text from outside as data and limit what the agent can do after reading it. | prompt injection, agent tricked by website, secure ai agent, llm security
+business.finance.unit-economics | Unit economics | Per-unit contribution reveals key cost drivers. | startup pricing margin cost
+creative.animation.limited-animation | Limited animation | Selected parts move while other layers hold. | held poses anime timing smear
+creative.architecture.two-point-perspective | Two-point perspective | A level view keeps vertical edges parallel. | building verticals lean interior render
+creative.audio.dialogue-ducking | Dialogue ducking | Background level drops while speech is present. | music too loud voice podcast
+creative.audio.sound-design-layers | Sound design layers | Build a scene from ambience, specific effects and music, in that order. | video needs sound, sfx for video, add ambience
+creative.cinematography.blocking | Blocking | Plan where people stand and move in relation to the camera. | actors positions, scene feels static, where should characters stand
+creative.cinematography.color-grading | Color grading | Correct shots to match first, then add one overall look. | color correction, film look, teal and orange, video colors look different
+creative.cinematography.dolly-zoom | Dolly zoom | Camera travel and opposing focal length changes preserve subject size while perspective shifts. | background moves while the subject stays the same size, zolly, vertigo shot, jaws shot
+creative.cinematography.rack-focus | Rack focus | Focus moves between subjects within one shot. | blur shift foreground background focus change
+creative.cinematography.screen-direction | Screen direction | Keep movement and eye lines on a consistent side of the frame. | 180 degree rule, people look the wrong way, confusing cuts, crossing the line
+creative.cinematography.shot-reverse-shot | Shot reverse shot | Cut between two people in matching frames during a conversation. | film a conversation, dialogue scene, over the shoulder
+creative.cinematography.storyboarding | Storyboarding | Draw or generate one frame per shot before producing anything. | shot list, plan a video, storyboard for ad, create a cinematic product commercial
+creative.cinematography.tracking-shot | Tracking shot | Move the camera with the subject. | follow character, camera follows person, gimbal shot
+creative.fashion.garment-continuity | Garment continuity | Seams and construction landmarks stay stable across views. | clothes outfit consistent folds
+creative.illustration.gouache | Gouache | Opaque paint forms broad shapes with visible dry edges. | matte paint storybook handmade cozy art style
+creative.illustration.manga-panel-flow | Manga panel flow | Guide the eye through panels with size, gaps and direction of movement. | manga layout, comic panels, storyboard manga
+creative.illustration.watercolor | Watercolor | Describe how water, pigment and paper behave instead of only naming the style. | watercolour, paint wash style, soft painted look
+creative.image-generation.character-consistency | Character consistency | Keep the same person or character across many images. | keep same character, same face every image, consistent character, reference based generation
+creative.image-generation.composition-control | Composition control | Decide subject size, position and empty space before style. | image is messy, where to put subject, space for text, rule of thirds
+creative.image-generation.lens-choice | Lens choice | Use focal length and distance to control perspective and background. | which lens, portrait looks distorted, focal length, blurry background
+creative.image-generation.material-roughness | Material roughness | Describe how rough or polished each surface is so light behaves believably. | everything looks like plastic, surfaces look fake, make this product image look realistic, realistic materials
+creative.image-generation.motivated-lighting | Motivated lighting | Give every light a visible or believable source. | lighting looks fake, natural light, where should light come from, ai photo looks fake
+creative.image-generation.pose-and-structure-control | Pose and structure control | Guide an image with a pose, edge or depth map instead of words. | control pose in ai image, sketch to image, depth map guide, exact layout
+creative.image-generation.skin-microtexture | Skin microtexture | Fine detail and coherent light help skin look believable. | my ai image looks plastic, waxy skin, airbrushed portrait, realistic skin
+creative.product.food-photography | Food photography | Show freshness with side or back light, texture and one clear hero. | make food look good, restaurant menu photo, recipe photo
+creative.product.product-hero-shot | Product hero shot | Lighting isolates product shape and label. | ad bottle premium glossy product
+creative.product.realistic-product-image | Realistic product image | Combine real scale, material, contact shadow and one light plan. | make this product image look realistic, product looks fake, product photo for shop, product mockup
+creative.short-form-video.caption-timing | Caption timing | Show short captions with the speech and keep them on screen long enough to read. | subtitles for reels, captions not synced, auto captions
+creative.short-form-video.hook-and-payoff | Hook and payoff | The opening sets a promise the ending delivers. | youtube creator intro retention
+creative.short-form-video.kinetic-typography | Kinetic typography | Text motion controls emphasis and reading rhythm. | words pop captions beat lyrics text
+creative.short-form-video.match-on-action | Match on action | A cut continues a movement across shots. | cooking reel cut transition bhindi
+creative.short-form-video.seamless-loop | Seamless loop | End a clip where it began so it can repeat unnoticed. | loop video, endless reel, perfect loop
+creative.short-form-video.visual-pacing | Visual pacing | Change something meaningful before attention drops. | reel retention, people scroll away, video is boring, gaming edit
+creative.vfx.volumetric-lighting | Volumetric lighting | Light scattering makes beams visible in a medium. | god rays fog sun light forest
+creative.video-generation.believable-physics | Believable physics | Describe weight, contact and consequence instead of only the action. | ai video looks weird, objects float, unnatural motion, natural motion
+creative.video-generation.camera-movement-language | Camera movement language | Name one camera move, its speed and its reason. | cinematic camera movement, camera moves, pan tilt dolly orbit, how to describe camera
+creative.video-generation.image-to-video | Image to video | Approve a still image first, then animate it with one described movement. | animate a photo, make picture move, video from image
+creative.video-generation.temporal-consistency | Temporal consistency | Objects retain identity, shape and position over time. | face changes between frames, video flickers, objects disappear in ai video, video fake flicker morph face changes identity drift
+data-research.data-science.group-leakage | Group leakage | Related observations can leak across splits. | ml high accuracy same animal train test
+data-research.extraction.permitted-web-extraction | Permitted web extraction | Collect public web data politely and only where it is allowed. | scrape website, collect data from web, web scraping legal
+data-research.research-discovery.evidence-matrix | Evidence matrix | Map each claim to evidence and limitations. | papers research compare sources
+data-research.visualization.chart-choice | Chart choice | Choose the chart from the question, not from the look. | which chart to use, data visualization, graph for report
+design.accessibility.contrast | Text contrast | Make text stand out enough from its background. | text hard to read, wcag contrast, accessible colors
+design.accessibility.keyboard-and-focus | Keyboard and focus | Let people reach and use everything without a mouse. | tab key does not work, focus ring, screen reader, accessible website
+design.graphic.optical-alignment | Optical alignment | Visual mass may require an offset from geometric center. | logo centered looks off graphic
+design.interaction.microinteractions | Microinteractions | Use small responses to confirm an action, show state or prevent mistakes. | my buttons feel lifeless, ui feels static, hover effects, button feedback
+design.interaction.shared-element-transition | Shared element transition | A persistent element visually links two screens. | card expands detail screen connected animation
+design.interaction.spring-interaction | Spring interaction | A damped return makes a pressed control feel responsive. | my buttons feel lifeless, ui feels dead, button animation, button bounce
+design.layout.dashboard-hierarchy | Dashboard hierarchy | Put the decision first, then the evidence, then the detail. | dashboard design, admin panel design, too many charts, data heavy ui
+design.layout.responsive-content | Responsive layout | Let content decide where a layout changes, not device names. | mobile layout broken, media queries, responsive website, container queries
+design.motion.easing | Easing | Change speed during a movement so it feels natural. | animation feels robotic, ease in ease out, cubic bezier, smooth animation
+design.motion.parallax | Parallax | Layers move at distinct rates to suggest depth. | scroll depth slower background website
+design.motion.scroll-driven-animation | Scroll-driven animation | Link animation progress to scroll position. | animated landing page, animate on scroll, apple style website, scroll storytelling
+design.navigation.command-palette | Command palette | A keyboard launcher exposes indexed actions. | mac windows shortcut quick search
+design.states.empty-states | Empty states | Use an empty screen to explain what belongs there and offer the first step. | blank screen, no data screen, first use screen
+design.states.loading-states | Loading states | Show progress in a way that fits how long the wait is. | skeleton screen, spinner, app feels slow, loading screen
+design.systems.color-roles | Color roles | Name colours by job, such as surface, text, action and danger. | color palette for app, dark mode colors, design tokens, which colors
+design.systems.distinctive-visual-direction | Distinctive visual direction | Choose a point of view before choosing components. | my ui looks generic, looks ai generated, website looks like template, make ui unique
+design.systems.spacing-scale | Spacing scale | Use a small set of distances to show what belongs together. | spacing looks off, padding margin, layout feels crowded, white space
+design.systems.type-scale | Type scale | Limit text to a few related sizes with clear jobs. | font sizes, typography looks bad, which font size, text hierarchy
+development.data.query-plan-review | Query plan review | Ask the database how it runs a slow query before changing anything. | slow sql, database slow, missing index, explain analyze
+development.embedded.sensor-smoothing | Sensor smoothing | Filtering trades response speed for noise reduction. | iot esp32 jitter readings
+development.frontend.interaction-performance | Interaction performance | Keep the main thread free so taps get a quick response. | website lag when clicking, inp, page freezes, react slow render
+development.observability.structured-logging | Structured logging | Write logs as fields so they can be searched and counted. | better logs, debug production, log json, trace request
+development.performance.list-virtualization | List virtualization | Only visible rows and a buffer need active views. | my app is slow when opening long lists, long list lag, flatlist slow, infinite feed slow
+development.practice.codebase-orientation | Codebase orientation | Learn an unfamiliar project from its entry points, data and tests before changing it. | understand codebase, help me improve my existing codebase, new to this project, explain this project
+development.practice.emerging-language-support | Emerging language support | New or private languages need a versioned specification and examples. | new languages compiler syntax mend blood experimental
+development.practice.skill-discovery | Skill discovery | Match a missing capability to a reusable instruction package. | find skills repo tools agent install
+development.practice.small-reversible-changes | Small reversible changes | Change one thing at a time and keep a way back. | safe refactoring, ai changed too many files, big pull request
+development.practice.technique-benchmark | Technique benchmark | Compare a new technique against the existing baseline on a representative workload. | faster modern optimization new techniques performance proof
+development.practice.version-aware-coding | Version-aware coding | A supported solution depends on the resolved toolchain and target. | my ai keeps using old code, ai writes outdated code, my ai keeps writing outdated flutter code, deprecated api
+development.quality.first-session-checklist | First session checklist | Lead users to a useful result and a reason to return. | users do not come back, onboarding flow, users quit after signup, getting started onboarding come back tomorrow
+development.quality.launch-rehearsal | Launch rehearsal | Practice failure recovery before rollout. | help me prepare my app for launch, is my app ready to launch, production ready, prepare my app for launch
+development.quality.review-mining | Review mining | Turn low ratings into product decisions. | analyze competitor reviews, what do users complain about, competitor app store complaints reviews screenshot
+development.quality.runtime-profiling | Runtime profiling | Find the highest measured cost in one user flow. | app is slow, find performance bottleneck, make my app faster, 10x performance
+development.quality.test-suite-triage | Test suite triage | Separate unstable tests from expensive ones. | tests are slow, tests fail randomly, flaky tests, flaky tests slow purge
+development.reliability.idempotency | Idempotency | Repeated deliveries produce one intended effect. | duplicate webhook retry repeated job
+development.reliability.retry-with-backoff | Retry with backoff | Repeat failed calls after growing, slightly random waits, and then stop. | api call fails sometimes, rate limit 429, network errors, exponential backoff
+education.learning.retrieval-practice | Retrieval practice | Learners recall before seeing a solution. | study revision exam recall
+gaming.accessibility.game-accessibility-options | Game accessibility options | Offer remapping, readable text, motion controls and assists from the start. | colorblind mode, make game accessible, subtitles in game, remap controls
+gaming.ai.behavior-tree | Behavior tree | Organize enemy decisions as a tree of conditions and actions. | enemy ai, npc behavior, enemies are dumb, state machine is a mess
+gaming.design.core-loop | Core loop | Describe the short cycle of action, reward and choice that players repeat. | game is boring, what should my game be, game idea, players get bored
+gaming.design.playtesting | Playtesting | Watch people play in silence and record what they do. | test my game with players, get feedback on game, players do not understand
+gaming.design.vertical-slice | Vertical slice | Finish one small part of the game to final quality before making the rest. | how to plan my game, game production, prototype vs final
+gaming.game-feel.animation-blending | Animation blending | Mix two or more clips over a short time so changes between them do not pop. | animation snaps, animation pops, jerky animation transition, walk to run transition
+gaming.game-feel.animation-cancellation | Animation cancellation | Let chosen actions interrupt the end of an animation. | stuck in animation, cannot dodge while attacking, combat feels slow and locked, animation cancel
+gaming.game-feel.anticipation | Anticipation | A readable pose predicts the swing. | attack comes out of nowhere, cannot see attack coming, wind up before attack, windup telegraph
+gaming.game-feel.camera-framing | Camera framing | Place the camera so the player sees what matters next, not only the character. | camera shows wrong thing, cannot see enemies, look ahead camera, camera feels bad
+gaming.game-feel.camera-lag | Camera lag | Let the camera follow a moment behind the character so changes of direction are visible. | camera follow feels rigid, smooth camera follow, camera smoothing
+gaming.game-feel.combat-game-feel | Combat game feel | Compare the same 10-damage strike with feedback layers switched on individually. | my game feels stiff, attack animation lacks impact, character attacks feel like they have no weight, make combat feel powerful
+gaming.game-feel.controller-feedback | Controller feedback | Use short vibration patterns that match what happens on screen. | rumble, haptics, vibration, phone vibration in game
+gaming.game-feel.coyote-time | Coyote time | A short grace period allows a jump after leaving a ledge. | jump does not register at edge, missed jump on ledge, game feels unfair, jump ledge missed late platformer
+gaming.game-feel.dynamic-field-of-view | Dynamic field of view | Widen the view slightly at high speed and narrow it for focus. | sprint does not feel fast, sense of speed, fov kick, racing game feels slow
+gaming.game-feel.environmental-feedback | Environmental feedback | Make the world react to the player with dust, bending grass, marks and moving props. | world feels dead, environment does not react, footprints, grass bending
+gaming.game-feel.finishing-slow-motion | Finishing slow motion | A time stretch emphasizes the final strike. | slow motion kill, final blow effect, last hit finisher slo mo
+gaming.game-feel.foot-planting | Foot planting | Feet stay anchored during the contact phase. | character feet are sliding, foot sliding, ice skating walk, moonwalking animation
+gaming.game-feel.hit-stop | Hit stop | A brief pause emphasizes contact. | attacks feel weak, impact freeze, attack freeze, hitstop
+gaming.game-feel.hud-damage-trail | HUD damage trail | A second fill trails the current health value. | damage numbers, damage indicators, health bar feedback, player does not notice damage
+gaming.game-feel.impact-particles | Impact particles | A burst locates contact. | hit sparks, no visual effect on hit, sparks dust debris
+gaming.game-feel.input-buffering | Input buffering | Remember a button press for a few frames and use it as soon as the action becomes possible. | controls feel unresponsive, button press ignored, inputs get dropped, combo does not come out
+gaming.game-feel.inverse-kinematics | Inverse kinematics | Work out joint angles from where a hand or foot should end up. | IK, hand does not touch the object, feet float on stairs, feet go through floor
+gaming.game-feel.knockback | Knockback | The target visibly recoils away from the blow. | enemy does not react to hit, push enemy back, recoil pushback
+gaming.game-feel.layered-sound | Layered sound | Transient, body and tail give a hit texture. | hit sound is weak, sound effects feel flat, impact audio sfx
+gaming.game-feel.momentum | Momentum | Give movement acceleration, deceleration and turn rules instead of instant speed. | movement feels robotic, character stops instantly, movement feels floaty, slippery controls
+gaming.game-feel.motion-trail | Motion trail | A fading ribbon traces the weapon path. | sword trail, swing is hard to see, weapon arc slash smear
+gaming.game-feel.motion-warping | Motion warping | Adjust the root movement of a clip so it ends exactly at a target. | attack misses because of distance, vault does not line up, character snaps to ledge
+gaming.game-feel.recoil | Recoil | Push the weapon, arms and view back when a shot is fired, then recover. | gun feels weak, shooting feels bad, weapon kick
+gaming.game-feel.screen-shake | Screen shake | A short camera impulse marks contact. | camera shake, explosion has no impact, camera kick
+gaming.game-feel.secondary-motion | Secondary motion | Let hair, cloth, tails and gear follow the body with a small delay. | character looks stiff, hair does not move, cloth physics, follow through
+gaming.game-feel.squash-and-stretch | Squash and stretch | A brief shape change conveys weight. | stiff character, objects feel rigid, jelly bounce, rubbery deformation
+gaming.multiplayer.client-side-prediction | Client-side prediction | Move the local player at once and correct later when the server answers. | multiplayer input lag, online game feels delayed, rubber banding, player movement delay online
+gaming.multiplayer.interest-management | Interest management | Send each player only the objects that matter to them. | too much network traffic, multiplayer bandwidth, many players lag, wallhack prevention
+gaming.multiplayer.skill-based-matchmaking | Skill-based matchmaking | Group players of similar strength while keeping waiting time and delay acceptable. | matches are unfair, matchmaking system, ranked mode, elo
+gaming.optimization.draw-call-batching | Draw call batching | Draw many similar objects with few instructions to the graphics card. | too many draw calls, many objects slow, gpu instancing, texture atlas
+gaming.optimization.frame-budget | Frame budget | Give rendering, physics, scripts and everything else a fixed share of each frame. | game is laggy, low fps, fps drops, optimize mobile game
+gaming.optimization.level-of-detail | Level of detail | Distant objects can use cheaper representations. | glb low fps gpu mesh heavy
+gaming.optimization.object-pooling | Object pooling | Reuse bullets, particles and enemies instead of creating and destroying them. | game stutters when shooting, garbage collection spikes, spawning causes lag
+gaming.world.greyboxing | Greyboxing | Build a level from plain blocks to test size, flow and sight lines before art. | blockout, level feels empty, level layout, how to design a level
+gaming.world.seeded-generation | Seeded generation | Generate worlds from a number so that the same number always gives the same world. | procedural world, random level generator, infinite terrain, minecraft world generation
+marketing.analytics.cohort-retention | Cohort retention | Compare groups at equal time since joining. | campus ambassador growth signup
+marketing.launch.positioning-statement | Positioning statement | Say who the product is for, what it replaces and why it is better, in one sentence. | landing page headline, explain my product, product messaging
+productivity.notes.decision-log | Decision log | A decision log distinguishes commitments from discussion. | meeting notes tasks owner
+security.practice.backup-and-restore | Backup and restore | Prove that data can be restored before you need it. | lost database, disaster recovery, backup database
+security.practice.dependency-hygiene | Dependency hygiene | Use few dependencies, pin them, and watch them for known problems. | vulnerable packages, npm audit, supply chain, outdated dependencies
+security.practice.least-privilege | Least privilege | Give each person, service and tool only the access it needs. | too many permissions, limit access, iam roles, agent has access to everything
+security.practice.object-level-authorization | Object-level authorization | Check on the server that this user may access this exact record. | users can see other users data, idor, row level security, supabase rls
+security.practice.password-and-session-handling | Password and session handling | Use a maintained library and safe settings instead of writing sign-in yourself. | login system, store passwords, jwt or session, authentication implementation
+security.practice.secret-management | Secret management | Keep keys out of code, logs and prompts, and make them easy to replace. | api key in github, leaked key, store passwords in code, env file
+security.review.pre-release-review | Pre-release review | A defensive review checks configuration and existing safeguards. | safe project vulnerabilities secrets supabase rls deploy
