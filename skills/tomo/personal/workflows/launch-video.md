@@ -17,9 +17,9 @@ If only screenshots exist, use a labelled walkthrough and replace the comparison
 
 ## Choose one starting point
 
-- [Raylight](https://www.raylight.app/templates/0WT55JvJ) for replacing template layers with screenshots and copy.
+- [Raylight templates](https://www.raylight.app/templates) for swapping your screenshots and footage into a ready video.
 - [Shotbase](https://shotbase.com/blog/how-to-add-zoom-effects-to-screen-recording-mac) for recorded interaction and automatic zoom. Remove zooms that hide the result.
-- [AutoAE](https://autoae.online/blog/how-to-make-motion-graphics-with-claude) for a motion graphic brief or agent-assisted title animation.
+- [AutoAE](https://autoae.online/blog/how-to-make-motion-graphics-with-claude) is a tutorial on motion graphics that a coding agent writes as code and renders to video.
 
 These are optional external references. Check costs, asset rights and where files go before use. No installation or upload is implied.
 
