@@ -132,6 +132,10 @@ Visual mass may require an offset from geometric center.
 2. Move by a pixel or two and look at it small and mirrored.
 3. Store the correction in the graphic itself so that every use is right.
 
+**How to ask for it**
+
+- Game, app or website: Align by eye where shapes such as triangles and round letters look off.
+
 | Variable | What to put there |
 |---|---|
 | `project` | Your task, project or scene in one or two sentences |
@@ -263,6 +267,11 @@ Use small responses to confirm an action, show state or prevent mistakes.
 3. Keep the motion short and tied to the cause.
 4. Provide a version without motion.
 
+**How to ask for it**
+
+- Image or video: Small, precise reactions to each touch.
+- Game, app or website: Answer each important action with one small, quick reaction.
+
 **Quality checks**
 
 - People know the action worked without reading.
@@ -312,6 +321,11 @@ A persistent element visually links two screens.
 3. Make the way back the exact reverse.
 4. Replace movement with a short fade when reduced motion is on.
 
+**How to ask for it**
+
+- Image or video: A picture grows from the list into the full page.
+- Game, app or website: Let the tapped picture grow into the next page, so that people keep their place.
+
 | Variable | What to put there |
 |---|---|
 | `project` | Your task, project or scene in one or two sentences |
@@ -341,6 +355,11 @@ A damped return makes a pressed control feel responsive.
 **Avoid when**
 
 - The person asked for reduced motion
+
+**How to ask for it**
+
+- Image or video: Soft springy movement with one tiny overshoot.
+- Game, app or website: Use a spring with strong damping for things people drag or press, with one tiny overshoot at most.
 
 | Variable | What to put there |
 |---|---|
@@ -447,6 +466,11 @@ Change speed during a movement so it feels natural.
 3. Keep most interface motion between 150 and 300 ms.
 4. Never use linear timing except for constant movement such as a spinner.
 
+**How to ask for it**
+
+- Image or video: Movement starts quickly and settles softly.
+- Game, app or website: Use an ease-out curve for things that enter and an ease-in curve for things that leave, mostly 150 to 300 ms.
+
 **Quality checks**
 
 - Nothing delays the next action.
@@ -472,6 +496,11 @@ Layers move at distinct rates to suggest depth.
 2. Keep the difference small and move with transforms only.
 3. Never move text that people are reading.
 4. Turn it off when reduced motion is on.
+
+**How to ask for it**
+
+- Image or video: Layers at different depths move at different speeds.
+- Game, app or website: Move the background slower than the front by a small amount, and stop it for reduced motion.
 
 | Variable | What to put there |
 |---|---|
@@ -513,6 +542,10 @@ Link animation progress to scroll position.
 2. Try CSS scroll timelines first and fall back to a visible static state.
 3. Use GSAP or Motion for long coordinated scenes.
 4. Never take control of scrolling away from people.
+
+**How to ask for it**
+
+- Game, app or website: Tie a few key movements to scrolling, with transform and opacity only.
 
 **Quality checks**
 
@@ -767,6 +800,10 @@ Name colours by job, such as surface, text, action and danger.
 3. Give each role a light and a dark value.
 4. Check text contrast for every pair in use.
 
+**How to ask for it**
+
+- Game, app or website: Name colours by their job and use the accent only for the main action.
+
 **Quality checks**
 
 - Body text reaches a contrast of 4.5 to 1.
@@ -801,6 +838,10 @@ Choose a point of view before choosing components.
 3. Decide type, colour and one signature detail first.
 4. Apply the detail in a few places and keep everything else quiet.
 
+**How to ask for it**
+
+- Game, app or website: Write down one clear idea for the look, taken from the subject itself, before you choose components.
+
 **Quality checks**
 
 - Hide the logo. Can people still tell the product?
@@ -830,6 +871,10 @@ Use a small set of distances to show what belongs together.
 2. Put related things closer together than unrelated ones.
 3. Give the outside more space than the inside.
 
+**How to ask for it**
+
+- Game, app or website: Use one spacing scale, such as 4, 8, 16, 32 and 64, and nothing between.
+
 **Quality checks**
 
 - Groups are clear without borders.
@@ -856,6 +901,10 @@ Limit text to a few related sizes with clear jobs.
 2. Choose about five sizes with a constant ratio.
 3. Give each size one role and a line height.
 4. Keep lines of reading text around 45 to 75 characters.
+
+**How to ask for it**
+
+- Game, app or website: Limit text to four or five sizes with a clear step between them.
 
 **Quality checks**
 

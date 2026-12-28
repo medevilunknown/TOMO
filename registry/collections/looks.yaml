@@ -1,0 +1,652 @@
+# A look is a set of words for `tomo translate`. Every item needs a `say`: how to ask for it in a picture or in something you build.
+- id: look.realistic-graphics
+  type: collection
+  name: Realistic graphics
+  summary: Game and 3D scenes that look like the real world.
+  category: gaming
+  subcategory: look
+  aliases:
+    - realistic graphics
+    - make my game look real
+    - graphics like aaa games
+    - 3d looks fake
+    - looks like real life
+    - next gen graphics
+    - unreal engine look
+  items:
+    - term.global-illumination
+    - term.physically-based-rendering
+    - term.reflections
+    - term.ambient-occlusion
+    - term.soft-shadows
+    - term.surface-imperfections
+    - term.tone-mapping
+    - term.anti-aliasing
+  verification_status: unverified
+
+- id: look.neon-night
+  type: collection
+  name: Neon night city
+  summary: Dark wet streets full of coloured light.
+  category: gaming
+  subcategory: look
+  aliases:
+    - cyberpunk
+    - neon city at night
+    - blade runner look
+    - futuristic night street
+    - glowing neon lights
+  items:
+    - term.emissive-material
+    - term.bloom
+    - term.reflections
+    - creative.vfx.volumetric-lighting
+    - term.low-key-lighting
+    - term.teal-and-orange
+    - term.particle-effects
+  verification_status: unverified
+
+- id: look.cartoon-world
+  type: collection
+  name: Cartoon world
+  summary: Drawn, colourful 3D instead of realism.
+  category: gaming
+  subcategory: look
+  aliases:
+    - cartoon graphics
+    - anime look game
+    - game like zelda
+    - not realistic but beautiful
+    - cute game graphics
+  items:
+    - term.cel-shading
+    - term.stylized-rendering
+    - term.limited-palette
+    - term.rim-light
+    - term.soft-shadows
+    - gaming.game-feel.squash-and-stretch
+  verification_status: unverified
+
+- id: look.retro-pixels
+  type: collection
+  name: Retro pixel game
+  summary: The look of early consoles.
+  category: gaming
+  subcategory: look
+  aliases:
+    - retro game look
+    - old school game
+    - looks like super nintendo
+    - 8 bit style
+    - pixel game
+  items:
+    - term.pixel-art
+    - term.limited-palette
+    - term.dithering
+    - term.analog-video-look
+  verification_status: unverified
+
+- id: look.cozy-low-poly
+  type: collection
+  name: Cosy simple 3D
+  summary: Small friendly worlds from simple shapes.
+  category: gaming
+  subcategory: look
+  aliases:
+    - cute simple 3d
+    - cozy game look
+    - simple but pretty 3d
+    - relaxing little world
+  items:
+    - term.low-poly
+    - term.limited-palette
+    - term.golden-hour
+    - term.soft-shadows
+    - term.practical-lights
+    - term.color-temperature
+  verification_status: unverified
+
+- id: look.huge-world
+  type: collection
+  name: Huge epic world
+  summary: Places that feel vast.
+  category: gaming
+  subcategory: look
+  aliases:
+    - epic scale
+    - world feels small
+    - huge landscape
+    - gigantic feeling
+    - grand open world
+  items:
+    - term.atmospheric-perspective
+    - term.sense-of-scale
+    - term.leading-lines
+    - term.golden-hour
+    - creative.vfx.volumetric-lighting
+    - term.low-angle-shot
+  verification_status: unverified
+
+- id: look.powerful-action
+  type: collection
+  name: Powerful action
+  summary: Hits and attacks that feel strong.
+  category: gaming
+  subcategory: look
+  aliases:
+    - attacks feel strong
+    - fight looks powerful
+    - punch feels weak
+    - epic action feeling
+    - explosion has no power
+  items:
+    - gaming.game-feel.anticipation
+    - gaming.game-feel.hit-stop
+    - gaming.game-feel.impact-particles
+    - gaming.game-feel.screen-shake
+    - term.timing-and-weight
+    - gaming.game-feel.squash-and-stretch
+  verification_status: unverified
+
+- id: look.speed-feeling
+  type: collection
+  name: Feeling of speed
+  summary: Movement that feels fast.
+  category: gaming
+  subcategory: look
+  aliases:
+    - car does not feel fast
+    - feeling of speed
+    - fast racing look
+    - running feels slow
+  items:
+    - gaming.game-feel.dynamic-field-of-view
+    - term.motion-blur
+    - term.particle-effects
+    - gaming.game-feel.camera-lag
+    - design.motion.parallax
+  verification_status: unverified
+
+- id: look.horror-atmosphere
+  type: collection
+  name: Horror atmosphere
+  summary: Dark places that frighten.
+  category: gaming
+  subcategory: look
+  aliases:
+    - scary atmosphere
+    - creepy dark
+    - horror look
+    - make it scary
+    - haunted house feeling
+  items:
+    - term.low-key-lighting
+    - term.practical-lights
+    - creative.vfx.volumetric-lighting
+    - term.dutch-angle
+    - term.negative-space
+    - term.film-grain
+    - term.handheld-camera
+  verification_status: unverified
+
+- id: look.cinematic
+  type: collection
+  name: Cinematic look
+  summary: Pictures and videos that look like a film.
+  category: creative
+  subcategory: look
+  aliases:
+    - look like a movie
+    - cinematic video
+    - hollywood look
+    - film look
+    - movie quality
+    - netflix look
+  items:
+    - creative.image-generation.motivated-lighting
+    - term.depth-of-field
+    - term.anamorphic-look
+    - creative.cinematography.color-grading
+    - term.film-grain
+    - creative.video-generation.camera-movement-language
+  verification_status: unverified
+
+- id: look.real-photo
+  type: collection
+  name: Looks like a real photo
+  summary: AI pictures that do not look artificial.
+  category: creative
+  subcategory: look
+  aliases:
+    - ai picture looks fake
+    - look like a real photo
+    - not look like ai
+    - skin looks like plastic
+    - natural photo
+  items:
+    - creative.image-generation.skin-microtexture
+    - term.surface-imperfections
+    - term.soft-light
+    - creative.image-generation.lens-choice
+    - term.depth-of-field
+    - term.film-grain
+    - creative.image-generation.material-roughness
+  verification_status: unverified
+
+- id: look.beautiful-portrait
+  type: collection
+  name: Flattering portrait
+  summary: People look good and natural.
+  category: creative
+  subcategory: look
+  aliases:
+    - make person look beautiful
+    - professional portrait
+    - nice photo of my face
+    - linkedin photo look
+    - model photo
+  items:
+    - term.soft-light
+    - creative.image-generation.lens-choice
+    - term.depth-of-field
+    - term.rim-light
+    - term.close-up
+    - creative.image-generation.skin-microtexture
+  verification_status: unverified
+
+- id: look.dramatic-mood
+  type: collection
+  name: Dark and dramatic
+  summary: Strong contrast and tension.
+  category: creative
+  subcategory: look
+  aliases:
+    - dramatic picture
+    - moody dark photo
+    - intense look
+    - serious and dark
+    - like a thriller
+  items:
+    - term.chiaroscuro
+    - term.low-key-lighting
+    - term.hard-light
+    - term.negative-space
+    - term.push-in
+    - term.film-grain
+  verification_status: unverified
+
+- id: look.dreamy
+  type: collection
+  name: Dreamy and soft
+  summary: Light, soft and slightly unreal.
+  category: creative
+  subcategory: look
+  aliases:
+    - dreamy look
+    - soft magical
+    - fairy tale feeling
+    - like a dream
+    - ethereal
+  items:
+    - term.backlight
+    - term.bloom
+    - term.soft-light
+    - term.golden-hour
+    - term.depth-of-field
+    - term.slow-motion
+  verification_status: unverified
+
+- id: look.warm-cozy
+  type: collection
+  name: Warm and cosy
+  summary: Homely, warm light.
+  category: creative
+  subcategory: look
+  aliases:
+    - cozy feeling
+    - warm homely picture
+    - christmas mood
+    - comfortable evening look
+    - feels like home
+  items:
+    - term.practical-lights
+    - term.color-temperature
+    - term.soft-light
+    - term.depth-of-field
+    - term.tactile-texture
+  verification_status: unverified
+
+- id: look.old-film
+  type: collection
+  name: Old film and tape
+  summary: Looks as if filmed decades ago.
+  category: creative
+  subcategory: look
+  aliases:
+    - old movie look
+    - looks like the 90s
+    - vintage video
+    - old camera look
+    - nostalgic footage
+  items:
+    - term.analog-video-look
+    - term.film-grain
+    - term.limited-palette
+    - term.handheld-camera
+    - term.production-design
+  verification_status: unverified
+
+- id: look.documentary-real
+  type: collection
+  name: Raw and real
+  summary: Looks filmed on the spot, not staged.
+  category: creative
+  subcategory: look
+  aliases:
+    - feels like real footage
+    - not staged
+    - documentary style
+    - raw phone video look
+    - authentic video
+  items:
+    - term.handheld-camera
+    - creative.image-generation.motivated-lighting
+    - term.long-take
+    - term.surface-imperfections
+    - term.point-of-view-shot
+  verification_status: unverified
+
+- id: look.luxury-product
+  type: collection
+  name: Expensive product shot
+  summary: A product that looks valuable.
+  category: creative
+  subcategory: look
+  aliases:
+    - product looks expensive
+    - luxury ad
+    - perfume commercial look
+    - apple product video
+    - premium product photo
+  items:
+    - term.low-key-lighting
+    - term.rim-light
+    - term.reflections
+    - term.macro-shot
+    - term.orbit-shot
+    - creative.image-generation.material-roughness
+    - term.negative-space
+  verification_status: unverified
+
+- id: look.bright-commercial
+  type: collection
+  name: Bright and friendly ad
+  summary: Clean, happy and well lit.
+  category: creative
+  subcategory: look
+  aliases:
+    - happy bright ad
+    - clean commercial look
+    - fresh friendly picture
+    - bright food photo
+  items:
+    - term.high-key-lighting
+    - term.soft-light
+    - term.limited-palette
+    - term.whitespace
+    - creative.image-generation.composition-control
+  verification_status: unverified
+
+- id: look.epic-trailer
+  type: collection
+  name: Epic trailer shots
+  summary: Large, heroic pictures.
+  category: creative
+  subcategory: look
+  aliases:
+    - epic trailer
+    - hero moment
+    - heroic shot
+    - make him look like a hero
+    - grand opening shot
+  items:
+    - term.aerial-shot
+    - term.low-angle-shot
+    - term.sense-of-scale
+    - term.backlight
+    - term.slow-motion
+    - term.anamorphic-look
+    - creative.vfx.volumetric-lighting
+  verification_status: unverified
+
+- id: look.lively-animation
+  type: collection
+  name: Natural, lively animation
+  summary: Movement that is not stiff.
+  category: creative
+  subcategory: look
+  aliases:
+    - animation looks stiff
+    - character moves like robot
+    - natural movement
+    - make character feel alive
+    - smooth character animation
+  items:
+    - term.motion-arcs
+    - term.overlapping-action
+    - term.timing-and-weight
+    - gaming.game-feel.anticipation
+    - term.idle-animation
+    - gaming.game-feel.secondary-motion
+  verification_status: unverified
+
+- id: look.comic-animation
+  type: collection
+  name: Comic-book animation
+  summary: Crisp, drawn, graphic movement.
+  category: creative
+  subcategory: look
+  aliases:
+    - spiderverse style
+    - comic book look
+    - animation like spider man movie
+    - hand drawn moving style
+  items:
+    - term.animating-on-twos
+    - term.smear-frame
+    - term.cel-shading
+    - term.limited-palette
+    - term.dithering
+  verification_status: unverified
+
+- id: look.premium-website
+  type: collection
+  name: Website that looks expensive
+  summary: Calm, precise and generous.
+  category: design
+  subcategory: look
+  aliases:
+    - website looks expensive
+    - premium website
+    - luxury brand site
+    - looks like apple website
+    - high end feel
+    - website looks cheap
+  items:
+    - term.whitespace
+    - term.display-typeface
+    - term.layout-grid
+    - term.limited-palette
+    - term.full-bleed-image
+    - design.systems.spacing-scale
+    - design.motion.easing
+  verification_status: unverified
+
+- id: look.smooth-website
+  type: collection
+  name: Website that feels smooth
+  summary: Movement that is quick, soft and useful.
+  category: design
+  subcategory: look
+  aliases:
+    - website feels smooth
+    - smooth animations on my site
+    - website feels like an app
+    - fluid interface
+    - buttery smooth
+    - modern moving website
+  items:
+    - design.motion.easing
+    - term.staggered-animation
+    - term.hover-state
+    - term.page-transition
+    - design.interaction.shared-element-transition
+    - design.interaction.spring-interaction
+  verification_status: unverified
+
+- id: look.not-generic
+  type: collection
+  name: Design with its own character
+  summary: Does not look like every other site.
+  category: design
+  subcategory: look
+  aliases:
+    - looks like every other website
+    - my ui looks generic
+    - boring design
+    - looks like a template
+    - ai made website look
+    - unique look
+  items:
+    - design.systems.distinctive-visual-direction
+    - term.display-typeface
+    - term.limited-palette
+    - term.editorial-layout
+    - term.layout-grid
+    - term.tactile-texture
+  verification_status: unverified
+
+- id: look.clean-minimal
+  type: collection
+  name: Clean and simple
+  summary: Only what is needed, in good order.
+  category: design
+  subcategory: look
+  aliases:
+    - clean design
+    - minimal look
+    - simple and modern
+    - website looks messy
+    - too crowded page
+  items:
+    - term.whitespace
+    - term.visual-hierarchy
+    - term.layout-grid
+    - design.systems.type-scale
+    - term.monochrome-palette
+    - design.systems.color-roles
+  verification_status: unverified
+
+- id: look.bold-loud
+  type: collection
+  name: Bold and loud
+  summary: Raw, strong and hard to ignore.
+  category: design
+  subcategory: look
+  aliases:
+    - crazy bold design
+    - loud website
+    - gen z style
+    - design that screams
+    - edgy look
+  items:
+    - term.neo-brutalism
+    - term.display-typeface
+    - term.layout-grid
+    - term.hover-state
+    - term.limited-palette
+  verification_status: unverified
+
+- id: look.futuristic-interface
+  type: collection
+  name: Futuristic interface
+  summary: Glass, depth and light on dark.
+  category: design
+  subcategory: look
+  aliases:
+    - futuristic website
+    - sci-fi interface
+    - iron man screen
+    - glass look ui
+    - space age design
+    - hi tech look
+  items:
+    - term.dark-theme
+    - term.glassmorphism
+    - term.layered-elevation
+    - term.emissive-material
+    - term.bloom
+    - term.staggered-animation
+  verification_status: unverified
+
+- id: look.playful-interface
+  type: collection
+  name: Playful interface
+  summary: Friendly, bouncy and alive.
+  category: design
+  subcategory: look
+  aliases:
+    - fun app
+    - playful design
+    - app like duolingo
+    - cute and bouncy ui
+    - app for kids look
+  items:
+    - design.interaction.spring-interaction
+    - term.juice
+    - term.limited-palette
+    - design.interaction.microinteractions
+    - term.morph-transition
+    - term.idle-animation
+  verification_status: unverified
+
+- id: look.story-website
+  type: collection
+  name: Website that tells a story
+  summary: Scrolling unfolds the content.
+  category: design
+  subcategory: look
+  aliases:
+    - website tells a story
+    - things move when i scroll
+    - apple scroll animation
+    - immersive website
+    - wow effect website
+  items:
+    - term.scroll-storytelling
+    - term.full-bleed-image
+    - design.motion.parallax
+    - design.motion.scroll-driven-animation
+    - term.visual-hierarchy
+    - term.editorial-layout
+  verification_status: unverified
+
+- id: look.handmade
+  type: collection
+  name: Warm and handmade
+  summary: Feels made by a person.
+  category: design
+  subcategory: look
+  aliases:
+    - handmade look
+    - natural organic design
+    - looks like paper
+    - craft shop design
+    - not so digital
+  items:
+    - term.tactile-texture
+    - term.limited-palette
+    - term.color-temperature
+    - term.display-typeface
+    - term.whitespace
+  verification_status: unverified

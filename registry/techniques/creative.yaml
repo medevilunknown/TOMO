@@ -151,6 +151,9 @@
   checks:
     - Skin looks consistent across cuts.
     - Shadows keep some detail.
+  say:
+    picture: "One consistent colour grade over everything."
+    build: "Match all scenes first, then apply one subtle colour grade over the whole picture."
   relations:
     works_with:
       - project.kdenlive
@@ -188,6 +191,9 @@
     - Compare face height and background scale at start, midpoint and end.
   sources:
     - url: https://docs.blender.org/manual/en/latest/
+  say:
+    picture: "Dolly zoom: the subject keeps its size while the background stretches."
+    build: "Move the camera forward while the field of view widens, so that the subject keeps its size."
   verification_status: unverified
 
 - id: creative.cinematography.rack-focus
@@ -213,6 +219,9 @@
     - Check that sharpness transfers without a camera cut.
   sources:
     - url: https://www.blackmagicdesign.com/products/davinciresolve
+  say:
+    picture: "The focus shifts from the front to the back during the shot."
+    build: "Move the focus distance from the first thing to the second over about one second."
   verification_status: unverified
 
 - id: creative.cinematography.screen-direction
@@ -316,6 +325,9 @@
     - Plan the end frame before you start.
   checks:
     - The subject stays in the planned part of the frame.
+  say:
+    picture: "Tracking shot, the camera moves beside the subject."
+    build: "Move the camera beside the character on a smooth path."
   relations:
     related_to:
       - creative.video-generation.camera-movement-language
@@ -370,6 +382,8 @@
     - Confirm the silhouette reads at thumbnail size.
   sources:
     - url: https://krita.org/
+  say:
+    picture: "Gouache: flat opaque shapes, visible dry brush at the edges."
   verification_status: unverified
 
 - id: creative.illustration.manga-panel-flow
@@ -418,6 +432,8 @@
   checks:
     - White areas are paper, not paint.
     - Some edges are soft and some are hard.
+  say:
+    picture: "Watercolour: pigment pools at the edges, soft bleeding, white paper shows through."
   relations:
     related_to:
       - creative.illustration.gouache
@@ -481,6 +497,9 @@
   checks:
     - The subject is obvious in a thumbnail.
     - Planned text fits without covering anything.
+  say:
+    picture: "Subject placed on a third of the frame, looking into the open side."
+    build: "Frame the important thing on a third of the screen, not always in the middle."
   relations:
     related_to:
       - creative.product.product-hero-shot
@@ -511,6 +530,9 @@
   checks:
     - Straight edges bend only when a wide lens was asked for.
     - The background blur fits the stated distance.
+  say:
+    picture: "Photographed with an 85 mm lens for calm proportions."
+    build: "Use a narrower field of view for faces, about 25 to 35 degrees, and a wider one for places."
   relations:
     related_to:
       - creative.cinematography.dolly-zoom
@@ -540,6 +562,9 @@
   checks:
     - Reflections differ between two materials in the same image.
     - Highlights match the position of the light.
+  say:
+    picture: "Clear difference between rough, satin and polished surfaces."
+    build: "Set the roughness of each material on purpose. Few real surfaces are perfectly smooth."
   relations:
     related_to:
       - creative.image-generation.motivated-lighting
@@ -569,6 +594,9 @@
   checks:
     - Shadows fall in one direction.
     - Catchlights in the eyes match the source.
+  say:
+    picture: "Every light has a visible or believable source."
+    build: "Give every light a source in the scene, and remove those without one."
   relations:
     related_to:
       - creative.vfx.volumetric-lighting
@@ -635,6 +663,9 @@
     gentle contrast and restrained sharpening. Keep catchlights aligned with the window.
   checks:
     - Compare cheeks and eyes at native resolution for repeated texture and halos.
+  say:
+    picture: "Real skin with visible pores, fine hairs and small unevenness, no smoothing."
+    build: "Add fine pores and uneven shine to skin for close views."
   relations:
     related_to:
       - creative.image-generation.material-roughness
@@ -857,6 +888,9 @@
     - Fade the sound across the join.
   checks:
     - Three plays in a row show no jump.
+  say:
+    picture: "A seamless loop, the last frame matches the first."
+    build: "Make the last frame match the first, and loop without a pause."
   relations:
     related_to:
       - creative.short-form-video.match-on-action
@@ -914,6 +948,9 @@
     - Check silhouettes and cost at the intended output size.
   sources:
     - url: https://docs.blender.org/manual/en/latest/
+  say:
+    picture: "Volumetric light: visible beams through mist or dust."
+    build: "Add volumetric light in a few places with thin fog, at low resolution to keep it fast."
   verification_status: unverified
 
 - id: creative.video-generation.believable-physics
@@ -940,6 +977,9 @@
   checks:
     - Contact is visible on the frame where something reacts.
     - Speed changes gradually.
+  say:
+    picture: "Things have weight: they press, bend and bounce on contact."
+    build: "Let contact show: dents, dust, splashes and a small bounce."
   relations:
     related_to:
       - creative.video-generation.temporal-consistency
@@ -968,6 +1008,9 @@
   checks:
     - The move has a clear start and end.
     - The subject stays readable throughout.
+  say:
+    picture: "One clear camera movement at a named speed."
+    build: "Use one camera movement in each shot, with a start and an end."
   relations:
     related_to:
       - creative.cinematography.dolly-zoom

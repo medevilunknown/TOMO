@@ -97,7 +97,7 @@ function tomoSearch(rows, synonyms, C) {
     for (const t of final.keys()) said.add(t);
     return { q: final, kinds, notes, said };
   }
-  function search(query, limit = 40, pass = () => true) {
+  function search(query, limit = 40, pass = () => true, looks = false) {
     query = query.trim();
     if (byId.has(query) && pass(byId.get(query))) return [{ row: byId.get(query), score: 100, confidence: 'exact', why: 'Exact identifier', notes: [] }];
     const { q, kinds, notes, said } = parse(query);
@@ -107,7 +107,7 @@ function tomoSearch(rows, synonyms, C) {
     for (const [t, w] of q) total += (idf.has(t) ? idf.get(t) : unknown) * (w > 0.7 ? w : 1.4);  // 0.7 marks a guessed spelling
     for (const [id, w] of weights) {
       const hit = [...q.keys()].filter(t => w.has(t)), row = byId.get(id);
-      if (!hit.length || !pass(row)) continue;
+      if (!hit.length || (row.subcategory === 'look' && !looks) || !pass(row)) continue;
       const share = heard(id, hit), part = t => share.has(t) ? share.get(t) : 1;
       const coverage = hit.reduce((s, t) => s + idf.get(t) * q.get(t) * part(t), 0) / total;
       let score = hit.reduce((s, t) => s + idf.get(t) * q.get(t) * w.get(t) * part(t), 0) * norm.get(id) * (0.35 + coverage), phrase = null;

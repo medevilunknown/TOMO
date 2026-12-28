@@ -8,9 +8,9 @@
 |---|---|
 | [AI and agents](ai-agents.md) | 25 |
 | [Development](development.md) | 31 |
-| [Interface design](design.md) | 13 |
-| [Creative work](creative.md) | 36 |
-| [Game development](gaming.md) | 27 |
+| [Interface design](design.md) | 27 |
+| [Creative work](creative.md) | 67 |
+| [Game development](gaming.md) | 45 |
 | [Data and research](data-research.md) | 4 |
 | [Security](security.md) | 6 |
 | [Business](business.md) | 4 |

@@ -2,6 +2,7 @@
 
 python3 tomo.py search "hits feel weak"     find by description
 python3 tomo.py repos "3D browser"          find projects
+python3 tomo.py translate "real graphics"   everyday words to professional ones, with a prompt
 python3 tomo.py plan "multiplayer game"     break down a broad goal
 python3 tomo.py compose "fix my login"      one method, a few helpers and checks for a piece of work
 python3 tomo.py get <id>                    one full entry
@@ -77,7 +78,7 @@ def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("command", choices=["search", "repos", "plan", "compose", "get", "related", "harnesses", "draft", "mcp"])
+    p.add_argument("command", choices=["search", "repos", "translate", "plan", "compose", "get", "related", "harnesses", "draft", "mcp"])
     p.add_argument("value", nargs="?", default="")
     p.add_argument("--limit", type=int, default=3)
     p.add_argument("--budget", choices=sorted(BUDGETS), default="balanced")
@@ -87,6 +88,8 @@ def main():
         return serve(Server(index(), budget=a.budget))
     if a.command in ("search", "repos"):
         out = search(a.value, "repos" if a.command == "repos" else "catalog", a.limit, a.budget)
+    elif a.command == "translate":
+        out = index().translate(a.value) or {"note": "TOMO knows no words for this. Use your own, and say that they are yours."}
     elif a.command == "plan":
         out = {g: [{"id": h["id"], "name": h["name"], "summary": h["summary"]} for h in hits] for g, hits in index().plan(a.value).items()}
         out = out or {"note": "TOMO has no good match for this goal. Search for its parts, or answer from your own knowledge and say so."}

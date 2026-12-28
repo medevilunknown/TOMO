@@ -87,6 +87,9 @@
   aliases:
     - juicy
     - satisfying game
+  say:
+    picture: "Playful reactions to every action: pop, shake, sparkle."
+    build: "Add small reactions to each action: a scale pop, a sound and a few particles, all short."
   verification_status: unverified
   relations:
     related_to:
@@ -282,6 +285,8 @@
   aliases:
     - lightmap
     - cheap shadows
+  say:
+    build: "Bake the light of everything that never moves, so that it looks rich and runs fast."
   verification_status: unverified
   relations:
     related_to:
@@ -295,6 +300,9 @@
   subcategory: rendering
   aliases:
     - bumpy texture without geometry
+  say:
+    picture: "Fine bumps and grooves on surfaces that catch the light."
+    build: "Add normal maps for small bumps such as brick, cloth and pores, instead of more polygons."
   verification_status: unverified
 
 - id: term.occlusion-culling
@@ -332,6 +340,9 @@
   aliases:
     - pbr
     - realistic material game
+  say:
+    picture: "Physically based materials: metal, wood, skin and cloth each react to light as in real life."
+    build: "Use physically based materials with measured base colours, and set metalness and roughness for each surface."
   verification_status: unverified
   relations:
     related_to:
@@ -348,4 +359,297 @@
     - cel shading
     - stylized graphics
     - cartoon look
+  say:
+    picture: "A clear art style instead of realism: simplified shapes, chosen colours."
+    build: "Decide on a few style rules for shape, colour and light, and apply them to every asset."
+  verification_status: unverified
+
+- id: term.global-illumination
+  type: terminology
+  name: Global illumination
+  summary: Light bounces from surface to surface, so shadows are filled with soft, coloured light.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - light bounces around the room
+    - light that behaves like real life
+    - colour from the wall on other things
+    - gi lighting
+  say:
+    picture: 'Global illumination: light bounces off walls and floor, fills the shadows softly and carries a little
+      of their colour.'
+    build: Turn on global illumination. Bake it for things that never move, use light probes for things that do,
+      and real-time bounce light only where the device can carry it.
+  verification_status: unverified
+
+- id: term.ray-tracing
+  type: terminology
+  name: Ray tracing
+  summary: Following paths of light to get exact reflections, shadows and bounced light.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - rtx graphics
+    - real reflections and shadows
+    - path tracing
+  say:
+    picture: 'Path-traced look: physically exact reflections, refractions and soft shadows.'
+    build: Offer ray-traced reflections and shadows as an option for strong graphics cards, with a cheaper fallback
+      for all others.
+  verification_status: unverified
+
+- id: term.reflections
+  type: terminology
+  name: Reflections
+  summary: Shiny surfaces show their surroundings, sharper when smooth and blurrier when rough.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - shiny wet floor
+    - floor like a mirror
+    - puddles reflect lights
+    - surface reflects the room
+  say:
+    picture: Wet, glossy ground with clear reflections that stretch and blur over rough spots.
+    build: 'Add reflections: probes for the whole room, screen-space reflections for floors and puddles. Lower the
+      roughness only where the surface is wet or polished.'
+  verification_status: unverified
+
+- id: term.emissive-material
+  type: terminology
+  name: Emissive material
+  summary: A surface that shows its own light, such as a screen, neon tube or lava.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - glowing object
+    - neon sign material
+    - thing that lights up by itself
+  say:
+    picture: Glowing surfaces that are the light source themselves and cast their colour on things nearby.
+    build: Use emissive materials for signs, screens and lamps. Place a real light beside each important one, because
+      many engines do not let emissive surfaces light the scene in real time.
+  verification_status: unverified
+
+- id: term.bloom
+  type: terminology
+  name: Bloom
+  summary: Very bright parts bleed a soft glow into their surroundings.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - glow around lights
+    - neon glow effect
+    - lights look dreamy
+  say:
+    picture: A soft bloom around the brightest lights only.
+    build: Add bloom with a high threshold, so that only real light sources glow and text stays sharp.
+  verification_status: unverified
+
+- id: term.tone-mapping
+  type: terminology
+  name: Tone mapping
+  summary: Squeezes a large range of brightness into what a screen can show.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - bright areas are plain white
+    - game colours look flat or burnt
+    - sky is blown out
+  say:
+    picture: Balanced exposure with detail in both the bright sky and the dark shadows.
+    build: Render in high dynamic range with linear colour, and apply a filmic tone mapper. Set the exposure before
+      you change any light.
+  verification_status: unverified
+
+- id: term.environment-map
+  type: terminology
+  name: Environment map
+  summary: A picture of the whole surroundings that lights a scene and appears in reflections.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - hdri
+    - light the 3d scene with a photo
+    - metal looks black in 3d
+  say:
+    picture: Lit by a real sky and surroundings, visible as soft reflections on metal and glass.
+    build: Light the scene with a high dynamic range environment map, so that metal and glass have something to
+      reflect.
+  verification_status: unverified
+
+- id: term.anti-aliasing
+  type: terminology
+  name: Anti-aliasing
+  summary: Smooths stair-shaped edges.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - jagged edges
+    - stairs on diagonal lines
+    - edges flicker when moving
+    - pixelated edges on 3d model
+  say:
+    picture: Clean, smooth edges without stair steps.
+    build: Turn on anti-aliasing. Compare a temporal method, which is smooth but can blur or smear, with multisampling,
+      which is sharp but misses shimmer inside textures.
+  verification_status: unverified
+
+- id: term.texel-density
+  type: terminology
+  name: Texel density
+  summary: How much texture detail falls on each piece of surface. It should match between neighbouring things.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - textures blurry up close
+    - some objects sharp and others blurry
+    - texture quality does not match
+  say:
+    picture: Fine, even surface detail on everything at the same distance.
+    build: Keep texel density equal on things seen from the same distance, and give more to what the camera comes
+      close to.
+  verification_status: unverified
+
+- id: term.surface-imperfections
+  type: terminology
+  name: Surface imperfections
+  summary: Dust, scratches, fingerprints and worn edges that make a surface look used.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - everything looks too clean
+    - 3d looks like plastic
+    - objects look fake and new
+  say:
+    picture: 'Small flaws: fingerprints, dust, fine scratches and worn edges where hands would touch.'
+    build: Vary the roughness of materials with subtle dust, scratches and worn edges. Avoid the same pattern repeating.
+  verification_status: unverified
+
+- id: term.soft-shadows
+  type: terminology
+  name: Soft shadows
+  summary: Shadows are sharp near the object and blurrier farther away, as with a large light.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - shadows look too hard
+    - shadow edges like cut paper
+    - natural shadows
+  say:
+    picture: Soft shadows, crisp at the point of contact and blurrier farther away.
+    build: Use soft shadows that widen with distance, and keep a small contact shadow so that things do not float.
+  verification_status: unverified
+
+- id: term.atmospheric-perspective
+  type: terminology
+  name: Atmospheric perspective
+  summary: Far things look paler, bluer and less sharp because of the air.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - make the world look huge
+    - distance fog
+    - far mountains look flat
+    - feeling of depth outdoors
+  say:
+    picture: 'Atmospheric perspective: far layers fade into pale, bluish haze.'
+    build: Add height fog that thickens with distance, in the colour of the sky at the horizon. It also hides where
+      the world ends.
+  verification_status: unverified
+
+- id: term.motion-blur
+  type: terminology
+  name: Motion blur
+  summary: Fast things leave a soft streak, as in film.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - fast movement looks choppy
+    - speed feeling
+    - streaks when moving fast
+  say:
+    picture: Motion blur on the fast parts, while the subject stays sharp.
+    build: Add light motion blur to fast objects and offer a switch to turn it off, because camera blur makes some
+      people feel sick.
+  verification_status: unverified
+
+- id: term.cel-shading
+  type: terminology
+  name: Cel shading
+  summary: Light falls in flat steps with hard edges, like a drawn cartoon.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - looks like anime but 3d
+    - cartoon game graphics
+    - borderlands style
+    - flat cartoon shadows
+  say:
+    picture: 'Cel-shaded: two or three flat tones for each colour, hard shadow edges and clean outlines.'
+    build: Write a toon shader with two or three light steps, a small rim light and outlines that keep an even width.
+  verification_status: unverified
+
+- id: term.low-poly
+  type: terminology
+  name: Low poly
+  summary: Few, visible flat faces used as a style.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - simple 3d shapes style
+    - flat triangle look
+    - cute simple 3d world
+  say:
+    picture: 'Low-poly style: simple shapes with visible flat faces, few colours and soft light.'
+    build: Model with few faces, flat shading and one small colour palette. Let light and colour do the work of
+      texture.
+  verification_status: unverified
+
+- id: term.pixel-art
+  type: terminology
+  name: Pixel art
+  summary: Pictures built from visible pixels on a small fixed grid.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - old nintendo look
+    - retro 8 bit graphics
+    - 16 bit game style
+  say:
+    picture: True pixel art on a small grid, limited palette, no blur and no mixed pixel sizes.
+    build: Draw at a small fixed resolution, scale only by whole numbers, turn off texture smoothing and snap the
+      camera to pixels.
+  verification_status: unverified
+
+- id: term.dithering
+  type: terminology
+  name: Dithering
+  summary: Dots of few colours that look like more colours from a distance.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - dotted shading
+    - old computer look
+    - newspaper dots in game
+  say:
+    picture: Ordered dithering with a palette of few colours.
+    build: Add an ordered dithering step at the end, with a fixed palette, at the same low resolution as the picture.
+  verification_status: unverified
+
+- id: term.particle-effects
+  type: terminology
+  name: Particle effects
+  summary: Many tiny moving pictures that together form smoke, sparks, rain or dust.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - smoke and sparks
+    - dust in the air
+    - rain in game
+    - magic sparkles
+  say:
+    picture: 'Fine particles in the air: dust, sparks or rain, some close and out of focus.'
+    build: Add particles for dust, sparks or rain with varied size, speed and life. Keep large transparent ones
+      few, because they are costly to draw.
   verification_status: unverified

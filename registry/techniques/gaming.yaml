@@ -333,6 +333,9 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "A clear wind-up before each strong movement."
+    build: "Add a short wind-up before each strong action, shorter for the player than for enemies."
   relations:
     related_to:
       - gaming.game-feel.hit-stop
@@ -432,6 +435,8 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    build: "Let the camera follow a little late and catch up softly."
   relations:
     related_to:
       - gaming.game-feel.camera-framing
@@ -658,6 +663,9 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "The view widens with speed."
+    build: "Widen the field of view slightly at high speed, and let people turn it off."
   relations:
     related_to:
       - gaming.game-feel.camera-lag
@@ -881,6 +889,9 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "A frozen instant on impact."
+    build: "Freeze attacker and target for about 50 to 100 ms on a strong hit."
   relations:
     related_to:
       - gaming.game-feel.anticipation
@@ -994,6 +1005,9 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "A burst of sparks and dust at the point of contact."
+    build: "Spawn a short burst of particles exactly at the point of contact."
   relations:
     related_to:
       - gaming.game-feel.hit-stop
@@ -1472,6 +1486,9 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "A short camera shake on impact."
+    build: "Add a short, small camera shake on strong hits, with a slider to turn it off."
   relations:
     related_to:
       - gaming.game-feel.camera-lag
@@ -1524,6 +1541,9 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "Hair, cloth and gear swing after the body."
+    build: "Let hair, cloth and gear follow with a small spring."
   relations:
     related_to:
       - gaming.game-feel.squash-and-stretch
@@ -1577,6 +1597,9 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "Squash and stretch: shapes flatten on landing and lengthen in flight."
+    build: "Flatten on impact and stretch in fast flight, and keep the volume the same."
   relations:
     related_to:
       - gaming.game-feel.secondary-motion

@@ -95,6 +95,8 @@ def estimate_tokens(text):
     """Rough planning figure (4 characters per token). Not a model tokenizer."""
     return (len(text) + 3) // 4
 
+PICTURE = re.compile(r"\b(?:images?|pictures?|photos?|posters?|portraits?|selfie|videos?|films?|movies?|reels?|clips?|trailers?|shots?|covers?|wallpapers?|illustrations?|midjourney|thumbnails?|adverts?|ads?|commercials?)\b", re.I)
+BUILD = re.compile(r"\b(?:games?|unity|unreal|godot|engine|websites?|sites?|webpages?|pages?|apps?|ui|interface|three\.?js|webgl|buttons?|menus?|level|code|dashboard)\b", re.I)
 HEARD = 0.5  # How hard a half-said search phrase is discounted. 0 is not at all.
 
 
@@ -190,6 +192,8 @@ class Index:
             if not matched:
                 continue
             r = self.resources[rid]
+            if r["subcategory"] == "look" and filters.get("subcategory") != "look":
+                continue  # Looks belong to translate(). Their everyday phrases would crowd out other answers.
             if not self._passes(r, filters):
                 continue
             heard = self._heard(rid, matched)
@@ -250,7 +254,10 @@ class Index:
         for key, want in f.items():
             if want in (None, "", [], (), False):
                 continue
-            if key == "types":
+            if key == "sayable":
+                if not r.get("say"):
+                    return False
+            elif key == "types":
                 if r["type"] not in want:
                     return False
             elif key == "has_repo":
@@ -377,6 +384,32 @@ class Index:
         return dict({k: r[k] for k in keep if r.get(k)}, confidence=hits[0]["confidence"], related=self.related(r["id"], limit=5),
                     also=[{"id": h["id"], "name": h["name"]} for h in hits[1:]])
 
+    def translate(self, wish, use=None, terms=(), most=8):
+        """Everyday words in, professional words and one ready prompt out. `use` is "picture" (image and video tools) or "build" (games, apps, websites).
+
+        `terms` are professional words that an assistant already thought of. TOMO adds how to say them."""
+        wish = " ".join(str(wish).split())[:600]
+        looks = [h for h in self.search(wish, limit=2, types=("collection",), subcategory="look") if h["confidence"] != "weak"][:1] if self.parse(wish)[0] else []
+        words = []
+        for t in terms:
+            words += [h["id"] for h in self.search(t, limit=1, types=("terminology", "technique"), sayable=True) if h["confidence"] == "strong"]
+        parts = [p.strip() for p in re.split(r"[,.;]|\b(?:and|but|with|aur)\b", wish, flags=re.I)]
+        for part in dict.fromkeys(p for p in parts if len(self.parse(p)[0]) > (p.lower() != wish.lower())):
+            words += [h["id"] for h in self.search(part, limit=1, types=("terminology", "technique"), sayable=True) if h["confidence"] != "weak"]
+        if not words and not looks:
+            return None
+        look = self.resources[looks[0]["id"]] if looks else None
+        ids = list(dict.fromkeys(words + (look["items"] if look else [])))
+        if use not in ("picture", "build"):
+            found = sorted((m.start(), k) for k, m in (("picture", PICTURE.search(wish)), ("build", BUILD.search(wish))) if m)
+            use = found[0][1] if found else "picture" if (look or self.resources[ids[0]])["category"] == "creative" else "build"
+        rows = [self.resources[i] for i in ids]
+        rows = [r for r in rows if (r.get("say") or {}).get(use)][:most]
+        if not rows:
+            return None
+        said = [{"id": r["id"], "name": r["name"], "means": r["summary"], "say": r["say"][use]} for r in rows]
+        return {"wish": wish, "for": use, "look": look and {"id": look["id"], "name": look["name"]}, "words": said, "prompt": say_it(wish, use, said)}
+
     def current(self, technology="", code="", query=""):
         """Migration guides for a technology or snippet. Never assumes which version is installed."""
         want, out = set(tokens(technology)), []
@@ -428,6 +461,15 @@ class Index:
                 + "\n- Stop after two failed repairs and report what is unverified."
         return {"id": rid, "name": r["name"], "version": version if version != "short" or r.get("short_prompt") else "detailed", "prompt": text.rstrip(), "missing": {k: (r.get("variables") or {}).get(k, "") for k in open_names},
                 "output": r.get("output"), "checks": r.get("checks"), "failure_cases": r.get("failure_cases"), "follow_ups": r.get("follow_ups")}
+
+
+def say_it(wish, use, words):
+    """One prompt to paste. The person's own words stay first."""
+    start = wish[:1].upper() + wish[1:].rstrip(" .")
+    if use == "picture":
+        return start + ". " + " ".join(w["say"] for w in words)
+    return start + ".\n\nUse these techniques:\n" + "\n".join("- %s: %s" % (w["name"], w["say"]) for w in words) + \
+        "\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly."
 
 
 def link(r):

@@ -10,10 +10,10 @@ import sys
 
 try:
     from . import harness
-    from .engine import BUDGETS, Index, estimate_tokens, limitations, link
+    from .engine import BUDGETS, Index, estimate_tokens, limitations, link, say_it
 except ImportError:  # inside the copied skill folder
     import harness
-    from engine import BUDGETS, Index, estimate_tokens, limitations, link
+    from engine import BUDGETS, Index, estimate_tokens, limitations, link, say_it
 
 VERSION = "0.1.0"
 MODERN = "2026-07-28"
@@ -231,6 +231,19 @@ def _explain(s, a):
         raise Refused("TOMO has no entry for this. Say so instead of guessing.")
     s.record(out["id"])
     return out
+
+
+@tool("tomo_translate", "Find the professional words", "Turn a look or feeling in everyday words, such as 'realistic graphics' or 'website feels expensive', into the professional words, with a plain meaning for each and one ready prompt. For pictures, video, games, animation and websites.",
+      shape(["wish"], wish=dict(QUERY, description="What the user said, in their own words"), use={"type": "string", "enum": ["picture", "build"], "description": "picture for image and video tools, build for a game, app or website"},
+            terms={"type": "array", "items": {"type": "string", "minLength": 2, "maxLength": 80}, "maxItems": 6, "description": "Professional words you already know for it. TOMO adds how to say them"}), ANY)
+def _translate(s, a):
+    out = s.index.translate(a["wish"], a.get("use"), a.get("terms") or ())
+    if not out:
+        raise Refused("TOMO knows no words for this. Use your own, and say that they are yours.")
+    out["words"] = [w for w in out["words"] if s.index.resources[w["id"]]["category"] not in s.hide["exclude_categories"] and s.index.resources[w["id"]]["type"] not in s.hide["exclude_types"]]
+    if not out["words"]:
+        raise Refused("The entries for this are switched off in the settings.")
+    return dict(out, prompt=say_it(out["wish"], out["for"], out["words"]), next="Show the user the words with their meaning, then the prompt. Use only those that fit what they want.")
 
 
 @tool("tomo_recommend_workflow", "Plan a broad goal", "Break a broad goal into workflows, techniques, projects, skills, prompts and setups. Use for big goals, not single questions.",

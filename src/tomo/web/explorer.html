@@ -128,7 +128,7 @@ for (const [key, name, icon] of KINDS) { const b = el($('kinds'), 'button', null
 for (const c of [...new Set(ROWS.map(r => r.category))].sort((a, b) => topicName(a).localeCompare(topicName(b)))) $('cat').add(new Option(topicName(c), c));
 const licenses = {}; for (const r of ROWS) if (r.license && !/LICENSING|unknown|other/i.test(r.license)) licenses[r.license] = (licenses[r.license] || 0) + 1;
 for (const [l] of Object.entries(licenses).sort((a, b) => b[1] - a[1]).slice(0, 14)) $('lic').add(new Option(l, l));
-for (const t of ['my attacks feel weak', 'offline coding model', 'plastic AI image', 'my UI looks generic', 'animated landing page', 'too many tokens']) el($('tries'), 'button', t, { type: 'button', onclick() { $('q').value = t; list(); } });
+for (const t of ['my attacks feel weak', 'realistic graphics', 'offline coding model', 'plastic AI image', 'my UI looks generic', 'animated landing page', 'too many tokens']) el($('tries'), 'button', t, { type: 'button', onclick() { $('q').value = t; list(); } });
 
 function pass(r) {
   const types = KINDS.find(k => k[0] === kind)[3];
@@ -138,6 +138,8 @@ const START = ['collection', 'workflow', 'setup', 'harness', 'technique', 'promp
 function list() {
   const q = $('q').value.trim();
   const all = q ? tomo.search(q, 60, pass) : ROWS.filter(pass).sort((a, b) => ((START.indexOf(a.type) + 9) % 9) - ((START.indexOf(b.type) + 9) % 9) || a.name.localeCompare(b.name)).map(row => ({ row, why: '', notes: [] }));
+  const look = q && !$('saved').checked && ['', 'guides', 'ideas'].includes(kind) ? tomo.search(q, 1, r => r.subcategory === 'look' && (!$('cat').value || r.category === $('cat').value) && !$('lic').value && !$('off').checked, true)[0] : null;
+  if (look && look.confidence !== 'weak') all.unshift({ ...look, why: 'The professional words for this look, with a prompt' });
   const shown = all.slice(0, q ? 60 : 80), shelf = $('shelf');
   for (const b of $('kinds').children) b.setAttribute('aria-pressed', b.dataset.k === kind);
   shelf.replaceChildren();
@@ -191,6 +193,15 @@ function drawGraph(box, r) {
   }
 }
 
+function sayLook(box, r) {
+  const words = use => r.items.map(i => byId.get(i)).filter(w => w && w.say && w.say[use]).slice(0, 8);
+  const uses = [['picture', 'For images and video'], ['build', 'For a game, app or website']].filter(([u]) => words(u).length);
+  let use = (uses.find(([u]) => u === (r.category === 'creative' ? 'picture' : 'build')) || uses[0])[0];
+  el(box, 'h3', 'Prompt to paste'); const bar = el(box, 'div', null, { className: 'row' }), pre = el(box, 'pre'), buttons = [];
+  const show = () => { pre.textContent = use === 'picture' ? '[What it shows]. ' + words(use).map(w => w.say[use]).join(' ') : '[What you are making].\n\nUse these techniques:\n' + words(use).map(w => `- ${w.name}: ${w.say[use]}`).join('\n'); for (const [b, u] of buttons) b.setAttribute('aria-pressed', u === use); };
+  if (uses.length > 1) for (const [u, name] of uses) buttons.push([el(bar, 'button', name, { className: 'act', type: 'button', onclick() { use = u; show(); } }), u]);
+  show(); const cp = el(el(box, 'div', null, { className: 'row' }), 'button', 'Copy prompt', { className: 'act main', type: 'button' }); cp.onclick = () => copy(cp, pre.textContent, pre);
+}
 function open(id, focus) {
   const r = byId.get(id), box = $('open'); if (!r) return;
   current = r; box.replaceChildren(); box.scrollTop = 0; box.style.setProperty('--spine', `var(--${SPINE[r.type] || 'ochre'})`); document.body.classList.add('reading');
@@ -218,10 +229,12 @@ function open(id, focus) {
   bullets(box, 'Needs', r.context); bullets(box, 'Allowed', r.allowed); bullets(box, 'Ask a person first', r.approval);
   if (r.stages) { el(box, 'h3', 'Stages'); const ol = el(box, 'ol'); for (const st of r.stages) { const li = el(ol, 'li'); el(li, 'b', st.name + ': '); li.append(st.do + (st.check ? ' Check: ' + st.check : '')); if (st.use) { const d = el(li, 'div', null, { className: 'row', style: 'margin:2px 0;gap:2px 14px' }); st.use.forEach(u => jump(d, u)); } } }
   if (r.technology) { code(box, 'Before', r.previous); code(box, 'Now', r.current); para(box, 'Applies to', r.requires_version); bullets(box, 'Risks', r.risks); para(box, 'Go back', r.rollback); }
+  if (r.say) bullets(box, 'How to ask for it', [r.say.picture && 'Image or video: ' + r.say.picture, r.say.build && 'Game, app or website: ' + r.say.build].filter(Boolean));
+  if (r.subcategory === 'look') sayLook(box, r);
   if (r.engines) bullets(box, 'Engine notes', Object.entries(r.engines).map(([k, v]) => k + ': ' + v));
   bullets(box, 'Required', r.required_software); bullets(box, 'Optional', r.optional_software); bullets(box, 'Install', r.install, true); code(box, 'Settings', r.config); bullets(box, 'Check that it works', r.verify); bullets(box, 'Remove it', r.remove);
   para(box, 'Performance', r.performance); para(box, 'Accessibility', r.accessibility); para(box, 'Compare before and after', r.evaluate); para(box, 'Expected result', r.output); bullets(box, 'Quality checks', r.checks); bullets(box, 'Done when', r.done_when); bullets(box, 'Stop when', r.stop_when); bullets(box, 'Known failures', r.failure_cases); bullets(box, 'Limits', r.limitations); para(box, 'Cost', r.cost_note); bullets(box, 'Next', r.follow_ups);
-  if (r.items) { el(box, 'h3', 'In this collection'); const ul = el(box, 'ul'); for (const i of r.items) { const li = el(ul, 'li'); jump(li, i); el(li, 'div', byId.get(i)?.summary); } }
+  if (r.items) { el(box, 'h3', r.subcategory === 'look' ? 'The words' : 'In this collection'); const ul = el(box, 'ul'); for (const i of r.items) { const li = el(ul, 'li'); jump(li, i); el(li, 'div', byId.get(i)?.summary); } }
   if (r.path) { el(box, 'h3', 'Skill folder'); el(box, 'p', r.path); }
   if (r.repo || r.hub_id) bullets(box, 'Facts from upstream', [r.repo || r.hub_id, 'License: ' + r.license, r.language && 'Language: ' + r.language, r.release && 'Release: ' + r.release, r.last_push && 'Last change: ' + r.last_push, r.parameters && 'Stored parameters: ' + r.parameters.toLocaleString('en'), r.gated && 'Access must be requested'].filter(Boolean));
   drawGraph(box, r);

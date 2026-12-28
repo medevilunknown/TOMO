@@ -4,7 +4,7 @@
 
 [Terminology](README.md) · [All sections](../README.md)
 
-[Accessibility](#accessibility) · [Interaction](#interaction) · [Layout](#layout) · [Systems](#systems)
+[Accessibility](#accessibility) · [Interaction](#interaction) · [Layout](#layout) · [Motion](#motion) · [Systems](#systems)
 
 <a id="accessibility"></a>
 
@@ -32,19 +32,51 @@
 
 <a id="term-bento-grid"></a>**Bento grid**: A layout of boxes in different sizes. See [Distinctive visual direction](../techniques/design.md#design-systems-distinctive-visual-direction).
 
+<a id="term-editorial-layout"></a>**Editorial layout**: A page arranged like a good magazine.
+
+<a id="term-full-bleed-image"></a>**Full-bleed image**: A picture that runs to all edges of the screen or page.
+
+<a id="term-layout-grid"></a>**Layout grid**: Invisible columns that everything lines up with.
+
 <a id="term-safe-area"></a>**Safe area**: The part of a screen not covered by notches or controls. See [Responsive layout](../techniques/design.md#design-layout-responsive-content).
+
+<a id="term-scroll-storytelling"></a>**Scroll storytelling**: The story moves on as people scroll.
 
 <a id="term-skeleton-screen"></a>**Skeleton screen**: Grey shapes that hold the place of content while it loads. See [Loading states](../techniques/design.md#design-states-loading-states).
 
 <a id="term-visual-hierarchy"></a>**Visual hierarchy**: Using size, contrast and position to show what matters first. See [Type scale](../techniques/design.md#design-systems-type-scale).
 
+<a id="term-whitespace"></a>**Whitespace**: Generous empty room gives the content calm and importance.
+
+<a id="motion"></a>
+
+## Motion
+
+<a id="term-hover-state"></a>**Hover and press states**: A control answers when someone points at it or presses it.
+
+<a id="term-page-transition"></a>**Page transition**: A short movement joins two pages.
+
+<a id="term-staggered-animation"></a>**Staggered animation**: Items appear one shortly after the other.
+
 <a id="systems"></a>
 
 ## Systems
 
+<a id="term-dark-theme"></a>**Dark theme**: Light text on dark surfaces with several depths.
+
 <a id="term-design-token"></a>**Design token**: A named design value, such as a colour or distance, shared by many products. See [Color roles](../techniques/design.md#design-systems-color-roles).
+
+<a id="term-display-typeface"></a>**Display typeface**: A letter style with character for large headings only.
 
 <a id="term-glassmorphism"></a>**Glassmorphism**: Translucent blurred panels over a colourful background. See [Text contrast](../techniques/design.md#design-accessibility-contrast).
 
+<a id="term-layered-elevation"></a>**Elevation**: Shadow and lightness show what lies above what.
+
+<a id="term-monochrome-palette"></a>**Monochrome palette**: One colour in several strengths.
+
+<a id="term-neo-brutalism"></a>**Neo-brutalism**: Raw design with thick outlines, flat strong colours and hard shadows.
+
 <a id="term-skeuomorphism"></a>**Skeuomorphism**: Interfaces that imitate real materials and objects. See [Distinctive visual direction](../techniques/design.md#design-systems-distinctive-visual-direction).
+
+<a id="term-tactile-texture"></a>**Tactile texture**: Paper, grain or fabric in the picture, so that a design feels touched by hand.
 

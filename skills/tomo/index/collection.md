@@ -31,3 +31,34 @@ collection.safer-code | Safer code | Defensive habits for people who ship softwa
 collection.ship-with-confidence | Ship with confidence | Test, release and recover. | release tools
 collection.token-research | Research on tokens and cost | Studies of what lowers the cost of AI agents, including ideas that made it worse. | papers about token cost, recent findings on agent cost
 collection.web-motion | Web motion | Libraries and techniques for animated interfaces and landing pages. | website animation tools, libraries for an animated landing page
+look.beautiful-portrait | Flattering portrait | People look good and natural. | make person look beautiful, professional portrait, nice photo of my face, linkedin photo look
+look.bold-loud | Bold and loud | Raw, strong and hard to ignore. | crazy bold design, loud website, gen z style, design that screams
+look.bright-commercial | Bright and friendly ad | Clean, happy and well lit. | happy bright ad, clean commercial look, fresh friendly picture, bright food photo
+look.cartoon-world | Cartoon world | Drawn, colourful 3D instead of realism. | cartoon graphics, anime look game, game like zelda, not realistic but beautiful
+look.cinematic | Cinematic look | Pictures and videos that look like a film. | look like a movie, cinematic video, hollywood look, film look
+look.clean-minimal | Clean and simple | Only what is needed, in good order. | clean design, minimal look, simple and modern, website looks messy
+look.comic-animation | Comic-book animation | Crisp, drawn, graphic movement. | spiderverse style, comic book look, animation like spider man movie, hand drawn moving style
+look.cozy-low-poly | Cosy simple 3D | Small friendly worlds from simple shapes. | cute simple 3d, cozy game look, simple but pretty 3d, relaxing little world
+look.documentary-real | Raw and real | Looks filmed on the spot, not staged. | feels like real footage, not staged, documentary style, raw phone video look
+look.dramatic-mood | Dark and dramatic | Strong contrast and tension. | dramatic picture, moody dark photo, intense look, serious and dark
+look.dreamy | Dreamy and soft | Light, soft and slightly unreal. | dreamy look, soft magical, fairy tale feeling, like a dream
+look.epic-trailer | Epic trailer shots | Large, heroic pictures. | epic trailer, hero moment, heroic shot, make him look like a hero
+look.futuristic-interface | Futuristic interface | Glass, depth and light on dark. | futuristic website, sci-fi interface, iron man screen, glass look ui
+look.handmade | Warm and handmade | Feels made by a person. | handmade look, natural organic design, looks like paper, craft shop design
+look.horror-atmosphere | Horror atmosphere | Dark places that frighten. | scary atmosphere, creepy dark, horror look, make it scary
+look.huge-world | Huge epic world | Places that feel vast. | epic scale, world feels small, huge landscape, gigantic feeling
+look.lively-animation | Natural, lively animation | Movement that is not stiff. | animation looks stiff, character moves like robot, natural movement, make character feel alive
+look.luxury-product | Expensive product shot | A product that looks valuable. | product looks expensive, luxury ad, perfume commercial look, apple product video
+look.neon-night | Neon night city | Dark wet streets full of coloured light. | cyberpunk, neon city at night, blade runner look, futuristic night street
+look.not-generic | Design with its own character | Does not look like every other site. | looks like every other website, my ui looks generic, boring design, looks like a template
+look.old-film | Old film and tape | Looks as if filmed decades ago. | old movie look, looks like the 90s, vintage video, old camera look
+look.playful-interface | Playful interface | Friendly, bouncy and alive. | fun app, playful design, app like duolingo, cute and bouncy ui
+look.powerful-action | Powerful action | Hits and attacks that feel strong. | attacks feel strong, fight looks powerful, punch feels weak, epic action feeling
+look.premium-website | Website that looks expensive | Calm, precise and generous. | website looks expensive, premium website, luxury brand site, looks like apple website
+look.real-photo | Looks like a real photo | AI pictures that do not look artificial. | ai picture looks fake, look like a real photo, not look like ai, skin looks like plastic
+look.realistic-graphics | Realistic graphics | Game and 3D scenes that look like the real world. | realistic graphics, make my game look real, graphics like aaa games, 3d looks fake
+look.retro-pixels | Retro pixel game | The look of early consoles. | retro game look, old school game, looks like super nintendo, 8 bit style
+look.smooth-website | Website that feels smooth | Movement that is quick, soft and useful. | website feels smooth, smooth animations on my site, website feels like an app, fluid interface
+look.speed-feeling | Feeling of speed | Movement that feels fast. | car does not feel fast, feeling of speed, fast racing look, running feels slow
+look.story-website | Website that tells a story | Scrolling unfolds the content. | website tells a story, things move when i scroll, apple scroll animation, immersive website
+look.warm-cozy | Warm and cosy | Homely, warm light. | cozy feeling, warm homely picture, christmas mood, comfortable evening look

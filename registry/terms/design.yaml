@@ -88,6 +88,9 @@
   subcategory: layout
   aliases:
     - apple style boxes
+  say:
+    picture: "Bento grid: rounded boxes of different sizes, one message in each."
+    build: "Arrange the features in boxes of different sizes, with the most important one largest."
   verification_status: unverified
   relations:
     related_to:
@@ -127,6 +130,9 @@
   subcategory: layout
   aliases:
     - nothing stands out
+  say:
+    picture: "One dominant element, then a second, then the rest."
+    build: "Make the main message clearly largest, the action second and all else quiet."
   verification_status: unverified
   relations:
     related_to:
@@ -154,6 +160,9 @@
   aliases:
     - frosted glass ui
     - blurry transparent card
+  say:
+    picture: "Frosted glass panels with blur over a colourful background."
+    build: "Use translucent panels with background blur, a thin light edge and enough contrast for text."
   verification_status: unverified
   relations:
     related_to:
@@ -167,7 +176,230 @@
   subcategory: systems
   aliases:
     - ui looks like real object
+  say:
+    picture: "Interface made of real materials such as leather, metal and wood."
+    build: "Imitate a real material and light for the main controls, and keep the rest simple."
   verification_status: unverified
   relations:
     related_to:
       - design.systems.distinctive-visual-direction
+
+- id: term.staggered-animation
+  type: terminology
+  name: Staggered animation
+  summary: Items appear one shortly after the other.
+  category: design
+  subcategory: motion
+  aliases:
+    - items appear one by one
+    - list comes in like a wave
+    - elements come in nicely
+  say:
+    picture: Elements appear one after the other in a quick wave.
+    build: Let items enter 30 to 60 ms after each other, only once, for a total below half a second.
+  verification_status: unverified
+
+- id: term.hover-state
+  type: terminology
+  name: Hover and press states
+  summary: A control answers when someone points at it or presses it.
+  category: design
+  subcategory: motion
+  aliases:
+    - buttons feel dead
+    - button reacts when mouse is on it
+    - nothing happens when I click
+  say:
+    picture: Buttons shown in normal, hovered and pressed state.
+    build: Give each control clear hover, focus and pressed states, within about 150 ms. Do not hide anything that
+      only a mouse can reach.
+  verification_status: unverified
+
+- id: term.page-transition
+  type: terminology
+  name: Page transition
+  summary: A short movement joins two pages.
+  category: design
+  subcategory: motion
+  aliases:
+    - pages change too suddenly
+    - website feels like an app
+    - smooth change between pages
+  say:
+    picture: One page glides into the next in a single calm movement.
+    build: Join pages with a short fade or a shared element, below 300 ms, and never delay the loading of the page.
+  verification_status: unverified
+
+- id: term.whitespace
+  type: terminology
+  name: Whitespace
+  summary: Generous empty room gives the content calm and importance.
+  category: design
+  subcategory: layout
+  aliases:
+    - website looks crowded
+    - clean apple look
+    - too much on the page
+    - luxury look website
+  say:
+    picture: Wide empty margins, one thing in focus.
+    build: Remove what does not help, double the space between sections, and keep related things close.
+  verification_status: unverified
+
+- id: term.layout-grid
+  type: terminology
+  name: Layout grid
+  summary: Invisible columns that everything lines up with.
+  category: design
+  subcategory: layout
+  aliases:
+    - things are not lined up
+    - layout looks messy
+    - looks unorganized
+  say:
+    picture: Everything aligned to a clear column grid.
+    build: Set one column grid with fixed gaps, and line up every edge with it. Break it once, on purpose.
+  verification_status: unverified
+
+- id: term.editorial-layout
+  type: terminology
+  name: Editorial layout
+  summary: A page arranged like a good magazine.
+  category: design
+  subcategory: layout
+  aliases:
+    - magazine style website
+    - look like vogue
+    - big photos and elegant text
+  say:
+    picture: Magazine-like layout, large photo, large quiet headline, uneven columns.
+    build: Use large type, strong photos, uneven columns and captions, as in a magazine, with one reading order
+      on a phone.
+  verification_status: unverified
+
+- id: term.full-bleed-image
+  type: terminology
+  name: Full-bleed image
+  summary: A picture that runs to all edges of the screen or page.
+  category: design
+  subcategory: layout
+  aliases:
+    - photo fills whole screen
+    - big picture on top
+    - immersive start page
+  say:
+    picture: A single picture that fills the frame edge to edge.
+    build: Let one strong picture fill the first screen. Keep text readable over it, and load a small version first.
+  verification_status: unverified
+
+- id: term.scroll-storytelling
+  type: terminology
+  name: Scroll storytelling
+  summary: The story moves on as people scroll.
+  category: design
+  subcategory: layout
+  aliases:
+    - apple website scroll effect
+    - things happen when I scroll
+    - story while scrolling
+  say:
+    picture: A sequence of frames that tells the story step by step.
+    build: Pin one scene and change it in three to five steps as people scroll. Never take over scrolling itself,
+      and show a still version for reduced motion.
+  verification_status: unverified
+
+- id: term.display-typeface
+  type: terminology
+  name: Display typeface
+  summary: A letter style with character for large headings only.
+  category: design
+  subcategory: systems
+  aliases:
+    - font looks boring
+    - special big font for title
+    - text looks cheap
+  say:
+    picture: Large, characterful headline type.
+    build: Choose one display typeface with character for headings and a quiet, readable one for text. Check the
+      license and load only the needed weights.
+  verification_status: unverified
+
+- id: term.monochrome-palette
+  type: terminology
+  name: Monochrome palette
+  summary: One colour in several strengths.
+  category: design
+  subcategory: systems
+  aliases:
+    - only one colour design
+    - black and white website
+    - calm elegant colours
+  say:
+    picture: 'Monochrome: one colour in several shades, nothing else.'
+    build: Build the page from one colour in five to seven steps, plus one accent for the main action, with enough
+      contrast for text.
+  verification_status: unverified
+
+- id: term.dark-theme
+  type: terminology
+  name: Dark theme
+  summary: Light text on dark surfaces with several depths.
+  category: design
+  subcategory: systems
+  aliases:
+    - dark mode
+    - black website looks premium
+    - easy on the eyes at night
+  say:
+    picture: Dark interface with several shades of near-black and one bright accent.
+    build: Use dark grey steps instead of pure black for depth, softer text than pure white, and check the contrast.
+  verification_status: unverified
+
+- id: term.layered-elevation
+  type: terminology
+  name: Elevation
+  summary: Shadow and lightness show what lies above what.
+  category: design
+  subcategory: systems
+  aliases:
+    - design looks flat
+    - cards look pasted
+    - 3d feeling in ui
+    - depth in design
+  say:
+    picture: Panels float at clear heights with soft layered shadows.
+    build: Define three heights with soft, layered shadows, and use a higher one only for what truly lies above.
+  verification_status: unverified
+
+- id: term.neo-brutalism
+  type: terminology
+  name: Neo-brutalism
+  summary: Raw design with thick outlines, flat strong colours and hard shadows.
+  category: design
+  subcategory: systems
+  aliases:
+    - bold ugly cool website
+    - thick black borders design
+    - loud and raw design
+  say:
+    picture: 'Neo-brutalist: thick black outlines, flat loud colours, hard offset shadows, big plain type.'
+    build: Use thick borders, flat strong colours, hard offset shadows and large plain type. Keep spacing and contrast
+      disciplined.
+  verification_status: unverified
+
+- id: term.tactile-texture
+  type: terminology
+  name: Tactile texture
+  summary: Paper, grain or fabric in the picture, so that a design feels touched by hand.
+  category: design
+  subcategory: systems
+  aliases:
+    - handmade look
+    - looks like real paper
+    - design feels cold
+    - organic feeling
+  say:
+    picture: Visible paper grain, slightly uneven ink and hand-cut edges.
+    build: Add faint paper or grain behind the content, slightly uneven shapes and one hand-drawn detail. Keep text
+      on calm areas.
+  verification_status: unverified

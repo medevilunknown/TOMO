@@ -26,9 +26,19 @@
 
 <a id="term-easing-in-animation"></a>**Easing in animation**: Gradual change of speed at the start or end of a movement, also called slow in and slow out. See [Easing](../techniques/design.md#design-motion-easing).
 
+<a id="term-idle-animation"></a>**Idle animation**: Small movement while nothing happens, such as breathing.
+
+<a id="term-morph-transition"></a>**Morph transition**: One shape turns smoothly into another.
+
+<a id="term-motion-arcs"></a>**Motion arcs**: Living things move along curves, not straight lines.
+
 <a id="term-onion-skinning"></a>**Onion skinning**: Seeing nearby frames faintly while drawing the current one.
 
+<a id="term-overlapping-action"></a>**Overlapping action**: Parts of a body start and stop at different moments.
+
 <a id="term-smear-frame"></a>**Smear frame**: A stretched drawing that stands in for very fast movement. See [Motion trail](../techniques/gaming.md#gaming-game-feel-motion-trail).
+
+<a id="term-timing-and-weight"></a>**Timing and weight**: Heavy things start and stop slowly, and light ones quickly.
 
 <a id="audio"></a>
 
@@ -44,9 +54,27 @@
 
 ## Cinematography
 
+<a id="term-aerial-shot"></a>**Aerial shot**: A moving view from high above, as from a drone.
+
+<a id="term-analog-video-look"></a>**Analogue video look**: Soft lines, colour bleeding and tracking errors, as on an old tape.
+
+<a id="term-anamorphic-look"></a>**Anamorphic look**: Very wide picture with oval blur and long lens flares.
+
 <a id="term-b-roll"></a>**B-roll**: Extra footage used to illustrate or cover cuts. See [Visual pacing](../techniques/creative.md#creative-short-form-video-visual-pacing).
 
+<a id="term-backlight"></a>**Backlight**: The main light comes from behind and shapes a glowing edge or a silhouette.
+
+<a id="term-birds-eye-view"></a>**Bird's-eye view**: The camera looks straight down from above.
+
+<a id="term-blue-hour"></a>**Blue hour**: The time after sunset with even, deep blue light.
+
 <a id="term-chiaroscuro"></a>**Chiaroscuro**: Strong contrast between light and dark used to shape the subject. See [Motivated lighting](../techniques/creative.md#creative-image-generation-motivated-lighting).
+
+<a id="term-close-up"></a>**Close-up**: The face or one detail fills the frame.
+
+<a id="term-color-temperature"></a>**Colour temperature**: How warm or cold light looks, from orange candle to blue shade.
+
+<a id="term-depth-of-field"></a>**Shallow depth of field**: Only a thin layer is sharp, and the rest melts into blur.
 
 <a id="term-diegetic-sound"></a>**Diegetic sound**: Sound that the characters could hear. See [Sound design layers](../techniques/creative.md#creative-audio-sound-design-layers).
 
@@ -54,7 +82,15 @@
 
 <a id="term-establishing-shot"></a>**Establishing shot**: A wide shot that shows where a scene takes place. See [Storyboarding](../techniques/creative.md#creative-cinematography-storyboarding).
 
+<a id="term-film-grain"></a>**Film grain**: Fine random texture as on photographic film.
+
 <a id="term-golden-hour"></a>**Golden hour**: The time near sunrise and sunset with low, warm light. See [Motivated lighting](../techniques/creative.md#creative-image-generation-motivated-lighting).
+
+<a id="term-handheld-camera"></a>**Handheld camera**: Small natural shakes that feel close and real.
+
+<a id="term-hard-light"></a>**Hard light**: Light from a small source with sharp shadow edges.
+
+<a id="term-high-key-lighting"></a>**High-key lighting**: Bright, even light with few shadows.
 
 <a id="term-j-cut"></a>**J-cut**: The sound of the next shot begins before its picture. See [Sound design layers](../techniques/creative.md#creative-audio-sound-design-layers).
 
@@ -62,13 +98,39 @@
 
 <a id="term-leading-lines"></a>**Leading lines**: Lines in the picture that guide the eye to the subject. See [Composition control](../techniques/creative.md#creative-image-generation-composition-control).
 
+<a id="term-limited-palette"></a>**Limited colour palette**: Few chosen colours, repeated everywhere.
+
+<a id="term-long-take"></a>**Long take**: One shot without a cut.
+
+<a id="term-low-angle-shot"></a>**Low-angle shot**: The camera looks up, so the subject seems powerful.
+
+<a id="term-low-key-lighting"></a>**Low-key lighting**: Mostly dark picture with a few lit areas.
+
+<a id="term-macro-shot"></a>**Macro shot**: Very small things shown very large.
+
 <a id="term-match-cut"></a>**Match cut**: A cut that links two shots by a similar shape, movement or sound. See [Match on action](../techniques/creative.md#creative-short-form-video-match-on-action).
 
 <a id="term-negative-space"></a>**Negative space**: Empty area left on purpose around the subject. See [Composition control](../techniques/creative.md#creative-image-generation-composition-control).
 
+<a id="term-orbit-shot"></a>**Orbit shot**: The camera circles around the subject.
+
+<a id="term-point-of-view-shot"></a>**Point-of-view shot**: The camera sees what a character sees.
+
+<a id="term-practical-lights"></a>**Practical lights**: Lamps, candles and screens that are visible in the picture and light it.
+
 <a id="term-production-design"></a>**Production design**: The planned look of sets, props, costumes and colour. See [Storyboarding](../techniques/creative.md#creative-cinematography-storyboarding).
 
+<a id="term-push-in"></a>**Push-in**: The camera moves slowly towards the subject to raise tension.
+
 <a id="term-rim-light"></a>**Rim light**: Light from behind that outlines the subject. See [Product hero shot](../techniques/creative.md#creative-product-product-hero-shot).
+
+<a id="term-sense-of-scale"></a>**Scale reference**: A small known thing beside a large one shows its size.
+
+<a id="term-slow-motion"></a>**Slow motion**: Time runs slower, so that a short moment can be seen.
+
+<a id="term-soft-light"></a>**Soft light**: Light from a large source that wraps around the subject with gentle shadows.
+
+<a id="term-teal-and-orange"></a>**Complementary colour contrast**: Two opposite colours, often warm skin against a cool background.
 
 <a id="term-three-point-lighting"></a>**Three-point lighting**: A main light, a softer fill and a light from behind. See [Motivated lighting](../techniques/creative.md#creative-image-generation-motivated-lighting).
 

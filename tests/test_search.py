@@ -103,6 +103,42 @@ class Search(unittest.TestCase):
             self.assertGreaterEqual(len(plan), 4, goal)
 
 
+class Translate(unittest.TestCase):
+    def names(self, *a, **k):
+        return [w["name"] for w in INDEX.translate(*a, **k)["words"]]
+
+    def test_a_look_becomes_words_and_a_prompt(self):
+        out = INDEX.translate("i want realistic graphics in my game")
+        self.assertEqual(out["for"], "build")
+        self.assertIn("Global illumination", [w["name"] for w in out["words"]])
+        self.assertLessEqual(len(out["words"]), 8)
+        self.assertTrue(out["prompt"].startswith("I want realistic graphics in my game"))
+        for w in out["words"]:
+            self.assertIn(w["say"], out["prompt"])
+
+    def test_one_effect_and_known_terms(self):
+        self.assertEqual(self.names("jagged edges on my 3d model")[0], "Anti-aliasing")
+        self.assertEqual(self.names("make it nicer", terms=["global illumination"])[0], "Global illumination")
+
+    def test_picture_and_build_say_different_things(self):
+        self.assertEqual(INDEX.translate("a photo with a blurry background")["for"], "picture")
+        a, b = (INDEX.translate("realistic graphics", use)["prompt"] for use in ("picture", "build"))
+        self.assertNotEqual(a, b)
+        self.assertNotIn("Use these techniques", a)
+
+    def test_no_words_for_other_subjects(self):
+        for wish in ("how do i do my taxes", "", "make it", "xyz999 qqqzzz"):
+            self.assertIsNone(INDEX.translate(wish), wish)
+
+    def test_looks_are_complete_and_stay_out_of_search(self):
+        looks = [r for r in INDEX.resources.values() if r["subcategory"] == "look"]
+        self.assertGreater(len(looks), 20)
+        for r in looks:
+            for i in r["items"]:
+                self.assertTrue(INDEX.resources[i].get("say"), i)
+            self.assertNotIn(r["id"], [h["id"] for h in INDEX.search(r["name"], limit=10)])
+
+
 @unittest.skipUnless(shutil.which("node"), "needs Node.js")
 class Explorer(unittest.TestCase):
     def test_browser_search_equals_python(self):

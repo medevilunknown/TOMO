@@ -84,6 +84,8 @@
     - Review monochrome at 16, 32 and 128 px.
   sources:
     - url: https://inkscape.org/
+  say:
+    build: "Align by eye where shapes such as triangles and round letters look off."
   verification_status: unverified
 
 - id: design.interaction.microinteractions
@@ -110,6 +112,9 @@
   checks:
     - People know the action worked without reading.
     - It works with a keyboard.
+  say:
+    picture: "Small, precise reactions to each touch."
+    build: "Answer each important action with one small, quick reaction."
   relations:
     works_with:
       - project.motion
@@ -144,6 +149,9 @@
     - Test interrupted navigation and reduced motion.
   sources:
     - url: https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API
+  say:
+    picture: "A picture grows from the list into the full page."
+    build: "Let the tapped picture grow into the next page, so that people keep their place."
   verification_status: unverified
 
 - id: design.interaction.spring-interaction
@@ -171,6 +179,9 @@
     return. Preserve focus and touch target. Offer reduced motion.
   checks:
     - Rapidly tap and navigate by keyboard. Verify no layout shift.
+  say:
+    picture: "Soft springy movement with one tiny overshoot."
+    build: "Use a spring with strong damping for things people drag or press, with one tiny overshoot at most."
   relations:
     implements: []
     works_with:
@@ -264,6 +275,9 @@
   checks:
     - Nothing delays the next action.
     - Reduced motion is respected.
+  say:
+    picture: "Movement starts quickly and settles softly."
+    build: "Use an ease-out curve for things that enter and an ease-in curve for things that leave, mostly 150 to 300 ms."
   relations:
     works_with:
       - project.gsap
@@ -295,6 +309,9 @@
     for reduced motion. Add a timeline library only for coordinated scenes.
   checks:
     - Profile low-end scrolling and check keyboard access.
+  say:
+    picture: "Layers at different depths move at different speeds."
+    build: "Move the background slower than the front by a small amount, and stop it for reduced motion."
   relations:
     works_with:
       - project.gsap
@@ -328,6 +345,8 @@
   checks:
     - All content is readable without scripts.
     - Scrolling stays smooth on a mid-range phone.
+  say:
+    build: "Tie a few key movements to scrolling, with transform and opacity only."
   relations:
     works_with:
       - project.gsap
@@ -443,6 +462,8 @@
   checks:
     - Body text reaches a contrast of 4.5 to 1.
     - No state relies on colour alone.
+  say:
+    build: "Name colours by their job and use the accent only for the main action."
   relations:
     works_with:
       - project.oklch-picker
@@ -477,6 +498,8 @@
   checks:
     - Hide the logo. Can people still tell the product?
     - Contrast and usability did not get worse.
+  say:
+    build: "Write down one clear idea for the look, taken from the subject itself, before you choose components."
   relations:
     works_with:
       - project.shadcn-ui
@@ -507,6 +530,8 @@
     - Give the outside more space than the inside.
   checks:
     - Groups are clear without borders.
+  say:
+    build: "Use one spacing scale, such as 4, 8, 16, 32 and 64, and nothing between."
   relations:
     related_to:
       - design.systems.type-scale
@@ -535,6 +560,8 @@
   checks:
     - Headings are clear when the page is blurred.
     - Text still works at 200 percent zoom.
+  say:
+    build: "Limit text to four or five sizes with a clear step between them."
   relations:
     related_to:
       - design.systems.spacing-scale

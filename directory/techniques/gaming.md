@@ -442,6 +442,11 @@ A readable pose predicts the swing.
 3. For player attacks, overlap the wind-up with frames that already exist instead of adding delay.
 4. For enemies, scale the wind-up with danger and pair it with a sound.
 
+**How to ask for it**
+
+- Image or video: A clear wind-up before each strong movement.
+- Game, app or website: Add a short wind-up before each strong action, shorter for the player than for enemies.
+
 | Engine | Notes |
 |---|---|
 | Godot | Author it in AnimationPlayer and enable the hit area from a method track on the contact frame. |
@@ -544,6 +549,10 @@ Let the camera follow a moment behind the character so changes of direction are 
 1. Move the camera a fraction of the remaining distance each frame, using a formula that does not depend on frame rate, such as 1 - exp(-speed * delta).
 2. Use separate speeds for horizontal and vertical movement.
 3. Cap the distance and snap after teleports.
+
+**How to ask for it**
+
+- Game, app or website: Let the camera follow a little late and catch up softly.
 
 | Engine | Notes |
 |---|---|
@@ -748,6 +757,11 @@ Widen the view slightly at high speed and narrow it for focus.
 1. Add 5 to 12 degrees at top speed, starting from the player's own setting.
 2. Ease in and out over about a quarter of a second.
 3. Drive it from real speed, not from the button.
+
+**How to ask for it**
+
+- Image or video: The view widens with speed.
+- Game, app or website: Widen the field of view slightly at high speed, and let people turn it off.
 
 | Engine | Notes |
 |---|---|
@@ -962,6 +976,11 @@ A brief pause emphasizes contact.
 3. Keep reading input during the hold and apply it on release.
 4. Add a tiny shake to the target while it is held so the pause does not read as a dropped frame.
 
+**How to ask for it**
+
+- Image or video: A frozen instant on impact.
+- Game, app or website: Freeze attacker and target for about 50 to 100 ms on a strong hit.
+
 | Engine | Notes |
 |---|---|
 | Godot | Set AnimationPlayer.speed_scale to 0 on both actors. Engine.time_scale also slows timers and physics, so reserve it for single-player. |
@@ -1075,6 +1094,11 @@ A burst locates contact.
 1. Spawn a burst at the contact point, aimed along the surface normal.
 2. Choose the effect from the surface material, with one plain default.
 3. Reuse a pool and cap the number alive.
+
+**How to ask for it**
+
+- Image or video: A burst of sparks and dust at the point of contact.
+- Game, app or website: Spawn a short burst of particles exactly at the point of contact.
 
 | Engine | Notes |
 |---|---|
@@ -1546,6 +1570,11 @@ A short camera impulse marks contact.
 3. Prefer a kick along the direction of the hit over random movement.
 4. Leave the interface and the aim direction unaffected.
 
+**How to ask for it**
+
+- Image or video: A short camera shake on impact.
+- Game, app or website: Add a short, small camera shake on strong hits, with a slider to turn it off.
+
 | Engine | Notes |
 |---|---|
 | Godot | Change Camera2D.offset, or h_offset and v_offset on Camera3D, using FastNoiseLite. |
@@ -1603,6 +1632,11 @@ Let hair, cloth, tails and gear follow the body with a small delay.
 2. Limit angles and add simple collision with the body.
 3. Reset the springs after teleports.
 
+**How to ask for it**
+
+- Image or video: Hair, cloth and gear swing after the body.
+- Game, app or website: Let hair, cloth and gear follow with a small spring.
+
 | Engine | Notes |
 |---|---|
 | Godot | Use SpringBoneSimulator3D where your version has it, or a custom modifier. |
@@ -1650,6 +1684,11 @@ A brief shape change conveys weight.
 1. Scale along the direction of motion and scale the other axes down so the volume looks constant.
 2. Apply it to the visual node only. Leave colliders alone.
 3. Return with a short damped spring and always reset on interruption.
+
+**How to ask for it**
+
+- Image or video: Squash and stretch: shapes flatten on landing and lengthen in flight.
+- Game, app or website: Flatten on impact and stretch in fast flight, and keep the volume the same.
 
 | Engine | Notes |
 |---|---|

@@ -72,7 +72,27 @@
 
 ## Rendering
 
+<a id="term-anti-aliasing"></a>**Anti-aliasing**: Smooths stair-shaped edges.
+
+<a id="term-atmospheric-perspective"></a>**Atmospheric perspective**: Far things look paler, bluer and less sharp because of the air.
+
 <a id="term-baked-lighting"></a>**Baked lighting**: Light calculated ahead of time and stored in textures. See [Frame budget](../techniques/gaming.md#gaming-optimization-frame-budget).
+
+<a id="term-bloom"></a>**Bloom**: Very bright parts bleed a soft glow into their surroundings.
+
+<a id="term-cel-shading"></a>**Cel shading**: Light falls in flat steps with hard edges, like a drawn cartoon.
+
+<a id="term-dithering"></a>**Dithering**: Dots of few colours that look like more colours from a distance.
+
+<a id="term-emissive-material"></a>**Emissive material**: A surface that shows its own light, such as a screen, neon tube or lava.
+
+<a id="term-environment-map"></a>**Environment map**: A picture of the whole surroundings that lights a scene and appears in reflections.
+
+<a id="term-global-illumination"></a>**Global illumination**: Light bounces from surface to surface, so shadows are filled with soft, coloured light.
+
+<a id="term-low-poly"></a>**Low poly**: Few, visible flat faces used as a style.
+
+<a id="term-motion-blur"></a>**Motion blur**: Fast things leave a soft streak, as in film.
 
 <a id="term-normal-map"></a>**Normal map**: A texture that fakes small surface detail with light.
 
@@ -80,7 +100,23 @@
 
 <a id="term-overdraw"></a>**Overdraw**: Drawing the same pixel several times in one frame. See [Frame budget](../techniques/gaming.md#gaming-optimization-frame-budget).
 
+<a id="term-particle-effects"></a>**Particle effects**: Many tiny moving pictures that together form smoke, sparks, rain or dust.
+
 <a id="term-physically-based-rendering"></a>**Physically based rendering**: Shading that follows how light and materials behave. See [Material roughness](../techniques/creative.md#creative-image-generation-material-roughness).
 
+<a id="term-pixel-art"></a>**Pixel art**: Pictures built from visible pixels on a small fixed grid.
+
+<a id="term-ray-tracing"></a>**Ray tracing**: Following paths of light to get exact reflections, shadows and bounced light.
+
+<a id="term-reflections"></a>**Reflections**: Shiny surfaces show their surroundings, sharper when smooth and blurrier when rough.
+
+<a id="term-soft-shadows"></a>**Soft shadows**: Shadows are sharp near the object and blurrier farther away, as with a large light.
+
 <a id="term-stylized-rendering"></a>**Stylized rendering**: Shading that favours a clear art style over realism.
+
+<a id="term-surface-imperfections"></a>**Surface imperfections**: Dust, scratches, fingerprints and worn edges that make a surface look used.
+
+<a id="term-texel-density"></a>**Texel density**: How much texture detail falls on each piece of surface. It should match between neighbouring things.
+
+<a id="term-tone-mapping"></a>**Tone mapping**: Squeezes a large range of brightness into what a screen can show.
 

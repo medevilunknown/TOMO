@@ -63,6 +63,7 @@
     "permissions": {"$ref": "#/$defs/texts"},
     "repo": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"},
     "hub_id": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"},
+    "say": {"type": "object", "additionalProperties": false, "minProperties": 1, "description": "Ready words for tomo translate", "properties": {"picture": {"type": "string", "minLength": 10, "maxLength": 240}, "build": {"type": "string", "minLength": 10, "maxLength": 260}}},
     "problem": {"$ref": "#/$defs/text"},
     "why": {"$ref": "#/$defs/text"},
     "how": {"$ref": "#/$defs/texts"},

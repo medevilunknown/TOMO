@@ -356,6 +356,11 @@ Correct shots to match first, then add one overall look.
 3. Protect skin tones, then add the look.
 4. Check on a phone and on a calibrated screen.
 
+**How to ask for it**
+
+- Image or video: One consistent colour grade over everything.
+- Game, app or website: Match all scenes first, then apply one subtle colour grade over the whole picture.
+
 **Quality checks**
 
 - Skin looks consistent across cuts.
@@ -383,6 +388,11 @@ Camera travel and opposing focal length changes preserve subject size while pers
 **Avoid when**
 
 - The background is flat and has no depth to distort
+
+**How to ask for it**
+
+- Image or video: Dolly zoom: the subject keeps its size while the background stretches.
+- Game, app or website: Move the camera forward while the field of view widens, so that the subject keeps its size.
 
 | Variable | What to put there |
 |---|---|
@@ -413,6 +423,11 @@ Focus moves between subjects within one shot.
 1. Place the subjects at clearly different distances.
 2. Use a wide aperture or a long lens so that only one is sharp.
 3. Move the focus on a cue, such as a look or a line of dialogue.
+
+**How to ask for it**
+
+- Image or video: The focus shifts from the front to the back during the shot.
+- Game, app or website: Move the focus distance from the first thing to the second over about one second.
 
 | Variable | What to put there |
 |---|---|
@@ -532,6 +547,11 @@ Move the camera with the subject.
 2. Put objects in the foreground to show speed.
 3. Plan the end frame before you start.
 
+**How to ask for it**
+
+- Image or video: Tracking shot, the camera moves beside the subject.
+- Game, app or website: Move the camera beside the character on a smooth path.
+
 **Quality checks**
 
 - The subject stays in the planned part of the frame.
@@ -591,6 +611,10 @@ Opaque paint forms broad shapes with visible dry edges.
 1. Build the picture from flat, opaque shapes with few colours.
 2. Leave dry brush edges and slight unevenness inside the shapes.
 3. Avoid shine, soft airbrush shading and fine outlines.
+
+**How to ask for it**
+
+- Image or video: Gouache: flat opaque shapes, visible dry brush at the edges.
 
 | Variable | What to put there |
 |---|---|
@@ -655,6 +679,10 @@ Describe how water, pigment and paper behave instead of only naming the style.
 1. Ask for transparent layers, pigment gathering at edges and visible paper.
 2. Leave white paper for highlights.
 3. Limit the palette to three or four pigments.
+
+**How to ask for it**
+
+- Image or video: Watercolour: pigment pools at the edges, soft bleeding, white paper shows through.
 
 **Quality checks**
 
@@ -725,6 +753,11 @@ Decide subject size, position and empty space before style.
 2. Place the subject and say which area must stay empty.
 3. Name what is in front, in the middle and behind.
 
+**How to ask for it**
+
+- Image or video: Subject placed on a third of the frame, looking into the open side.
+- Game, app or website: Frame the important thing on a third of the screen, not always in the middle.
+
 **Quality checks**
 
 - The subject is obvious in a thumbnail.
@@ -755,6 +788,11 @@ Use focal length and distance to control perspective and background.
 1. Use about 85 mm for calm portraits, 35 mm for context and 24 mm for space.
 2. State the camera distance and height, not only the lens.
 3. State what is in focus and how quickly focus falls off.
+
+**How to ask for it**
+
+- Image or video: Photographed with an 85 mm lens for calm proportions.
+- Game, app or website: Use a narrower field of view for faces, about 25 to 35 degrees, and a wider one for places.
 
 **Quality checks**
 
@@ -787,6 +825,11 @@ Describe how rough or polished each surface is so light behaves believably.
 2. Say how sharp the reflections are on each main surface.
 3. Add one sign of use, such as a fingerprint or a worn edge.
 
+**How to ask for it**
+
+- Image or video: Clear difference between rough, satin and polished surfaces.
+- Game, app or website: Set the roughness of each material on purpose. Few real surfaces are perfectly smooth.
+
 **Quality checks**
 
 - Reflections differ between two materials in the same image.
@@ -817,6 +860,11 @@ Give every light a visible or believable source.
 1. Name one main source, its direction and its size.
 2. Say what fills the shadows and how dark they are.
 3. Leave out words that contradict each other, such as harsh and diffuse.
+
+**How to ask for it**
+
+- Image or video: Every light has a visible or believable source.
+- Game, app or website: Give every light a source in the scene, and remove those without one.
 
 **Quality checks**
 
@@ -877,6 +925,11 @@ Fine detail and coherent light help skin look believable.
 **Avoid when**
 
 - A stylized or illustrated look is intended
+
+**How to ask for it**
+
+- Image or video: Real skin with visible pores, fine hairs and small unevenness, no smoothing.
+- Game, app or website: Add fine pores and uneven shine to skin for close views.
 
 | Variable | What to put there |
 |---|---|
@@ -1164,6 +1217,11 @@ End a clip where it began so it can repeat unnoticed.
 2. Let the last words lead into the first.
 3. Fade the sound across the join.
 
+**How to ask for it**
+
+- Image or video: A seamless loop, the last frame matches the first.
+- Game, app or website: Make the last frame match the first, and loop without a pause.
+
 **Quality checks**
 
 - Three plays in a row show no jump.
@@ -1218,6 +1276,11 @@ Light scattering makes beams visible in a medium.
 2. Place the light behind or beside the subject so that beams cross the view.
 3. Keep the density low, and lower the quality on weak hardware first.
 
+**How to ask for it**
+
+- Image or video: Volumetric light: visible beams through mist or dust.
+- Game, app or website: Add volumetric light in a few places with thin fog, at low resolution to keep it fast.
+
 | Variable | What to put there |
 |---|---|
 | `project` | Your task, project or scene in one or two sentences |
@@ -1261,6 +1324,11 @@ Describe weight, contact and consequence instead of only the action.
 3. Show cause and effect in one clip, not two events.
 4. Avoid complex hand actions, or hide them with a cut.
 
+**How to ask for it**
+
+- Image or video: Things have weight: they press, bend and bounce on contact.
+- Game, app or website: Let contact show: dents, dust, splashes and a small bounce.
+
 **Quality checks**
 
 - Contact is visible on the frame where something reacts.
@@ -1288,6 +1356,11 @@ Name one camera move, its speed and its reason.
 2. Give a start framing and an end framing.
 3. Say what the move reveals.
 4. Ask for a static camera when the subject moves a lot.
+
+**How to ask for it**
+
+- Image or video: One clear camera movement at a named speed.
+- Game, app or website: Use one camera movement in each shot, with a start and an end.
 
 **Quality checks**
 

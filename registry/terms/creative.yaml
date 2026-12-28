@@ -50,6 +50,9 @@
   aliases:
     - spiderverse style
     - choppy animation style
+  say:
+    picture: "Animated on twos: each pose is held for two frames, crisp and slightly choppy."
+    build: "Hold each character pose for two frames at 24 per second, while the camera moves smoothly."
   verification_status: unverified
   relations:
     related_to:
@@ -86,6 +89,9 @@
   subcategory: animation
   aliases:
     - blurred cartoon motion
+  say:
+    picture: "Stretched smear frames during the fastest movement."
+    build: "Add one stretched frame in the fastest part of a move."
   verification_status: unverified
   relations:
     related_to:
@@ -154,6 +160,9 @@
   aliases:
     - dramatic shadows
     - half face dark
+  say:
+    picture: "Chiaroscuro: strong contrast of light and dark, half of the face in shadow."
+    build: "Light from one side only and leave the other side dark."
   verification_status: unverified
   relations:
     related_to:
@@ -180,6 +189,9 @@
   subcategory: cinematography
   aliases:
     - tilted camera
+  say:
+    picture: "Dutch angle, the camera is tilted about 15 degrees."
+    build: "Tilt the camera slightly for uneasy moments, then return to level."
   verification_status: unverified
   relations:
     related_to:
@@ -193,6 +205,9 @@
   subcategory: cinematography
   aliases:
     - show location first
+  say:
+    picture: "Wide establishing shot that shows the whole place first."
+    build: "Open with a wide view of the place before play starts."
   verification_status: unverified
   relations:
     related_to:
@@ -207,6 +222,9 @@
   aliases:
     - sunset light
     - warm soft light
+  say:
+    picture: "Golden hour: low, warm sun from the side, long soft shadows."
+    build: "Set the sun low and warm, with long shadows and a slightly cool sky."
   verification_status: unverified
   relations:
     related_to:
@@ -246,6 +264,9 @@
   subcategory: cinematography
   aliases:
     - lines point to subject
+  say:
+    picture: "Leading lines such as a road or rails draw the eye to the subject."
+    build: "Use paths, cables and light to lead the eye to the goal."
   verification_status: unverified
   relations:
     related_to:
@@ -273,6 +294,9 @@
   subcategory: cinematography
   aliases:
     - empty space in picture
+  say:
+    picture: "A lot of empty space around a small subject."
+    build: "Leave a large quiet area around the one thing that matters."
   verification_status: unverified
   relations:
     related_to:
@@ -287,6 +311,9 @@
   aliases:
     - set design
     - world look
+  say:
+    picture: "Sets, props and clothes that belong to one time, place and colour world."
+    build: "Choose props and materials from one time and place, and remove what does not belong."
   verification_status: unverified
   relations:
     related_to:
@@ -301,6 +328,9 @@
   aliases:
     - glowing outline
     - edge light
+  say:
+    picture: "A thin rim light separates the subject from the background."
+    build: "Add a rim light from behind, so that characters stand out from dark backgrounds."
   verification_status: unverified
   relations:
     related_to:
@@ -315,6 +345,9 @@
   aliases:
     - basic light setup
     - key fill rim
+  say:
+    picture: "Three-point lighting: key light at 45 degrees, soft fill, light from behind."
+    build: "Light characters in menus and dialogue with key, fill and back light."
   verification_status: unverified
   relations:
     related_to:
@@ -328,6 +361,9 @@
   subcategory: cinematography
   aliases:
     - fast blur transition
+  say:
+    picture: "A very fast whip pan that blurs into the next scene."
+    build: "Hide the cut between two scenes in a fast, blurred pan."
   verification_status: unverified
   relations:
     related_to:
@@ -366,6 +402,9 @@
   aliases:
     - contact shadow
     - object looks floating
+  say:
+    picture: "Soft contact shadows where things touch and in corners."
+    build: "Add subtle ambient occlusion for corners and contact points, baked where things never move."
   verification_status: unverified
   relations:
     related_to:
@@ -463,7 +502,493 @@
   aliases:
     - glowing ears
     - realistic skin light
+  say:
+    picture: "Subsurface scattering: light glows softly through skin, ears, leaves or wax."
+    build: "Use a subsurface scattering shader for skin, leaves and wax, only on what is seen close."
   verification_status: unverified
   relations:
     related_to:
       - creative.image-generation.skin-microtexture
+
+- id: term.soft-light
+  type: terminology
+  name: Soft light
+  summary: Light from a large source that wraps around the subject with gentle shadows.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - flattering light
+    - light like near a window
+    - no hard shadows on face
+  say:
+    picture: Large, soft window light from one side, gentle shadows that wrap around the face.
+    build: Use a large area light close to the subject, with soft shadows.
+  verification_status: unverified
+
+- id: term.hard-light
+  type: terminology
+  name: Hard light
+  summary: Light from a small source with sharp shadow edges.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - strong sharp shadows
+    - midday sun look
+    - harsh dramatic light
+  say:
+    picture: Hard light from a small source, with sharp-edged shadows.
+    build: Use one small, strong light with crisp shadows and little fill.
+  verification_status: unverified
+
+- id: term.low-key-lighting
+  type: terminology
+  name: Low-key lighting
+  summary: Mostly dark picture with a few lit areas.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - dark moody scene
+    - scary light
+    - mostly black picture
+    - horror lighting
+  say:
+    picture: 'Low-key lighting: most of the frame in deep shadow, one small motivated light on what matters.'
+    build: Keep the scene dark with few, small lights and almost no ambient light. Make sure that the way forward
+      and all dangers stay readable.
+  verification_status: unverified
+
+- id: term.high-key-lighting
+  type: terminology
+  name: High-key lighting
+  summary: Bright, even light with few shadows.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - bright and clean light
+    - happy bright commercial look
+    - white studio look
+  say:
+    picture: 'High-key lighting: bright, even and almost without shadows, on a pale background.'
+    build: Use strong fill and ambient light and a pale background, but keep a faint contact shadow.
+  verification_status: unverified
+
+- id: term.backlight
+  type: terminology
+  name: Backlight
+  summary: The main light comes from behind and shapes a glowing edge or a silhouette.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - person dark against the sun
+    - silhouette
+    - light behind the subject
+    - hair glowing
+  say:
+    picture: Strong backlight, glowing edges on hair and shoulders, the front in soft shade.
+    build: Place the strongest light behind the subject and a weak fill in front.
+  verification_status: unverified
+
+- id: term.practical-lights
+  type: terminology
+  name: Practical lights
+  summary: Lamps, candles and screens that are visible in the picture and light it.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - lamps visible in the shot
+    - cozy light from lamps
+    - candles and fairy lights
+  say:
+    picture: Lit by visible lamps, candles and fairy lights, small warm pools of light.
+    build: Put visible lamps and candles in the scene and match each with a small warm light.
+  verification_status: unverified
+
+- id: term.color-temperature
+  type: terminology
+  name: Colour temperature
+  summary: How warm or cold light looks, from orange candle to blue shade.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - warm or cold light
+    - cozy orange light
+    - blue night light
+  say:
+    picture: Warm light around 2700 K inside against cool blue light outside.
+    build: Make the main light warm and the shade cooler, and keep the difference the same in every scene.
+  verification_status: unverified
+
+- id: term.blue-hour
+  type: terminology
+  name: Blue hour
+  summary: The time after sunset with even, deep blue light.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - evening blue light
+    - just after sunset
+    - city lights at dusk
+  say:
+    picture: 'Blue hour: deep blue sky after sunset, warm windows and street lamps already on.'
+    build: Set the sky to deep blue with weak, even light, and turn on warm windows and lamps.
+  verification_status: unverified
+
+- id: term.depth-of-field
+  type: terminology
+  name: Shallow depth of field
+  summary: Only a thin layer is sharp, and the rest melts into blur.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - blurry background
+    - background out of focus
+    - portrait mode look
+    - bokeh
+    - like in movies
+  say:
+    picture: Shallow depth of field at f/1.8, sharp eyes, creamy blurred background with round bokeh.
+    build: Add depth of field for menus, dialogue and cutscenes. Keep it off while the player needs to see far.
+  verification_status: unverified
+
+- id: term.film-grain
+  type: terminology
+  name: Film grain
+  summary: Fine random texture as on photographic film.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - too clean and digital
+    - old film look
+    - noise like analog photo
+  say:
+    picture: Fine, natural film grain, stronger in the shadows.
+    build: Add faint grain that changes each frame. It also hides colour bands in skies.
+  verification_status: unverified
+
+- id: term.analog-video-look
+  type: terminology
+  name: Analogue video look
+  summary: Soft lines, colour bleeding and tracking errors, as on an old tape.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - vhs
+    - old tape look
+    - 90s home video
+    - retro tv effect
+  say:
+    picture: 'Shot on a 1990s camcorder: VHS softness, colour bleeding, scan lines and slight tracking errors, 4:3.'
+    build: Add scan lines, slight colour offset and small tracking errors as a light overlay, and offer a switch
+      to turn it off.
+  verification_status: unverified
+
+- id: term.limited-palette
+  type: terminology
+  name: Limited colour palette
+  summary: Few chosen colours, repeated everywhere.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - too many colours
+    - colours do not go together
+    - wes anderson colours
+    - matching colours
+  say:
+    picture: 'A limited palette of three colours: one main, one quiet and one small accent.'
+    build: Choose one main colour, neutral tones and one accent for what matters. Use nothing else.
+  verification_status: unverified
+
+- id: term.teal-and-orange
+  type: terminology
+  name: Complementary colour contrast
+  summary: Two opposite colours, often warm skin against a cool background.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - movie colours
+    - blockbuster colours
+    - teal and orange
+    - blue and orange look
+  say:
+    picture: 'Complementary colour grade: warm skin tones against cool, teal shadows, not too strong.'
+    build: Grade shadows slightly cool and highlights slightly warm, and check that skin still looks natural.
+  verification_status: unverified
+
+- id: term.low-angle-shot
+  type: terminology
+  name: Low-angle shot
+  summary: The camera looks up, so the subject seems powerful.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - make him look powerful
+    - camera from below
+    - look tall and strong
+  say:
+    picture: Low-angle shot from near the ground, looking up at the subject.
+    build: Place the camera low and look up for the entrance of a boss or a building.
+  verification_status: unverified
+
+- id: term.birds-eye-view
+  type: terminology
+  name: Bird's-eye view
+  summary: The camera looks straight down from above.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - from above
+    - top view
+    - drone looking down
+    - map-like view
+  say:
+    picture: Bird's-eye view, camera looking straight down.
+    build: Place the camera straight above, with little perspective.
+  verification_status: unverified
+
+- id: term.aerial-shot
+  type: terminology
+  name: Aerial shot
+  summary: A moving view from high above, as from a drone.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - drone shot
+    - flying over the city
+    - flyover
+    - epic view from the sky
+  say:
+    picture: Smooth aerial drone shot, gliding forward over the landscape, slowly revealing what lies behind.
+    build: Fly the camera along a smooth curve high above the scene, with slow starts and stops.
+  verification_status: unverified
+
+- id: term.close-up
+  type: terminology
+  name: Close-up
+  summary: The face or one detail fills the frame.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - show the emotion on the face
+    - zoomed in on face
+    - only eyes visible
+  say:
+    picture: Close-up, the face fills the frame, eyes in the upper third.
+    build: Cut to a close-up for the key moment, and let small face movement carry it.
+  verification_status: unverified
+
+- id: term.macro-shot
+  type: terminology
+  name: Macro shot
+  summary: Very small things shown very large.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - tiny details huge
+    - water drops close
+    - insect close photo
+  say:
+    picture: Macro shot of tiny details, extremely thin focus.
+    build: Move the camera very close with a narrow view and strong depth of field.
+  verification_status: unverified
+
+- id: term.point-of-view-shot
+  type: terminology
+  name: Point-of-view shot
+  summary: The camera sees what a character sees.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - through his eyes
+    - first person video
+    - pov
+    - gopro look
+  say:
+    picture: First-person point-of-view shot, hands visible at the edge of the frame.
+    build: Place the camera at eye height, with small head movement and visible hands.
+  verification_status: unverified
+
+- id: term.handheld-camera
+  type: terminology
+  name: Handheld camera
+  summary: Small natural shakes that feel close and real.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - shaky camera like documentary
+    - feels like real footage
+    - raw and real video
+  say:
+    picture: Handheld camera with small natural movement, documentary feel.
+    build: Add slow, small, random camera movement and rotation, never a fast shake, with a switch to turn it off.
+  verification_status: unverified
+
+- id: term.push-in
+  type: terminology
+  name: Push-in
+  summary: The camera moves slowly towards the subject to raise tension.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - camera slowly goes closer
+    - tension building camera
+    - slow zoom to face
+  say:
+    picture: Slow push-in towards the face over the whole shot.
+    build: Move the camera slowly forward during the key line, with soft start and stop.
+  verification_status: unverified
+
+- id: term.orbit-shot
+  type: terminology
+  name: Orbit shot
+  summary: The camera circles around the subject.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - camera goes around the person
+    - 360 camera
+    - rotate around the product
+  say:
+    picture: The camera orbits the subject at constant distance in a smooth half circle.
+    build: Turn the camera around the subject at constant distance and speed, slowly.
+  verification_status: unverified
+
+- id: term.slow-motion
+  type: terminology
+  name: Slow motion
+  summary: Time runs slower, so that a short moment can be seen.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - slowed down moment
+    - epic slowmo
+    - bullet time
+  say:
+    picture: Slow motion, filmed at 120 frames per second and played at 24.
+    build: Slow time for a short key moment, then return with a quick ease. Keep menus and input at normal speed.
+  verification_status: unverified
+
+- id: term.long-take
+  type: terminology
+  name: Long take
+  summary: One shot without a cut.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - no cuts
+    - one shot video
+    - looks like filmed in one go
+  say:
+    picture: One continuous take without cuts, the camera follows the action.
+    build: Move one camera through the scene without a cut.
+  verification_status: unverified
+
+- id: term.anamorphic-look
+  type: terminology
+  name: Anamorphic look
+  summary: Very wide picture with oval blur and long lens flares.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - cinema wide screen look
+    - black bars movie
+    - blue line flares
+  say:
+    picture: Anamorphic widescreen 2.39:1, oval bokeh, thin horizontal lens flares.
+    build: Use a 2.39:1 frame in cutscenes and thin horizontal flares on strong lights only.
+  verification_status: unverified
+
+- id: term.sense-of-scale
+  type: terminology
+  name: Scale reference
+  summary: A small known thing beside a large one shows its size.
+  category: creative
+  subcategory: cinematography
+  aliases:
+    - make it look gigantic
+    - huge monster
+    - tiny person next to big building
+    - epic size
+  say:
+    picture: A tiny human figure in the frame shows how enormous the rest is.
+    build: Place things of known size, such as people, doors and birds, near the large one, and move the large one
+      slowly.
+  verification_status: unverified
+
+- id: term.motion-arcs
+  type: terminology
+  name: Motion arcs
+  summary: Living things move along curves, not straight lines.
+  category: creative
+  subcategory: animation
+  aliases:
+    - movement looks robotic
+    - stiff animation
+    - moves like a machine
+  say:
+    picture: Movement follows natural curved arcs, nothing moves in a straight line.
+    build: Bend the paths of hands, heads and thrown things into arcs, and show the path while you adjust it.
+  verification_status: unverified
+
+- id: term.overlapping-action
+  type: terminology
+  name: Overlapping action
+  summary: Parts of a body start and stop at different moments.
+  category: creative
+  subcategory: animation
+  aliases:
+    - everything stops at the same time
+    - hair and cloth lag behind
+    - more natural stop
+  say:
+    picture: Hair, cloth and arms follow a moment later and settle after the body stops.
+    build: Let hips lead, then chest, arms and hands, each a few frames later, and let loose parts settle last.
+  verification_status: unverified
+
+- id: term.timing-and-weight
+  type: terminology
+  name: Timing and weight
+  summary: Heavy things start and stop slowly, and light ones quickly.
+  category: creative
+  subcategory: animation
+  aliases:
+    - looks weightless
+    - big robot moves too fast
+    - character floats
+    - no weight in walk
+  say:
+    picture: Heavy, slow start and stop, the ground and body react to the weight.
+    build: Give heavy things longer starts and stops, a bend after landing and a short pause, and let dust and sound
+      answer.
+  verification_status: unverified
+
+- id: term.idle-animation
+  type: terminology
+  name: Idle animation
+  summary: Small movement while nothing happens, such as breathing.
+  category: creative
+  subcategory: animation
+  aliases:
+    - character looks dead when standing
+    - frozen character
+    - make it feel alive
+  say:
+    picture: Subtle breathing, blinking and small shifts of weight.
+    build: Add a slow idle loop with breathing, blinking and shifting weight, and a rare second one, so that it
+      does not look like a loop.
+  verification_status: unverified
+
+- id: term.morph-transition
+  type: terminology
+  name: Morph transition
+  summary: One shape turns smoothly into another.
+  category: creative
+  subcategory: animation
+  aliases:
+    - icon turns into another icon
+    - shape changes smoothly
+    - logo transforms
+  say:
+    picture: The first shape melts smoothly into the second, in one movement.
+    build: Turn one shape into the other over about 300 ms, with matching points, and offer an instant change for
+      reduced motion.
+  verification_status: unverified
