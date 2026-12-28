@@ -27,6 +27,7 @@ Method: Game development (harness.game-development)
 
 Helpers. They were matched by words, so drop any that does not fit. Load one with its id only when a step needs it:
 - Combat game feel (gaming.game-feel.combat-game-feel): Compare the same 10-damage strike with feedback layers switched on individually.
+- Layered sound (gaming.game-feel.layered-sound): Transient, body and tail give a hit texture.
 - Hit stop (gaming.game-feel.hit-stop): A brief pause emphasizes contact.
 - Game feel review (skill.game-feel-review): Review why a game action feels weak, stiff, floaty or unresponsive and choose the smallest set of fixes.
 
@@ -36,18 +37,20 @@ Ask the user before you:
 
 Done only when each check has evidence:
 - [c1] Combat game feel: Compare blind clips. Health drops exactly 10 once. Input and collision timing match.
-- [c2] Hit stop: Confirm one damage event and responsive input during the hold.
-- [c3] Game development: The change is clearer or more fun to new players and fits the frame budget
+- [c2] Layered sound: Compare at matched loudness and check clipping.
+- [c3] Hit stop: Confirm one damage event and responsive input during the hold.
+- [c4] Game development: The change is clearer or more fun to new players and fits the frame budget
 
 Stop: Three versions fail to improve the test result.
 Known limits: TOMO has not tested these helpers. No project was inspected, so versions and installed packages are unknown.
 
 Why these helpers
   Combat game feel: Matches the phrase 'Combat game feel'. Checked: unverified
+  Layered sound: known phrases: hit, weak. Checked: unverified
   Hit stop: name: hit. Checked: unverified
   Game feel review: name: game. Checked: unverified
 
-Plan 1e803504a8a3, about 369 tokens. State: ready. Nothing was run or installed.
+Plan 179074973663, about 410 tokens. State: ready. Nothing was run or installed.
 ```
 
 `--project` reads the versions and installed packages of your project. It skips private files and runs nothing.
@@ -101,12 +104,22 @@ Then a new AI without access to this project wrote 60 fresh requests. The code w
 | Requests with a useful helper | 7 of 48 | 16 of 48 |
 | Silent outside TOMO's fields | 12 of 12 | 12 of 12 |
 
-Zero wrong in 29 does not mean that it is never wrong. TOMO still has nothing to offer for most requests: 29 of 48 got no helper.
+Of the 48 requests in TOMO's fields, 29 got no helper. Most of them were about business, marketing, education, sound, writing or statistics, where TOMO had few entries. So 149 entries were added and two faults were fixed.
 
-The third set also showed that TOMO often misses less common technologies (8 of 31 recognized) and some of what people want to avoid (23 of 47). The score compares wording, so a rephrased wish counts as a miss. Name both clearly in the request.
+A fourth set from a new AI then compared the version before and after, in the same blind way:
 
-Limits of this test: the writer, the assistant (Claude Sonnet) and the judge were all Claude models, there was one judge, and both columns used the assistant's understanding of the request. Whether these plans lead to better work was not tested. An earlier [test of advice](usefulness.md) went against TOMO.
+| | Before | After |
+|---|---:|---:|
+| Requests that got a helper | 22 of 48 | 36 of 48 |
+| Requests with a useful helper | 17 of 48 | 31 of 48 |
+| Useful helpers | 29 of 35 | 48 of 56 |
+| Wrong helpers | 1 of 35 | 2 of 56 |
+| Silent outside TOMO's fields | 12 of 12 | 12 of 12 |
 
-Word rules alone, as in the terminal, understood the kind of work in 26 of 48 unseen requests and offered 7 plans. With an assistant it was 47 of 48.
+TOMO often misses less common technologies (11 of 30 recognized in the fourth set) and some of what people want to avoid (25 of 39). The score compares wording, so a rephrased wish counts as a miss. Name both clearly in the request.
 
-Repeat the understanding scores with `python3 evals/harness/run.py --misses`. The requests and verdicts are in [evals/harness](../evals/harness). Do not tune the rules on the second or third set.
+Limits of these tests: the writer, the assistant (Claude Sonnet) and the judge were all Claude models, there was one judge for each set, and all columns used the assistant's understanding of the request. Whether these plans lead to better work was not tested. An earlier [test of advice](usefulness.md) went against TOMO.
+
+Word rules alone, as in the terminal, understood the kind of work in 22 of 48 requests of the fourth set and offered 16 plans. With an assistant it was 44 of 48.
+
+Repeat the understanding scores with `python3 evals/harness/run.py --misses`. The requests and verdicts are in [evals/harness](../evals/harness). The first and third sets were used to improve TOMO. Do not tune on the second or fourth.

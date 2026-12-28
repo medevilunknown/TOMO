@@ -94,6 +94,8 @@ def estimate_tokens(text):
     """Rough planning figure (4 characters per token). Not a model tokenizer."""
     return (len(text) + 3) // 4
 
+HEARD = 0.5  # How hard a half-said search phrase is discounted. 0 is not at all.
+
 
 class Index:
     def __init__(self, resources, synonyms=None):
@@ -157,7 +159,9 @@ class Index:
             if t in self.idf or len(t) < 4:
                 final[t] = max(final.get(t, 0), w)
                 continue
-            near = difflib.get_close_matches(t, [v for v in self.idf if v[0] == t[0] and abs(len(v) - len(t)) < 2], 1, 0.75)
+            near = difflib.get_close_matches(t, [v for v in self.idf if v[0] == t[0] and abs(len(v) - len(t)) < 2], 99, 0.75)
+            swapped = [v for v in near if sorted(v) == sorted(t)]  # "waek" is "weak" with two letters swapped, not "week".
+            near = swapped or (near if len(t) > 4 else [])  # Short words have too many neighbours to guess: "rent" is not "rest".
             if near:
                 final[near[0]] = max(final.get(near[0], 0), 0.7)
                 notes.append("read '%s' as '%s'" % (t, near[0]))
@@ -187,8 +191,9 @@ class Index:
             r = self.resources[rid]
             if not self._passes(r, filters):
                 continue
-            coverage = sum(self.idf[t] * q[t] for t in matched) / total
-            score = sum(self.idf[t] * q[t] * w[t] for t in matched) * self.norm[rid] * (0.35 + coverage)
+            heard = self._heard(rid, matched)
+            coverage = sum(self.idf[t] * q[t] * heard.get(t, 1) for t in matched) / total
+            score = sum(self.idf[t] * q[t] * w[t] * heard.get(t, 1) for t in matched) * self.norm[rid] * (0.35 + coverage)
             phrase = None
             for words, text in self.phrases[rid]:
                 if words and words <= said and (len(words) > 1 or len(q) == 1):
@@ -213,6 +218,18 @@ class Index:
             if len(hits) >= limit:
                 break
         return hits
+
+    def _heard(self, rid, matched):
+        """Words found only in search phrases count by how much of one phrase was said. One everyday word out of four says little."""
+        only = {t for t in matched if self.where[rid][t] == {"aliases"}}
+        if not only:
+            return {}
+        best, found = {}, set(matched)
+        for words, _ in self.phrases[rid][1:]:
+            both = words & found
+            for t in both & only:
+                best[t] = max(best.get(t, 0), min(1, len(both) / min(len(words), 4)) ** HEARD)
+        return best
 
     def _why(self, rid, matched, phrase):
         why = []

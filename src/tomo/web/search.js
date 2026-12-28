@@ -46,13 +46,26 @@ function tomoSearch(rows, synonyms, C) {
     return best ? best + matching(a.slice(0, ai), b.slice(0, bi)) + matching(a.slice(ai + best), b.slice(bi + best)) : 0;
   }
   function closest(t) {
-    let top = null;
+    const letters = w => [...w].sort().join(''), mine = letters(t);
+    let top = null, swapped = null;
+    const better = (s, v, old) => !old || s > old[0] || (s === old[0] && v > old[1]);
     for (const v of idf.keys()) {
       if (v[0] !== t[0] || Math.abs(v.length - t.length) >= 2) continue;
       const s = 2 * matching(v, t) / (v.length + t.length);
-      if (s >= 0.75 && (!top || s > top[0] || (s === top[0] && v > top[1]))) top = [s, v];
+      if (s < 0.75) continue;
+      if (better(s, v, top)) top = [s, v];
+      if (letters(v) === mine && better(s, v, swapped)) swapped = [s, v];
     }
-    return top && top[1];
+    return swapped ? swapped[1] : t.length > 4 && top ? top[1] : null;
+  }
+  // Words found only in search phrases count by how much of one phrase was said, as in engine.py.
+  function heard(id, hit) {
+    const best = new Map(), at = where.get(id), only = new Set(hit.filter(t => at.get(t).length === 1 && at.get(t)[0] === 'aliases'));
+    if (only.size) for (const [words] of phrases.get(id).slice(1)) {
+      const both = [...words].filter(t => hit.includes(t));
+      for (const t of both) if (only.has(t)) best.set(t, Math.max(best.get(t) || 0, Math.sqrt(Math.min(1, both.length / Math.min(words.size, 4)))));
+    }
+    return best;
   }
   function confidence(words, matched, coverage, phrase) {
     if (phrase && coverage >= 0.45 || coverage >= 0.6 && (matched > 1 || words === 1)) return 'strong';
@@ -95,8 +108,9 @@ function tomoSearch(rows, synonyms, C) {
     for (const [id, w] of weights) {
       const hit = [...q.keys()].filter(t => w.has(t)), row = byId.get(id);
       if (!hit.length || !pass(row)) continue;
-      const coverage = hit.reduce((s, t) => s + idf.get(t) * q.get(t), 0) / total;
-      let score = hit.reduce((s, t) => s + idf.get(t) * q.get(t) * w.get(t), 0) * norm.get(id) * (0.35 + coverage), phrase = null;
+      const share = heard(id, hit), part = t => share.has(t) ? share.get(t) : 1;
+      const coverage = hit.reduce((s, t) => s + idf.get(t) * q.get(t) * part(t), 0) / total;
+      let score = hit.reduce((s, t) => s + idf.get(t) * q.get(t) * w.get(t) * part(t), 0) * norm.get(id) * (0.35 + coverage), phrase = null;
       for (const [words, text] of phrases.get(id))
         if (words.size && [...words].every(t => said.has(t)) && (words.size > 1 || q.size === 1) && (!phrase || words.size > phrase[0])) phrase = [words.size, text];
       if (phrase) score *= 1.25 + 0.2 * Math.min(phrase[0], 3);

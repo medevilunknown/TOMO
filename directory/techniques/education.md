@@ -4,6 +4,58 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
+[Assessment](#assessment) · [Learning](#learning) · [Planning](#planning) · [Teaching](#teaching) · [Tools](#tools)
+
+<a id="assessment"></a>
+
+## Assessment
+
+<a id="education-assessment-assessment-with-ai-around"></a>
+
+### Authentic assessment
+
+Grade thinking you can see: steps, choices and a short talk.
+
+**Problem:** Finished texts no longer show what a learner can do, and detectors accuse innocent people.
+
+**How**
+
+1. Do not decide about a person with a detector.
+2. State for each task what help is allowed.
+3. Move part of the grade to work in class, by hand or on locked-down computers in a supervised room.
+4. Ask for steps: a plan, sources with notes and a changed draft.
+5. Add a five-minute talk about their own text, for all or for a random part of a large course.
+6. Work out the hours for the staff first.
+
+**Quality checks**
+
+- The hours fit the staff.
+- A learner who did the work passes the talk easily.
+- Learners with special needs have a fair way.
+
+<sub>`education.assessment.assessment-with-ai-around` · Unverified</sub>
+
+<a id="education-assessment-clear-rubric"></a>
+
+### Grading rubric
+
+Three to five things you look for, each with an example of good.
+
+**Problem:** Grades differ between markers, and learners do not know why.
+
+**How**
+
+1. Pick what the goal needs, not spelling by habit.
+2. Describe weak, good and strong with real examples.
+3. Let two people mark the same five papers and fix unclear rows.
+4. Give it to learners before they start.
+
+**Quality checks**
+
+- Two markers differ by at most one step.
+
+<sub>`education.assessment.clear-rubric` · Unverified</sub>
+
 <a id="learning"></a>
 
 ## Learning
@@ -38,4 +90,194 @@ Turn {{project}} into one worked example, two independent attempts and a delayed
 Sources: [apps.ankiweb.net](https://apps.ankiweb.net/)
 
 <sub>`education.learning.retrieval-practice` · Unverified</sub>
+
+<a id="education-learning-study-plan"></a>
+
+### Study plan
+
+Work back from the date, test yourself and leave free days.
+
+**Problem:** The plan is perfect on day one and dead on day four.
+
+**How**
+
+1. Find out what the exam or job asks, with real tasks from it.
+2. Do one now to see the gaps.
+3. Plan small steps on fixed days with one free day each week.
+4. Begin each session with questions about the last ones, without notes.
+5. Do a real task every two weeks.
+
+**Quality checks**
+
+- The two-week tasks get better.
+- The plan survived one missed week.
+
+<sub>`education.learning.study-plan` · Unverified</sub>
+
+<a id="planning"></a>
+
+## Planning
+
+<a id="education-planning-backward-design"></a>
+
+### Backward design
+
+Decide what learners can do at the end and how you will see it, then plan lessons.
+
+**Problem:** Lessons are full of activities, but the goal is unclear.
+
+**How**
+
+1. Write what a learner can do afterwards, with a verb you can see.
+2. Write the task that shows it.
+3. Plan only what leads to that task.
+4. Leave time to repeat and correct.
+
+**Quality checks**
+
+- Each activity points to one goal.
+- A colleague guesses the goal from the task.
+
+<sub>`education.planning.backward-design` · Unverified</sub>
+
+<a id="education-planning-hands-on-before-symbols"></a>
+
+### Concrete, pictorial, abstract
+
+Learners handle a thing, draw it and only then write the formula.
+
+**Problem:** Learners copy the rule and cannot use it.
+
+**How**
+
+1. Start with things they can move, fold or cut.
+2. Let them draw what they did.
+3. Write numbers next to the drawing.
+4. Go back one step when somebody gets stuck.
+
+**Quality checks**
+
+- A learner draws a picture for a new sum without help.
+
+<sub>`education.planning.hands-on-before-symbols` · Unverified</sub>
+
+<a id="education-planning-one-task-many-levels"></a>
+
+### Low floor, high ceiling task
+
+Everyone starts the same activity, and it can go very deep.
+
+**Problem:** Fast learners wait, slow learners are lost, and separate sheets shame them.
+
+**How**
+
+1. Choose a task that anyone can start with their hands, such as folding, cutting or sorting.
+2. Ask an open question with many right answers: find as many ways as you can.
+3. Prepare two hints and two harder questions, and give them quietly by looking at the work.
+4. Let pairs explain their way to each other.
+5. End by comparing different ways, simple ones first.
+
+**Quality checks**
+
+- Every learner has something to show after ten minutes.
+- The fastest still have an open question at the end.
+
+<sub>`education.planning.one-task-many-levels` · Unverified</sub>
+
+<a id="teaching"></a>
+
+## Teaching
+
+<a id="education-teaching-explain-with-analogy"></a>
+
+### Explanation by analogy
+
+One picture from daily life, and where it stops being true.
+
+**Problem:** An expert explains with more expert words.
+
+**How**
+
+1. Ask what they know already.
+2. Choose one thing from their day that works the same way.
+3. Go through it once from start to end.
+4. Say where the picture is wrong.
+5. Let them explain it back.
+
+**Quality checks**
+
+- They explain it to a third person and get the main point right.
+
+<sub>`education.teaching.explain-with-analogy` · Unverified</sub>
+
+<a id="education-teaching-misconception-check"></a>
+
+### Diagnostic question
+
+A short question whose wrong answers show how someone thinks.
+
+**Problem:** Everyone nods, and the test goes badly.
+
+**How**
+
+1. Collect typical mistakes.
+2. Write one question in which each wrong answer comes from one mistake.
+3. Let all answer at the same time.
+4. Let neighbours argue, then vote again.
+5. Teach the mistake you saw, not the whole topic.
+
+**Quality checks**
+
+- The second vote is better for the right reason, which one learner explains.
+
+<sub>`education.teaching.misconception-check` · Unverified</sub>
+
+<a id="education-teaching-worked-examples"></a>
+
+### Faded worked examples
+
+Show a full solution, then leave out more and more steps.
+
+**Problem:** Beginners stare at an empty page.
+
+**How**
+
+1. Show one complete solution and say why each step comes.
+2. Give the same kind with the last step missing, then two.
+3. Let them explain a step in their words.
+4. Mix with older kinds of problems at the end.
+
+**Quality checks**
+
+- They solve a new one without the example a few days later.
+
+<sub>`education.teaching.worked-examples` · Unverified</sub>
+
+<a id="tools"></a>
+
+## Tools
+
+<a id="education-tools-offline-learning-server"></a>
+
+### Offline learning server
+
+One small computer keeps the content and shares it over local WiFi.
+
+**Problem:** The line is down most of the day, but learners have devices.
+
+**How**
+
+1. Use one spare computer as a server and a WiFi router without internet.
+2. Install an offline learning platform and an offline encyclopedia, such as Kolibri and Kiwix.
+3. Load the content over a good line elsewhere, on a disk.
+4. Choose by language and class, because disks fill quickly.
+5. Try it with all devices at once and with the internet cable out.
+6. Show two people how to start and update it.
+
+**Quality checks**
+
+- A lesson, a video and an article open on every device without internet.
+- Another person restarts it after a power cut.
+
+<sub>`education.tools.offline-learning-server` · Unverified</sub>
 

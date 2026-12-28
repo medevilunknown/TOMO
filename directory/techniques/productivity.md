@@ -4,6 +4,151 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
+[Automation](#automation) · [Communication](#communication) · [Meetings](#meetings) · [Notes](#notes) · [Planning](#planning)
+
+<a id="automation"></a>
+
+## Automation
+
+<a id="productivity-automation-automate-with-what-you-have"></a>
+
+### Built-in office automation
+
+Use the functions that are already in your office programs.
+
+**Problem:** The same numbers are copied by hand each week, and new software is not allowed.
+
+**How**
+
+1. Write each step and time it once.
+2. Ask what is allowed: import of files and web data, macros, scripts and mail merge differ by company.
+3. Import files from a fixed folder with the built-in data import instead of typing.
+4. Link the chart and the text to that table.
+5. Let the mail stop as a draft for a last look.
+6. Keep the old way for two rounds and compare.
+
+**Quality checks**
+
+- Old and new give the same numbers twice.
+- A missing or changed file shows an error, not an old number.
+
+<sub>`productivity.automation.automate-with-what-you-have` · Unverified</sub>
+
+<a id="productivity-automation-automation-worth-it"></a>
+
+### Automation payback
+
+Compare the time saved with building, upkeep and the harm of a silent mistake.
+
+**Problem:** A task that takes minutes gets weeks of automation.
+
+**How**
+
+1. Count how often, how long and how much a mistake costs.
+2. Simplify or drop the task first.
+3. Automate the most boring step, and keep a person at the risky one.
+4. Add a message when it fails.
+
+**Quality checks**
+
+- The hours saved after three months are more than the hours spent.
+
+<sub>`productivity.automation.automation-worth-it` · Unverified</sub>
+
+<a id="communication"></a>
+
+## Communication
+
+<a id="productivity-communication-delegate-with-outcome"></a>
+
+### Outcome-based delegation
+
+Give the result, the limits and the check-in time, not the steps.
+
+**Problem:** Work comes back unfinished, or every decision returns to you.
+
+**How**
+
+1. Say what done looks like, by when and why it matters.
+2. Say what they may decide alone and when to ask.
+3. Let them repeat it in their words.
+4. Check at one agreed point, not all the time.
+
+**Quality checks**
+
+- The person decided at least one thing alone, and it was fine.
+
+<sub>`productivity.communication.delegate-with-outcome` · Unverified</sub>
+
+<a id="productivity-communication-email-triage"></a>
+
+### Email triage
+
+Decide once for each message: answer, plan, hand over or delete.
+
+**Problem:** The inbox is also the task list, and things get lost.
+
+**How**
+
+1. Scan mail older than a month for open deadlines, bills and promises, put those on the task list, then archive the rest.
+2. Look at mail at set times.
+3. Answer what takes two minutes, and put the rest on the task list.
+4. Send newsletters to a folder with a rule, or leave them.
+
+**Quality checks**
+
+- Nothing in the inbox is older than a week.
+
+<sub>`productivity.communication.email-triage` · Unverified</sub>
+
+<a id="meetings"></a>
+
+## Meetings
+
+<a id="productivity-meetings-async-update"></a>
+
+### Asynchronous status update
+
+A short text on a fixed day answers the questions before they are asked.
+
+**Problem:** People in several time zones meet only to report.
+
+**How**
+
+1. Agree on one place, one day and three lines: done, next, blocked.
+2. Answer questions in the same place within a day.
+3. Call only for blocked things, with the two people it needs.
+4. Keep decisions in one searchable list.
+
+**Quality checks**
+
+- Everyone can say what blocks the project without a call.
+
+<sub>`productivity.meetings.async-update` · Unverified</sub>
+
+<a id="productivity-meetings-meeting-audit"></a>
+
+### Meeting audit
+
+Remove the reason for a meeting, not only the meeting.
+
+**Problem:** Cancelled meetings come back as smaller ones, because the need behind them stayed.
+
+**How**
+
+1. List two weeks of meetings with hours, people and purpose: decide, inform, solve or connect.
+2. Move informing to a written update with a fixed day.
+3. Write who may decide what alone, because unclear decisions create meetings.
+4. Cancel all repeating ones for two weeks and bring back only those that are missed, with an end date.
+5. Put the rest in the hours that time zones share.
+
+**Quality checks**
+
+- Hours per week fall and stay down after six weeks.
+- Decisions do not take longer than before.
+
+<sub>`productivity.meetings.meeting-audit` · Unverified</sub>
+
 <a id="notes"></a>
 
 ## Notes
@@ -38,4 +183,118 @@ Convert {{project}} into decisions, evidence, owners, dates and unresolved quest
 Sources: [obsidian.md](https://obsidian.md/)
 
 <sub>`productivity.notes.decision-log` · Unverified</sub>
+
+<a id="productivity-notes-filing-by-use"></a>
+
+### Digital filing
+
+Put things where you will look for them, with a date first in the name.
+
+**Problem:** Files have names like final2, and searching takes longer than working.
+
+**How**
+
+1. Make few folders by project or area, not by file type.
+2. Name files date, topic, version: 2026-03-01-offer-smith.
+3. Archive finished projects as a whole.
+4. Sort old files only when you need them.
+
+**Quality checks**
+
+- Another person finds three named files within a minute.
+
+<sub>`productivity.notes.filing-by-use` · Unverified</sub>
+
+<a id="productivity-notes-leave-a-notes-app"></a>
+
+### Notes migration
+
+Export to plain files, move in small steps and check links and attachments.
+
+**Problem:** Years of notes sit in one company's format.
+
+**How**
+
+1. Export everything and keep that export untouched.
+2. Test the change with 50 difficult notes: scans, tables, tags, links and web pages.
+3. Compare two converters on those notes.
+4. Convert all to Markdown with a folder for attachments, and keep PDF copies of the pages where the look matters.
+5. Count notes and attachments, and look for broken links.
+6. Keep the old account for some months.
+
+**Quality checks**
+
+- The counts match, or each missing note is on a list.
+- Links open in a plain editor on another computer.
+
+<sub>`productivity.notes.leave-a-notes-app` · Unverified</sub>
+
+<a id="planning"></a>
+
+## Planning
+
+<a id="productivity-planning-forgiving-task-system"></a>
+
+### Low-friction task system
+
+One list, few rules and an easy way back after weeks away.
+
+**Problem:** Each planner works for a week and then becomes a pile of guilt.
+
+**How**
+
+1. Use one place for everything and one-tap adding from the phone.
+2. Keep only a short Today list, with three things at most.
+3. Turn off streaks, badges and overdue marks.
+4. Write a five-minute restart: put everything with a real deadline in the calendar with a reminder, move the rest to 'Later', pick three.
+5. Tie it to something that already happens every day.
+
+**Quality checks**
+
+- After two weeks away, the restart takes five minutes.
+- Nothing with a real deadline lives only in 'Later'.
+
+<sub>`productivity.planning.forgiving-task-system` · Unverified</sub>
+
+<a id="productivity-planning-prioritize-by-cost-of-delay"></a>
+
+### Cost of delay
+
+Ask what gets worse if it waits, and how long it takes.
+
+**Problem:** Everything is called important.
+
+**How**
+
+1. Write each item as a result, not an activity.
+2. Note what waiting one month costs.
+3. Divide by the rough time it needs.
+4. Limit started work to two or three items.
+
+**Quality checks**
+
+- The person who asked can see why their item waits.
+
+<sub>`productivity.planning.prioritize-by-cost-of-delay` · Unverified</sub>
+
+<a id="productivity-planning-weekly-review"></a>
+
+### Weekly review
+
+Twenty minutes to empty the inboxes, look ahead and choose.
+
+**Problem:** The week is full, but the important work does not move.
+
+**How**
+
+1. Collect loose notes and messages in one list.
+2. Look at the past and the next two weeks in the calendar.
+3. Choose up to three results for the week and put time for them in the calendar.
+4. Delete or hand over what will not happen.
+
+**Quality checks**
+
+- The three results had real time in the calendar.
+
+<sub>`productivity.planning.weekly-review` · Unverified</sub>
 

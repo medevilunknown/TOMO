@@ -62,3 +62,4 @@ project.terminal-bench | Terminal-Bench | Set of difficult terminal tasks for me
 project.thebookofshaders | thebookofshaders | Interactive introduction to fragment shaders. | learn shaders
 project.video-shotcraft | video-shotcraft | Skill that makes product videos from your own screens with tuned shots. | product promo from my website, launch video with claude
 project.wavefunctioncollapse | WaveFunctionCollapse | Generates tile maps and images that resemble an example. | procedural level, wfc
+project.wstg | Web Security Testing Guide | Step by step guide to testing the security of web apps. | how to test web security, security test checklist

@@ -7,13 +7,13 @@
 | Category | Entries |
 |---|---|
 | [AI and agents](ai-agents.md) | 27 |
-| [Development](development.md) | 18 |
-| [Interface design](design.md) | 18 |
-| [Creative work](creative.md) | 38 |
-| [Game development](gaming.md) | 40 |
-| [Data and research](data-research.md) | 4 |
-| [Security](security.md) | 7 |
-| [Productivity](productivity.md) | 1 |
-| [Business](business.md) | 1 |
-| [Marketing](marketing.md) | 2 |
-| [Education](education.md) | 1 |
+| [Development](development.md) | 27 |
+| [Interface design](design.md) | 26 |
+| [Creative work](creative.md) | 48 |
+| [Game development](gaming.md) | 47 |
+| [Data and research](data-research.md) | 15 |
+| [Security](security.md) | 13 |
+| [Productivity](productivity.md) | 12 |
+| [Business](business.md) | 13 |
+| [Marketing](marketing.md) | 12 |
+| [Education](education.md) | 11 |

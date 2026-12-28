@@ -25,6 +25,7 @@
 - A guide to [fewer tokens](docs/tokens.md) and a check for [bought stars](docs/stars.md)
 
 - The [harness](docs/harness.md): `tomo harness compose`, `check` and `compare`, and two server tools. It turns a request into one method, a few helpers, permissions and checks
+- 94 techniques and 55 projects for fields that had few entries: business, marketing, education, productivity, statistics, security, sound, writing and game balance
 - `tomo connect`, which prints how to connect Scrapling and OpenBB. It installs nothing
 - A harness for improving instructions, based on the published method of Harness²
 - A page that [compares TOMO](docs/landscape.md) with other projects
@@ -38,6 +39,9 @@
 - A plan now follows a fitting workflow and leaves out loose matches
 - A distance such as "within 5 km" no longer matches version numbers in names
 - "Speech to text" and "text to speech" no longer give the same results
+
+- A tool named directly is offered even when it is filed under another field, and a tool written in Rust or Go is no longer refused for Python or JavaScript projects
+- Short words are no longer read as similar ones, such as "rent" as "rest"
 
 ### Changed
 

@@ -4,7 +4,7 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Accessibility](#accessibility) · [Design](#design) · [Game AI](#game-ai) · [Game feel](#game-feel) · [Level design](#level-design) · [Multiplayer](#multiplayer) · [Optimization](#optimization) · [Procedural](#procedural)
+[Accessibility](#accessibility) · [Balance](#balance) · [Design](#design) · [Game AI](#game-ai) · [Game feel](#game-feel) · [Level design](#level-design) · [Multiplayer](#multiplayer) · [Optimization](#optimization) · [Physics](#physics) · [Procedural](#procedural)
 
 <a id="accessibility"></a>
 
@@ -43,6 +43,75 @@ Related to: [Screen shake](gaming.md#gaming-game-feel-screen-shake)
 Sources: [Game accessibility guidelines](https://gameaccessibilityguidelines.com/)
 
 <sub>`gaming.accessibility.game-accessibility-options` · Unverified</sub>
+
+<a id="balance"></a>
+
+## Balance
+
+<a id="gaming-balance-difficulty-curve"></a>
+
+### Difficulty curve
+
+Raise one demand at a time and give rest after peaks.
+
+**Problem:** People leave at the same place and rarely say why.
+
+**How**
+
+1. List what each level teaches, tests and combines.
+2. Mark where two new things arrive together, and split them.
+3. Add a rest after a peak, and shorten the way back after failing.
+4. Watch new players in silence at the place where people leave.
+
+**Quality checks**
+
+- The number who leave at that place falls without making later levels empty.
+
+<sub>`gaming.balance.difficulty-curve` · Unverified</sub>
+
+<a id="gaming-balance-dominant-strategy"></a>
+
+### Dominant strategy
+
+When one choice always wins, make others attractive before you weaken it.
+
+**Problem:** Players find one best way and never touch the rest, and a nerf only removes their fun.
+
+**How**
+
+1. Measure how often each option is offered, taken and wins, by player skill.
+2. Look first at whether players ever see or understand the alternatives.
+3. Offer the pieces of other plans together and early, so that they can start one.
+4. Add situations in which the favourite is weak, instead of making it weak everywhere.
+5. Change one thing per test build.
+
+**Quality checks**
+
+- The share of the top choice falls while session length and wins stay healthy.
+- Players can explain why they chose something else.
+
+<sub>`gaming.balance.dominant-strategy` · Unverified</sub>
+
+<a id="gaming-balance-telemetry-questions"></a>
+
+### Gameplay telemetry
+
+Start with a question, then compare choices with results for the same kind of player.
+
+**Problem:** There are logs of thousands of runs, but no decision comes out of them.
+
+**How**
+
+1. Write the decision the data should change.
+2. Separate offered, chosen and won. A rarely offered item is not unpopular.
+3. Compare players of similar skill and progress.
+4. Watch a few full sessions next to the numbers.
+
+**Quality checks**
+
+- One written decision follows, with the number that would prove it wrong.
+
+<sub>`gaming.balance.telemetry-questions` · Unverified</sub>
 
 <a id="design"></a>
 
@@ -84,6 +153,49 @@ Describe the short cycle of action, reward and choice that players repeat.
 Related to: [Playtesting](gaming.md#gaming-design-playtesting)
 
 <sub>`gaming.design.core-loop` · Unverified</sub>
+
+<a id="gaming-design-first-ten-minutes"></a>
+
+### Player onboarding
+
+Let players learn by doing one safe thing at a time.
+
+**Problem:** Players skip the text and then do not know what to do.
+
+**How**
+
+1. List what a player must know in the first ten minutes, and cut it by half.
+2. Build a safe place that needs exactly one new action.
+3. Show it, let them do it, then test it with a small risk.
+4. Give a hint only after a pause.
+
+**Quality checks**
+
+- A new player gets through without your help and explains the rules.
+
+<sub>`gaming.design.first-ten-minutes` · Unverified</sub>
+
+<a id="gaming-design-game-economy"></a>
+
+### Game economy
+
+Track where money or resources come from and where they go.
+
+**Problem:** Players soon have too much of everything, or never enough.
+
+**How**
+
+1. List all sources and all uses with amounts per hour.
+2. Put them in a sheet for a slow, normal and fast player.
+3. Give useful things to spend on at every stage.
+4. Change sources first, prices second.
+
+**Quality checks**
+
+- The sheet matches three recorded sessions closely.
+- No player type is rich or stuck for long.
+
+<sub>`gaming.design.game-economy` · Unverified</sub>
 
 <a id="gaming-design-playtesting"></a>
 
@@ -1912,6 +2024,52 @@ Reuse bullets, particles and enemies instead of creating and destroying them.
 Related to: [Frame budget](gaming.md#gaming-optimization-frame-budget), [Impact particles](gaming.md#gaming-game-feel-impact-particles)
 
 <sub>`gaming.optimization.object-pooling` · Unverified</sub>
+
+<a id="physics"></a>
+
+## Physics
+
+<a id="gaming-physics-fast-object-collision"></a>
+
+### Collision tunneling
+
+A fast object can be before a thin wall in one step and behind it in the next. This is called tunneling.
+
+**Problem:** Objects sometimes pass through thin floors, mostly at high speed or low frame rate.
+
+**How**
+
+1. Move physics bodies in the fixed physics step, not in the drawing step.
+2. Limit the top speed, and make thin colliders thicker on the hidden side.
+3. Turn on continuous collision detection for that body, or sweep a ray or shape along its path.
+4. Test with a forced low frame rate to repeat the fault.
+
+**Quality checks**
+
+- At the highest speed and a forced low frame rate, 200 falls in a row land.
+
+<sub>`gaming.physics.fast-object-collision` · Unverified</sub>
+
+<a id="gaming-physics-fixed-timestep"></a>
+
+### Fixed timestep
+
+Physics advances in equal steps, however fast the pictures are drawn.
+
+**Problem:** Movement or jumps differ between computers.
+
+**How**
+
+1. Find movement that uses frames instead of time.
+2. Move it to the engine's fixed physics step.
+3. Read input every frame, and use it in the next physics step.
+4. Blend positions for drawing so that motion stays smooth.
+
+**Quality checks**
+
+- Jump height and distance are the same at 30, 60 and 144 frames per second.
+
+<sub>`gaming.physics.fixed-timestep` · Unverified</sub>
 
 <a id="procedural"></a>
 

@@ -131,3 +131,139 @@
   aliases:
     - secure github actions
   repo: zizmorcore/zizmor
+
+- id: project.pwntools
+  type: library
+  name: pwntools
+  summary: Python toolkit for scripting binary challenges.
+  category: security
+  subcategory: learning
+  aliases:
+    - ctf tools
+    - pwn challenge script
+    - talk to a remote challenge
+  repo: Gallopsled/pwntools
+  limitations:
+    - Use only on challenges and systems that allow it
+    - Works best on Linux
+
+- id: project.pwndbg
+  type: tool
+  name: pwndbg
+  summary: Makes GDB and LLDB easier to read when you study a program.
+  category: security
+  subcategory: learning
+  aliases:
+    - gdb plugin
+    - see the stack and registers
+    - debugger for ctf
+  repo: pwndbg/pwndbg
+  limitations:
+    - Use only on programs you may inspect
+
+- id: project.ghidra
+  type: tool
+  name: Ghidra
+  summary: Turns a compiled program back into readable code for study.
+  category: security
+  subcategory: learning
+  aliases:
+    - reverse engineering
+    - decompiler
+    - read a binary without source
+  repo: NationalSecurityAgency/ghidra
+  limitations:
+    - Check that the license of a program allows this
+
+- id: project.radare2
+  type: tool
+  name: radare2
+  summary: Command line toolkit for studying compiled programs.
+  category: security
+  subcategory: learning
+  aliases:
+    - reverse engineering in terminal
+    - disassembler
+  repo: radareorg/radare2
+  limitations:
+    - Hard to learn. Ghidra is easier to start with
+
+- id: project.cyberchef
+  type: tool
+  name: CyberChef
+  summary: Decodes, converts and inspects data in the browser by dragging steps.
+  category: security
+  subcategory: learning
+  aliases:
+    - decode base64
+    - unknown encoding
+    - crypto puzzle helper
+  repo: gchq/CyberChef
+
+- id: project.juice-shop
+  type: tool
+  name: OWASP Juice Shop
+  summary: An online shop with deliberate holes for practising web security.
+  category: security
+  subcategory: learning
+  aliases:
+    - practice hacking legally
+    - vulnerable web app
+    - learn web security
+  repo: juice-shop/juice-shop
+  limitations:
+    - Never put it on a public server
+
+- id: project.zap
+  type: tool
+  name: ZAP
+  summary: Scans a website for common security problems.
+  category: security
+  subcategory: testing
+  aliases:
+    - website security scanner
+    - scan my own site
+    - penetration test tool
+  repo: zaproxy/zaproxy
+  limitations:
+    - Scan only sites you own or have permission for
+    - A clean scan does not prove that a site is safe
+
+- id: project.wstg
+  type: repository
+  name: Web Security Testing Guide
+  summary: Step by step guide to testing the security of web apps.
+  category: security
+  subcategory: testing
+  aliases:
+    - how to test web security
+    - security test checklist
+  repo: OWASP/wstg
+  limitations:
+    - The text is under CC BY-SA
+
+- id: project.keepassxc
+  type: tool
+  name: KeePassXC
+  summary: Password manager that keeps an encrypted file on your computer.
+  category: security
+  subcategory: passwords
+  aliases:
+    - offline password manager
+    - store passwords locally
+  repo: keepassxreboot/keepassxc
+  limitations:
+    - You must back up the file. A lost main password cannot be recovered
+
+- id: project.bitwarden
+  type: tool
+  name: Bitwarden
+  summary: Password manager for all devices, with sharing for families and teams.
+  category: security
+  subcategory: passwords
+  aliases:
+    - password manager for team
+    - share passwords safely
+  repo: bitwarden/clients
+  limitations:
+    - Some parts use a different license

@@ -896,6 +896,7 @@
     - store locations in database
     - find places nearby
     - distance between two places
+    - shops nearby
     - shops within a distance
     - spatial database
   repo: postgis/postgis
@@ -1215,3 +1216,142 @@
       - Enter keys for data providers yourself. Do not paste them into the chat
       - Without --tool-discovery the same installation listed 141 tools instead of 10, which fills the context of the assistant
       - The server also has a tool that installs skills. Approve that separately
+
+- id: project.jamovi
+  type: tool
+  name: jamovi
+  summary: Free statistics program with menus and a spreadsheet, based on R.
+  category: data-research
+  subcategory: statistics
+  aliases:
+    - spss alternative
+    - statistics without coding
+    - anova without code
+  repo: jamovi/jamovi
+
+- id: project.jasp
+  type: tool
+  name: JASP
+  summary: Free statistics program with menus, also for Bayesian methods.
+  category: data-research
+  subcategory: statistics
+  aliases:
+    - bayesian statistics without code
+    - statistics for students
+  repo: jasp-stats/jasp-desktop
+
+- id: project.statsmodels
+  type: library
+  name: statsmodels
+  summary: Classic statistical models and tests in Python.
+  category: data-research
+  subcategory: statistics
+  aliases:
+    - regression in python
+    - hypothesis tests in python
+    - seasonal model
+  repo: statsmodels/statsmodels
+
+- id: project.pymc
+  type: library
+  name: PyMC
+  summary: Bayesian models in Python that show how unsure an answer is.
+  category: data-research
+  subcategory: statistics
+  aliases:
+    - bayesian model
+    - uncertainty of an estimate
+  repo: pymc-devs/pymc
+  limitations:
+    - Needs some statistics knowledge
+
+- id: project.dowhy
+  type: library
+  name: DoWhy
+  summary: Python library that states the assumptions behind cause and effect and tests them.
+  category: data-research
+  subcategory: causality
+  aliases:
+    - cause or coincidence
+    - causal inference in python
+  repo: py-why/dowhy
+  limitations:
+    - It cannot prove assumptions that the data does not show
+
+- id: project.causal-impact
+  type: library
+  name: CausalImpact
+  summary: R package that estimates the effect of a change from a time series.
+  category: data-research
+  subcategory: causality
+  aliases:
+    - effect of a campaign over time
+    - before and after with a control series
+  repo: google/CausalImpact
+  limitations:
+    - Needs control series that the change did not touch
+
+- id: project.openrefine
+  type: tool
+  name: OpenRefine
+  summary: Cleans messy tables on your computer and remembers every step.
+  category: data-research
+  subcategory: data-cleaning
+  aliases:
+    - clean messy data
+    - merge similar names
+    - fix spelling in a column
+  repo: OpenRefine/OpenRefine
+
+- id: project.orange
+  type: tool
+  name: Orange
+  summary: Data analysis by connecting blocks, without code.
+  category: data-research
+  subcategory: data-cleaning
+  aliases:
+    - data mining without coding
+    - visual machine learning
+  repo: biolab/orange3
+
+- id: project.kraken
+  type: tool
+  name: kraken
+  summary: Reads handwriting and historical prints, and can be trained on your pages.
+  category: data-research
+  subcategory: document-extraction
+  aliases:
+    - handwriting recognition
+    - old handwriting to text
+    - historical documents
+  repo: mittagessen/kraken
+  limitations:
+    - Works best on Linux or macOS
+    - Needs corrected sample pages for a new hand
+
+- id: project.ocrmypdf
+  type: tool
+  name: OCRmyPDF
+  summary: Adds searchable text to scanned PDF files.
+  category: data-research
+  subcategory: document-extraction
+  aliases:
+    - make a scanned pdf searchable
+    - ocr a pdf
+  repo: ocrmypdf/OCRmyPDF
+  limitations:
+    - For printed text, not handwriting
+
+- id: project.metabase
+  type: tool
+  name: Metabase
+  summary: Questions and charts from a database without writing queries.
+  category: data-research
+  subcategory: dashboards
+  aliases:
+    - business dashboard
+    - reports for non technical people
+    - charts from database
+  repo: metabase/metabase
+  limitations:
+    - Some features need a paid plan

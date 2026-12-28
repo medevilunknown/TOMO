@@ -1965,3 +1965,148 @@
       - project.wavefunctioncollapse
   difficulty: intermediate
   verification_status: unverified
+
+- id: gaming.balance.dominant-strategy
+  type: technique
+  name: Dominant strategy
+  summary: When one choice always wins, make others attractive before you weaken it.
+  category: gaming
+  subcategory: balance
+  aliases:
+    - everyone uses the same weapon
+    - one build is too strong
+    - players ignore most cards
+    - nerf made players quit
+  problem: Players find one best way and never touch the rest, and a nerf only removes their fun.
+  how:
+    - Measure how often each option is offered, taken and wins, by player skill.
+    - Look first at whether players ever see or understand the alternatives.
+    - Offer the pieces of other plans together and early, so that they can start one.
+    - Add situations in which the favourite is weak, instead of making it weak everywhere.
+    - Change one thing per test build.
+  checks:
+    - The share of the top choice falls while session length and wins stay healthy.
+    - Players can explain why they chose something else.
+  verification_status: unverified
+
+- id: gaming.balance.telemetry-questions
+  type: technique
+  name: Gameplay telemetry
+  summary: Start with a question, then compare choices with results for the same kind of player.
+  category: gaming
+  subcategory: balance
+  aliases:
+    - what do my game logs say
+    - analyze playtest data
+    - thousands of game runs
+  problem: There are logs of thousands of runs, but no decision comes out of them.
+  how:
+    - Write the decision the data should change.
+    - Separate offered, chosen and won. A rarely offered item is not unpopular.
+    - Compare players of similar skill and progress.
+    - Watch a few full sessions next to the numbers.
+  checks:
+    - One written decision follows, with the number that would prove it wrong.
+  verification_status: unverified
+
+- id: gaming.balance.difficulty-curve
+  type: technique
+  name: Difficulty curve
+  summary: Raise one demand at a time and give rest after peaks.
+  category: gaming
+  subcategory: balance
+  aliases:
+    - players quit at a level
+    - game too hard
+    - game too easy after a while
+  problem: People leave at the same place and rarely say why.
+  how:
+    - List what each level teaches, tests and combines.
+    - Mark where two new things arrive together, and split them.
+    - Add a rest after a peak, and shorten the way back after failing.
+    - Watch new players in silence at the place where people leave.
+  checks:
+    - The number who leave at that place falls without making later levels empty.
+  verification_status: unverified
+
+- id: gaming.physics.fast-object-collision
+  type: technique
+  name: Collision tunneling
+  summary: A fast object can be before a thin wall in one step and behind it in the next. This is called tunneling.
+  category: gaming
+  subcategory: physics
+  aliases:
+    - falls through the floor
+    - bullet goes through wall
+    - player goes through ground when fast
+    - collision only fails on slow computer
+  problem: Objects sometimes pass through thin floors, mostly at high speed or low frame rate.
+  how:
+    - Move physics bodies in the fixed physics step, not in the drawing step.
+    - Limit the top speed, and make thin colliders thicker on the hidden side.
+    - Turn on continuous collision detection for that body, or sweep a ray or shape along its path.
+    - Test with a forced low frame rate to repeat the fault.
+  checks:
+    - At the highest speed and a forced low frame rate, 200 falls in a row land.
+  verification_status: unverified
+
+- id: gaming.physics.fixed-timestep
+  type: technique
+  name: Fixed timestep
+  summary: Physics advances in equal steps, however fast the pictures are drawn.
+  category: gaming
+  subcategory: physics
+  aliases:
+    - game runs different on slow pc
+    - jump height changes with fps
+    - physics depends on frame rate
+  problem: Movement or jumps differ between computers.
+  how:
+    - Find movement that uses frames instead of time.
+    - Move it to the engine's fixed physics step.
+    - Read input every frame, and use it in the next physics step.
+    - Blend positions for drawing so that motion stays smooth.
+  checks:
+    - Jump height and distance are the same at 30, 60 and 144 frames per second.
+  verification_status: unverified
+
+- id: gaming.design.first-ten-minutes
+  type: technique
+  name: Player onboarding
+  summary: Let players learn by doing one safe thing at a time.
+  category: gaming
+  subcategory: design
+  aliases:
+    - players do not understand my game
+    - tutorial is boring
+    - nobody reads the instructions
+  problem: Players skip the text and then do not know what to do.
+  how:
+    - List what a player must know in the first ten minutes, and cut it by half.
+    - Build a safe place that needs exactly one new action.
+    - Show it, let them do it, then test it with a small risk.
+    - Give a hint only after a pause.
+  checks:
+    - A new player gets through without your help and explains the rules.
+  verification_status: unverified
+
+- id: gaming.design.game-economy
+  type: technique
+  name: Game economy
+  summary: Track where money or resources come from and where they go.
+  category: gaming
+  subcategory: design
+  aliases:
+    - players have too much gold
+    - game currency balance
+    - prices in my game
+  problem: Players soon have too much of everything, or never enough.
+  how:
+    - List all sources and all uses with amounts per hour.
+    - Put them in a sheet for a slow, normal and fast player.
+    - Give useful things to spend on at every stage.
+    - Change sources first, prices second.
+  checks:
+    - The sheet matches three recorded sessions closely.
+    - No player type is rich or stuck for long.
+  verification_status: unverified

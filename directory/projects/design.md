@@ -35,7 +35,7 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
-| <a id="project-chroma-js"></a>[chroma.js](https://github.com/gka/chroma.js) | JavaScript color conversion and scales. | Library | other | 2026-11 |
+| <a id="project-chroma-js"></a>[chroma.js](https://github.com/gka/chroma.js) | JavaScript color conversion and scales. | Library | other | 2026-12 |
 | <a id="project-oklch-picker"></a>[oklch-picker](https://github.com/evilmartians/oklch-picker) | Color picker and converter for OKLCH. | Tool | other | 2026-12 |
 | <a id="project-sapc-apca"></a>[SAPC-APCA](https://github.com/Myndex/SAPC-APCA) | Research and code for the APCA contrast method. | Repository | other | 2026-07 |
 

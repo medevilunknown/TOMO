@@ -2598,3 +2598,17 @@
   limitations:
     - Mistakes can lose real money for good. Use a test network and get an independent review
     - The repository moved from solana-foundation/anchor
+
+- id: project.lima
+  type: tool
+  name: Lima
+  summary: Runs Linux virtual machines on a Mac, also for another processor type.
+  category: development
+  subcategory: local-environment
+  aliases:
+    - linux on mac
+    - x86 linux on apple silicon
+    - docker desktop alternative
+  repo: lima-vm/lima
+  limitations:
+    - Emulating another processor type is slow

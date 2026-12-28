@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Analytics](#analytics) · [Newsletters](#newsletters) · [Online shops](#online-shops) · [Payments](#payments) · [Research](#research) · [Scheduling](#scheduling)
+[Analytics](#analytics) · [Customers](#customers) · [Finance](#finance) · [Newsletters](#newsletters) · [Online shops](#online-shops) · [Operations](#operations) · [Payments](#payments) · [Research](#research) · [Scheduling](#scheduling)
 
 <a id="analytics"></a>
 
@@ -16,6 +16,25 @@
 | <a id="project-plausible-analytics"></a>[Plausible Analytics](https://github.com/plausible/analytics) | Lightweight web analytics. | Tool | AGPL-3.0 | 2026-12 |
 | <a id="project-posthog"></a>[posthog](https://github.com/PostHog/posthog) | Product analytics, feature flags and session replay. | Tool | other | 2026-12 |
 | <a id="project-umami"></a>[umami](https://github.com/umami-software/umami) | Privacy-focused web analytics. | Tool | MIT | 2026-12 |
+
+<a id="customers"></a>
+
+## Customers
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-espocrm"></a>[EspoCRM](https://github.com/espocrm/espocrm) | Keeps customers, calls and offers in one place. Back up its data yourself when you run it | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-twenty"></a>[Twenty](https://github.com/twentyhq/twenty) | Modern customer database that you can shape yourself. Back up its data yourself when you run it Read its license | Tool | other | 2026-12 |
+
+<a id="finance"></a>
+
+## Finance
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-actual"></a>[Actual Budget](https://github.com/actualbudget/actual) | Personal budget app that keeps data on your devices. | Tool | MIT | 2026-12 |
+| <a id="project-firefly-iii"></a>[Firefly III](https://github.com/firefly-iii/firefly-iii) | Tracks personal income and spending on your own server. Back up its data yourself when you run it | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-invoice-ninja"></a>[Invoice Ninja](https://github.com/invoiceninja/invoiceninja) | Invoices, quotes and repeated bills for small firms. Source available, not fully open. Read its license Check local tax rules | Tool | other | 2026-12 |
 
 <a id="newsletters"></a>
 
@@ -33,6 +52,17 @@
 |---|---|---|---|---|
 | <a id="project-medusa"></a>[Medusa](https://github.com/medusajs/medusa) | Building blocks in TypeScript for a custom online shop with cart, orders and admin. MIT, except the enterprise parts named in its license file | Framework | other | 2026-12 |
 | <a id="project-saleor"></a>[Saleor](https://github.com/saleor/saleor) | Online shop server in Python that your own storefront uses through GraphQL. You must build or add a storefront You run and update the server yourself | Framework | BSD-3-Clause | 2026-12 |
+
+<a id="operations"></a>
+
+## Operations
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-erpnext"></a>[ERPNext](https://github.com/frappe/erpnext) | Complete open source system for orders, stock and accounting. Setup takes time and someone who knows accounting | Tool | GPL-3.0 | 2026-12 |
+| <a id="project-inventree"></a>[InvenTree](https://github.com/inventree/InvenTree) | Tracks parts, stock and suppliers. Back up its data yourself when you run it | Tool | MIT | 2026-12 |
+| <a id="project-odoo"></a>[Odoo](https://github.com/odoo/odoo) | Business apps for sales, stock, accounting and more in one system. Start with one app. Some apps need a paid plan | Tool | other | 2026-12 |
+| <a id="project-snipe-it"></a>[Snipe-IT](https://github.com/grokability/snipe-it) | Tracks equipment that people take and bring back. Back up its data yourself when you run it Made for company equipment, not for paid rentals | Tool | AGPL-3.0 | 2026-12 |
 
 <a id="payments"></a>
 

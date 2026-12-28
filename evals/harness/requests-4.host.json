@@ -1,0 +1,1302 @@
+{
+ "model": "claude-sonnet-5-6",
+ "meanings": {
+  "our checkout service is fine all day then around 2am every request hangs for like 40 sec and then it recovers on its own. no deploys, cpu is flat, db graphs look boring. Go 1.22 + Postgres. where do i even start looking": {
+   "intent": "fix",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "connection pool exhaustion",
+    "lock contention",
+    "scheduled batch job",
+    "context timeout",
+    "pg_stat_activity wait events",
+    "goroutine dump",
+    "stale TCP connections",
+    "autovacuum and backup window"
+   ],
+   "technologies": [
+    "Go 1.22",
+    "PostgreSQL"
+   ]
+  },
+  "My CI takes 47 minutes and people have started merging without waiting for it. Monorepo, 9 TypeScript packages, GitHub Actions. I don't want to pay for bigger runners and I don't want to delete tests.": {
+   "intent": "improve",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "affected-only builds",
+    "remote build caching",
+    "test sharding",
+    "job parallelization",
+    "TypeScript project references",
+    "required status checks",
+    "merge queue"
+   ],
+   "avoid": [
+    "paying for bigger runners",
+    "deleting tests"
+   ],
+   "technologies": [
+    "TypeScript",
+    "GitHub Actions",
+    "monorepo"
+   ]
+  },
+  "We have a 14 year old VB.NET WinForms app that 60 warehouse staff use daily. Two of us maintain it. Management wants it in the browser but we cannot stop shipping features for a year while we rewrite. How do teams actually pull this off?": {
+   "intent": "modernize",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "strangler fig pattern",
+    "incremental migration",
+    "extract business logic layer",
+    "API facade",
+    "shared database coexistence",
+    "vertical slice",
+    "characterization tests"
+   ],
+   "avoid": [
+    "big-bang rewrite",
+    "feature freeze"
+   ],
+   "technologies": [
+    "VB.NET",
+    "WinForms"
+   ]
+  },
+  "can you look over how i've split my django project? 31 apps, half of them import from each other in circles and i had to put imports inside functions to make it start. want an honest opinion before i add billing": {
+   "intent": "review",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "circular dependencies",
+    "bounded contexts",
+    "app boundaries",
+    "modular monolith",
+    "dependency inversion",
+    "import-linter",
+    "service layer"
+   ],
+   "technologies": [
+    "Django",
+    "Python"
+   ]
+  },
+  "new laptop aaya hai office se, windows 11, but I need to work on a project that only runs on linux with some old node 14 and python 3.8 both. Dual boot allowed nahi hai. kaise set karu ki dono projects ek dusre ko kharab na kare": {
+   "intent": "setup",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "WSL2",
+    "dev containers",
+    "version manager",
+    "virtual environment",
+    "environment isolation",
+    "end-of-life runtimes"
+   ],
+   "avoid": [
+    "dual boot"
+   ],
+   "technologies": [
+    "Windows 11",
+    "Linux",
+    "Node 14",
+    "Python 3.8"
+   ]
+  },
+  "People keep saying our app 'feels cheap' but nobody can tell me why. It's a clinic booking app, colours are from our logo, font is Poppins, everything is aligned. What do I change to make it feel trustworthy?": {
+   "intent": "improve",
+   "areas": [
+    "design"
+   ],
+   "terms": [
+    "visual hierarchy",
+    "type scale",
+    "spacing system",
+    "color restraint",
+    "trust signals",
+    "microcopy",
+    "interaction states",
+    "healthcare UX"
+   ],
+   "technologies": [
+    "Poppins"
+   ]
+  },
+  "Need a set of 24 little icons for a farming app, used by people who mostly can't read. Should be understood in rural Bihar, so no floppy disks or envelopes. I can use Figma a bit but I can't draw.": {
+   "intent": "create",
+   "areas": [
+    "design"
+   ],
+   "terms": [
+    "pictogram comprehension testing",
+    "low-literacy UI",
+    "culturally local metaphors",
+    "icon grid system",
+    "open-source icon library",
+    "visual consistency"
+   ],
+   "avoid": [
+    "floppy disk or envelope metaphors",
+    "freehand drawing"
+   ],
+   "technologies": [
+    "Figma"
+   ]
+  },
+  "which tool shud i use for making the screens of my app before giving to developer?? i have only a 4gb ram chromebook and zero money. figma hangs after 5-6 screens": {
+   "intent": "choose",
+   "areas": [
+    "design"
+   ],
+   "terms": [
+    "lightweight wireframing tool",
+    "free tier",
+    "browser-based prototyping",
+    "developer handoff",
+    "low-memory performance"
+   ],
+   "avoid": [
+    "paid tools",
+    "heavy apps that hang on 4GB RAM"
+   ],
+   "technologies": [
+    "Chromebook",
+    "Figma"
+   ]
+  },
+  "I've attached the settings page of our B2B admin panel in my head, let me describe: 5 tabs, 70+ toggles, save button at the bottom that only saves the current tab. Support gets 20 tickets a week about 'lost changes'. Tear it apart please.": {
+   "intent": "review",
+   "areas": [
+    "design"
+   ],
+   "terms": [
+    "unsaved changes warning",
+    "autosave vs explicit save",
+    "save scope",
+    "settings information architecture",
+    "progressive disclosure",
+    "settings search",
+    "system status feedback"
+   ]
+  },
+  "recorded a 1 hr interview in a cafe and now the guest sounds like they're inside a bucket, plus the coffee machine goes off every few minutes. can't re-record, they flew home. i only have audacity": {
+   "intent": "fix",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "room reverb reduction",
+    "noise reduction profile",
+    "spectral editing",
+    "equalization of boxy frequencies",
+    "intermittent noise removal",
+    "dialogue restoration"
+   ],
+   "avoid": [
+    "re-recording"
+   ],
+   "technologies": [
+    "Audacity"
+   ]
+  },
+  "I want to make a 90 second animated film from my grandmother's partition story. Paper cutout look, not that shiny AI look. One person (me), 3 months of weekends, a mid-range PC without a graphics card.": {
+   "intent": "create",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "cutout animation",
+    "storyboard and animatic",
+    "2D puppet rigging",
+    "paper texture compositing",
+    "limited animation",
+    "production schedule",
+    "sound design and narration"
+   ],
+   "avoid": [
+    "shiny AI look",
+    "GPU-heavy rendering"
+   ]
+  },
+  "Second act of my pilot sags. Readers all say they put it down around page 28, when the sisters reach the hotel. The scenes are good individually. I don't want to add a murder or a chase just to wake people up.": {
+   "intent": "fix",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "dramatic question",
+    "escalating stakes",
+    "character want and obstacle",
+    "causal scene chaining",
+    "midpoint reversal",
+    "pilot act structure",
+    "active protagonist"
+   ],
+   "avoid": [
+    "adding a murder",
+    "adding a chase"
+   ]
+  },
+  "How do colourists get that look where the skin stays natural but everything else goes greenish and cold? I shoot on a Sony a6400 and just moved to Resolve free version. I want to understand it, not download a pack of presets.": {
+   "intent": "learn",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "color grading",
+    "skin tone isolation",
+    "teal-green split toning",
+    "HSL qualifier",
+    "color space transform",
+    "S-Log white balance",
+    "vectorscope skin tone line",
+    "color contrast"
+   ],
+   "avoid": [
+    "preset packs",
+    "LUT downloads"
+   ],
+   "technologies": [
+    "DaVinci Resolve free",
+    "Sony a6400"
+   ]
+  },
+  "Narrating my own audiobook in Marathi, 11 hours. Thinking of cloning my voice instead of reading the whole thing. Which ones handle Marathi without an English accent, and can run on my own machine? RTX 3060 12GB. I don't want my voice on someone's server.": {
+   "intent": "choose",
+   "areas": [
+    "ai-agents",
+    "creative"
+   ],
+   "terms": [
+    "voice cloning",
+    "text-to-speech",
+    "Indic TTS",
+    "Marathi phonetics",
+    "local inference",
+    "speaker fine-tuning",
+    "long-form narration consistency"
+   ],
+   "avoid": [
+    "cloud voice services",
+    "uploading voice to a server",
+    "English-accented Marathi"
+   ],
+   "technologies": [
+    "RTX 3060 12GB"
+   ]
+  },
+  "my character slides a tiny bit after landing on moving platforms and sometimes falls through if the platform is going down fast. godot 4. tried making the collision box thicker, made it worse lol": {
+   "intent": "fix",
+   "areas": [
+    "gaming",
+    "development"
+   ],
+   "terms": [
+    "CharacterBody2D floor snapping",
+    "floor_snap_length",
+    "platform velocity inheritance",
+    "AnimatableBody sync to physics",
+    "tunneling",
+    "physics tick order",
+    "move_and_slide"
+   ],
+   "avoid": [
+    "thicker collision box"
+   ],
+   "technologies": [
+    "Godot 4"
+   ]
+  },
+  "I want to build a two player card game for me and my brother who lives in Canada. Turn based, we might take a day between moves. Browser is fine. I know basic JavaScript and don't want to run a server 24/7.": {
+   "intent": "build",
+   "areas": [
+    "gaming",
+    "development"
+   ],
+   "terms": [
+    "asynchronous turn-based multiplayer",
+    "serverless backend",
+    "backend-as-a-service",
+    "persistent game state",
+    "hidden information security rules",
+    "turn validation",
+    "static hosting"
+   ],
+   "avoid": [
+    "running a server 24/7"
+   ],
+   "technologies": [
+    "JavaScript",
+    "browser"
+   ]
+  },
+  "playtesters finish my roguelike's first 3 floors, die on 4, and never open it again. 60% never start a second run. Enemy damage is not even that high. What should I be tuning or measuring here?": {
+   "intent": "improve",
+   "areas": [
+    "gaming",
+    "data-research"
+   ],
+   "terms": [
+    "difficulty curve",
+    "player retention",
+    "death analysis telemetry",
+    "meta-progression",
+    "run-to-run motivation",
+    "difficulty spike",
+    "readability of damage sources",
+    "funnel analysis"
+   ]
+  },
+  "how do games like dwarf fortress make worlds that feel like they have a past? rivers, old wars, ruined towns. i can code (C#) but the maps i generate just look like noise with trees on it": {
+   "intent": "learn",
+   "areas": [
+    "gaming",
+    "development"
+   ],
+   "terms": [
+    "procedural world generation",
+    "history simulation",
+    "hydraulic erosion",
+    "river flow accumulation",
+    "agent-based civilization simulation",
+    "environmental storytelling",
+    "biome generation"
+   ],
+   "technologies": [
+    "C#"
+   ]
+  },
+  "My support bot answers correctly for the first 10 or so messages and then starts forgetting the customer's order number and asks again. Sometimes makes one up. Built on LangGraph, we just pass the whole chat each time.": {
+   "intent": "fix",
+   "areas": [
+    "ai-agents",
+    "development"
+   ],
+   "terms": [
+    "context window management",
+    "structured conversation state",
+    "slot memory",
+    "history trimming and summarization",
+    "LangGraph checkpointer",
+    "hallucinated identifiers",
+    "tool-based order validation"
+   ],
+   "technologies": [
+    "LangGraph"
+   ]
+  },
+  "I run a small law office. I want something that reads incoming case PDFs, pulls out hearing dates and drafts a summary for me to approve. Nothing may leave our office network, bar council rules. We have one decent PC with 64GB RAM.": {
+   "intent": "build",
+   "areas": [
+    "ai-agents",
+    "productivity",
+    "security"
+   ],
+   "terms": [
+    "on-premises LLM",
+    "OCR",
+    "document information extraction",
+    "date extraction with source citation",
+    "human-in-the-loop approval",
+    "air-gapped processing",
+    "legal document summarization"
+   ],
+   "avoid": [
+    "cloud APIs",
+    "data leaving the office network"
+   ],
+   "technologies": [
+    "PC with 64GB RAM"
+   ]
+  },
+  "Token bill went from $300 to $4,100 in two months, same number of users. The assistant calls 5 or 6 tools per question and stuffs all results back in. Need to cut cost by at least half without answers getting dumber.": {
+   "intent": "improve",
+   "areas": [
+    "ai-agents",
+    "development"
+   ],
+   "terms": [
+    "token cost attribution",
+    "tool result pruning",
+    "prompt caching",
+    "context compaction",
+    "model routing",
+    "parallel tool calls",
+    "quality regression evals"
+   ],
+   "avoid": [
+    "worse answer quality"
+   ]
+  },
+  "mac mini m4 16gb, want a coding helper running on it that i can use from vs code on flights. no subscription. which size will actually fit and how do i wire it up": {
+   "intent": "setup",
+   "areas": [
+    "ai-agents",
+    "development"
+   ],
+   "terms": [
+    "local LLM",
+    "model quantization",
+    "unified memory limits",
+    "coding model",
+    "offline inference server",
+    "VS Code extension integration",
+    "context length"
+   ],
+   "avoid": [
+    "subscription",
+    "needing internet"
+   ],
+   "technologies": [
+    "Mac mini M4 16GB",
+    "VS Code"
+   ]
+  },
+  "We're about to let an agent issue refunds up to ₹2,000 without a human. Here's the plan: a system prompt with the policy, a refund tool, and a log. What have we missed? Assume customers will try to trick it.": {
+   "intent": "review",
+   "areas": [
+    "ai-agents",
+    "security",
+    "business"
+   ],
+   "terms": [
+    "prompt injection",
+    "server-side policy enforcement",
+    "idempotency",
+    "refund velocity limits",
+    "order ownership authorization",
+    "excessive agency",
+    "audit trail and kill switch",
+    "red teaming"
+   ]
+  },
+  "I get daily price lists from 40 suppliers. Some Excel, some scanned, some literally a WhatsApp photo. Same product has a different name in each one. I want one clean table every morning by 9.": {
+   "intent": "build",
+   "areas": [
+    "data-research",
+    "productivity",
+    "business"
+   ],
+   "terms": [
+    "OCR table extraction",
+    "entity resolution",
+    "product name matching",
+    "master product catalog",
+    "ETL pipeline",
+    "human review queue",
+    "data validation",
+    "scheduled job"
+   ],
+   "technologies": [
+    "Excel",
+    "WhatsApp"
+   ]
+  },
+  "Our lab's analysis is a 6,000 line SPSS syntax file started in 2009 by someone who has since retired. Reviewers now ask for reproducible code. We need to move to something open and prove the numbers still match.": {
+   "intent": "modernize",
+   "areas": [
+    "data-research",
+    "development"
+   ],
+   "terms": [
+    "SPSS to R migration",
+    "reproducible research",
+    "characterization testing",
+    "numerical equivalence validation",
+    "golden master outputs",
+    "dependency pinning",
+    "sums of squares and contrast defaults"
+   ],
+   "technologies": [
+    "SPSS"
+   ]
+  },
+  "200M rows of GPS pings, need to ask questions like 'which trucks stopped within 500m of this place for over 20 min'. One server, 128GB RAM, two analysts who only know SQL. No cloud. What should we store this in?": {
+   "intent": "choose",
+   "areas": [
+    "data-research",
+    "development"
+   ],
+   "terms": [
+    "geospatial database",
+    "PostGIS",
+    "spatiotemporal indexing",
+    "stop detection",
+    "time-series partitioning",
+    "columnar storage",
+    "trajectory analysis"
+   ],
+   "avoid": [
+    "cloud services",
+    "query languages other than SQL"
+   ],
+   "technologies": [
+    "SQL"
+   ]
+  },
+  "model shows 96% on my test set but when the hospital tried it on last month's patients it was basically guessing. same machine same type of scans. what did i do wrong": {
+   "intent": "fix",
+   "areas": [
+    "data-research"
+   ],
+   "terms": [
+    "data leakage",
+    "patient-level split",
+    "distribution shift",
+    "shortcut learning",
+    "temporal validation",
+    "preprocessing mismatch",
+    "class prevalence"
+   ]
+  },
+  "Someone keeps getting into my shop's Instagram and email even after I changed the password twice. I'm not technical. They posted a crypto thing last night. How do I kick them out for good?": {
+   "intent": "fix",
+   "areas": [
+    "security"
+   ],
+   "terms": [
+    "account takeover recovery",
+    "active session revocation",
+    "email forwarding rules",
+    "recovery email and phone audit",
+    "third-party app access",
+    "two-factor authentication",
+    "infostealer malware"
+   ],
+   "avoid": [
+    "technical jargon"
+   ],
+   "technologies": [
+    "Instagram",
+    "email"
+   ]
+  },
+  "12 person NGO, everyone shares logins on a google sheet (I know). Want to get to something sane in a week. Volunteers come and go every month, budget close to zero, some only have a keypad phone so no app based codes for them.": {
+   "intent": "setup",
+   "areas": [
+    "security",
+    "productivity"
+   ],
+   "terms": [
+    "team password manager",
+    "offboarding",
+    "credential rotation",
+    "role-based shared vaults",
+    "SMS or hardware key second factor",
+    "nonprofit discounts",
+    "least privilege"
+   ],
+   "avoid": [
+    "paid tools",
+    "authenticator apps for keypad phone users"
+   ],
+   "technologies": [
+    "Google Sheets"
+   ]
+  },
+  "bca 2nd year student hu, bug bounty seekhna hai. sab bolte hai tool chalao, but mujhe samajhna hai ki actually andar kya ho raha hai. legal practice kaha karu aur kis order me padhu? paise nahi hai courses ke liye": {
+   "intent": "learn",
+   "areas": [
+    "security",
+    "education"
+   ],
+   "terms": [
+    "web application security",
+    "HTTP fundamentals",
+    "OWASP Top 10",
+    "intentionally vulnerable labs",
+    "bug bounty scope and authorization",
+    "manual testing with intercepting proxy",
+    "learning roadmap"
+   ],
+   "avoid": [
+    "paid courses",
+    "running tools without understanding them"
+   ]
+  },
+  "I inherited a public file upload endpoint: checks the extension, saves with the original name under /var/www/uploads, nginx serves that folder directly. PHP 8 also runs on the box. My lead says it's fine because we check the extension. Is it?": {
+   "intent": "review",
+   "areas": [
+    "security",
+    "development"
+   ],
+   "terms": [
+    "unrestricted file upload",
+    "remote code execution",
+    "path traversal",
+    "stored XSS",
+    "nginx PHP-FPM location misconfiguration",
+    "content type validation",
+    "storage outside web root"
+   ],
+   "technologies": [
+    "PHP 8",
+    "nginx"
+   ]
+  },
+  "I take voice notes while driving and then never listen to them. I'd like them to become tasks with dates in my Todoist by the time I park. iPhone. Don't want another app I have to open.": {
+   "intent": "setup",
+   "areas": [
+    "productivity",
+    "ai-agents"
+   ],
+   "terms": [
+    "voice capture automation",
+    "speech-to-text",
+    "Siri Shortcuts",
+    "natural language date parsing",
+    "Todoist API",
+    "hands-free capture"
+   ],
+   "avoid": [
+    "another app to open",
+    "interaction that distracts while driving"
+   ],
+   "technologies": [
+    "iPhone",
+    "Todoist"
+   ]
+  },
+  "15 years of notes in Evernote, around 9k, lots with handwriting photos. want out. should still be readable in 20 yrs, no company holding them hostage again. what's the sane way to move and to what": {
+   "intent": "choose",
+   "areas": [
+    "productivity"
+   ],
+   "terms": [
+    "ENEX export",
+    "plain text Markdown",
+    "open file formats",
+    "attachment preservation",
+    "handwriting OCR",
+    "vendor lock-in",
+    "migration verification"
+   ],
+   "avoid": [
+    "vendor lock-in",
+    "proprietary formats"
+   ],
+   "technologies": [
+    "Evernote"
+   ]
+  },
+  "i have adhd and 3 jobs. every system i've set up dies in about 2 weeks. help me set up something in just google calendar and paper. no notion pls, i will spend a month decorating it": {
+   "intent": "setup",
+   "areas": [
+    "productivity"
+   ],
+   "terms": [
+    "ADHD-friendly planning",
+    "time blocking",
+    "single capture inbox",
+    "low-friction routine",
+    "external cues and reminders",
+    "restart after lapse"
+   ],
+   "avoid": [
+    "Notion",
+    "new apps",
+    "systems that invite decorating or heavy upkeep"
+   ],
+   "technologies": [
+    "Google Calendar",
+    "paper"
+   ]
+  },
+  "Five of us write a 200 page technical proposal together every quarter. Word's tracked changes turn into soup by the third day and numbering breaks. Two of the five will never learn anything with code in it. What should we move to?": {
+   "intent": "choose",
+   "areas": [
+    "productivity"
+   ],
+   "terms": [
+    "collaborative authoring",
+    "single source document",
+    "automatic cross-reference numbering",
+    "review and approval workflow",
+    "Word styles and multilevel lists",
+    "concurrent co-authoring"
+   ],
+   "avoid": [
+    "tools requiring code or markup"
+   ],
+   "technologies": [
+    "Microsoft Word"
+   ]
+  },
+  "I rent out 30 sewing machines to tailors on a weekly basis. Need to know who owes what, which machine is where, and send a reminder on whatsapp. my nephew can do a little python. Internet at the shop is unreliable so it must work without it, reminders can go later.": {
+   "intent": "build",
+   "areas": [
+    "business",
+    "development"
+   ],
+   "terms": [
+    "offline-first",
+    "rental ledger",
+    "asset tracking",
+    "SQLite",
+    "outbox queue",
+    "WhatsApp click-to-chat",
+    "local backup"
+   ],
+   "avoid": [
+    "dependence on internet",
+    "complex setup"
+   ],
+   "technologies": [
+    "Python",
+    "WhatsApp"
+   ]
+  },
+  "Our month end close takes 11 working days. Three entities, Tally in two, QuickBooks in one, and the consolidation is a spreadsheet only Meera understands. Want it under 5 days without buying an ERP.": {
+   "intent": "improve",
+   "areas": [
+    "business",
+    "productivity"
+   ],
+   "terms": [
+    "month-end close checklist",
+    "multi-entity consolidation",
+    "chart of accounts mapping",
+    "intercompany reconciliation",
+    "key person dependency",
+    "critical path",
+    "soft close"
+   ],
+   "avoid": [
+    "buying an ERP"
+   ],
+   "technologies": [
+    "Tally",
+    "QuickBooks",
+    "spreadsheet"
+   ]
+  },
+  "Bank wants 3 year projections for my cold storage unit loan. I have electricity bills, occupancy by month and farmer advances, that's it. Never made such a thing. Should hold up when they ask 'what if the potato crop fails'.": {
+   "intent": "create",
+   "areas": [
+    "business",
+    "data-research"
+   ],
+   "terms": [
+    "three-statement projection",
+    "debt service coverage ratio",
+    "scenario and sensitivity analysis",
+    "driver-based forecasting",
+    "capacity utilisation",
+    "break-even occupancy",
+    "working capital cycle"
+   ]
+  },
+  "per seat, per usage, or flat? we sell scheduling software to dentists, 85 customers, a few huge clinics pay the same as solo dentists. scared of annoying the old ones. how do i decide instead of guessing": {
+   "intent": "choose",
+   "areas": [
+    "business",
+    "marketing"
+   ],
+   "terms": [
+    "value metric",
+    "willingness-to-pay research",
+    "customer segmentation",
+    "price grandfathering",
+    "tiered pricing",
+    "revenue impact modelling"
+   ],
+   "avoid": [
+    "guessing",
+    "annoying existing customers"
+   ]
+  },
+  "emails open at 41% but hardly anyone clicks. list is 6k, handmade soaps, I write them myself, kind of long and chatty. Don't want to become one of those SALE ENDS TONIGHT brands.": {
+   "intent": "improve",
+   "areas": [
+    "marketing"
+   ],
+   "terms": [
+    "click-to-open rate",
+    "single call to action",
+    "list segmentation",
+    "email content hierarchy",
+    "A/B testing",
+    "brand voice"
+   ],
+   "avoid": [
+    "fake urgency",
+    "SALE ENDS TONIGHT style promotions",
+    "losing the personal chatty voice"
+   ]
+  },
+  "Diwali se pehle meri mithai ki dukan ke liye 15 din ka reels plan chahiye. Sirf phone hai, main camera pe nahi aana chahta, aur ads pe paisa nahi lagana. Halwai kaam karte hue shoot kar sakta hu": {
+   "intent": "create",
+   "areas": [
+    "marketing",
+    "creative"
+   ],
+   "terms": [
+    "short-form video content calendar",
+    "faceless video",
+    "behind-the-scenes process footage",
+    "opening hook",
+    "local organic reach",
+    "batch shooting"
+   ],
+   "avoid": [
+    "appearing on camera",
+    "paid ads",
+    "equipment other than a phone"
+   ]
+  },
+  "agency sent us their report: 2.3M impressions, 'brand lift', cost per result down 38%. Sales didn't move. We pay them 1.5 lakh a month. How do I check whether they're doing anything real, what should I ask for?": {
+   "intent": "review",
+   "areas": [
+    "marketing",
+    "data-research"
+   ],
+   "terms": [
+    "incrementality testing",
+    "vanity metrics",
+    "conversion attribution",
+    "holdout group",
+    "ad account access audit",
+    "customer acquisition cost"
+   ]
+  },
+  "I'm an engineer who now has to find our first 20 customers. How do people work out what to say on the homepage so a stranger gets it in five secs? Point me to a way of thinking about it, not a list of growth hacks.": {
+   "intent": "learn",
+   "areas": [
+    "marketing",
+    "business"
+   ],
+   "terms": [
+    "product positioning",
+    "value proposition",
+    "jobs to be done",
+    "customer discovery interviews",
+    "five-second test",
+    "message-market fit"
+   ],
+   "avoid": [
+    "list of growth hacks"
+   ]
+  },
+  "Teaching fractions to 11 year olds who have decided they hate maths. 40 kids, one blackboard, no projector, 35 minutes. Need four lessons that don't start with pizza.": {
+   "intent": "create",
+   "areas": [
+    "education"
+   ],
+   "terms": [
+    "concrete-representational-abstract progression",
+    "number line model of fractions",
+    "fraction misconceptions",
+    "maths anxiety",
+    "low-floor high-ceiling tasks",
+    "formative assessment"
+   ],
+   "avoid": [
+    "starting with pizza",
+    "projector or digital tools"
+   ]
+  },
+  "52 yrs old, was good in maths in school, forgot everything. want to understand how these chat AIs really work inside, slowly, with pen and paper if possible. 30 min a day. not interested in becoming a programmer": {
+   "intent": "learn",
+   "areas": [
+    "education",
+    "ai-agents"
+   ],
+   "terms": [
+    "large language models",
+    "transformer attention",
+    "neural network by hand",
+    "tokenization and embeddings",
+    "gradient descent",
+    "next-token prediction",
+    "spaced learning path"
+   ],
+   "avoid": [
+    "programming"
+   ]
+  },
+  "want to make a spelling practice thing for my dyslexic son. he gets upset by red crosses and timers. should repeat the words he misses, but not straight away. runs on an old android tablet w/out internet. I can follow a tutorial but that's about it": {
+   "intent": "build",
+   "areas": [
+    "education",
+    "development"
+   ],
+   "terms": [
+    "spaced repetition",
+    "dyslexia-friendly design",
+    "errorless learning",
+    "multisensory spelling practice",
+    "offline-first app",
+    "low-code development"
+   ],
+   "avoid": [
+    "red crosses",
+    "timers",
+    "needing internet",
+    "advanced coding"
+   ],
+   "technologies": [
+    "Android tablet"
+   ]
+  },
+  "My undergrad stats course is 26 slide decks from 2011 and the assignments can now be done by ChatGPT in ten seconds. I have one summer to redo it. Banning AI isn't realistic, and I can't grade 180 oral exams.": {
+   "intent": "modernize",
+   "areas": [
+    "education",
+    "data-research"
+   ],
+   "terms": [
+    "AI-resilient assessment design",
+    "backward course design",
+    "authentic assessment",
+    "statistics education with real data",
+    "sampled oral checks",
+    "rubric-based grading at scale"
+   ],
+   "avoid": [
+    "banning AI",
+    "oral exams for all 180 students"
+   ]
+  },
+  "village school got 18 donated pcs, core2duo, 2gb ram, no internet. want kids to have an encyclopedia, typing practice and some science videos on all of them. i'm the only one who will look after it, visit once a month": {
+   "intent": "setup",
+   "areas": [
+    "education",
+    "development"
+   ],
+   "terms": [
+    "lightweight Linux distribution",
+    "offline Wikipedia with Kiwix",
+    "disk imaging and cloning",
+    "local network content server",
+    "restore on reboot",
+    "low-maintenance deployment"
+   ],
+   "avoid": [
+    "needing internet",
+    "frequent maintenance"
+   ],
+   "technologies": [
+    "Core 2 Duo PCs",
+    "2GB RAM"
+   ]
+  },
+  "my dal always comes out watery on top and thick at the bottom, even after 5 whistles. what am i doing wrong": {
+   "intent": "fix",
+   "areas": [],
+   "terms": [
+    "starch sedimentation",
+    "emulsification by whisking",
+    "pressure cooking time",
+    "water to lentil ratio",
+    "simmering after pressure release",
+    "natural pressure release"
+   ]
+  },
+  "Neighbour's mango tree drops leaves and fruit all over our terrace. We're on good terms and I'd like it to stay that way. How do I bring it up?": {
+   "intent": "fix",
+   "areas": [],
+   "terms": [
+    "neighbour dispute",
+    "nonviolent communication",
+    "interest-based negotiation",
+    "collaborative problem solving",
+    "overhanging branch pruning"
+   ],
+   "avoid": [
+    "damaging the relationship with the neighbour"
+   ]
+  },
+  "Which is better for a 3 day trip with my parents (both 70+, dad has bad knees), Coorg or Pondicherry in January?": {
+   "intent": "choose",
+   "areas": [],
+   "terms": [
+    "senior-friendly travel",
+    "accessible itinerary",
+    "walking and stair load",
+    "travel time and transfers",
+    "seasonal weather"
+   ]
+  },
+  "meri beti 3 saal ki hai, raat ko 11 baje tak soti nahi. dopahar ki neend band kar du kya?": {
+   "intent": "fix",
+   "areas": [
+    "education"
+   ],
+   "terms": [
+    "toddler sleep hygiene",
+    "nap transition",
+    "circadian rhythm",
+    "sleep pressure",
+    "consistent bedtime routine",
+    "screen time before bed"
+   ]
+  },
+  "want to learn to swim at 38, scared of deep water. do i get a coach or start alone in the shallow end": {
+   "intent": "choose",
+   "areas": [
+    "education"
+   ],
+   "terms": [
+    "adult learn-to-swim",
+    "aquaphobia",
+    "water acclimatisation",
+    "graded exposure",
+    "water safety supervision",
+    "floating and breath control"
+   ]
+  },
+  "Building a raised bed on my balcony for tomatoes and coriander. Gets sun only till 11am. How deep should it be, and will the slab take the weight?": {
+   "intent": "build",
+   "areas": [],
+   "terms": [
+    "balcony live load capacity",
+    "saturated soil weight",
+    "container root depth",
+    "partial shade gardening",
+    "drainage and waterproofing",
+    "lightweight potting mix"
+   ]
+  },
+  "Please write a few lines I can say at my best friend's wedding. We met in a hostel queue in 2008. Funny but her in-laws will be there, so nothing about the goa trip": {
+   "intent": "create",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "wedding toast",
+    "speechwriting",
+    "family-friendly humour",
+    "personal anecdote",
+    "comic timing"
+   ],
+   "avoid": [
+    "the Goa trip",
+    "anything awkward in front of in-laws"
+   ]
+  },
+  "is this a reasonable week of eating for someone with borderline sugar? poha mon, idli tue, paratha wed, skip breakfast thu fri, rice every night, fruit after dinner": {
+   "intent": "review",
+   "areas": [],
+   "terms": [
+    "prediabetes diet",
+    "glycaemic load",
+    "meal skipping",
+    "protein and fibre intake",
+    "carbohydrate distribution",
+    "HbA1c"
+   ]
+  },
+  "bringing home a rescue dog on saturday, she's around 4 and scared of men. how should we arrange the house for the first few days? there's me, my husband and a cat": {
+   "intent": "setup",
+   "areas": [],
+   "terms": [
+    "rescue dog decompression period",
+    "safe space setup",
+    "gradual dog-cat introduction",
+    "desensitisation and counterconditioning",
+    "fear of men",
+    "baby gate management"
+   ]
+  },
+  "I have my mother's silk sarees from the 80s, some with small tears at the folds. I'd like to wear them in a way that suits today, without cutting them up.": {
+   "intent": "modernize",
+   "areas": [
+    "design"
+   ],
+   "terms": [
+    "vintage silk conservation",
+    "darning and net backing",
+    "fall and edge reinforcement",
+    "contemporary saree draping",
+    "blouse styling",
+    "fold-line stress"
+   ],
+   "avoid": [
+    "cutting up the sarees"
+   ]
+  },
+  "white marks keep coming back on the bathroom tiles a day after i scrub them. tried vinegar, no luck. don't want to use acid, there's a baby at home": {
+   "intent": "fix",
+   "areas": [],
+   "terms": [
+    "efflorescence",
+    "hard water limescale",
+    "soap scum",
+    "grout sealing",
+    "chelating cleaner",
+    "moisture seepage"
+   ],
+   "avoid": [
+    "acid cleaners",
+    "chemicals unsafe around a baby"
+   ]
+  },
+  "I can run 5k but my knees ache the next day, and I'm always slower in the second half. I'd like to do 10k by April without getting injured.": {
+   "intent": "improve",
+   "areas": [],
+   "terms": [
+    "progressive overload",
+    "patellofemoral pain",
+    "pacing strategy",
+    "easy aerobic base",
+    "strength training for runners",
+    "running cadence"
+   ],
+   "avoid": [
+    "injury"
+   ]
+  }
+ },
+ "helpers": {
+  "our checkout service is fine all day then around 2am every request hangs for like 40 sec and then it recovers on its own. no deploys, cpu is flat, db graphs look boring. Go 1.22 + Postgres. where do i even start looking": [],
+  "My CI takes 47 minutes and people have started merging without waiting for it. Monorepo, 9 TypeScript packages, GitHub Actions. I don't want to pay for bigger runners and I don't want to delete tests.": [],
+  "We have a 14 year old VB.NET WinForms app that 60 warehouse staff use daily. Two of us maintain it. Management wants it in the browser but we cannot stop shipping features for a year while we rewrite. How do teams actually pull this off?": [
+   "development.reliability.safe-database-change"
+  ],
+  "can you look over how i've split my django project? 31 apps, half of them import from each other in circles and i had to put imports inside functions to make it start. want an honest opinion before i add billing": [],
+  "new laptop aaya hai office se, windows 11, but I need to work on a project that only runs on linux with some old node 14 and python 3.8 both. Dual boot allowed nahi hai. kaise set karu ki dono projects ek dusre ko kharab na kare": [
+   "project.mise"
+  ],
+  "People keep saying our app 'feels cheap' but nobody can tell me why. It's a clinic booking app, colours are from our logo, font is Poppins, everything is aligned. What do I change to make it feel trustworthy?": [
+   "design.systems.type-scale",
+   "design.systems.spacing-scale",
+   "design.systems.color-roles"
+  ],
+  "Need a set of 24 little icons for a farming app, used by people who mostly can't read. Should be understood in rural Bihar, so no floppy disks or envelopes. I can use Figma a bit but I can't draw.": [
+   "design.graphic.symbol-comprehension-test",
+   "design.graphic.icon-family"
+  ],
+  "which tool shud i use for making the screens of my app before giving to developer?? i have only a 4gb ram chromebook and zero money. figma hangs after 5-6 screens": [],
+  "I've attached the settings page of our B2B admin panel in my head, let me describe: 5 tabs, 70+ toggles, save button at the bottom that only saves the current tab. Support gets 20 tickets a week about 'lost changes'. Tear it apart please.": [],
+  "recorded a 1 hr interview in a cafe and now the guest sounds like they're inside a bucket, plus the coffee machine goes off every few minutes. can't re-record, they flew home. i only have audacity": [
+   "creative.audio.recording-cleanup"
+  ],
+  "I want to make a 90 second animated film from my grandmother's partition story. Paper cutout look, not that shiny AI look. One person (me), 3 months of weekends, a mid-range PC without a graphics card.": [
+   "creative.animation.limited-animation",
+   "creative.cinematography.storyboarding"
+  ],
+  "Second act of my pilot sags. Readers all say they put it down around page 28, when the sisters reach the hotel. The scenes are good individually. I don't want to add a murder or a chase just to wake people up.": [
+   "creative.writing.midpoint-turn",
+   "creative.writing.scene-goal-and-conflict"
+  ],
+  "How do colourists get that look where the skin stays natural but everything else goes greenish and cold? I shoot on a Sony a6400 and just moved to Resolve free version. I want to understand it, not download a pack of presets.": [
+   "creative.cinematography.color-grading"
+  ],
+  "Narrating my own audiobook in Marathi, 11 hours. Thinking of cloning my voice instead of reading the whole thing. Which ones handle Marathi without an English accent, and can run on my own machine? RTX 3060 12GB. I don't want my voice on someone's server.": [
+   "model.indic-parler-tts"
+  ],
+  "my character slides a tiny bit after landing on moving platforms and sometimes falls through if the platform is going down fast. godot 4. tried making the collision box thicker, made it worse lol": [],
+  "I want to build a two player card game for me and my brother who lives in Canada. Turn based, we might take a day between moves. Browser is fine. I know basic JavaScript and don't want to run a server 24/7.": [],
+  "playtesters finish my roguelike's first 3 floors, die on 4, and never open it again. 60% never start a second run. Enemy damage is not even that high. What should I be tuning or measuring here?": [
+   "gaming.balance.telemetry-questions",
+   "gaming.balance.difficulty-curve"
+  ],
+  "how do games like dwarf fortress make worlds that feel like they have a past? rivers, old wars, ruined towns. i can code (C#) but the maps i generate just look like noise with trees on it": [],
+  "My support bot answers correctly for the first 10 or so messages and then starts forgetting the customer's order number and asks again. Sometimes makes one up. Built on LangGraph, we just pass the whole chat each time.": [
+   "project.langgraph"
+  ],
+  "I run a small law office. I want something that reads incoming case PDFs, pulls out hearing dates and drafts a summary for me to approve. Nothing may leave our office network, bar council rules. We have one decent PC with 64GB RAM.": [
+   "ai-agents.agents.human-approval-gate"
+  ],
+  "Token bill went from $300 to $4,100 in two months, same number of users. The assistant calls 5 or 6 tools per question and stuffs all results back in. Need to cut cost by at least half without answers getting dumber.": [
+   "ai-agents.evaluation.whole-session-cost",
+   "ai-agents.context.effort-and-model-routing"
+  ],
+  "mac mini m4 16gb, want a coding helper running on it that i can use from vs code on flights. no subscription. which size will actually fit and how do i wire it up": [
+   "model.qwen2-5-coder-7b-instruct",
+   "project.mlx-lm",
+   "ai-agents.local.quantization"
+  ],
+  "We're about to let an agent issue refunds up to ₹2,000 without a human. Here's the plan: a system prompt with the policy, a refund tool, and a log. What have we missed? Assume customers will try to trick it.": [
+   "ai-agents.safety.prompt-injection-isolation",
+   "security.practice.object-level-authorization",
+   "development.reliability.idempotency"
+  ],
+  "I get daily price lists from 40 suppliers. Some Excel, some scanned, some literally a WhatsApp photo. Same product has a different name in each one. I want one clean table every morning by 9.": [
+   "project.paddleocr",
+   "data-research.extraction.digitizing-handwritten-records"
+  ],
+  "Our lab's analysis is a 6,000 line SPSS syntax file started in 2009 by someone who has since retired. Reviewers now ask for reproducible code. We need to move to something open and prove the numbers still match.": [
+   "data-research.data-science.cleaning-log"
+  ],
+  "200M rows of GPS pings, need to ask questions like 'which trucks stopped within 500m of this place for over 20 min'. One server, 128GB RAM, two analysts who only know SQL. No cloud. What should we store this in?": [
+   "project.postgis"
+  ],
+  "model shows 96% on my test set but when the hospital tried it on last month's patients it was basically guessing. same machine same type of scans. what did i do wrong": [
+   "data-research.data-science.group-leakage"
+  ],
+  "Someone keeps getting into my shop's Instagram and email even after I changed the password twice. I'm not technical. They posted a crypto thing last night. How do I kick them out for good?": [
+   "security.practice.account-takeover-first-hour"
+  ],
+  "12 person NGO, everyone shares logins on a google sheet (I know). Want to get to something sane in a week. Volunteers come and go every month, budget close to zero, some only have a keypad phone so no app based codes for them.": [
+   "project.bitwarden",
+   "security.practice.least-privilege"
+  ],
+  "bca 2nd year student hu, bug bounty seekhna hai. sab bolte hai tool chalao, but mujhe samajhna hai ki actually andar kya ho raha hai. legal practice kaha karu aur kis order me padhu? paise nahi hai courses ke liye": [
+   "project.juice-shop",
+   "project.wstg"
+  ],
+  "I inherited a public file upload endpoint: checks the extension, saves with the original name under /var/www/uploads, nginx serves that folder directly. PHP 8 also runs on the box. My lead says it's fine because we check the extension. Is it?": [
+   "project.cheatsheetseries"
+  ],
+  "I take voice notes while driving and then never listen to them. I'd like them to become tasks with dates in my Todoist by the time I park. iPhone. Don't want another app I have to open.": [],
+  "15 years of notes in Evernote, around 9k, lots with handwriting photos. want out. should still be readable in 20 yrs, no company holding them hostage again. what's the sane way to move and to what": [
+   "productivity.notes.leave-a-notes-app",
+   "project.obsidian-importer"
+  ],
+  "i have adhd and 3 jobs. every system i've set up dies in about 2 weeks. help me set up something in just google calendar and paper. no notion pls, i will spend a month decorating it": [
+   "productivity.planning.forgiving-task-system"
+  ],
+  "Five of us write a 200 page technical proposal together every quarter. Word's tracked changes turn into soup by the third day and numbering breaks. Two of the five will never learn anything with code in it. What should we move to?": [],
+  "I rent out 30 sewing machines to tailors on a weekly basis. Need to know who owes what, which machine is where, and send a reminder on whatsapp. my nephew can do a little python. Internet at the shop is unreliable so it must work without it, reminders can go later.": [
+   "business.operations.lending-and-stock-tracker"
+  ],
+  "Our month end close takes 11 working days. Three entities, Tally in two, QuickBooks in one, and the consolidation is a spreadsheet only Meera understands. Want it under 5 days without buying an ERP.": [],
+  "Bank wants 3 year projections for my cold storage unit loan. I have electricity bills, occupancy by month and farmer advances, that's it. Never made such a thing. Should hold up when they ask 'what if the potato crop fails'.": [
+   "business.finance.cash-flow-forecast"
+  ],
+  "per seat, per usage, or flat? we sell scheduling software to dentists, 85 customers, a few huge clinics pay the same as solo dentists. scared of annoying the old ones. how do i decide instead of guessing": [
+   "prompt.business.pricing-scenarios"
+  ],
+  "emails open at 41% but hardly anyone clicks. list is 6k, handmade soaps, I write them myself, kind of long and chatty. Don't want to become one of those SALE ENDS TONIGHT brands.": [
+   "marketing.email.clicks-in-a-newsletter"
+  ],
+  "Diwali se pehle meri mithai ki dukan ke liye 15 din ka reels plan chahiye. Sirf phone hai, main camera pe nahi aana chahta, aur ads pe paisa nahi lagana. Halwai kaam karte hue shoot kar sakta hu": [
+   "creative.short-form-video.hook-and-payoff"
+  ],
+  "agency sent us their report: 2.3M impressions, 'brand lift', cost per result down 38%. Sales didn't move. We pay them 1.5 lakh a month. How do I check whether they're doing anything real, what should I ask for?": [
+   "marketing.analytics.ad-incrementality"
+  ],
+  "I'm an engineer who now has to find our first 20 customers. How do people work out what to say on the homepage so a stranger gets it in five secs? Point me to a way of thinking about it, not a list of growth hacks.": [
+   "marketing.launch.positioning-statement",
+   "prompt.business.interview-guide"
+  ],
+  "Teaching fractions to 11 year olds who have decided they hate maths. 40 kids, one blackboard, no projector, 35 minutes. Need four lessons that don't start with pizza.": [
+   "education.planning.hands-on-before-symbols",
+   "education.planning.one-task-many-levels"
+  ],
+  "52 yrs old, was good in maths in school, forgot everything. want to understand how these chat AIs really work inside, slowly, with pen and paper if possible. 30 min a day. not interested in becoming a programmer": [],
+  "want to make a spelling practice thing for my dyslexic son. he gets upset by red crosses and timers. should repeat the words he misses, but not straight away. runs on an old android tablet w/out internet. I can follow a tutorial but that's about it": [
+   "education.learning.retrieval-practice"
+  ],
+  "My undergrad stats course is 26 slide decks from 2011 and the assignments can now be done by ChatGPT in ten seconds. I have one summer to redo it. Banning AI isn't realistic, and I can't grade 180 oral exams.": [
+   "education.planning.backward-design",
+   "education.assessment.assessment-with-ai-around",
+   "education.assessment.clear-rubric"
+  ],
+  "village school got 18 donated pcs, core2duo, 2gb ram, no internet. want kids to have an encyclopedia, typing practice and some science videos on all of them. i'm the only one who will look after it, visit once a month": [
+   "project.kiwix",
+   "education.tools.offline-learning-server"
+  ],
+  "want to learn to swim at 38, scared of deep water. do i get a coach or start alone in the shallow end": [],
+  "Please write a few lines I can say at my best friend's wedding. We met in a hostel queue in 2008. Funny but her in-laws will be there, so nothing about the goa trip": [],
+  "I have my mother's silk sarees from the 80s, some with small tears at the folds. I'd like to wear them in a way that suits today, without cutting them up.": []
+ }
+}

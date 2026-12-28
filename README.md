@@ -35,7 +35,7 @@ PROMPTS
     prompt.gaming.combat-feel-pass
 ```
 
-There are <!--total-->1301<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-27<!--/-->. Every entry shows how far it has been checked.
+There are <!--total-->1450<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-27<!--/-->. Every entry shows how far it has been checked.
 
 ## Quick start
 
@@ -94,7 +94,7 @@ More about [the MCP server](docs/mcp.md).
 tomo harness compose "Improve combat in my Unity game, hits feel weak"
 ```
 
-TOMO picks one method and a few helpers, lists what needs your permission and says how to check the result. It runs nothing itself. In the terminal it picks helpers by matching words, so read the plan before you follow it. A connected assistant chooses them itself, which is more accurate: 26 of 29 were useful in a [small blind test](docs/harness.md#how-good-is-it), against 9 of 18. See [the harness](docs/harness.md).
+TOMO picks one method and a few helpers, lists what needs your permission and says how to check the result. It runs nothing itself. In the terminal it picks helpers by matching words, so read the plan before you follow it. A connected assistant chooses them itself, which is more accurate: 48 of 56 were useful in a [small blind test](docs/harness.md#how-good-is-it). See [the harness](docs/harness.md).
 
 ## Browse
 
@@ -104,8 +104,8 @@ TOMO picks one method and a few helpers, lists what needs your permission and sa
 
 | By type | Entries |
 |---|---:|
-| [Projects](directory/projects/README.md): tools, libraries, frameworks | <!--n-projects-->715<!--/--> |
-| [Techniques](directory/techniques/README.md): creative and development | <!--n-techniques-->157<!--/--> |
+| [Projects](directory/projects/README.md): tools, libraries, frameworks | <!--n-projects-->770<!--/--> |
+| [Techniques](directory/techniques/README.md): creative and development | <!--n-techniques-->251<!--/--> |
 | [Terminology](directory/terminology/README.md): plain words to proper names | <!--n-terminology-->149<!--/--> |
 | [Models](directory/models/README.md) from Hugging Face | <!--n-models-->51<!--/--> |
 | [Datasets](directory/datasets/README.md) | <!--n-datasets-->31<!--/--> |
@@ -118,17 +118,17 @@ TOMO picks one method and a few helpers, lists what needs your permission and sa
 
 | By category | Entries | Start with |
 |---|---:|---|
-| Development | <!--c-development-->330<!--/--> | [Projects](directory/projects/development.md), [techniques](directory/techniques/development.md) |
+| Development | <!--c-development-->340<!--/--> | [Projects](directory/projects/development.md), [techniques](directory/techniques/development.md) |
 | AI and agents | <!--c-ai-agents-->330<!--/--> | [Projects](directory/projects/ai-agents.md), [techniques](directory/techniques/ai-agents.md) |
-| Gaming | <!--c-gaming-->143<!--/--> | [Projects](directory/projects/gaming.md), [techniques](directory/techniques/gaming.md) |
-| Creative | <!--c-creative-->188<!--/--> | [Projects](directory/projects/creative.md), [techniques](directory/techniques/creative.md) |
-| Design | <!--c-design-->87<!--/--> | [Projects](directory/projects/design.md), [techniques](directory/techniques/design.md) |
-| Data and research | <!--c-data-research-->151<!--/--> | [Projects](directory/projects/data-research.md), [techniques](directory/techniques/data-research.md) |
-| Security | <!--c-security-->30<!--/--> | [Projects](directory/projects/security.md), [techniques](directory/techniques/security.md) |
-| Business | <!--c-business-->22<!--/--> | [Projects](directory/projects/business.md), [prompts](directory/prompts/business.md) |
-| Productivity | <!--c-productivity-->10<!--/--> | [Projects](directory/projects/productivity.md), [prompts](directory/prompts/productivity.md) |
-| Marketing | <!--c-marketing-->5<!--/--> | [Techniques](directory/techniques/marketing.md), [prompts](directory/prompts/marketing.md) |
-| Education | <!--c-education-->5<!--/--> | [Techniques](directory/techniques/education.md), [prompts](directory/prompts/education.md) |
+| Gaming | <!--c-gaming-->150<!--/--> | [Projects](directory/projects/gaming.md), [techniques](directory/techniques/gaming.md) |
+| Creative | <!--c-creative-->201<!--/--> | [Projects](directory/projects/creative.md), [techniques](directory/techniques/creative.md) |
+| Design | <!--c-design-->95<!--/--> | [Projects](directory/projects/design.md), [techniques](directory/techniques/design.md) |
+| Data and research | <!--c-data-research-->173<!--/--> | [Projects](directory/projects/data-research.md), [techniques](directory/techniques/data-research.md) |
+| Security | <!--c-security-->46<!--/--> | [Projects](directory/projects/security.md), [techniques](directory/techniques/security.md) |
+| Business | <!--c-business-->43<!--/--> | [Projects](directory/projects/business.md), [prompts](directory/prompts/business.md) |
+| Productivity | <!--c-productivity-->35<!--/--> | [Projects](directory/projects/productivity.md), [prompts](directory/prompts/productivity.md) |
+| Marketing | <!--c-marketing-->18<!--/--> | [Techniques](directory/techniques/marketing.md), [prompts](directory/prompts/marketing.md) |
+| Education | <!--c-education-->19<!--/--> | [Techniques](directory/techniques/education.md), [prompts](directory/prompts/education.md) |
 
 | If you are a | Start here |
 |---|---|
@@ -182,7 +182,7 @@ flowchart LR
 
 Everything comes from one registry, so the pages, the command and the assistants never disagree. Search returns a few short results first and loads full entries only when asked, which keeps the cost in tokens low. See [how to get better results with fewer tokens](docs/tokens.md).
 
-**How good is search?** On 30 everyday questions written before tuning and kept out of it, a useful entry came first 70% of the time and appeared in the first five 77% of the time. The [misses are listed](docs/search.md), and new phrases from you are the best way to fix them.
+**How good is search?** On 30 everyday questions written before tuning and kept out of it, a useful entry came first 60% of the time and appeared in the first five 77% of the time. The [misses are listed](docs/search.md), and new phrases from you are the best way to fix them.
 
 **What TOMO does not do.** It does not retrain or change your AI model. It gives the model short, sourced entries to work with. In [our first test](docs/usefulness.md), a strong model gave better advice without TOMO than with it, so do not expect better answers from it yet. A listing is not an endorsement, and TOMO never installs a listed project for you. Read [the safety model](SECURITY.md).
 

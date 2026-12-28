@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Biology](#biology) · [Chemistry](#chemistry) · [Data management](#data-management) · [Data science](#data-science) · [Datasets](#datasets) · [Document processing](#document-processing) · [Finance](#finance) · [Forecasting](#forecasting) · [Geospatial](#geospatial) · [Knowledge graphs](#knowledge-graphs) · [Machine learning](#machine-learning) · [Medical imaging](#medical-imaging) · [Research discovery](#research-discovery) · [Scientific computing](#scientific-computing) · [Visualization](#visualization) · [Web extraction](#web-extraction)
+[Biology](#biology) · [Causality](#causality) · [Chemistry](#chemistry) · [Dashboards](#dashboards) · [Data cleaning](#data-cleaning) · [Data management](#data-management) · [Data science](#data-science) · [Datasets](#datasets) · [Document extraction](#document-extraction) · [Document processing](#document-processing) · [Finance](#finance) · [Forecasting](#forecasting) · [Geospatial](#geospatial) · [Knowledge graphs](#knowledge-graphs) · [Machine learning](#machine-learning) · [Medical imaging](#medical-imaging) · [Research discovery](#research-discovery) · [Scientific computing](#scientific-computing) · [Statistics](#statistics) · [Visualization](#visualization) · [Web extraction](#web-extraction)
 
 <a id="biology"></a>
 
@@ -23,6 +23,15 @@
 | <a id="project-scanpy"></a>[Scanpy](https://github.com/scverse/scanpy) | Analyzes gene activity in many single cells. Large data needs much memory | Library | BSD-3-Clause | 2026-12 |
 | <a id="project-snakemake"></a>[Snakemake](https://github.com/snakemake/snakemake) | Runs analysis steps from rules in a Python style and repeats only what changed. | Tool | MIT | 2026-12 |
 
+<a id="causality"></a>
+
+## Causality
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-causal-impact"></a>[CausalImpact](https://github.com/google/CausalImpact) | R package that estimates the effect of a change from a time series. Needs control series that the change did not touch | Library | Apache-2.0 | 2026-03 |
+| <a id="project-dowhy"></a>[DoWhy](https://github.com/py-why/dowhy) | Python library that states the assumptions behind cause and effect and tests them. It cannot prove assumptions that the data does not show | Library | MIT | 2026-12 |
+
 <a id="chemistry"></a>
 
 ## Chemistry
@@ -30,6 +39,23 @@
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
 | <a id="project-rdkit"></a>[RDKit](https://github.com/rdkit/rdkit) | Reads, draws and compares molecules in Python. | Library | BSD-3-Clause | 2026-12 |
+
+<a id="dashboards"></a>
+
+## Dashboards
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-metabase"></a>[Metabase](https://github.com/metabase/metabase) | Questions and charts from a database without writing queries. Some features need a paid plan | Tool | other | 2026-12 |
+
+<a id="data-cleaning"></a>
+
+## Data cleaning
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-openrefine"></a>[OpenRefine](https://github.com/OpenRefine/OpenRefine) | Cleans messy tables on your computer and remembers every step. | Tool | BSD-3-Clause | 2026-12 |
+| <a id="project-orange"></a>[Orange](https://github.com/biolab/orange3) | Data analysis by connecting blocks, without code. | Tool | other | 2026-12 |
 
 <a id="data-management"></a>
 
@@ -66,6 +92,15 @@
 | <a id="project-cleanlab"></a>[cleanlab](https://github.com/cleanlab/cleanlab) | Finds label errors in datasets. | Library | Apache-2.0 | 2026-01 |
 | <a id="project-hugging-face-datasets"></a>[Hugging Face Datasets](https://github.com/huggingface/datasets) | Loads and processes datasets from the Hugging Face Hub. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-label-studio"></a>[label-studio](https://github.com/HumanSignal/label-studio) | Labels text, images, audio and video. | Tool | Apache-2.0 | 2026-12 |
+
+<a id="document-extraction"></a>
+
+## Document extraction
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-kraken"></a>[kraken](https://github.com/mittagessen/kraken) | Reads handwriting and historical prints, and can be trained on your pages. Works best on Linux or macOS Needs corrected sample pages for a new hand | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-ocrmypdf"></a>[OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) | Adds searchable text to scanned PDF files. For printed text, not handwriting | Tool | MPL-2.0 | 2026-12 |
 
 <a id="document-processing"></a>
 
@@ -189,6 +224,17 @@
 | <a id="project-numpy"></a>[numpy](https://github.com/numpy/numpy) | Array computing for Python. | Library | other | 2026-12 |
 | <a id="project-scipy"></a>[scipy](https://github.com/scipy/scipy) | Scientific algorithms for Python. | Library | BSD-3-Clause | 2026-12 |
 | <a id="project-sympy"></a>[sympy](https://github.com/sympy/sympy) | Symbolic mathematics in Python. | Library | other | 2026-12 |
+
+<a id="statistics"></a>
+
+## Statistics
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-jamovi"></a>[jamovi](https://github.com/jamovi/jamovi) | Free statistics program with menus and a spreadsheet, based on R. | Tool | other | 2026-12 |
+| <a id="project-jasp"></a>[JASP](https://github.com/jasp-stats/jasp-desktop) | Free statistics program with menus, also for Bayesian methods. | Tool | AGPL-3.0 | 2026-12 |
+| <a id="project-pymc"></a>[PyMC](https://github.com/pymc-devs/pymc) | Bayesian models in Python that show how unsure an answer is. Needs some statistics knowledge | Library | other | 2026-12 |
+| <a id="project-statsmodels"></a>[statsmodels](https://github.com/statsmodels/statsmodels) | Classic statistical models and tests in Python. | Library | BSD-3-Clause | 2026-12 |
 
 <a id="visualization"></a>
 

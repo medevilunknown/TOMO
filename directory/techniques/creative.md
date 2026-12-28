@@ -4,7 +4,7 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Animation](#animation) · [Architecture](#architecture) · [Audio](#audio) · [Cinematography](#cinematography) · [Fashion](#fashion) · [Illustration](#illustration) · [Image generation](#image-generation) · [Product](#product) · [Short form video](#short-form-video) · [VFX](#vfx) · [Video generation](#video-generation)
+[Animation](#animation) · [Architecture](#architecture) · [Audio](#audio) · [Cinematography](#cinematography) · [Fashion](#fashion) · [Illustration](#illustration) · [Image generation](#image-generation) · [Photography](#photography) · [Product](#product) · [Short form video](#short-form-video) · [VFX](#vfx) · [Video generation](#video-generation) · [Writing](#writing)
 
 <a id="animation"></a>
 
@@ -139,6 +139,73 @@ Sources: [audacityteam.org](https://www.audacityteam.org/)
 
 <sub>`creative.audio.dialogue-ducking` · Unverified</sub>
 
+<a id="creative-audio-gain-staging"></a>
+
+### Gain staging
+
+Set a healthy level at every step, from microphone to export, so nothing hisses or clips.
+
+**Problem:** The recording is too quiet, and raising it later also raises the hiss.
+
+**How**
+
+1. Move closer to the microphone before touching any knob.
+2. Raise the preamp until normal peaks sit around -12 dBFS and loud ones never reach 0.
+3. Set all later faders and effects to neutral, then adjust one at a time.
+4. If the preamp runs out of clean gain, add an inline booster or a microphone with a higher output.
+
+**Quality checks**
+
+- Record ten seconds of silence and speech. The silence is clearly quieter at the final level.
+- No meter reaches 0 dBFS.
+
+<sub>`creative.audio.gain-staging` · Unverified</sub>
+
+<a id="creative-audio-recording-cleanup"></a>
+
+### Audio restoration
+
+Remove hum, noise and echo in small steps, in the right order.
+
+**Problem:** A recording that cannot be repeated has hum, noise or room echo.
+
+**How**
+
+1. Work on a copy and keep the original.
+2. Cut the hum first with narrow filters at its base frequency and multiples, often 50 or 60 Hz.
+3. Learn the noise from a silent part and reduce it gently, twice lightly instead of once heavily.
+4. Reduce echo last. Strong settings make a voice sound metallic, so stop early.
+5. Add quiet room tone under the cuts.
+
+**Quality checks**
+
+- Compare with the original at the same loudness. Words are easier to understand, not only quieter.
+- No watery or metallic sound on headphones.
+
+<sub>`creative.audio.recording-cleanup` · Unverified</sub>
+
+<a id="creative-audio-room-treatment"></a>
+
+### Acoustic treatment
+
+Soft, thick material near the voice does more than an expensive microphone.
+
+**Problem:** Small hard rooms colour the voice, and software removes that badly.
+
+**How**
+
+1. Clap and listen for ringing.
+2. Hang thick blankets or clothes behind and beside the speaker, not only thin foam.
+3. Speak a hand's width from the microphone, slightly off its axis.
+4. Turn off fridges, fans and computers, and note to turn them on again.
+
+**Quality checks**
+
+- A clap sounds dry.
+- A test recording needs no echo removal.
+
+<sub>`creative.audio.room-treatment` · Unverified</sub>
+
 <a id="creative-audio-sound-design-layers"></a>
 
 ### Sound design layers
@@ -168,6 +235,28 @@ Works with: [audacity](../projects/creative.md#project-audacity)
 Related to: [Dialogue ducking](creative.md#creative-audio-dialogue-ducking)
 
 <sub>`creative.audio.sound-design-layers` · Unverified</sub>
+
+<a id="creative-audio-voice-processing-chain"></a>
+
+### Voice processing chain
+
+One saved order of effects that makes every voice recording sound alike.
+
+**Problem:** Each recording sounds different, and settings are guessed again every time.
+
+**How**
+
+1. Order the steps: cleanup, high-pass filter, equalizer, compressor, de-esser, limiter.
+2. Set each one on a normal sentence, with small changes.
+3. Measure loudness, change the gain before the limiter to reach the target of the platform or client, then measure loudness and true peak again.
+4. Save the chain as a template and change only the input level next time.
+
+**Quality checks**
+
+- Two recordings from different days play one after the other without a jump.
+- Loudness and true peak match the written target.
+
+<sub>`creative.audio.voice-processing-chain` · Unverified</sub>
 
 <a id="cinematography"></a>
 
@@ -759,6 +848,33 @@ Sources: [darktable.org](https://www.darktable.org/)
 
 <sub>`creative.image-generation.skin-microtexture` · Unverified</sub>
 
+<a id="photography"></a>
+
+## Photography
+
+<a id="creative-photography-phone-photo-series"></a>
+
+### Smartphone photo series
+
+One place, one light and a short list make many pictures that belong together.
+
+**Problem:** Phone pictures look random next to each other.
+
+**How**
+
+1. Choose one window or shaded place and one distance.
+2. List ten pictures of real hands, tools, places and details before you start.
+3. Lock focus and exposure on the subject.
+4. Edit one picture, then copy the same settings to all.
+5. Ask people before you show them.
+
+**Quality checks**
+
+- Nine pictures in a grid look like one set.
+- Everyone who can be recognized agreed.
+
+<sub>`creative.photography.phone-photo-series` · Unverified</sub>
+
 <a id="product"></a>
 
 ## Product
@@ -1203,4 +1319,115 @@ Turn {{project}} into one 5 s shot. Fix wardrobe, key light, hand occupancy and 
 Sources: [ffmpeg.org](https://ffmpeg.org/)
 
 <sub>`creative.video-generation.temporal-consistency` · Unverified</sub>
+
+<a id="writing"></a>
+
+## Writing
+
+<a id="creative-writing-midpoint-turn"></a>
+
+### Midpoint reversal
+
+Something in the middle changes what the story is about, so the second half is not more of the same.
+
+**Problem:** The start and end work, but the middle repeats the same kind of trouble.
+
+**How**
+
+1. State the question that drives the first half.
+2. Let a choice by the main character answer it or make it harder, instead of an outside shock.
+3. Raise the personal price after it.
+4. Check that later scenes could not happen before this turn.
+
+**Quality checks**
+
+- Swapping a scene from before the turn with one after it breaks the story.
+- Test readers can name the moment when things changed.
+
+<sub>`creative.writing.midpoint-turn` · Unverified</sub>
+
+<a id="creative-writing-picture-book-plan"></a>
+
+### Picture book storyboard
+
+Plan words and pictures together, one spread at a time, before drawing.
+
+**Problem:** Text and pictures repeat each other, or the story does not fit the pages.
+
+**How**
+
+1. Count the pages the printer needs, then draw a tiny box for each spread.
+2. Give each spread one event and a reason to turn the page.
+3. Let the picture show what the text leaves out.
+4. Write one reference description for each character and reuse it.
+
+**Quality checks**
+
+- Read the tiny version aloud to a child. The page turns come at the right moments.
+
+<sub>`creative.writing.picture-book-plan` · Unverified</sub>
+
+<a id="creative-writing-scene-goal-and-conflict"></a>
+
+### Scene conflict
+
+Each scene needs someone who wants something now and someone or something in the way.
+
+**Problem:** Characters agree, nothing changes and readers stop.
+
+**How**
+
+1. Write one line for each scene: who wants what, from whom, and why now.
+2. Give the other person an opposite want that is just as reasonable.
+3. End the scene with a changed situation: a gain that costs something, or a loss.
+4. Merge or cut scenes in which nothing changes.
+
+**Quality checks**
+
+- Cover the dialogue. The one-line list alone shows rising trouble.
+- A new reader can say what each lead wanted in the scene.
+
+<sub>`creative.writing.scene-goal-and-conflict` · Unverified</sub>
+
+<a id="creative-writing-story-in-one-sentence"></a>
+
+### Logline
+
+Who wants what, what stands in the way and what is lost if they fail, in one sentence.
+
+**Problem:** The idea takes five minutes to explain, and listeners remember a different part.
+
+**How**
+
+1. Name the person by role and flaw, not by name.
+2. Add the goal, the obstacle and the price of failure.
+3. Cut world details that do not change the choice.
+4. Try three versions with different main conflicts.
+
+**Quality checks**
+
+- Someone who heard it once repeats it correctly a day later.
+
+<sub>`creative.writing.story-in-one-sentence` · Unverified</sub>
+
+<a id="creative-writing-subtext-in-dialogue"></a>
+
+### Subtext
+
+People talk about one thing while they want another.
+
+**Problem:** Characters explain their feelings, and it sounds written.
+
+**How**
+
+1. Write what each person really wants in the margin.
+2. Let them talk about something ordinary in front of them.
+3. Replace the most direct line with an action or a change of subject.
+4. Read it aloud and cut greetings and repeated answers.
+
+**Quality checks**
+
+- A listener guesses the hidden want without being told.
+
+<sub>`creative.writing.subtext-in-dialogue` · Unverified</sub>
 

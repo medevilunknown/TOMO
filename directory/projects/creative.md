@@ -49,10 +49,13 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-ardour"></a>[Ardour](https://github.com/Ardour/ardour) | Records, edits and mixes many audio tracks. The GitHub repository is a mirror. Ready-made downloads cost money | Tool | other | 2026-12 |
 | <a id="project-audacity"></a>[audacity](https://github.com/audacity/audacity) | Audio editor and recorder. | Tool | other | 2026-12 |
 | <a id="project-audiocraft"></a>[audiocraft](https://github.com/facebookresearch/audiocraft) | Research library for audio and music generation. | Library | MIT | 2026-03 |
 | <a id="project-chatterbox"></a>[chatterbox](https://github.com/resemble-ai/chatterbox) | Open text-to-speech model with emotion control. | Model | MIT | 2026-12 |
+| <a id="project-deepfilternet"></a>[DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | Removes background noise from speech on your own computer. Last release in 2023. Listen for artefacts and compare with the original | Tool | other | 2026-11 |
 | <a id="project-faster-whisper"></a>[faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Faster Whisper transcription using CTranslate2. | Library | MIT | 2026-12 |
+| <a id="project-ffmpeg-normalize"></a>[ffmpeg-normalize](https://github.com/slhck/ffmpeg-normalize) | Brings many audio or video files to the same loudness. | Tool | other | 2026-12 |
 | <a id="project-kokoro"></a>[kokoro](https://github.com/hexgrad/kokoro) | Small open text-to-speech model. | Model | Apache-2.0 | 2025-08 |
 | <a id="project-piper1-gpl"></a>[piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) | Fast local neural text to speech. | Tool | GPL-3.0 | 2026-12 |
 | <a id="project-tone-js"></a>[Tone.js](https://github.com/Tonejs/Tone.js) | Framework for interactive music in the browser. | Library | MIT | 2026-12 |

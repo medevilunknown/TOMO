@@ -108,3 +108,240 @@
       - project.echarts
   difficulty: beginner
   verification_status: unverified
+
+- id: data-research.causality.before-and-after-with-season
+  type: technique
+  name: Interrupted time series
+  summary: Compare with the trend and with a similar group that did not change.
+  category: data-research
+  subcategory: causality
+  aliases:
+    - was it our change or the season
+    - did the new routine help
+    - before and after comparison
+    - prove it worked without an experiment
+  problem: A number improved after a change, but other things changed too.
+  how:
+    - Plot the number per week or month, as a rate, for at least one or two years before.
+    - Mark the change and look for a jump or a new slope that the old pattern does not explain.
+    - Compare with the same season in earlier years and with a similar group without the change.
+    - List what else changed at that time.
+    - Say how unsure you are. A few events can move a lot by chance.
+  checks:
+    - The conclusion names the comparison, the other causes and what would change your mind.
+  verification_status: unverified
+
+- id: data-research.causality.difference-in-differences
+  type: technique
+  name: Difference in differences
+  summary: Subtract the change of a group without the measure from the change of the group with it.
+  category: data-research
+  subcategory: causality
+  aliases:
+    - compare two shops one changed
+    - effect without randomizing
+    - policy effect
+  problem: A plain before and after mixes the effect with everything else.
+  how:
+    - Choose a comparison group that moved in parallel before.
+    - Show both lines before the change.
+    - Subtract the two changes.
+    - Repeat with a false date and with a number that should not change.
+  checks:
+    - The false date shows no effect.
+    - The lines ran in parallel before.
+  verification_status: unverified
+
+- id: data-research.causality.control-chart
+  type: technique
+  name: Control chart
+  summary: Shows whether a number really changed or only moves as usual.
+  category: data-research
+  subcategory: causality
+  aliases:
+    - is this change just random
+    - number goes up and down every week
+    - track quality over time
+  problem: People react to every rise and fall.
+  how:
+    - Plot at least 15 to 20 points in time order with their average.
+    - Add limits that come from the usual point-to-point movement.
+    - React to a point outside the limits or a long run on one side.
+    - Mark events on the chart, and do not search for reasons for normal movement.
+  checks:
+    - The rule for a signal was written before looking at new points.
+  verification_status: unverified
+
+- id: data-research.causality.ab-test-plan
+  type: technique
+  name: A/B test design
+  summary: Fix the measure, the size and the end date before you start.
+  category: data-research
+  subcategory: causality
+  aliases:
+    - a/b test
+    - which version is better
+    - is the difference real
+  problem: A test is stopped as soon as one side looks better.
+  how:
+    - Write the one main measure and the smallest change that matters.
+    - Calculate the needed number of people first. With too few, do not test, but interview.
+    - Assign people at random and keep them in their group.
+    - Run whole weeks until the planned end.
+  checks:
+    - The report shows the difference with its range, also when nothing was found.
+  verification_status: unverified
+
+- id: data-research.statistics.choosing-a-test
+  type: technique
+  name: Statistical test selection
+  summary: The question and the kind of data decide, not the name of the test.
+  category: data-research
+  subcategory: statistics
+  aliases:
+    - which statistical test
+    - thesis statistics
+    - p value
+    - is my analysis right
+  problem: Tests are picked from habit, and the assumptions are never checked.
+  how:
+    - Write the question as a comparison, a relation or a prediction.
+    - Note the kind of measure, the number of groups and whether the same people appear twice.
+    - Plot the data before testing.
+    - Report the size of the effect with its range, not only a p-value.
+    - Name how many tests you ran.
+  checks:
+    - Another person reaches the same test from your notes.
+  verification_status: unverified
+
+- id: data-research.statistics.survey-design
+  type: technique
+  name: Survey design
+  summary: Ask about real behaviour, one thing at a time, and try it on five people.
+  category: data-research
+  subcategory: statistics
+  aliases:
+    - make a survey
+    - questionnaire questions
+    - survey results are useless
+  problem: The answers come in, and no decision follows.
+  how:
+    - Write the decision first and delete questions that cannot change it.
+    - Ask about the last time, not about usually or would you.
+    - Avoid two questions in one and leading words.
+    - Watch five people fill it in.
+    - Note who did not answer.
+  checks:
+    - Each question is linked to a decision.
+    - Testers explain each question as you meant it.
+  verification_status: unverified
+
+- id: data-research.statistics.coding-open-answers
+  type: technique
+  name: Thematic coding
+  summary: Read a sample, write clear rules for themes, then let two people check each other.
+  category: data-research
+  subcategory: statistics
+  aliases:
+    - group text answers by topic
+    - analyze interview answers
+    - thousands of comments
+  problem: There are too many free-text answers to read and count.
+  how:
+    - Read 100 to 200 random answers and draft themes with a rule and an example.
+    - Let two people sort the same 50 and discuss the differences.
+    - Remove names and personal details. Then use a model that your privacy rules allow for the rest, with 'none
+      of these' as an option.
+    - Check a random sample of each theme by hand.
+  checks:
+    - Agreement between two people is written down.
+    - The error rate on the hand-checked sample is reported.
+  verification_status: unverified
+
+- id: data-research.data-science.larger-than-memory
+  type: technique
+  name: Out-of-core analytics
+  summary: Read only the needed columns and rows, straight from column files.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - pandas runs out of memory
+    - too much data for my laptop
+    - hundreds of millions of rows
+    - spark is too much
+  problem: A normal data frame does not fit, and a cluster is too much work.
+  how:
+    - Keep the data in Parquet, sorted or split by the column you filter most.
+    - Query the files directly with an engine that works in pieces and can use the disk, such as DuckDB or Polars.
+    - Select columns and filter first, and join last.
+    - Try on one part, then on all, and watch memory and disk.
+  checks:
+    - The full query ends on this computer, and the row counts match the source.
+  verification_status: unverified
+
+- id: data-research.data-science.cleaning-log
+  type: technique
+  name: Reproducible data cleaning
+  summary: Never change the original, and write each correction as a repeatable step.
+  category: data-research
+  subcategory: data-science
+  aliases:
+    - messy spreadsheet
+    - clean my data
+    - duplicate names in a list
+  problem: Values are fixed by hand, and later nobody knows what changed.
+  how:
+    - Keep the original file read-only.
+    - Count rows, empty cells, duplicates and odd values first.
+    - Write each fix as a step that can run again.
+    - Put doubtful rows in a separate list instead of guessing.
+  checks:
+    - Running all steps on the original gives the same result.
+    - Rows in equal rows kept, plus rows set aside, plus rows removed or merged as duplicates.
+  verification_status: unverified
+
+- id: data-research.extraction.digitizing-handwritten-records
+  type: technique
+  name: Handwritten record digitization
+  summary: Let software read, but let checks and people decide about doubtful cells.
+  category: data-research
+  subcategory: extraction
+  aliases:
+    - old handwritten tables to spreadsheet
+    - scan ledgers
+    - digitize old records
+    - historical documents to data
+  problem: Old pages must become a table, and silent guesses would spoil it.
+  how:
+    - Photograph or scan flat, in even light, and keep the originals.
+    - In copies of the image files, straighten the pages and crop them into columns. Never cut or force flat the
+      originals.
+    - Try 20 pages by hand first, so that you can measure errors.
+    - Store the reading, its certainty and a link to the picture for each cell.
+    - Send low certainty, impossible values and wrong column totals to a person.
+    - Type a random sample twice.
+  checks:
+    - The error rate on the sample is known for each column.
+    - No doubtful cell has a value without a flag.
+  verification_status: unverified
+
+- id: data-research.research-discovery.quick-literature-review
+  type: technique
+  name: Rapid literature review
+  summary: Search with written rules, so that others can repeat it.
+  category: data-research
+  subcategory: research-discovery
+  aliases:
+    - find studies about
+    - what does research say
+    - summarize papers
+  problem: A few found papers are taken as the whole picture.
+  how:
+    - Write the question and what counts before searching.
+    - Search two sources and save the exact words and dates.
+    - Screen titles, then full texts, and note why you excluded one.
+    - Record method, size and weakness, not only the result.
+    - Look also for studies that found nothing.
+  checks:
+    - Another person repeats the search and finds about the same list.
+  verification_status: unverified
