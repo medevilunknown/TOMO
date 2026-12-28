@@ -4,7 +4,7 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Causality](#causality) · [Data science](#data-science) · [Extraction](#extraction) · [Research discovery](#research-discovery) · [Statistics](#statistics) · [Visualization](#visualization)
+[Causality](#causality) · [Data science](#data-science) · [Extraction](#extraction) · [Reproducibility](#reproducibility) · [Research discovery](#research-discovery) · [Statistics](#statistics) · [Visualization](#visualization)
 
 <a id="causality"></a>
 
@@ -234,6 +234,56 @@ Works with: [trafilatura](../projects/data-research.md#project-trafilatura), [sc
 Sources: [RFC 9309, robots.txt](https://www.rfc-editor.org/rfc/rfc9309.html)
 
 <sub>`data-research.extraction.permitted-web-extraction` · Unverified</sub>
+
+<a id="reproducibility"></a>
+
+## Reproducibility
+
+<a id="data-research-reproducibility-porting-an-analysis"></a>
+
+### Porting an old analysis
+
+Move one step at a time and prove each result against the old one.
+
+**Problem:** An old script holds years of results, and nobody dares to replace it.
+
+**How**
+
+1. Freeze the old script, its data and its output with the version of the program.
+2. Split it into steps, and save the table after each step.
+3. Rewrite one step and compare: rows, missing values, labels, sums and results within a tolerance chosen before.
+4. Check known differences: missing values, weights, rounding, sort order, reference groups, types of sums of squares, percentile methods and random numbers.
+5. Explain every difference in a list. The old script may be the wrong one.
+
+**Quality checks**
+
+- All steps match within the written tolerance, or the list says why not.
+- A second person runs the new version on another computer and gets the same tables.
+
+<sub>`data-research.reproducibility.porting-an-analysis` · Unverified</sub>
+
+<a id="data-research-reproducibility-reproducible-analysis"></a>
+
+### Reproducible analysis
+
+One command goes from raw data to every number in the paper.
+
+**Problem:** Nobody else can repeat the numbers, not even the author a year later.
+
+**How**
+
+1. Keep raw data unchanged and separate from results.
+2. Put all steps in scripts with one starting point, and set the random seed.
+3. Record exact package versions in a lock file.
+4. Create tables and figures from code, never by copying.
+5. Say how others get the data. Do not publish personal data, also not in saved outputs or old versions of the files, and remember that data without names can still identify people.
+
+**Quality checks**
+
+- On a clean computer one command rebuilds the tables and figures.
+- The numbers in the text match the created files.
+
+<sub>`data-research.reproducibility.reproducible-analysis` · Unverified</sub>
 
 <a id="research-discovery"></a>
 

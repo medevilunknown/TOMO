@@ -47,7 +47,7 @@ project.entt | entt | Header-only entity component system for C++. | entt ecs
 project.excelize | Excelize | Reads and writes Excel files in Go. | excel in go, read and write excel file
 project.faster-whisper | faster-whisper | Faster Whisper transcription using CTranslate2. | speech recognition, quick transcription
 project.fastled | FastLED | Controls colored LED strips from Arduino and similar boards. | led strip, neopixel, addressable leds
-project.fastnoiselite | FastNoiseLite | Portable noise functions for terrain and textures. | terrain noise, perlin noise
+project.fastnoiselite | FastNoiseLite | Portable noise functions for terrain and textures. | procedural world generation, c# noise library, terrain noise, perlin noise
 project.filament | filament | Physically based renderer for mobile and desktop. | pbr renderer mobile
 project.flash-list | flash-list | Fast list component for React Native. | react native list lag, flatlist slow
 project.flecs | flecs | Entity component system for C and C++. | ecs c++
@@ -63,6 +63,7 @@ project.graphiti | graphiti | Builds temporal knowledge graphs for agent memory.
 project.gsap | GSAP | Timeline animation for the web with scroll plugins. | scroll animation, animate website, animated landing page
 project.guardrails | Guardrails | Adds programmable guardrails to model conversations. | stop chatbot off topic
 project.gymnasium | Gymnasium | Standard worlds and interface for reinforcement learning. | reinforcement learning, reinforcement learning environment
+project.haven | haven | Reads and writes SPSS, Stata and SAS files in R with their labels. | open sav file in r, read spss data, spss to r
 project.hugging-face-datasets | Hugging Face Datasets | Loads and processes datasets from the Hugging Face Hub. | load dataset python
 project.hypothesis | hypothesis | Property-based testing that searches for failing inputs. | find edge cases, generate test cases
 project.i18next | i18next | Shows an app in several languages, with plurals and formats. | app in several languages, translate my app, multi language website
@@ -127,6 +128,7 @@ project.pydantic | Pydantic | Checks and converts data in Python with type hints
 project.pydicom | pydicom | Reads and changes DICOM scan files in Python. | read dicom, dicom in python, remove patient data from dicom
 project.pymc | PyMC | Bayesian models in Python that show how unsure an answer is. | bayesian model, uncertainty of an estimate
 project.pyod | PyOD | Finds unusual values in tables and time series with many methods. | anomaly detection, find outliers, detect strange sensor values
+project.pyreadstat | pyreadstat | Reads and writes SPSS, Stata and SAS files in Python with their labels. | open sav file in python, read spss data, spss to python
 project.pystac-client | PySTAC Client | Searches open satellite catalogs by place and date. | find satellite images, search sentinel images, stac api
 project.radix-primitives | primitives | Unstyled accessible React components. | accessible dialog, headless ui
 project.ragas | ragas | Metrics and test generation for retrieval-augmented applications. | evaluate rag
@@ -147,6 +149,7 @@ project.react-three-fiber | React Three Fiber | React renderer for Three.js. | 3
 project.readability | readability | The reader-view extractor used by Firefox. | reader mode
 project.recastnavigation | recastnavigation | Navigation mesh generation and pathfinding. | enemy pathfinding, navmesh
 project.recharts | recharts | Chart components for React. | react chart
+project.renv | renv | Records the exact R packages of a project and restores them elsewhere. | r package versions, reproducible r project, lock file for r
 project.retrofit | Retrofit | Turns a web API into typed calls for Android and Java. | android api requests, kotlin networking
 project.rive-runtime | Rive runtime | Low-level C++ runtime for Rive interactive graphics. | rive animation
 project.riverpod | riverpod | Reactive state and data caching for Flutter. | flutter state management

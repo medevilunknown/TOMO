@@ -4,7 +4,7 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Agents](#agents) · [Context](#context) · [Evaluation](#evaluation) · [Hugging face](#hugging-face) · [Local](#local) · [Retrieval](#retrieval) · [Safety](#safety)
+[Agents](#agents) · [Context](#context) · [Documents](#documents) · [Evaluation](#evaluation) · [Hugging face](#hugging-face) · [Local](#local) · [Memory](#memory) · [Retrieval](#retrieval) · [Safety](#safety)
 
 <a id="agents"></a>
 
@@ -576,6 +576,34 @@ Sources: [Manage costs](https://code.claude.com/docs/en/costs)
 
 <sub>`ai-agents.context.tool-output-filtering` · Source verified · checked 2026-12-27</sub>
 
+<a id="documents"></a>
+
+## Documents
+
+<a id="ai-agents-documents-private-document-extraction"></a>
+
+### Private document extraction
+
+Read documents on your own computers, show the source of every value and let a person confirm.
+
+**Problem:** Confidential papers must be read and summarized without any outside service.
+
+**How**
+
+1. Before any real paper is opened, install everything, block the outgoing network of that computer and test the block with a made-up paper.
+2. Turn files into text locally, and mark scanned pages that were hard to read.
+3. Find dates and names with rules first, and use a local model for the rest.
+4. Store page and exact sentence with each value.
+5. Show value and page side by side, and save only after approval.
+6. Compare with 50 papers done by hand, and count missed dates separately.
+
+**Quality checks**
+
+- With cable, WiFi and mobile network off a paper goes through, and with the network on the firewall log shows that nothing left the computer.
+- The number of missed dates is known, and a person still checks every legal deadline, also those that must be calculated.
+
+<sub>`ai-agents.documents.private-document-extraction` · Unverified</sub>
+
 <a id="evaluation"></a>
 
 ## Evaluation
@@ -801,6 +829,55 @@ Works with: [llama.cpp](../projects/ai-agents.md#project-llama-cpp), [Ollama](..
 Related to: [Token budgeting](ai-agents.md#ai-agents-context-token-budgeting)
 
 <sub>`ai-agents.local.quantization` · Unverified</sub>
+
+<a id="memory"></a>
+
+## Memory
+
+<a id="ai-agents-memory-history-summary"></a>
+
+### Conversation summary memory
+
+Keep the latest messages word for word and turn older ones into a short record.
+
+**Problem:** The full history is sent each time, so answers become slower, dearer and worse.
+
+**How**
+
+1. Keep the last few turns complete.
+2. Summarize older ones into decisions, open points and facts, at a fixed size.
+3. Keep numbers, names and promises in separate fields, because summaries change them.
+4. Store the complete chat for looking things up, tell users, limit who can read it and delete it after a set time.
+5. Test with long real chats before and after.
+
+**Quality checks**
+
+- Questions about early messages are answered as well as before, with fewer tokens.
+
+<sub>`ai-agents.memory.history-summary` · Unverified</sub>
+
+<a id="ai-agents-memory-structured-conversation-state"></a>
+
+### Structured conversation state
+
+Keep important facts in fields outside the chat history and show them on every turn.
+
+**Problem:** In longer chats the assistant loses a fact or invents one.
+
+**How**
+
+1. List the few facts the task needs, such as order number and wish.
+2. Save each one in a typed field when the user says it, with the exact words it came from.
+3. Check in the real system that it exists and belongs to this signed-in user before showing or changing anything.
+4. Put the fields near the end of each prompt, and shorten old messages separately.
+5. When a field is empty, ask. Never let the model guess it.
+
+**Quality checks**
+
+- In a test chat of 40 messages, the fact from message two is still used correctly.
+- With the fact missing, the assistant asks instead of inventing.
+
+<sub>`ai-agents.memory.structured-conversation-state` · Unverified</sub>
 
 <a id="retrieval"></a>
 

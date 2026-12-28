@@ -170,6 +170,12 @@ class Everywhere(HomeCase):
         r = subprocess.run([sys.executable, "tomo.py", "compose", "my game hits feel weak"], cwd=self.tmp / "copy", capture_output=True, text=True, encoding="utf8", env={k: v for k, v in self.env.items() if k != "PYTHONPATH"})
         self.assertIn("Done only when", r.stdout, r.stderr)
 
+    def test_an_entry_that_promises_the_wish_is_not_rejected(self):
+        entry = {"name": "Calm practice", "summary": "Short practice.", "type": "technique", "aliases": ["practice without a timer"]}
+        facts = {"avoid": ["timer"], "offline": False, "free": False, "technologies": []}
+        self.assertIsNone(harness.unfit(entry, facts))
+        self.assertIn("timer", harness.unfit(dict(entry, summary="Practice against a timer."), facts))
+
     def test_harness_code_cannot_act(self):
         tree = ast.parse((ROOT / "src" / "tomo" / "harness.py").read_text(encoding="utf8"))
         used = {n.name for x in ast.walk(tree) if isinstance(x, ast.Import) for n in x.names} | {x.module for x in ast.walk(tree) if isinstance(x, ast.ImportFrom)}

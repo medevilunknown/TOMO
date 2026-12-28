@@ -108,6 +108,7 @@
 | <a id="project-chroma"></a>[chroma](https://github.com/chroma-core/chroma) | Embedding database for prototypes and applications. | Tool | Apache-2.0 | 2026-12 |
 | <a id="project-drizzle-orm"></a>[drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | TypeScript ORM with SQL-like queries. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-duckdb"></a>[duckdb](https://github.com/duckdb/duckdb) | In-process analytical database that queries files such as Parquet and CSV. | Tool | MIT | 2026-12 |
+| <a id="project-pgbadger"></a>[pgBadger](https://github.com/darold/pgbadger) | Turns PostgreSQL logs into a report of slow queries, locks and waits by hour. The database must log the needed events first | Tool | PostgreSQL | 2026-12 |
 | <a id="project-pgvector"></a>[pgvector](https://github.com/pgvector/pgvector) | Vector similarity search inside PostgreSQL. | Library | other | 2026-12 |
 | <a id="project-postgres"></a>[PostgreSQL](https://github.com/postgres/postgres) | Mirror of the PostgreSQL database source. | Tool | other | 2026-12 |
 | <a id="project-prisma-orm"></a>[Prisma ORM](https://github.com/prisma/orm) | Type-safe database toolkit for Node.js. | Library | Apache-2.0 | 2026-12 |
@@ -428,13 +429,16 @@
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
 | <a id="project-hypothesis"></a>[hypothesis](https://github.com/HypothesisWorks/hypothesis) | Property-based testing that searches for failing inputs. | Library | other | 2026-12 |
+| <a id="project-import-linter"></a>[Import Linter](https://github.com/import-linter/import-linter) | Checks rules about which Python modules may import each other. It finds forbidden imports. You decide the structure | Tool | BSD-2-Clause | 2026-12 |
 | <a id="project-k6"></a>[k6](https://github.com/grafana/k6) | Load testing scripted in JavaScript. | Tool | AGPL-3.0 | 2026-12 |
 | <a id="project-msw"></a>[msw](https://github.com/mswjs/msw) | Mocks network requests in browsers and Node.js. | Library | MIT | 2026-12 |
+| <a id="project-nx"></a>[Nx](https://github.com/nrwl/nx) | Runs builds and tests only for the packages a change affects. Brings its own settings and plugins to learn | Tool | MIT | 2026-12 |
 | <a id="project-playwright"></a>[Playwright](https://github.com/microsoft/playwright) | Browser testing and automation for Chromium, Firefox and WebKit. | Framework | Apache-2.0 | 2026-12 |
 | <a id="project-puppeteer"></a>[puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for controlling Chrome and Firefox. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-pytest"></a>[pytest](https://github.com/pytest-dev/pytest) | Python testing framework with fixtures and plugins. | Framework | MIT | 2026-12 |
 | <a id="project-react-testing-library"></a>[react-testing-library](https://github.com/testing-library/react-testing-library) | Tests React components through what users see. | Library | MIT | 2026-08 |
 | <a id="project-stryker-js"></a>[stryker-js](https://github.com/stryker-mutator/stryker-js) | Mutation testing for JavaScript, which shows whether tests catch faults. | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-turborepo"></a>[Turborepo](https://github.com/vercel/turborepo) | Runs tasks in a JavaScript monorepo once and reuses earlier results. Wrong input settings can reuse an old result | Tool | MIT | 2026-12 |
 | <a id="project-vitest"></a>[vitest](https://github.com/vitest-dev/vitest) | Test runner that shares configuration with Vite. | Framework | MIT | 2026-12 |
 
 <a id="translation"></a>

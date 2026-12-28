@@ -335,3 +335,75 @@
   repo: syncthing/syncthing
   limitations:
     - Sync is not a backup. A deleted file is deleted everywhere
+
+- id: project.onlyoffice-docs
+  type: tool
+  name: ONLYOFFICE Docs
+  summary: Several people edit Word, Excel and PowerPoint files together in the browser.
+  category: productivity
+  subcategory: documents
+  aliases:
+    - collaborative authoring
+    - edit word files together
+    - google docs self hosted
+  repo: ONLYOFFICE/DocumentServer
+  limitations:
+    - Needs a server and a file platform around it
+    - Test your own long file first
+
+- id: project.collabora-online
+  type: tool
+  name: Collabora Online
+  summary: LibreOffice in the browser for several writers at once, on your own server.
+  category: productivity
+  subcategory: documents
+  aliases:
+    - collaborative authoring
+    - edit office files together
+    - self hosted office
+  repo: CollaboraOnline/online
+  limitations:
+    - Needs a server and a file platform around it
+
+- id: project.transformer-explainer
+  type: repository
+  name: Transformer Explainer
+  summary: Shows in the browser how a small language model chooses the next word.
+  category: education
+  subcategory: ai-literacy
+  aliases:
+    - see how a language model works
+    - transformer attention
+    - next-token prediction
+    - llm visualization
+  repo: poloclub/transformer-explainer
+  limitations:
+    - Shows a small, older model
+
+- id: project.llm-viz
+  type: repository
+  name: LLM Visualization
+  summary: A 3D walk through every calculation of a small language model.
+  category: education
+  subcategory: ai-literacy
+  aliases:
+    - inside a language model
+    - large language models explained
+    - llm in 3d
+  repo: bbycroft/llm-viz
+  limitations:
+    - Assumes some comfort with tables of numbers
+
+- id: project.neural-network-playground
+  type: repository
+  name: Neural Network Playground
+  summary: Train a tiny neural network in the browser by moving switches.
+  category: education
+  subcategory: ai-literacy
+  aliases:
+    - neural network without coding
+    - see gradient descent
+    - how training works
+  repo: tensorflow/playground
+  limitations:
+    - Shows small networks, not language models

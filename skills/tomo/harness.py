@@ -68,6 +68,8 @@ AVOID = re.compile(r"\b(?:without(?: using)?|avoid(?:ing)?|(?:do not|don'?t|dont
                    r"((?:(?!because\b|since\b|but\b|and\b|so\b|please\b|as\b|if\b|when\b|which\b)[\w.#+/'-]+\s*){1,5})", re.I)
 NOT_AVOIDED = re.compile(r"^(?:idea|clue|weight|one|matter|longer|problem|worries|luck|sense|way|know|sure|experience|time|it|this|that|to|any idea)\b", re.I)
 
+PROMISED_ABSENT = re.compile(r"\b(?:without|no|not|never|instead of)\b[^.,;:]*", re.I)
+
 
 def understand(request, technologies=(), meaning=None):
     """Intent, area, technologies and limits.
@@ -106,7 +108,8 @@ def _families(names):
 
 def unfit(r, facts, installed=()):
     """Why an entry does not suit this request, or None. Silence means unknown, not proven to fit."""
-    words = set(tokens(" ".join([r["name"], r["summary"], r.get("language") or "", r.get("repo") or ""] + list(r.get("aliases") or []))))
+    about = [r["name"], r["summary"], r.get("language") or "", r.get("repo") or ""] + list(r.get("aliases") or [])
+    words = set(tokens(" ".join(PROMISED_ABSENT.sub(" ", a) for a in about)))  # "Practice without a timer" suits someone who wants no timer.
     for phrase in facts["avoid"]:
         want = set(tokens(phrase))
         if want and want <= words:

@@ -537,3 +537,16 @@
   repo: OctoPrint/OctoPrint
   limitations:
     - Do not open it to the internet. Never leave a printer alone without fire protection
+
+- id: project.quant-ux
+  type: tool
+  name: Quant-UX
+  summary: Draw app screens in the browser, link them and test them with people.
+  category: design
+  subcategory: prototyping
+  aliases:
+    - free prototyping tool
+    - browser-based prototyping
+    - wireframing tool
+    - test a prototype with users
+  repo: KlausSchaefers/quant-ux

@@ -1280,3 +1280,53 @@
     - Nine pictures in a grid look like one set.
     - Everyone who can be recognized agreed.
   verification_status: unverified
+
+- id: creative.audio.own-voice-clone
+  type: technique
+  name: Cloning your own voice
+  summary: Test one minute with real listeners before you trust it with hours.
+  category: creative
+  subcategory: audio
+  aliases:
+    - clone my voice
+    - voice cloning on my computer
+    - speaker cloning
+    - narrate with my own voice clone
+    - zero-shot voice cloning
+  problem: Someone wants to save recording time, but the voice may sound foreign, flat or wrong.
+  how:
+    - Before you start, read whether your shop accepts synthetic voices, because some refuse them. Always tell listeners.
+    - Use only your own voice, or one with written consent. Keep the samples and the voice model private, because
+      others could use them to imitate you.
+    - Check that the model was trained on your language, and read the license of the model as well as the code.
+    - Record clean samples in that language, in the tone you need.
+    - Create one hard minute with names, numbers and feelings, and let native speakers judge it against a real recording.
+    - Generate short parts, listen to all and record wrong ones yourself.
+  checks:
+    - Native speakers accept the hard minute without hearing an accent.
+    - Someone compared every chapter with the text.
+  verification_status: unverified
+
+- id: creative.audio.audiobook-production
+  type: technique
+  name: Audiobook production
+  summary: Record in short sessions with one fixed setup, then check every chapter against the text.
+  category: creative
+  subcategory: audio
+  aliases:
+    - record an audiobook
+    - narrate a long book
+    - read my book aloud
+    - long narration
+  problem: A long recording changes its sound from day to day and tires the voice.
+  how:
+    - Read the rules of the shop for loudness, silence and file type first.
+    - Record one test chapter and approve sound, speed and pronunciation.
+    - Keep a list of names and how they are said.
+    - Record at most two hours a day at the same place and distance, and begin with yesterday's last lines.
+    - Mark mistakes while reading and repeat the sentence.
+    - Edit, then listen once with the text.
+  checks:
+    - The first and the last chapter sound alike.
+    - The files pass the check of the shop.
+  verification_status: unverified

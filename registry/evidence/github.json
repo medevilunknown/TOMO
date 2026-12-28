@@ -1,7 +1,7 @@
 {
  "1jehuang/jcode": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -10,7 +10,7 @@
  },
  "567-labs/instructor": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "MIT",
@@ -19,7 +19,7 @@
  },
  "AUTOMATIC1111/stable-diffusion-webui": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-03-02",
   "license": "AGPL-3.0",
@@ -28,7 +28,7 @@
  },
  "ActivityWatch/activitywatch": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MPL-2.0",
@@ -37,7 +37,7 @@
  },
  "Aider-AI/aider": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-05-22",
   "license": "Apache-2.0",
@@ -46,7 +46,7 @@
  },
  "Alamofire/Alamofire": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Swift",
   "last_push": "2026-12-06",
   "license": "MIT",
@@ -55,16 +55,16 @@
  },
  "AlexsJones/llmfit": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "AlexsJones/llmfit",
-  "release": "v1.1.27"
+  "release": "v1.1.28"
  },
  "AppFlowy-IO/AppFlowy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Dart",
   "last_push": "2026-12-23",
   "license": "AGPL-3.0",
@@ -73,15 +73,15 @@
  },
  "Ardour/ardour": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "Ardour/ardour"
  },
  "ArduPilot/ardupilot": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "GPL-3.0",
@@ -90,16 +90,16 @@
  },
  "Arize-ai/phoenix": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "Arize-ai/phoenix",
   "release": "arize-phoenix-v23.3.0"
  },
  "AtsushiSakai/PythonRobotics": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-21",
   "license": "other",
@@ -107,16 +107,25 @@
  },
  "Auburn/FastNoiseLite": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-10-17",
   "license": "MIT",
   "name": "Auburn/FastNoiseLite",
   "release": "v1.1.1"
  },
+ "Azgaar/Fantasy-Map-Generator": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "TypeScript",
+  "last_push": "2026-12-27",
+  "license": "other",
+  "name": "Azgaar/Fantasy-Map-Generator",
+  "release": "v1.164.0"
+ },
  "BabylonJS/Babylon.js": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -125,7 +134,7 @@
  },
  "BehaviorTree/BehaviorTree.CPP": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -134,16 +143,16 @@
  },
  "BerriAI/litellm": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "BerriAI/litellm",
   "release": "v1.115.1"
  },
  "BinomialLLC/basis_universal": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -152,7 +161,7 @@
  },
  "Bndrwe/bob": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -161,16 +170,16 @@
  },
  "Breakthrough/PySceneDetect": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-23",
+  "last_push": "2026-12-28",
   "license": "BSD-3-Clause",
   "name": "Breakthrough/PySceneDetect",
   "release": "v0.7.4"
  },
  "BurntSushi/ripgrep": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-23",
   "license": "Unlicense",
@@ -179,7 +188,7 @@
  },
  "CadQuery/cadquery": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-21",
   "license": "other",
@@ -188,7 +197,7 @@
  },
  "CesiumGS/cesium": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -197,7 +206,7 @@
  },
  "ChromeDevTools/chrome-devtools-mcp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "BSD-3-Clause",
@@ -206,33 +215,42 @@
  },
  "Coding-Solo/godot-mcp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-04-16",
   "license": "MIT",
   "name": "Coding-Solo/godot-mcp"
  },
+ "CollaboraOnline/online": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "Shell",
+  "last_push": "2026-12-18",
+  "license": "other",
+  "name": "CollaboraOnline/online",
+  "release": "25.04.7-mobile"
+ },
  "Comfy-Org/ComfyUI": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "GPL-3.0",
   "name": "Comfy-Org/ComfyUI",
   "release": "v0.50.0"
  },
  "CoplayDev/unity-mcp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C#",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "CoplayDev/unity-mcp",
   "release": "v10.4.0"
  },
  "D4Vinci/Scrapling": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "BSD-3-Clause",
@@ -241,7 +259,7 @@
  },
  "DLR-RM/stable-baselines3": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-11",
   "license": "MIT",
@@ -250,7 +268,7 @@
  },
  "DavidHDev/react-bits": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-26",
   "license": "other",
@@ -258,7 +276,7 @@
  },
  "DeusData/codebase-memory-mcp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -267,7 +285,7 @@
  },
  "EL4CTEO/blender-skills": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -276,7 +294,7 @@
  },
  "EL4CTEO/rust-blender-mcp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -285,7 +303,7 @@
  },
  "EleutherAI/lm-evaluation-harness": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-21",
   "license": "MIT",
@@ -294,7 +312,7 @@
  },
  "EsotericSoftware/spine-runtimes": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-24",
   "license": "other",
@@ -302,42 +320,42 @@
  },
  "FFmpeg/FFmpeg": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "FFmpeg/FFmpeg"
  },
  "Farama-Foundation/Gymnasium": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "Farama-Foundation/Gymnasium",
   "release": "v1.4.0"
  },
  "FastLED/FastLED": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "FastLED/FastLED",
   "release": "3.10.10"
  },
  "Fission-AI/OpenSpec": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "Fission-AI/OpenSpec",
   "release": "v2.4.2"
  },
  "FlowiseAI/Flowise": {
   "archived": true,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-08-13",
   "license": "other",
@@ -346,16 +364,16 @@
  },
  "FreeCAD/FreeCAD": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "LGPL-2.1",
   "name": "FreeCAD/FreeCAD",
   "release": "26.3"
  },
  "GLips/Figma-Context-MCP": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-20",
   "license": "MIT",
@@ -364,7 +382,7 @@
  },
  "Gallopsled/pwntools": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-11",
   "license": "other",
@@ -373,7 +391,7 @@
  },
  "GoogleChrome/lighthouse": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -382,7 +400,7 @@
  },
  "GoogleChrome/web-vitals": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-11-12",
   "license": "Apache-2.0",
@@ -390,16 +408,16 @@
  },
  "Graphify-Labs/graphify": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "Graphify-Labs/graphify",
-  "release": "v0.9.135"
+  "release": "v0.9.136"
  },
  "GraphiteEditor/Graphite": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -407,7 +425,7 @@
  },
  "HKUDS/DeepCode": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -416,7 +434,7 @@
  },
  "HKUDS/Game-Anything": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -425,7 +443,7 @@
  },
  "HKUDS/LightRAG": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -434,7 +452,7 @@
  },
  "HKUDS/OpenHarness": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-23",
   "license": "MIT",
@@ -443,7 +461,7 @@
  },
  "HKUDS/TokenWise": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -452,16 +470,16 @@
  },
  "HKUDS/nanobot": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "HKUDS/nanobot",
   "release": "v0.5.1"
  },
  "Helicone/helicone": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-20",
   "license": "Apache-2.0",
@@ -470,61 +488,61 @@
  },
  "HumanSignal/label-studio": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "HumanSignal/label-studio",
   "release": "1.23.2"
  },
  "HypothesisWorks/hypothesis": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "HypothesisWorks/hypothesis",
   "release": "v6.178.0"
  },
  "IvanMurzak/Unity-MCP": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C#",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "IvanMurzak/Unity-MCP",
-  "release": "2.2.1"
+  "release": "2.3.0"
  },
  "JabRef/jabref": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "JabRef/jabref",
   "release": "v6.0"
  },
  "JetBrains/compose-multiplatform": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Kotlin",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "JetBrains/compose-multiplatform",
   "release": "v1.13.0"
  },
  "JuliaLang/julia": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Julia",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "JuliaLang/julia",
   "release": "v1.13.5"
  },
  "JuliusBrussee/caveman": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -533,15 +551,15 @@
  },
  "KDE/kdenlive": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "GPL-3.0",
   "name": "KDE/kdenlive"
  },
  "KDE/krita": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "GPL-3.0",
@@ -549,7 +567,7 @@
  },
  "KhronosGroup/glTF": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "HTML",
   "last_push": "2026-12-22",
   "license": "other",
@@ -558,16 +576,16 @@
  },
  "KiCad/kicad-source-mirror": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "GPL-3.0",
   "name": "KiCad/kicad-source-mirror",
   "release": "10.0.9"
  },
  "KilledByAPixel/LittleJS": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -576,16 +594,24 @@
  },
  "Kilo-Org/kilocode": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "Kilo-Org/kilocode",
   "release": "v7.11.3"
  },
+ "KlausSchaefers/quant-ux": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "Vue",
+  "last_push": "2026-11-03",
+  "license": "GPL-3.0",
+  "name": "KlausSchaefers/quant-ux"
+ },
  "Klipper3d/klipper": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-27",
   "license": "GPL-3.0",
@@ -593,7 +619,7 @@
  },
  "Kozea/WeasyPrint": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "BSD-3-Clause",
@@ -602,7 +628,7 @@
  },
  "LMCache/LMCache": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -611,7 +637,7 @@
  },
  "Leaflet/Leaflet": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "BSD-2-Clause",
@@ -620,7 +646,7 @@
  },
  "LibreOffice/core": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "GPL-3.0",
@@ -628,7 +654,7 @@
  },
  "LibreTranslate/LibreTranslate": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "AGPL-3.0",
@@ -637,15 +663,15 @@
  },
  "Lightricks/LTX-Video": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-11-02",
+  "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "Lightricks/LTX-Video"
  },
  "LostRuins/koboldcpp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "AGPL-3.0",
@@ -654,14 +680,14 @@
  },
  "LottieFiles/motion-design-skill": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "last_push": "2026-11-23",
   "license": "MIT",
   "name": "LottieFiles/motion-design-skill"
  },
  "MIC-DKFZ/nnUNet": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -670,16 +696,25 @@
  },
  "ManimCommunity/manim": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "ManimCommunity/manim",
   "release": "v0.22.1"
  },
+ "Mindwerks/worldengine": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "Python",
+  "last_push": "2026-12-24",
+  "license": "MIT",
+  "name": "Mindwerks/worldengine",
+  "release": "v0.22.0"
+ },
  "MinishLab/semble": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-20",
   "license": "MIT",
@@ -688,7 +723,7 @@
  },
  "MirrorNetworking/Mirror": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C#",
   "last_push": "2026-11-18",
   "license": "MIT",
@@ -697,7 +732,7 @@
  },
  "MonoGame/MonoGame": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C#",
   "last_push": "2026-12-24",
   "license": "other",
@@ -706,16 +741,16 @@
  },
  "MoonshotAI/kimi-code": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "MoonshotAI/kimi-code",
   "release": "kimi-code-desktop@1.8.1"
  },
  "MouseLand/cellpose": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "BSD-3-Clause",
@@ -724,7 +759,7 @@
  },
  "Myndex/SAPC-APCA": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "CSS",
   "last_push": "2026-07-25",
   "license": "other",
@@ -732,7 +767,7 @@
  },
  "NVIDIA-NeMo/Guardrails": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "other",
@@ -741,7 +776,7 @@
  },
  "NVIDIA/garak": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "Apache-2.0",
@@ -750,7 +785,7 @@
  },
  "NVIDIA/kvpress": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-09",
   "license": "Apache-2.0",
@@ -759,15 +794,15 @@
  },
  "NVlabs/nanolize": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "NVlabs/nanolize"
  },
  "NationalSecurityAgency/ghidra": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -776,7 +811,7 @@
  },
  "Nixtla/statsforecast": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -785,25 +820,25 @@
  },
  "NomicFoundation/hardhat": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "other",
   "name": "NomicFoundation/hardhat",
   "release": "hardhat@3.25.0"
  },
  "NousResearch/hermes-agent": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "NousResearch/hermes-agent",
-  "release": "v1.1.1"
+  "release": "v1.1.2"
  },
  "OHF-Voice/piper1-gpl": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-26",
   "license": "GPL-3.0",
@@ -812,16 +847,25 @@
  },
  "OHIF/Viewers": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "MIT",
   "name": "OHIF/Viewers",
   "release": "v3.14.0"
  },
+ "ONLYOFFICE/DocumentServer": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "Shell",
+  "last_push": "2026-11-13",
+  "license": "AGPL-3.0",
+  "name": "ONLYOFFICE/DocumentServer",
+  "release": "v10.0.0"
+ },
  "OSGeo/gdal": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-26",
   "license": "other",
@@ -830,7 +874,7 @@
  },
  "OWASP/ASVS": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "HTML",
   "last_push": "2026-12-08",
   "license": "CC-BY-SA-4.0",
@@ -839,7 +883,7 @@
  },
  "OWASP/CheatSheetSeries": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "CC-BY-SA-4.0",
@@ -847,7 +891,7 @@
  },
  "OWASP/wstg": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "CC-BY-SA-4.0",
@@ -856,7 +900,7 @@
  },
  "OctoPrint/OctoPrint": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-16",
   "license": "AGPL-3.0",
@@ -865,16 +909,16 @@
  },
  "OpenHands/OpenHands": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "OpenHands/OpenHands",
   "release": "v1.60.0"
  },
  "OpenRefine/OpenRefine": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
   "last_push": "2026-12-26",
   "license": "BSD-3-Clause",
@@ -883,7 +927,7 @@
  },
  "OpenZeppelin/openzeppelin-contracts": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Solidity",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -892,7 +936,7 @@
  },
  "Orama-Interactive/Pixelorama": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "GDScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -901,34 +945,34 @@
  },
  "OrcaSlicer/OrcaSlicer": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "AGPL-3.0",
   "name": "OrcaSlicer/OrcaSlicer",
   "release": "v2.5.5"
  },
  "OrchestratorInc/agent-orchestrator": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "OrchestratorInc/agent-orchestrator",
   "release": "v0.16.2"
  },
  "OthmanAdi/planning-with-files": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "OthmanAdi/planning-with-files",
-  "release": "v3.36.3"
+  "release": "v3.37.0"
  },
  "PX4/PX4-Autopilot": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "BSD-3-Clause",
@@ -937,7 +981,7 @@
  },
  "PaddlePaddle/PaddleOCR": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-03",
   "license": "Apache-2.0",
@@ -946,7 +990,7 @@
  },
  "PostHog/posthog": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "other",
@@ -955,16 +999,16 @@
  },
  "PrefectHQ/fastmcp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "PrefectHQ/fastmcp",
   "release": "v4.2.11"
  },
  "Project-MONAI/MONAI": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-20",
   "license": "Apache-2.0",
@@ -973,7 +1017,7 @@
  },
  "Project-OSRM/osrm-backend": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-25",
   "license": "BSD-2-Clause",
@@ -982,16 +1026,16 @@
  },
  "Q00/ouroboros": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "Q00/ouroboros",
-  "release": "v0.65.10"
+  "release": "v0.65.11"
  },
  "QoderAI/better-harness": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-11-11",
   "license": "MIT",
@@ -1000,16 +1044,16 @@
  },
  "QwenLM/qwen-code": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "QwenLM/qwen-code",
   "release": "sdk-typescript-v0.1.62"
  },
  "QwinkleTee/fastsh": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -1018,16 +1062,25 @@
  },
  "Rikorose/DeepFilterNet": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-06",
   "license": "other",
   "name": "Rikorose/DeepFilterNet",
   "release": "v0.5.6"
  },
+ "Roche/pyreadstat": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "C",
+  "last_push": "2026-12-21",
+  "license": "other",
+  "name": "Roche/pyreadstat",
+  "release": "v1.3.9"
+ },
  "SWE-agent/SWE-agent": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-21",
   "license": "MIT",
@@ -1036,7 +1089,7 @@
  },
  "SWE-agent/mini-swe-agent": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-21",
   "license": "MIT",
@@ -1045,7 +1098,7 @@
  },
  "SWE-bench/SWE-bench": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-09-18",
   "license": "MIT",
@@ -1053,7 +1106,7 @@
  },
  "SYSTRAN/faster-whisper": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-21",
   "license": "MIT",
@@ -1062,7 +1115,7 @@
  },
  "SafeAILab/EAGLE": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-02-20",
   "license": "other",
@@ -1070,7 +1123,7 @@
  },
  "SanderMertens/flecs": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-26",
   "license": "other",
@@ -1079,7 +1132,7 @@
  },
  "Shopify/flash-list": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-10-01",
   "license": "MIT",
@@ -1088,7 +1141,7 @@
  },
  "SimpleITK/SimpleITK": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -1097,7 +1150,7 @@
  },
  "Slicer/Slicer": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-25",
   "license": "other",
@@ -1105,16 +1158,16 @@
  },
  "Stirling-Tools/Stirling-PDF": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "Stirling-Tools/Stirling-PDF",
   "release": "v3.6.3"
  },
  "TabbyML/tabby": {
   "archived": true,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-06-30",
   "license": "other",
@@ -1123,16 +1176,16 @@
  },
  "TanStack/query": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "TanStack/query",
-  "release": "release-2026-12-27-0749"
+  "release": "release-2026-12-27-2030"
  },
  "TanStack/table": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -1141,16 +1194,16 @@
  },
  "TanStack/virtual": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-23",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "TanStack/virtual",
   "release": "@tanstack/vue-virtual@3.14.4"
  },
  "Tencent-Hunyuan/Hunyuan3D-2": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2025-10-28",
   "license": "other",
@@ -1158,7 +1211,7 @@
  },
  "Tencent-Hunyuan/HunyuanVideo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-10-08",
   "license": "other",
@@ -1166,7 +1219,7 @@
  },
  "TiElixir/blender-anything": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -1174,7 +1227,7 @@
  },
  "TokisanGames/Terrain3D": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -1183,7 +1236,7 @@
  },
  "Tonejs/Tone.js": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -1192,25 +1245,25 @@
  },
  "TryGhost/Ghost": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "TryGhost/Ghost",
   "release": "v6.85.2"
  },
  "UKGovernmentBEIS/inspect_ai": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "UKGovernmentBEIS/inspect_ai",
   "release": "0.3.298"
  },
  "Unity-Technologies/com.unity.netcode.gameobjects": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C#",
   "last_push": "2026-12-24",
   "license": "other",
@@ -1219,7 +1272,7 @@
  },
  "Unity-Technologies/ml-agents": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C#",
   "last_push": "2026-12-14",
   "license": "other",
@@ -1228,7 +1281,7 @@
  },
  "ValveSoftware/GameNetworkingSockets": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-05",
   "license": "BSD-3-Clause",
@@ -1237,7 +1290,7 @@
  },
  "Vincentwei1021/video-shotcraft": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -1246,7 +1299,7 @@
  },
  "Wan-Video/Wan2.2": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-09-21",
   "license": "Apache-2.0",
@@ -1254,16 +1307,16 @@
  },
  "WeblateOrg/weblate": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "GPL-3.0",
   "name": "WeblateOrg/weblate",
   "release": "weblate-2026.12.2"
  },
  "WyattBlue/auto-editor": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Nim",
   "last_push": "2026-12-27",
   "license": "Unlicense",
@@ -1272,16 +1325,16 @@
  },
  "Yeachan-Heo/oh-my-claudecode": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "Yeachan-Heo/oh-my-claudecode",
   "release": "v5.30.0"
  },
  "Zulko/moviepy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-08-26",
   "license": "MIT",
@@ -1290,7 +1343,7 @@
  },
  "Zylann/godot_voxel": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -1299,7 +1352,7 @@
  },
  "aaif-goose/goose": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -1308,16 +1361,16 @@
  },
  "abhigyanpatwari/GitNexus": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "abhigyanpatwari/GitNexus",
   "release": "v1.6.12"
  },
  "activepieces/activepieces": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -1326,7 +1379,7 @@
  },
  "actualbudget/actual": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -1335,7 +1388,7 @@
  },
  "adbar/trafilatura": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "Apache-2.0",
@@ -1344,7 +1397,7 @@
  },
  "adobe/react-spectrum": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -1353,7 +1406,7 @@
  },
  "affaan-m/ECC": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -1362,7 +1415,7 @@
  },
  "agentclientprotocol/agent-client-protocol": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-26",
   "license": "Apache-2.0",
@@ -1371,7 +1424,7 @@
  },
  "agentskills/agentskills": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-04",
   "license": "Apache-2.0",
@@ -1379,16 +1432,16 @@
  },
  "agones-dev/agones": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-23",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "agones-dev/agones",
   "release": "v1.63.0"
  },
  "ahujasid/mcp-for-blender": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-21",
   "license": "GPL-3.0",
@@ -1396,7 +1449,7 @@
  },
  "ai-boost/awesome-harness-engineering": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "other",
@@ -1404,7 +1457,7 @@
  },
  "airbnb/lottie-web": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2025-09-01",
   "license": "MIT",
@@ -1412,23 +1465,23 @@
  },
  "alexpate/awesome-design-systems": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "last_push": "2026-11-13",
   "license": "Unlicense",
   "name": "alexpate/awesome-design-systems"
  },
  "algorithmicsuperintelligence/openevolve": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "algorithmicsuperintelligence/openevolve",
   "release": "v0.4.2"
  },
  "alicevision/Meshroom": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "other",
@@ -1437,7 +1490,7 @@
  },
  "alphagov/govuk-frontend": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -1446,7 +1499,7 @@
  },
  "amannn/next-intl": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -1455,7 +1508,7 @@
  },
  "amazon-science/chronos-forecasting": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "Apache-2.0",
@@ -1464,7 +1517,7 @@
  },
  "angular/angular": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-24",
   "license": "MIT",
@@ -1473,7 +1526,7 @@
  },
  "ankitects/anki": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-24",
   "license": "other",
@@ -1482,25 +1535,25 @@
  },
  "anomalyco/opencode": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "anomalyco/opencode",
   "release": "v2.6.7"
  },
  "ant-design/ant-design": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "ant-design/ant-design",
   "release": "6.7.5"
  },
  "anthropics/claude-agent-sdk-python": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "MIT",
@@ -1509,16 +1562,16 @@
  },
  "anthropics/claude-code": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "unknown",
   "name": "anthropics/claude-code",
   "release": "v2.1.358"
  },
  "anthropics/claude-cookbooks": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Jupyter Notebook",
   "last_push": "2026-12-22",
   "license": "MIT",
@@ -1526,7 +1579,7 @@
  },
  "anthropics/skills": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "unknown",
@@ -1534,7 +1587,7 @@
  },
  "apache/echarts": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -1543,24 +1596,24 @@
  },
  "apache/kafka": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "apache/kafka"
  },
  "appwrite/appwrite": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "BSD-3-Clause",
   "name": "appwrite/appwrite",
   "release": "2.8.2"
  },
  "aquasecurity/trivy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -1569,16 +1622,16 @@
  },
  "arduino/arduino-cli": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "GPL-3.0",
   "name": "arduino/arduino-cli",
   "release": "v1.6.1"
  },
  "arduino/arduino-ide": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-24",
   "license": "AGPL-3.0",
@@ -1587,7 +1640,7 @@
  },
  "argilla-io/argilla": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-21",
   "license": "Apache-2.0",
@@ -1596,7 +1649,7 @@
  },
  "argotorg/solidity": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-23",
   "license": "GPL-3.0",
@@ -1605,7 +1658,7 @@
  },
  "aseprite/aseprite": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-23",
   "license": "unknown",
@@ -1614,7 +1667,7 @@
  },
  "asg017/sqlite-vec": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-05-18",
   "license": "Apache-2.0",
@@ -1623,7 +1676,7 @@
  },
  "asottile/pyupgrade": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "MIT",
@@ -1631,7 +1684,7 @@
  },
  "assafelovic/gpt-researcher": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -1640,16 +1693,16 @@
  },
  "ast-grep/ast-grep": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "ast-grep/ast-grep",
   "release": "0.51.4"
  },
  "astral-sh/ruff": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -1658,7 +1711,7 @@
  },
  "astral-sh/uv": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -1667,7 +1720,7 @@
  },
  "audacity/audacity": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "other",
@@ -1676,7 +1729,7 @@
  },
  "aurelio-labs/semantic-router": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -1685,7 +1738,7 @@
  },
  "awslabs/mcp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -1694,7 +1747,7 @@
  },
  "axllent/mailpit": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -1703,7 +1756,7 @@
  },
  "axolotl-ai-cloud/axolotl": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -1712,7 +1765,7 @@
  },
  "baldurk/renderdoc": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-18",
   "license": "MIT",
@@ -1721,16 +1774,24 @@
  },
  "baserow/baserow": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-24",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "baserow/baserow",
   "release": "3.0.2"
  },
+ "bbycroft/llm-viz": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "TypeScript",
+  "last_push": "2026-08-10",
+  "license": "MIT",
+  "name": "bbycroft/llm-viz"
+ },
  "benfred/py-spy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-21",
   "license": "MIT",
@@ -1739,7 +1800,7 @@
  },
  "better-auth/better-auth": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -1748,25 +1809,25 @@
  },
  "bevyengine/bevy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "bevyengine/bevy",
   "release": "v0.20.1"
  },
  "binwiederhier/ntfy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "binwiederhier/ntfy",
   "release": "v2.39.0"
  },
  "biolab/orange3": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-17",
   "license": "other",
@@ -1775,7 +1836,7 @@
  },
  "biomejs/biome": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -1784,7 +1845,7 @@
  },
  "biopython/biopython": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "other",
@@ -1792,7 +1853,7 @@
  },
  "bitwarden/clients": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -1801,7 +1862,7 @@
  },
  "bkaradzic/bgfx": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-25",
   "license": "BSD-2-Clause",
@@ -1809,7 +1870,7 @@
  },
  "black-forest-labs/flux": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2025-07-31",
   "license": "Apache-2.0",
@@ -1817,7 +1878,7 @@
  },
  "blender/blender": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "other",
@@ -1825,23 +1886,31 @@
  },
  "bmad-code-org/BMAD-METHOD": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "bmad-code-org/BMAD-METHOD",
   "release": "v7.3.0"
  },
+ "boardgameio/boardgame.io": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "TypeScript",
+  "last_push": "2026-10-30",
+  "license": "MIT",
+  "name": "boardgameio/boardgame.io"
+ },
  "bradtraversy/design-resources-for-developers": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "last_push": "2026-11-26",
   "license": "MIT",
   "name": "bradtraversy/design-resources-for-developers"
  },
  "browser-use/browser-use": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -1850,7 +1919,7 @@
  },
  "browserbase/stagehand": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-24",
   "license": "MIT",
@@ -1859,7 +1928,7 @@
  },
  "build123d/build123d": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -1868,7 +1937,7 @@
  },
  "bulletphysics/bullet3": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-10-09",
   "license": "other",
@@ -1877,7 +1946,7 @@
  },
  "bytebase/dbhub": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -1886,16 +1955,16 @@
  },
  "bytedance/deer-flow": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "bytedance/deer-flow",
   "release": "v2.2.0"
  },
  "cBournhonesque/lightyear": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -1904,7 +1973,7 @@
  },
  "calcom/cal.diy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -1913,16 +1982,16 @@
  },
  "can1357/oh-my-pi": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "can1357/oh-my-pi",
   "release": "v19.8.15"
  },
  "carbon-design-system/carbon": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -1931,16 +2000,16 @@
  },
  "ccusage/ccusage": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "ccusage/ccusage",
   "release": "v20.1.4"
  },
  "celery/celery": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "other",
@@ -1949,7 +2018,7 @@
  },
  "centrifugal/centrifugo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -1958,16 +2027,16 @@
  },
  "chakra-ui/chakra-ui": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "chakra-ui/chakra-ui",
   "release": "@chakra-ui/panda-preset@3.38.0"
  },
  "changesets/changesets": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -1976,16 +2045,16 @@
  },
  "charmbracelet/crush": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "charmbracelet/crush",
   "release": "v1.2.1"
  },
  "china-qijizhifeng/agentic-harness-engineering": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-10-30",
   "license": "MIT",
@@ -1993,7 +2062,7 @@
  },
  "chroma-core/chroma": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -2002,7 +2071,7 @@
  },
  "cleanlab/cleanlab": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-01-13",
   "license": "Apache-2.0",
@@ -2011,7 +2080,7 @@
  },
  "cline/cline": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -2020,7 +2089,7 @@
  },
  "cloudflare/mcp-server-cloudflare": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-21",
   "license": "Apache-2.0",
@@ -2029,16 +2098,16 @@
  },
  "code-yeongyu/oh-my-openagent": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "code-yeongyu/oh-my-openagent",
-  "release": "v5.1.197"
+  "release": "v5.1.200"
  },
  "codecrafters-io/build-your-own-x": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Markdown",
   "last_push": "2026-12-22",
   "license": "unknown",
@@ -2046,7 +2115,7 @@
  },
  "coderamp-labs/gitingest": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -2055,7 +2124,7 @@
  },
  "codesiddhant/3d-animator-lite": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-26",
   "license": "other",
@@ -2064,7 +2133,7 @@
  },
  "codewhale-hq/Codewhale": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -2073,7 +2142,7 @@
  },
  "coil-kt/coil": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Kotlin",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -2082,16 +2151,16 @@
  },
  "colbymchenry/codegraph": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "colbymchenry/codegraph",
   "release": "v1.6.7"
  },
  "colinhacks/zod": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -2100,7 +2169,7 @@
  },
  "colyseus/colyseus": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -2109,7 +2178,7 @@
  },
  "confident-ai/deepeval": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -2118,16 +2187,16 @@
  },
  "continuedev/continue": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-24",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "continuedev/continue",
   "release": "v2.0.0-vscode"
  },
  "coollabsio/coolify": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "PHP",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -2136,16 +2205,16 @@
  },
  "crewAIInc/crewAI": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "crewAIInc/crewAI",
-  "release": "1.15.55"
+  "release": "1.15.56"
  },
  "crystaldba/postgres-mcp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -2154,7 +2223,7 @@
  },
  "crytic/slither": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "AGPL-3.0",
@@ -2163,7 +2232,7 @@
  },
  "cytoscape/cytoscape.js": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-09",
   "license": "MIT",
@@ -2172,7 +2241,7 @@
  },
  "d2lang/d2": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-27",
   "license": "MPL-2.0",
@@ -2181,7 +2250,7 @@
  },
  "d3/d3": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Shell",
   "last_push": "2026-12-12",
   "license": "ISC",
@@ -2190,7 +2259,7 @@
  },
  "dagster-io/dagster": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -2199,7 +2268,7 @@
  },
  "dair-ai/Prompt-Engineering-Guide": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "MDX",
   "last_push": "2026-03-11",
   "license": "MIT",
@@ -2207,7 +2276,7 @@
  },
  "danielgatis/rembg": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -2216,16 +2285,25 @@
  },
  "darkroomengineering/lenis": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-23",
   "license": "MIT",
   "name": "darkroomengineering/lenis",
   "release": "v1.3.32"
  },
+ "darold/pgbadger": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "Perl",
+  "last_push": "2026-12-27",
+  "license": "PostgreSQL",
+  "name": "darold/pgbadger",
+  "release": "v14.0"
+ },
  "datalab-to/marker": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -2234,7 +2312,7 @@
  },
  "daytonaio/daytona": {
   "archived": true,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "last_push": "2026-07-24",
   "license": "unknown",
   "name": "daytonaio/daytona",
@@ -2242,7 +2320,7 @@
  },
  "dbt-labs/dbt": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -2251,7 +2329,7 @@
  },
  "decaporg/decap-cms": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -2260,7 +2338,7 @@
  },
  "deepnight/ldtk": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Haxe",
   "last_push": "2026-11-24",
   "license": "MIT",
@@ -2269,7 +2347,7 @@
  },
  "deepseek-ai/deepseek-harness": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -2277,7 +2355,7 @@
  },
  "deepset-ai/haystack": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -2286,7 +2364,7 @@
  },
  "defold/defold": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "other",
@@ -2295,7 +2373,7 @@
  },
  "dequelabs/axe-core": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "HTML",
   "last_push": "2026-12-24",
   "license": "MPL-2.0",
@@ -2304,7 +2382,7 @@
  },
  "diegomura/react-pdf": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-24",
   "license": "MIT",
@@ -2313,7 +2391,7 @@
  },
  "dimforge/rapier": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-11-01",
   "license": "Apache-2.0",
@@ -2321,7 +2399,7 @@
  },
  "django/django": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "BSD-3-Clause",
@@ -2329,7 +2407,7 @@
  },
  "dmlc/xgboost": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -2338,7 +2416,7 @@
  },
  "docker/compose": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -2347,7 +2425,7 @@
  },
  "docling-project/docling": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -2356,7 +2434,7 @@
  },
  "docusealco/docuseal": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Ruby",
   "last_push": "2026-12-21",
   "license": "AGPL-3.0",
@@ -2365,7 +2443,7 @@
  },
  "dolanmiu/docx": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-24",
   "license": "MIT",
@@ -2374,7 +2452,7 @@
  },
  "donmccurdy/glTF-Transform": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-18",
   "license": "MIT",
@@ -2382,7 +2460,7 @@
  },
  "donnemartin/system-design-primer": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-09-15",
   "license": "other",
@@ -2390,7 +2468,7 @@
  },
  "dottxt-ai/outlines": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-01",
   "license": "Apache-2.0",
@@ -2399,7 +2477,7 @@
  },
  "drizzle-team/drizzle-orm": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -2408,7 +2486,7 @@
  },
  "duckdb/duckdb": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-24",
   "license": "MIT",
@@ -2417,7 +2495,7 @@
  },
  "e2b-dev/E2B": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "Apache-2.0",
@@ -2426,16 +2504,16 @@
  },
  "earendil-works/pi": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "earendil-works/pi",
   "release": "v1.12.0"
  },
  "eclipse-mosquitto/mosquitto": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-10",
   "license": "other",
@@ -2443,7 +2521,7 @@
  },
  "effekseer/Effekseer": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-10-30",
   "license": "MIT",
@@ -2452,7 +2530,7 @@
  },
  "electron/electron": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -2461,7 +2539,7 @@
  },
  "emilkowalski/skills": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Markdown",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -2469,7 +2547,7 @@
  },
  "erincatto/box2d": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -2478,16 +2556,16 @@
  },
  "esphome/esphome": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "esphome/esphome",
   "release": "2026.12.2"
  },
  "espocrm/espocrm": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "PHP",
   "last_push": "2026-12-27",
   "license": "AGPL-3.0",
@@ -2496,16 +2574,16 @@
  },
  "espressif/arduino-esp32": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "LGPL-2.1",
   "name": "espressif/arduino-esp32",
   "release": "4.0.0"
  },
  "evilmartians/oklch-picker": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-04",
   "license": "other",
@@ -2513,7 +2591,7 @@
  },
  "exa-labs/exa-mcp-server": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-19",
   "license": "MIT",
@@ -2521,16 +2599,16 @@
  },
  "excaliburjs/Excalibur": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "BSD-2-Clause",
   "name": "excaliburjs/Excalibur",
   "release": "v1.0.1"
  },
  "excalidraw/excalidraw": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -2539,7 +2617,7 @@
  },
  "exo-explore/exo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-06",
   "license": "Apache-2.0",
@@ -2548,16 +2626,16 @@
  },
  "expo/expo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "expo/expo",
   "release": "expo-template-tabs@59.0.8"
  },
  "expressjs/express": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-01",
   "license": "MIT",
@@ -2566,7 +2644,7 @@
  },
  "f/prompts.chat": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "MDX",
   "last_push": "2026-12-24",
   "license": "other",
@@ -2574,7 +2652,7 @@
  },
  "facebookresearch/audiocraft": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Jupyter Notebook",
   "last_push": "2026-03-03",
   "license": "MIT",
@@ -2582,7 +2660,7 @@
  },
  "facebookresearch/demucs": {
   "archived": true,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2024-04-24",
   "license": "MIT",
@@ -2590,16 +2668,16 @@
  },
  "fastapi/fastapi": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "fastapi/fastapi",
-  "release": "0.169.0"
+  "release": "0.169.1"
  },
  "fastify/fastify": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -2608,7 +2686,7 @@
  },
  "fastlane/fastlane": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Ruby",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -2617,7 +2695,7 @@
  },
  "felangel/bloc": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Dart",
   "last_push": "2026-12-24",
   "license": "MIT",
@@ -2626,16 +2704,16 @@
  },
  "firecrawl/firecrawl": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "AGPL-3.0",
   "name": "firecrawl/firecrawl",
   "release": "v2.11.0"
  },
  "firecrawl/firecrawl-mcp-server": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -2644,7 +2722,7 @@
  },
  "firefly-iii/firefly-iii": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "PHP",
   "last_push": "2026-12-27",
   "license": "AGPL-3.0",
@@ -2653,7 +2731,7 @@
  },
  "fivetran/great_expectations": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -2662,7 +2740,7 @@
  },
  "flame-engine/flame": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Dart",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -2671,7 +2749,7 @@
  },
  "flutter/flutter": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Dart",
   "last_push": "2026-12-25",
   "license": "BSD-3-Clause",
@@ -2680,7 +2758,7 @@
  },
  "formbricks/formbricks": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -2689,7 +2767,7 @@
  },
  "formkit/auto-animate": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-11-24",
   "license": "MIT",
@@ -2698,16 +2776,16 @@
  },
  "foundry-rs/foundry": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "foundry-rs/foundry",
   "release": "v1.11.0"
  },
  "frappe/erpnext": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "GPL-3.0",
@@ -2716,7 +2794,7 @@
  },
  "gastownhall/beads": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -2725,7 +2803,7 @@
  },
  "gastownhall/gastown": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-18",
   "license": "MIT",
@@ -2734,7 +2812,7 @@
  },
  "gazebosim/gz-sim": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -2743,7 +2821,7 @@
  },
  "gchq/CyberChef": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -2752,16 +2830,16 @@
  },
  "generalaction/emdash": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "generalaction/emdash",
   "release": "v1.2.28"
  },
  "geopandas/geopandas": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "BSD-3-Clause",
@@ -2770,7 +2848,7 @@
  },
  "gepa-ai/gepa": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Jupyter Notebook",
   "last_push": "2026-12-14",
   "license": "MIT",
@@ -2779,16 +2857,16 @@
  },
  "getagentseal/codeburn": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "getagentseal/codeburn",
-  "release": "desktop-v0.9.29"
+  "release": "desktop-v0.10.1"
  },
  "getlago/lago": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-26",
   "license": "AGPL-3.0",
@@ -2797,52 +2875,52 @@
  },
  "getsentry/sentry": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "getsentry/sentry",
   "release": "26.12.2"
  },
  "getsentry/toolkit": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "getsentry/toolkit",
   "release": "wizard@10.0.0"
  },
  "getzep/graphiti": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "getzep/graphiti",
-  "release": "v1.0.1"
+  "release": "mcp-v2.0.0"
  },
  "gfx-rs/wgpu": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "gfx-rs/wgpu",
   "release": "v31.0.1"
  },
  "ggml-org/llama.cpp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "ggml-org/llama.cpp",
   "release": "v1.2.0"
  },
  "ggml-org/whisper.cpp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-11",
   "license": "MIT",
@@ -2851,7 +2929,7 @@
  },
  "gin-gonic/gin": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -2860,7 +2938,7 @@
  },
  "github/codeql": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "CodeQL",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -2868,7 +2946,7 @@
  },
  "github/copilot-cli": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "other",
@@ -2877,7 +2955,7 @@
  },
  "github/github-mcp-server": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-24",
   "license": "MIT",
@@ -2886,7 +2964,7 @@
  },
  "github/spec-kit": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "MIT",
@@ -2895,7 +2973,7 @@
  },
  "gitleaks/gitleaks": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-09",
   "license": "MIT",
@@ -2904,7 +2982,7 @@
  },
  "gka/chroma.js": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -2913,7 +2991,7 @@
  },
  "go-vikunja/vikunja": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-27",
   "license": "AGPL-3.0",
@@ -2922,7 +3000,7 @@
  },
  "goabstract/Awesome-Design-Tools": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2024-07-28",
   "license": "MIT",
@@ -2930,7 +3008,7 @@
  },
  "godotengine/godot": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -2939,7 +3017,7 @@
  },
  "google-deepmind/mujoco": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -2948,16 +3026,16 @@
  },
  "google-gemini/gemini-cli": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-24",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "google-gemini/gemini-cli",
   "release": "v0.74.1"
  },
  "google-research/harness2": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-02",
   "license": "Apache-2.0",
@@ -2965,7 +3043,7 @@
  },
  "google-research/timesfm": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-17",
   "license": "Apache-2.0",
@@ -2974,7 +3052,7 @@
  },
  "google/CausalImpact": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "R",
   "last_push": "2026-03-31",
   "license": "Apache-2.0",
@@ -2982,7 +3060,7 @@
  },
  "google/adk-python": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -2991,7 +3069,7 @@
  },
  "google/benchmark": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -3000,7 +3078,7 @@
  },
  "google/filament": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -3009,15 +3087,15 @@
  },
  "google/fonts": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "HTML",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "unknown",
   "name": "google/fonts"
  },
  "google/meridian": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "Apache-2.0",
@@ -3025,7 +3103,7 @@
  },
  "google/osv-scanner": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -3034,7 +3112,7 @@
  },
  "googleforgames/open-match": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-07-12",
   "license": "Apache-2.0",
@@ -3043,7 +3121,7 @@
  },
  "gotalab/cc-sdd": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-10-22",
   "license": "MIT",
@@ -3052,7 +3130,7 @@
  },
  "gotenberg/gotenberg": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -3061,7 +3139,7 @@
  },
  "gpiozero/gpiozero": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-29",
   "license": "BSD-3-Clause",
@@ -3069,7 +3147,7 @@
  },
  "gradio-app/gradio": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3078,34 +3156,34 @@
  },
  "grafana/grafana": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "AGPL-3.0",
   "name": "grafana/grafana",
   "release": "v13.4.1"
  },
  "grafana/k6": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "AGPL-3.0",
   "name": "grafana/k6",
   "release": "v2.4.0"
  },
  "grafana/mcp-grafana": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "grafana/mcp-grafana",
   "release": "v2.10.0"
  },
  "graykode/abtop": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-09-14",
   "license": "MIT",
@@ -3114,7 +3192,7 @@
  },
  "greensock/GSAP": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-11-04",
   "license": "unknown",
@@ -3122,7 +3200,7 @@
  },
  "grimfang4/sdl-gpu": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-13",
   "license": "MIT",
@@ -3131,7 +3209,7 @@
  },
  "gristlabs/grist-core": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3140,7 +3218,7 @@
  },
  "grokability/snipe-it": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "PHP",
   "last_push": "2026-12-25",
   "license": "AGPL-3.0",
@@ -3149,16 +3227,16 @@
  },
  "growthbook/growthbook": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "growthbook/growthbook",
   "release": "v5.2.2"
  },
  "guillaumeblanc/ozz-animation": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-08-01",
   "license": "other",
@@ -3167,7 +3245,7 @@
  },
  "harbor-framework/harbor": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -3176,16 +3254,16 @@
  },
  "harbor-framework/terminal-bench": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-22",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "harbor-framework/terminal-bench",
   "release": "v4.1.0"
  },
  "hashicorp/terraform-mcp-server": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-21",
   "license": "MPL-2.0",
@@ -3194,7 +3272,7 @@
  },
  "headroomlabs-ai/headroom": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "Apache-2.0",
@@ -3203,7 +3281,7 @@
  },
  "heroiclabs/nakama": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-19",
   "license": "Apache-2.0",
@@ -3212,15 +3290,15 @@
  },
  "hesreallyhim/awesome-claude-code": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "hesreallyhim/awesome-claude-code"
  },
  "hexgrad/kokoro": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2025-08-06",
   "license": "Apache-2.0",
@@ -3228,25 +3306,25 @@
  },
  "heygen-com/hyperframes": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "heygen-com/hyperframes",
   "release": "v0.10.79"
  },
  "home-assistant/core": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "home-assistant/core",
   "release": "2026.12.3"
  },
  "honojs/hono": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -3255,7 +3333,7 @@
  },
  "huggingface/datasets": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -3264,25 +3342,25 @@
  },
  "huggingface/diffusers": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-24",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "huggingface/diffusers",
   "release": "v0.43.0"
  },
  "huggingface/lerobot": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "huggingface/lerobot",
   "release": "v0.7.1"
  },
  "huggingface/peft": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -3291,7 +3369,7 @@
  },
  "huggingface/sentence-transformers": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -3300,7 +3378,7 @@
  },
  "huggingface/skills": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-17",
   "license": "Apache-2.0",
@@ -3308,7 +3386,7 @@
  },
  "huggingface/smolagents": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -3317,16 +3395,16 @@
  },
  "huggingface/transformers": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "huggingface/transformers",
   "release": "v5.27.1"
  },
  "huggingface/trl": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3335,7 +3413,7 @@
  },
  "humanlayer/12-factor-agents": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2025-09-21",
   "license": "other",
@@ -3343,7 +3421,7 @@
  },
  "i18next/i18next": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -3352,7 +3430,7 @@
  },
  "iart-ai/motion-skills": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-09",
   "license": "MIT",
@@ -3360,16 +3438,24 @@
  },
  "img2threejs/img2threejs": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "img2threejs/img2threejs",
   "release": "v2.5.0"
  },
+ "import-linter/import-linter": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "Python",
+  "last_push": "2026-12-22",
+  "license": "BSD-2-Clause",
+  "name": "import-linter/import-linter"
+ },
  "incoai/splash": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -3378,25 +3464,25 @@
  },
  "inventree/InvenTree": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "inventree/InvenTree",
   "release": "1.7.8"
  },
  "invoiceninja/invoiceninja": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "PHP",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "invoiceninja/invoiceninja",
   "release": "v5.14.1"
  },
  "invoke-ai/InvokeAI": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3405,7 +3491,7 @@
  },
  "ionic-team/capacitor": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -3414,7 +3500,7 @@
  },
  "isaac-sim/IsaacLab": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "other",
@@ -3423,7 +3509,7 @@
  },
  "jamovi/jamovi": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -3432,7 +3518,7 @@
  },
  "janhq/jan": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-11-23",
   "license": "other",
@@ -3441,7 +3527,7 @@
  },
  "jasp-stats/jasp-desktop": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-26",
   "license": "AGPL-3.0",
@@ -3450,7 +3536,7 @@
  },
  "jax-ml/jax": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3459,16 +3545,16 @@
  },
  "jdx/mise": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "jdx/mise",
   "release": "v2026.12.20"
  },
  "jgm/pandoc": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Haskell",
   "last_push": "2026-12-27",
   "license": "GPL-2.0",
@@ -3477,7 +3563,7 @@
  },
  "jitsi/jitsi-meet": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3486,24 +3572,24 @@
  },
  "jj-vcs/jj": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "jj-vcs/jj",
   "release": "v0.48.0"
  },
  "jmcnamara/XlsxWriter": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-22",
+  "last_push": "2026-12-27",
   "license": "BSD-2-Clause",
   "name": "jmcnamara/XlsxWriter"
  },
  "joernio/joern": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Scala",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3512,7 +3598,7 @@
  },
  "jrouwe/JoltPhysics": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -3521,7 +3607,7 @@
  },
  "juice-shop/juice-shop": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-22",
   "license": "MIT",
@@ -3530,7 +3616,7 @@
  },
  "juliangarnier/anime": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-16",
   "license": "MIT",
@@ -3539,16 +3625,16 @@
  },
  "junhoyeo/tokscale": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "junhoyeo/tokscale",
   "release": "v4.28.0"
  },
  "jupyterlab/jupyterlab": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-23",
   "license": "BSD-3-Clause",
@@ -3557,7 +3643,7 @@
  },
  "keepassxreboot/keepassxc": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "other",
@@ -3566,7 +3652,7 @@
  },
  "keijiro/KinoGlitch": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C#",
   "last_push": "2023-12-05",
   "license": "unknown",
@@ -3574,7 +3660,7 @@
  },
  "keycloak/keycloak": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3583,7 +3669,7 @@
  },
  "kiwix/kiwix-tools": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-22",
   "license": "GPL-3.0",
@@ -3592,16 +3678,16 @@
  },
  "knadh/listmonk": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "AGPL-3.0",
   "name": "knadh/listmonk",
   "release": "v7.0.0-beta.3"
  },
  "kohya-ss/sd-scripts": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-26",
   "license": "Apache-2.0",
@@ -3610,7 +3696,7 @@
  },
  "kubernetes/kubernetes": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3619,16 +3705,16 @@
  },
  "langchain-ai/deepagents": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "langchain-ai/deepagents",
-  "release": "deepagents==0.7.57"
+  "release": "deepagents==0.7.58"
  },
  "langchain-ai/langgraph": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -3637,16 +3723,16 @@
  },
  "langflow-ai/langflow": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "langflow-ai/langflow",
   "release": "v1.14.1"
  },
  "langfuse/langfuse": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -3655,16 +3741,16 @@
  },
  "langgenius/dify": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "langgenius/dify",
   "release": "1.21.1"
  },
  "laravel/laravel": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Blade",
   "last_push": "2026-12-22",
   "license": "unknown",
@@ -3673,16 +3759,16 @@
  },
  "laurent22/joplin": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "laurent22/joplin",
   "release": "v3.7.27"
  },
  "learningequality/kolibri": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -3691,7 +3777,7 @@
  },
  "letta-ai/letta": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "last_push": "2026-10-18",
   "license": "Apache-2.0",
   "name": "letta-ai/letta",
@@ -3699,16 +3785,16 @@
  },
  "letta-ai/letta-code": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "letta-ai/letta-code",
-  "release": "v0.34.125"
+  "release": "v0.34.126"
  },
  "libgdx/libgdx": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3717,25 +3803,25 @@
  },
  "libsdl-org/SDL": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Zlib",
   "name": "libsdl-org/SDL",
   "release": "release-3.4.22"
  },
  "lima-vm/lima": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-24",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "lima-vm/lima",
   "release": "v2.3.2"
  },
  "limbonaut/limboai": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-21",
   "license": "MIT",
@@ -3744,7 +3830,7 @@
  },
  "livekit/livekit": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3753,7 +3839,7 @@
  },
  "lllyasviel/ControlNet": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2024-02-25",
   "license": "Apache-2.0",
@@ -3761,7 +3847,7 @@
  },
  "lm-sys/RouteLLM": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2024-08-10",
   "license": "Apache-2.0",
@@ -3769,16 +3855,16 @@
  },
  "logseq/logseq": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Clojure",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "AGPL-3.0",
   "name": "logseq/logseq",
   "release": "2.0.4"
  },
  "love2d/love": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-26",
   "license": "other",
@@ -3787,7 +3873,7 @@
  },
  "lovell/sharp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-22",
   "license": "Apache-2.0",
@@ -3796,7 +3882,7 @@
  },
  "lucide-icons/lucide": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -3805,7 +3891,7 @@
  },
  "lysine-dev/retrofit": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
   "last_push": "2026-12-21",
   "license": "Apache-2.0",
@@ -3814,7 +3900,7 @@
  },
  "m-bain/whisperX": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "BSD-2-Clause",
@@ -3823,7 +3909,7 @@
  },
  "mackron/miniaudio": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-11-24",
   "license": "other",
@@ -3832,7 +3918,7 @@
  },
  "magicuidesign/magicui": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "MDX",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -3840,7 +3926,7 @@
  },
  "makenotion/notion-mcp-server": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-18",
   "license": "MIT",
@@ -3849,7 +3935,7 @@
  },
  "mapeditor/tiled": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-20",
   "license": "other",
@@ -3858,7 +3944,7 @@
  },
  "maplibre/maplibre-gl-js": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -3867,7 +3953,7 @@
  },
  "marimo-team/marimo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -3876,25 +3962,25 @@
  },
  "mastra-ai/mastra": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "mastra-ai/mastra",
   "release": "@mastra/core@1.91.0"
  },
  "matomo-org/matomo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "PHP",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "GPL-3.0",
   "name": "matomo-org/matomo",
   "release": "6.0.1"
  },
  "matt1398/claude-devtools": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-19",
   "license": "MIT",
@@ -3903,7 +3989,7 @@
  },
  "mautic/mautic": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "PHP",
   "last_push": "2026-12-24",
   "license": "other",
@@ -3912,16 +3998,16 @@
  },
  "maximhq/bifrost": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "maximhq/bifrost",
   "release": "ent-v2.9.2-base"
  },
  "medevilunknown/revim": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -3930,16 +4016,16 @@
  },
  "medusajs/medusa": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "medusajs/medusa",
   "release": "v2.25.5"
  },
  "meilisearch/meilisearch": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-23",
   "license": "other",
@@ -3948,7 +4034,7 @@
  },
  "mem0ai/mem0": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-16",
   "license": "Apache-2.0",
@@ -3957,16 +4043,16 @@
  },
  "mermaid-js/mermaid": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "mermaid-js/mermaid",
   "release": "mermaid@13.0.0"
  },
  "meta/docusaurus": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -3975,7 +4061,7 @@
  },
  "meta/jscodeshift": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-21",
   "license": "MIT",
@@ -3984,16 +4070,16 @@
  },
  "meta/lexical": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "meta/lexical",
   "release": "v0.54.0"
  },
  "meta/prophet": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-07",
   "license": "MIT",
@@ -4002,16 +4088,16 @@
  },
  "metabase/metabase": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Clojure",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "metabase/metabase",
   "release": "v0.66.3"
  },
  "micropython/micropython": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-27",
   "license": "other",
@@ -4020,15 +4106,15 @@
  },
  "microsoft/FreeHand": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "microsoft/FreeHand"
  },
  "microsoft/LLMLingua": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-30",
   "license": "MIT",
@@ -4037,16 +4123,16 @@
  },
  "microsoft/SkillOpt": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "microsoft/SkillOpt",
   "release": "v0.2.0"
  },
  "microsoft/TRELLIS": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-10-27",
   "license": "MIT",
@@ -4054,7 +4140,7 @@
  },
  "microsoft/TokenEconomizer": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-18",
   "license": "MIT",
@@ -4063,7 +4149,7 @@
  },
  "microsoft/agent-framework": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -4072,7 +4158,7 @@
  },
  "microsoft/autogen": {
   "archived": true,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-12",
   "license": "CC-BY-4.0",
@@ -4081,16 +4167,16 @@
  },
  "microsoft/graphrag": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-21",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "microsoft/graphrag",
   "release": "v3.3.0"
  },
  "microsoft/markitdown": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-14",
   "license": "MIT",
@@ -4099,7 +4185,7 @@
  },
  "microsoft/monaco-editor": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -4108,7 +4194,7 @@
  },
  "microsoft/onnxruntime": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -4117,7 +4203,7 @@
  },
  "microsoft/playwright": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -4126,7 +4212,7 @@
  },
  "microsoft/playwright-mcp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-26",
   "license": "Apache-2.0",
@@ -4135,7 +4221,7 @@
  },
  "microsoft/semantic-kernel": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C#",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -4144,7 +4230,7 @@
  },
  "mikedh/trimesh": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "MIT",
@@ -4153,7 +4239,7 @@
  },
  "mindfold-ai/Trellis": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-09-29",
   "license": "AGPL-3.0",
@@ -4161,16 +4247,16 @@
  },
  "mirabase/mirabase": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "mirabase/mirabase",
   "release": "v0.12.0"
  },
  "mistralai/mistral-vibe": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -4179,7 +4265,7 @@
  },
  "mittagessen/kraken": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-04",
   "license": "Apache-2.0",
@@ -4188,7 +4274,7 @@
  },
  "mksglu/context-mode": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -4197,16 +4283,16 @@
  },
  "ml-explore/mlx": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "ml-explore/mlx",
   "release": "v0.33.0"
  },
  "ml-explore/mlx-lm": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-17",
   "license": "MIT",
@@ -4215,25 +4301,25 @@
  },
  "mlflow/mlflow": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "mlflow/mlflow",
   "release": "v3.19.0"
  },
  "mltframework/shotcut": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "GPL-3.0",
   "name": "mltframework/shotcut",
   "release": "v26.11.15"
  },
  "modelcontextprotocol/inspector": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-26",
   "license": "other",
@@ -4242,7 +4328,7 @@
  },
  "modelcontextprotocol/python-sdk": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -4251,7 +4337,7 @@
  },
  "modelcontextprotocol/servers": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-26",
   "license": "other",
@@ -4260,7 +4346,7 @@
  },
  "modelcontextprotocol/typescript-sdk": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-24",
   "license": "other",
@@ -4269,7 +4355,7 @@
  },
  "molstar/molstar": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -4278,7 +4364,7 @@
  },
  "mongodb-js/mongodb-mcp-server": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -4287,7 +4373,7 @@
  },
  "moodle/moodle": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "PHP",
   "last_push": "2026-12-15",
   "license": "GPL-3.0",
@@ -4295,7 +4381,7 @@
  },
  "motion-canvas/motion-canvas": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-07-02",
   "license": "MIT",
@@ -4304,7 +4390,7 @@
  },
  "motiondivision/motion": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -4312,7 +4398,7 @@
  },
  "moveit/moveit2": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "BSD-3-Clause",
@@ -4320,7 +4406,7 @@
  },
  "mozilla-ai/llamafile": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-21",
   "license": "other",
@@ -4329,7 +4415,7 @@
  },
  "mozilla/pdf.js": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -4338,7 +4424,7 @@
  },
  "mozilla/readability": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-08-04",
   "license": "Apache-2.0",
@@ -4346,7 +4432,7 @@
  },
  "mrdoob/three.js": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -4355,7 +4441,7 @@
  },
  "mswjs/msw": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -4364,43 +4450,43 @@
  },
  "mufeedvh/code2prompt": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "mufeedvh/code2prompt",
   "release": "v4.4.0"
  },
  "mui/base-ui": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "mui/base-ui",
   "release": "v1.10.0"
  },
  "mui/material-ui": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "mui/material-ui",
   "release": "v9.6.0"
  },
  "musistudio/claude-code-router": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "musistudio/claude-code-router",
   "release": "v3.1.6"
  },
  "mxgmn/WaveFunctionCollapse": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C#",
   "last_push": "2026-10-15",
   "license": "other",
@@ -4409,16 +4495,16 @@
  },
  "n8n-io/n8n": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "n8n-io/n8n",
   "release": "n8n@3.7.6"
  },
  "nanocoai/nanoclaw": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -4427,7 +4513,7 @@
  },
  "napari/napari": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "BSD-3-Clause",
@@ -4436,7 +4522,7 @@
  },
  "nektos/act": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-21",
   "license": "MIT",
@@ -4445,7 +4531,7 @@
  },
  "neo4j/neo4j": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
   "last_push": "2026-12-10",
   "license": "GPL-3.0",
@@ -4454,7 +4540,7 @@
  },
  "nerfstudio-project/nerfstudio": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2025-07-29",
   "license": "Apache-2.0",
@@ -4463,7 +4549,7 @@
  },
  "nestjs/nest": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -4472,7 +4558,7 @@
  },
  "networkx/networkx": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "other",
@@ -4481,7 +4567,7 @@
  },
  "nextauthjs/next-auth": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-07-22",
   "license": "ISC",
@@ -4490,16 +4576,16 @@
  },
  "nextcloud/server": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "PHP",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "AGPL-3.0",
   "name": "nextcloud/server",
   "release": "v35.0.4"
  },
  "nextflow-io/nextflow": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Groovy",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -4508,16 +4594,16 @@
  },
  "nexu-io/openmotion": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "nexu-io/openmotion",
   "release": "v0.2.1"
  },
  "nf-core/rnaseq": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Nextflow",
   "last_push": "2026-12-15",
   "license": "MIT",
@@ -4526,7 +4612,7 @@
  },
  "nicobailon/pi-mcp-adapter": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-11-21",
   "license": "MIT",
@@ -4535,7 +4621,7 @@
  },
  "nilbuild/developer-roadmap": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "other",
@@ -4544,7 +4630,7 @@
  },
  "nipy/nibabel": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "other",
@@ -4553,7 +4639,7 @@
  },
  "nocodb/nocodb": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-26",
   "license": "other",
@@ -4562,7 +4648,7 @@
  },
  "node-red/node-red": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -4571,7 +4657,7 @@
  },
  "nodemailer/nodemailer": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -4580,7 +4666,7 @@
  },
  "nomic-ai/gpt4all": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2025-05-27",
   "license": "MIT",
@@ -4589,16 +4675,25 @@
  },
  "novuhq/novu": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "other",
   "name": "novuhq/novu",
   "release": "@novu/react-native@v3.22.0"
  },
+ "nrwl/nx": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "TypeScript",
+  "last_push": "2026-12-28",
+  "license": "MIT",
+  "name": "nrwl/nx",
+  "release": "24.2.1"
+ },
  "numpy/numpy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "other",
@@ -4607,16 +4702,16 @@
  },
  "o3de/o3de": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-27",
   "license": "other",
   "name": "o3de/o3de",
   "release": "2610.0"
  },
  "obra/superpowers": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Shell",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -4625,7 +4720,7 @@
  },
  "observablehq/plot": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "HTML",
   "last_push": "2026-12-12",
   "license": "ISC",
@@ -4634,7 +4729,7 @@
  },
  "obsidianmd/obsidian-importer": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-22",
   "license": "MIT",
@@ -4643,7 +4738,7 @@
  },
  "obsproject/obs-studio": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-24",
   "license": "GPL-2.0",
@@ -4652,7 +4747,7 @@
  },
  "ocrmypdf/OCRmyPDF": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MPL-2.0",
@@ -4661,15 +4756,15 @@
  },
  "odoo/odoo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "odoo/odoo"
  },
  "ojuschugh1/sqz": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-11-12",
   "license": "Apache-2.0",
@@ -4678,25 +4773,25 @@
  },
  "ollama/ollama": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "ollama/ollama",
   "release": "v0.40.26"
  },
  "omnigent-ai/omnigent": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "omnigent-ai/omnigent",
   "release": "v0.27.0"
  },
  "onnx/onnx": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -4705,7 +4800,7 @@
  },
  "open-telemetry/opentelemetry-collector": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -4714,16 +4809,16 @@
  },
  "open-webui/open-webui": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Svelte",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "open-webui/open-webui",
   "release": "v0.14.3"
  },
  "openai/codex": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -4732,7 +4827,7 @@
  },
  "openai/mcpfs": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-01",
   "license": "Apache-2.0",
@@ -4740,24 +4835,24 @@
  },
  "openai/openai-agents-python": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "openai/openai-agents-python",
   "release": "v0.30.0"
  },
  "openai/openai-cookbook": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "openai/openai-cookbook"
  },
  "openai/skills": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-10-28",
   "license": "unknown",
@@ -4765,7 +4860,7 @@
  },
  "openai/symphony": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Elixir",
   "last_push": "2026-09-15",
   "license": "Apache-2.0",
@@ -4774,7 +4869,7 @@
  },
  "openai/whisper": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-08-31",
   "license": "MIT",
@@ -4783,7 +4878,7 @@
  },
  "openbq-org/OpenBB": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-29",
   "license": "other",
@@ -4792,25 +4887,25 @@
  },
  "openclaw/openclaw": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "openclaw/openclaw",
   "release": "v2026.12.21"
  },
  "opendatalab/MinerU": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "opendatalab/MinerU",
   "release": "mineru-4.5.6-released"
  },
  "opengeos/leafmap": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "MIT",
@@ -4819,25 +4914,25 @@
  },
  "openinterpreter/openinterpreter": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "openinterpreter/openinterpreter",
   "release": "rust-v0.0.71"
  },
  "openrewrite/rewrite": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "openrewrite/rewrite",
   "release": "v8.145.0"
  },
  "openscad/openscad": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "other",
@@ -4846,7 +4941,7 @@
  },
  "opensearch-project/OpenSearch": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -4855,7 +4950,7 @@
  },
  "opentofu/opentofu": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-23",
   "license": "MPL-2.0",
@@ -4864,7 +4959,7 @@
  },
  "opentoonz/opentoonz": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "other",
@@ -4873,7 +4968,7 @@
  },
  "oraios/serena": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "other",
@@ -4882,7 +4977,7 @@
  },
  "orangeduck/Motion-Matching": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2025-02-06",
   "license": "MIT",
@@ -4890,7 +4985,7 @@
  },
  "ory/kratos": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-07-29",
   "license": "Apache-2.0",
@@ -4899,16 +4994,16 @@
  },
  "ossf/scorecard": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-27",
   "license": "Apache-2.0",
   "name": "ossf/scorecard",
   "release": "v5.7.0"
  },
  "ostris/ai-toolkit": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -4916,7 +5011,7 @@
  },
  "otter-sec/anchor": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-26",
   "license": "Apache-2.0",
@@ -4925,16 +5020,16 @@
  },
  "oven-sh/bun": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "oven-sh/bun",
   "release": "bun-v1.5.0"
  },
  "pa11y/pa11y": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-26",
   "license": "LGPL-3.0",
@@ -4943,7 +5038,7 @@
  },
  "pahen/madge": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-01-21",
   "license": "MIT",
@@ -4951,7 +5046,7 @@
  },
  "pallets/flask": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-10-30",
   "license": "BSD-3-Clause",
@@ -4960,7 +5055,7 @@
  },
  "pandas-dev/pandas": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "BSD-3-Clause",
@@ -4969,25 +5064,25 @@
  },
  "papapitufo/atlas": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "papapitufo/atlas",
-  "release": "v0.8.1"
+  "release": "v0.9.0"
  },
  "paperless-ngx/paperless-ngx": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "GPL-3.0",
   "name": "paperless-ngx/paperless-ngx",
   "release": "v3.6.3"
  },
  "patriciogonzalezvivo/lygia": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "GLSL",
   "last_push": "2026-12-27",
   "license": "other",
@@ -4996,7 +5091,7 @@
  },
  "patriciogonzalezvivo/thebookofshaders": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "GLSL",
   "last_push": "2026-02-28",
   "license": "other",
@@ -5004,16 +5099,16 @@
  },
  "payloadcms/payload": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-22",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "payloadcms/payload",
   "release": "v3.97.0"
  },
  "penpot/penpot": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Clojure",
   "last_push": "2026-12-27",
   "license": "MPL-2.0",
@@ -5022,7 +5117,7 @@
  },
  "petergpt/cpp-3d-styles": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-20",
   "license": "MIT",
@@ -5031,7 +5126,7 @@
  },
  "pgvector/pgvector": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-26",
   "license": "other",
@@ -5039,7 +5134,7 @@
  },
  "phaserjs/phaser": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-10",
   "license": "MIT",
@@ -5048,7 +5143,7 @@
  },
  "phoenixframework/phoenix": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Elixir",
   "last_push": "2026-12-22",
   "license": "MIT",
@@ -5057,7 +5152,7 @@
  },
  "phosphor-icons/core": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-01-06",
   "license": "MIT",
@@ -5066,7 +5161,7 @@
  },
  "pixijs/pixijs": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -5075,7 +5170,7 @@
  },
  "platformio/platformio-core": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -5084,7 +5179,7 @@
  },
  "plausible/analytics": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Elixir",
   "last_push": "2026-12-25",
   "license": "AGPL-3.0",
@@ -5093,7 +5188,7 @@
  },
  "playcanvas/engine": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -5102,7 +5197,7 @@
  },
  "playcanvas/supersplat": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-07",
   "license": "MIT",
@@ -5111,7 +5206,7 @@
  },
  "plotly/plotly.py": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -5120,7 +5215,7 @@
  },
  "pmndrs/cannon-es": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2024-01-06",
   "license": "MIT",
@@ -5129,7 +5224,7 @@
  },
  "pmndrs/drei": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-08",
   "license": "MIT",
@@ -5138,7 +5233,7 @@
  },
  "pmndrs/postprocessing": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "Zlib",
@@ -5147,7 +5242,7 @@
  },
  "pmndrs/react-spring": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5156,7 +5251,7 @@
  },
  "pmndrs/react-three-fiber": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-08",
   "license": "MIT",
@@ -5165,7 +5260,7 @@
  },
  "pmndrs/zustand": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5174,7 +5269,7 @@
  },
  "pocketbase/pocketbase": {
   "archived": true,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-10-26",
   "license": "MIT",
@@ -5183,7 +5278,7 @@
  },
  "pointfreeco/swift-composable-architecture": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Swift",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -5192,7 +5287,7 @@
  },
  "pola-rs/polars": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -5201,16 +5296,25 @@
  },
  "polarsource/polar": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "polarsource/polar",
   "release": "sdk/1.9.0"
  },
+ "poloclub/transformer-explainer": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "JavaScript",
+  "last_push": "2026-06-06",
+  "license": "MIT",
+  "name": "poloclub/transformer-explainer",
+  "release": "v0.0.1"
+ },
  "pond3r/ggpo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2024-06-26",
   "license": "MIT",
@@ -5218,7 +5322,7 @@
  },
  "postgis/postgis": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-27",
   "license": "GPL-2.0",
@@ -5226,7 +5330,7 @@
  },
  "postgres/postgres": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-27",
   "license": "other",
@@ -5234,7 +5338,7 @@
  },
  "primer/css": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "SCSS",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5243,25 +5347,25 @@
  },
  "prisma/orm": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "prisma/orm",
   "release": "v8.0.1"
  },
  "processing/p5.js": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "LGPL-2.1",
   "name": "processing/p5.js",
   "release": "v2.4.0"
  },
  "processing/processing4": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
   "last_push": "2026-12-15",
   "license": "other",
@@ -5270,16 +5374,16 @@
  },
  "prometheus/prometheus": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "prometheus/prometheus",
   "release": "v3.17.0"
  },
  "promptfoo/promptfoo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5288,7 +5392,7 @@
  },
  "prusa3d/PrusaSlicer": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-16",
   "license": "AGPL-3.0",
@@ -5297,7 +5401,7 @@
  },
  "public-apis/public-apis": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5305,14 +5409,14 @@
  },
  "punkpeye/awesome-mcp-servers": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "last_push": "2026-12-23",
   "license": "MIT",
   "name": "punkpeye/awesome-mcp-servers"
  },
  "puppeteer/puppeteer": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -5321,7 +5425,7 @@
  },
  "pwndbg/pwndbg": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -5330,7 +5434,7 @@
  },
  "py-why/dowhy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -5339,7 +5443,7 @@
  },
  "pydantic/pydantic": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5348,16 +5452,16 @@
  },
  "pydantic/pydantic-ai": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "pydantic/pydantic-ai",
   "release": "v2.84.0"
  },
  "pydata/xarray": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -5366,7 +5470,7 @@
  },
  "pydicom/pydicom": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-18",
   "license": "other",
@@ -5375,7 +5479,7 @@
  },
  "pymc-devs/pymc": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "other",
@@ -5384,7 +5488,7 @@
  },
  "pytest-dev/pytest": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5393,25 +5497,25 @@
  },
  "pytorch/pytorch": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "pytorch/pytorch",
   "release": "v2.16.0"
  },
  "qax-os/excelize": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "BSD-3-Clause",
   "name": "qax-os/excelize",
   "release": "v2.11.1"
  },
  "qdrant/mcp-server-qdrant": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "Apache-2.0",
@@ -5420,7 +5524,7 @@
  },
  "qdrant/qdrant": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -5429,16 +5533,25 @@
  },
  "qgis/QGIS": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "GPL-2.0",
   "name": "qgis/QGIS",
   "release": "final-3_44_17"
  },
+ "quarto-dev/quarto-cli": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "JavaScript",
+  "last_push": "2026-12-22",
+  "license": "other",
+  "name": "quarto-dev/quarto-cli",
+  "release": "v1.11.10"
+ },
  "rabbitmq/rabbitmq-server": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-26",
   "license": "other",
@@ -5447,7 +5560,7 @@
  },
  "radareorg/radare2": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-27",
   "license": "other",
@@ -5456,24 +5569,24 @@
  },
  "radix-ui/primitives": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "radix-ui/primitives"
  },
  "rails/rails": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Ruby",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "rails/rails",
   "release": "v8.1.4.1"
  },
  "rasterio/rasterio": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "other",
@@ -5482,7 +5595,7 @@
  },
  "raysan5/raylib": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-27",
   "license": "Zlib",
@@ -5491,7 +5604,7 @@
  },
  "rdkit/rdkit": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "HTML",
   "last_push": "2026-12-27",
   "license": "BSD-3-Clause",
@@ -5500,16 +5613,16 @@
  },
  "react-hook-form/react-hook-form": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "react-hook-form/react-hook-form",
   "release": "v7.94.0"
  },
  "react/react": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -5518,7 +5631,7 @@
  },
  "react/react-native": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -5527,7 +5640,7 @@
  },
  "realm/SwiftLint": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Swift",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -5536,7 +5649,7 @@
  },
  "recastnavigation/recastnavigation": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-02-27",
   "license": "Zlib",
@@ -5545,7 +5658,7 @@
  },
  "recharts/recharts": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5554,16 +5667,16 @@
  },
  "redhat-et/ripwire": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "redhat-et/ripwire",
   "release": "v0.7.3"
  },
  "remix-run/react-router": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -5572,7 +5685,7 @@
  },
  "remotion-dev/remotion": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -5581,16 +5694,16 @@
  },
  "renovatebot/renovate": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "AGPL-3.0",
   "name": "renovatebot/renovate",
-  "release": "45.56.2"
+  "release": "45.56.3"
  },
  "rerun-io/rerun": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -5599,7 +5712,7 @@
  },
  "resemble-ai/chatterbox": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -5608,7 +5721,7 @@
  },
  "resend/react-email": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -5617,7 +5730,7 @@
  },
  "revfactory/harness": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-15",
   "license": "Apache-2.0",
@@ -5626,7 +5739,7 @@
  },
  "rhysd/actionlint": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-07-16",
   "license": "MIT",
@@ -5635,15 +5748,15 @@
  },
  "rive-app/rive-runtime": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "rive-app/rive-runtime"
  },
  "ros-navigation/navigation2": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-23",
   "license": "other",
@@ -5652,7 +5765,7 @@
  },
  "ros2/ros2": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "last_push": "2026-12-17",
   "license": "unknown",
   "name": "ros2/ros2",
@@ -5660,7 +5773,7 @@
  },
  "rrousselGit/riverpod": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Dart",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5668,16 +5781,25 @@
  },
  "rsms/inter": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2024-11-19",
   "license": "OFL-1.1",
   "name": "rsms/inter",
   "release": "v4.1"
  },
+ "rstudio/renv": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "R",
+  "last_push": "2026-12-27",
+  "license": "MIT",
+  "name": "rstudio/renv",
+  "release": "v1.3.1"
+ },
  "rtk-ai/rtk": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-26",
   "license": "Apache-2.0",
@@ -5686,7 +5808,7 @@
  },
  "run-llama/llama_index": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "MIT",
@@ -5695,7 +5817,7 @@
  },
  "ruvnet/ruflo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5704,7 +5826,7 @@
  },
  "saadeghi/daisyui": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-10",
   "license": "MIT",
@@ -5713,16 +5835,16 @@
  },
  "saleor/saleor": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-22",
+  "last_push": "2026-12-28",
   "license": "BSD-3-Clause",
   "name": "saleor/saleor",
   "release": "3.23.56"
  },
  "samtools/samtools": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-17",
   "license": "other",
@@ -5731,7 +5853,7 @@
  },
  "scikit-learn/scikit-learn": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "BSD-3-Clause",
@@ -5740,7 +5862,7 @@
  },
  "scipy/scipy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "BSD-3-Clause",
@@ -5749,7 +5871,7 @@
  },
  "scrapy/scrapy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "BSD-3-Clause",
@@ -5758,7 +5880,7 @@
  },
  "scverse/scanpy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-24",
   "license": "BSD-3-Clause",
@@ -5767,34 +5889,34 @@
  },
  "semantic-release/semantic-release": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "semantic-release/semantic-release",
   "release": "v26.0.3"
  },
  "semgrep/semgrep": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
-  "last_push": "2026-12-25",
+  "last_push": "2026-12-28",
   "license": "LGPL-2.1",
   "name": "semgrep/semgrep",
   "release": "v1.190.0"
  },
  "sgl-project/sglang": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "sgl-project/sglang",
   "release": "v1.0.1"
  },
  "shadcn-ui/ui": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5803,15 +5925,15 @@
  },
  "shanraisshan/claude-code-best-practice": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "HTML",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "shanraisshan/claude-code-best-practice"
  },
  "shareAI-lab/learn-claude-code": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-15",
   "license": "MIT",
@@ -5819,7 +5941,7 @@
  },
  "sharkdp/hyperfine": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-11-01",
   "license": "Apache-2.0",
@@ -5828,7 +5950,7 @@
  },
  "sigstore/cosign": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-21",
   "license": "Apache-2.0",
@@ -5837,14 +5959,14 @@
  },
  "sindresorhus/awesome": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "last_push": "2026-09-02",
   "license": "CC0-1.0",
   "name": "sindresorhus/awesome"
  },
  "skypjack/entt": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -5853,7 +5975,7 @@
  },
  "slhck/ffmpeg-normalize": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "HTML",
   "last_push": "2026-12-27",
   "license": "other",
@@ -5862,7 +5984,7 @@
  },
  "smtg-ai/claude-squad": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-11-13",
   "license": "AGPL-3.0",
@@ -5871,7 +5993,7 @@
  },
  "snakemake/snakemake": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5880,7 +6002,7 @@
  },
  "snarktank/ralph": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-02-02",
   "license": "MIT",
@@ -5888,7 +6010,7 @@
  },
  "socketio/socket.io": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-18",
   "license": "MIT",
@@ -5897,7 +6019,7 @@
  },
  "software-mansion/react-native-gesture-handler": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -5906,7 +6028,7 @@
  },
  "software-mansion/react-native-reanimated": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -5915,7 +6037,7 @@
  },
  "sokrypton/ColabFold": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Jupyter Notebook",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5924,7 +6046,7 @@
  },
  "solidjs/solid": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5933,7 +6055,7 @@
  },
  "spring-projects/spring-boot": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -5942,16 +6064,16 @@
  },
  "sqlalchemy/sqlalchemy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-24",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "sqlalchemy/sqlalchemy",
   "release": "rel_2_1_10"
  },
  "squidfunk/mkdocs-material": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -5960,16 +6082,16 @@
  },
  "stac-utils/pystac-client": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-07",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "stac-utils/pystac-client",
   "release": "v0.9.1"
  },
  "stanford-iris-lab/meta-harness": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -5977,7 +6099,7 @@
  },
  "stanford-oval/storm": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2025-09-30",
   "license": "MIT",
@@ -5986,7 +6108,7 @@
  },
  "stanfordnlp/dspy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -5995,7 +6117,7 @@
  },
  "statsmodels/statsmodels": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "BSD-3-Clause",
@@ -6004,7 +6126,7 @@
  },
  "storybookjs/storybook": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6013,7 +6135,7 @@
  },
  "strands-agents/harness-sdk": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -6022,16 +6144,16 @@
  },
  "strapi/strapi": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "other",
   "name": "strapi/strapi",
   "release": "v5.68.0"
  },
  "streamlit/streamlit": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -6040,7 +6162,7 @@
  },
  "stripe/stripe-node": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6049,16 +6171,16 @@
  },
  "stryker-mutator/stryker-js": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "stryker-mutator/stryker-js",
-  "release": "v10.2.0"
+  "release": "v10.3.0"
  },
  "style-dictionary/style-dictionary": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-16",
   "license": "Apache-2.0",
@@ -6067,7 +6189,7 @@
  },
  "supabase/mcp": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-24",
   "license": "Apache-2.0",
@@ -6076,25 +6198,25 @@
  },
  "supabase/supabase": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "supabase/supabase",
   "release": "v1.26.08"
  },
  "super-productivity/super-productivity": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "super-productivity/super-productivity",
   "release": "v20.4.0"
  },
  "sveltejs/svelte": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6103,7 +6225,7 @@
  },
  "sverweij/dependency-cruiser": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6112,25 +6234,25 @@
  },
  "sympy/sympy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "other",
   "name": "sympy/sympy",
   "release": "1.14.0"
  },
  "syncthing/syncthing": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MPL-2.0",
   "name": "syncthing/syncthing",
   "release": "v2.2.0"
  },
  "synfig/synfig": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-27",
   "license": "GPL-3.0",
@@ -6139,7 +6261,7 @@
  },
  "tabler/tabler-icons": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -6148,7 +6270,7 @@
  },
  "taehnkim/webxtract": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6157,7 +6279,7 @@
  },
  "tailwindlabs/tailwindcss": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-09",
   "license": "MIT",
@@ -6166,25 +6288,25 @@
  },
  "taskforcesh/bullmq": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "taskforcesh/bullmq",
   "release": "v6.9.3"
  },
  "tauri-apps/tauri": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "tauri-apps/tauri",
   "release": "tauri-driver-v3.0.0-alpha.2"
  },
  "temporalio/temporal": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -6193,24 +6315,32 @@
  },
  "tencent-ailab/IP-Adapter": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Jupyter Notebook",
   "last_push": "2024-06-28",
   "license": "Apache-2.0",
   "name": "tencent-ailab/IP-Adapter"
  },
+ "tensorflow/playground": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "TypeScript",
+  "last_push": "2026-06-10",
+  "license": "Apache-2.0",
+  "name": "tensorflow/playground"
+ },
  "tensorflow/tensorflow": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "tensorflow/tensorflow",
   "release": "v2.22.1"
  },
  "tesseract-ocr/tesseract": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -6219,7 +6349,7 @@
  },
  "testing-library/react-testing-library": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-08-27",
   "license": "MIT",
@@ -6228,7 +6358,7 @@
  },
  "the-open-engine/zeroshot": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6237,7 +6367,7 @@
  },
  "theatre-js/theatre": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2024-08-14",
   "license": "Apache-2.0",
@@ -6245,16 +6375,25 @@
  },
  "thedotmack/claude-mem": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "thedotmack/claude-mem",
   "release": "v17.21.0"
  },
+ "tidyverse/haven": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "C",
+  "last_push": "2026-12-18",
+  "license": "other",
+  "name": "tidyverse/haven",
+  "release": "v2.6.0"
+ },
  "tigerless-labs/cost-xray": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-16",
   "license": "MIT",
@@ -6263,7 +6402,7 @@
  },
  "tinyhumansai/openhuman": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-15",
   "license": "GPL-3.0",
@@ -6272,7 +6411,7 @@
  },
  "tirth8205/code-review-graph": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6281,7 +6420,7 @@
  },
  "tokio-rs/axum": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -6290,7 +6429,7 @@
  },
  "toon-format/toon": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -6299,7 +6438,7 @@
  },
  "topoteretes/cognee": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -6308,7 +6447,7 @@
  },
  "torchgeo/torchgeo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -6317,7 +6456,7 @@
  },
  "traceloop/openllmetry": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -6326,7 +6465,7 @@
  },
  "transloadit/uppy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6335,7 +6474,7 @@
  },
  "tree-sitter/tree-sitter": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6344,7 +6483,7 @@
  },
  "treeverse/dvc": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -6353,7 +6492,7 @@
  },
  "triggerdotdev/trigger.dev": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -6362,7 +6501,7 @@
  },
  "truefoundry/trueforge": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6371,7 +6510,7 @@
  },
  "trufflesecurity/trufflehog": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
   "last_push": "2026-12-24",
   "license": "AGPL-3.0",
@@ -6380,7 +6519,7 @@
  },
  "tscircuit/tscircuit": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-26",
   "license": "MIT",
@@ -6388,16 +6527,16 @@
  },
  "twentyhq/twenty": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "twentyhq/twenty",
   "release": "sdk/v2.75.0"
  },
  "typesense/typesense": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-14",
   "license": "GPL-3.0",
@@ -6406,7 +6545,7 @@
  },
  "typst/typst": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-26",
   "license": "Apache-2.0",
@@ -6415,7 +6554,7 @@
  },
  "ueberdosis/tiptap": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6424,16 +6563,16 @@
  },
  "ultralytics/ultralytics": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "AGPL-3.0",
   "name": "ultralytics/ultralytics",
   "release": "v8.4.263"
  },
  "umami-software/umami": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-24",
   "license": "MIT",
@@ -6442,7 +6581,7 @@
  },
  "unclecode/crawl4ai": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -6451,7 +6590,7 @@
  },
  "unit8co/darts": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-25",
   "license": "Apache-2.0",
@@ -6460,16 +6599,16 @@
  },
  "unslothai/unsloth": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "unslothai/unsloth",
   "release": "v0.1.942-beta"
  },
  "upstash/context7": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -6478,25 +6617,25 @@
  },
  "usememos/memos": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Go",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "usememos/memos",
   "release": "26.11.3"
  },
  "valkey-io/valkey": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "BSD-3-Clause",
   "name": "valkey-io/valkey",
   "release": "9.2.2"
  },
  "vercel-labs/skills": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -6505,25 +6644,34 @@
  },
  "vercel/ai": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "vercel/ai",
   "release": "@ai-sdk/vue@3.0.354"
  },
  "vercel/next.js": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "MIT",
   "name": "vercel/next.js",
   "release": "v16.5.3"
  },
+ "vercel/turborepo": {
+  "archived": false,
+  "checked": "2026-12-28",
+  "language": "Rust",
+  "last_push": "2026-12-28",
+  "license": "MIT",
+  "name": "vercel/turborepo",
+  "release": "v2.11.17"
+ },
  "vibrantlabsai/ragas": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-11-14",
   "license": "Apache-2.0",
@@ -6532,16 +6680,16 @@
  },
  "virgiliojr94/book-to-skill": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-27",
   "license": "MIT",
   "name": "virgiliojr94/book-to-skill",
   "release": "v2.2.0"
  },
  "vitejs/vite": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-25",
   "license": "MIT",
@@ -6550,34 +6698,34 @@
  },
  "vitest-dev/vitest": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-26",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "vitest-dev/vitest",
   "release": "v5.1.2"
  },
  "vllm-project/vllm": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "Apache-2.0",
   "name": "vllm-project/vllm",
   "release": "v0.36.0"
  },
  "vuejs/core": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "vuejs/core",
   "release": "v3.5.48"
  },
  "vuejs/vitepress": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-22",
   "license": "MIT",
@@ -6586,7 +6734,7 @@
  },
  "walkinglabs/learn-harness-engineering": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-11-24",
   "license": "MIT",
@@ -6594,7 +6742,7 @@
  },
  "wasserth/TotalSegmentator": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-22",
   "license": "Apache-2.0",
@@ -6603,7 +6751,7 @@
  },
  "web-push-libs/web-push": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-21",
   "license": "other",
@@ -6612,7 +6760,7 @@
  },
  "wevm/viem": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-27",
   "license": "other",
@@ -6621,7 +6769,7 @@
  },
  "wevm/wagmi": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-17",
   "license": "MIT",
@@ -6630,16 +6778,16 @@
  },
  "withastro/astro": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "other",
   "name": "withastro/astro",
   "release": "@astrojs/vercel@12.0.3"
  },
  "wolfpld/tracy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
   "last_push": "2026-12-26",
   "license": "other",
@@ -6648,7 +6796,7 @@
  },
  "wrong-nebula/sculta": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "GPL-3.0",
@@ -6657,7 +6805,7 @@
  },
  "xai-org/grok-build": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-09-29",
   "license": "Apache-2.0",
@@ -6665,7 +6813,7 @@
  },
  "xikhar/pixelcore": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6674,7 +6822,7 @@
  },
  "xinntao/Real-ESRGAN": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2024-08-06",
   "license": "BSD-3-Clause",
@@ -6683,7 +6831,7 @@
  },
  "xyflow/xyflow": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-12-23",
   "license": "MIT",
@@ -6692,25 +6840,25 @@
  },
  "yamadashy/repomix": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "yamadashy/repomix",
   "release": "v1.19.0"
  },
  "yc-software/qm": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
-  "last_push": "2026-12-27",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "yc-software/qm",
   "release": "desktop-v0.1.16"
  },
  "yjs/yjs": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-26",
   "license": "other",
@@ -6719,7 +6867,7 @@
  },
  "yvgude/lean-ctx": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -6728,7 +6876,7 @@
  },
  "yzhao062/pyod": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-19",
   "license": "BSD-2-Clause",
@@ -6737,7 +6885,7 @@
  },
  "zai-org/CogVideo": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2025-11-04",
   "license": "Apache-2.0",
@@ -6746,7 +6894,7 @@
  },
  "zaproxy/zaproxy": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Java",
   "last_push": "2026-12-23",
   "license": "Apache-2.0",
@@ -6755,7 +6903,7 @@
  },
  "zed-industries/zed": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "other",
@@ -6764,7 +6912,7 @@
  },
  "zephyrproject-rtos/zephyr": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C",
   "last_push": "2026-12-27",
   "license": "Apache-2.0",
@@ -6773,16 +6921,16 @@
  },
  "zeux/meshoptimizer": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "C++",
-  "last_push": "2026-12-23",
+  "last_push": "2026-12-28",
   "license": "MIT",
   "name": "zeux/meshoptimizer",
   "release": "v1.3"
  },
  "zilliztech/GPTCache": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Python",
   "last_push": "2026-12-18",
   "license": "MIT",
@@ -6791,7 +6939,7 @@
  },
  "zilliztech/claude-context": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "TypeScript",
   "last_push": "2026-11-24",
   "license": "MIT",
@@ -6799,7 +6947,7 @@
  },
  "zizmorcore/zizmor": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "Rust",
   "last_push": "2026-12-27",
   "license": "MIT",
@@ -6808,7 +6956,7 @@
  },
  "zotero/zotero": {
   "archived": false,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "language": "JavaScript",
   "last_push": "2026-12-26",
   "license": "other",

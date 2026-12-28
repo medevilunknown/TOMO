@@ -4,7 +4,17 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Courses](#courses) · [Learning](#learning) · [Offline learning](#offline-learning)
+[AI literacy](#ai-literacy) · [Courses](#courses) · [Learning](#learning) · [Offline learning](#offline-learning)
+
+<a id="ai-literacy"></a>
+
+## AI literacy
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-llm-viz"></a>[LLM Visualization](https://github.com/bbycroft/llm-viz) | A 3D walk through every calculation of a small language model. Assumes some comfort with tables of numbers | Repository | MIT | 2026-08 |
+| <a id="project-neural-network-playground"></a>[Neural Network Playground](https://github.com/tensorflow/playground) | Train a tiny neural network in the browser by moving switches. Shows small networks, not language models | Repository | Apache-2.0 | 2026-06 |
+| <a id="project-transformer-explainer"></a>[Transformer Explainer](https://github.com/poloclub/transformer-explainer) | Shows in the browser how a small language model chooses the next word. Shows a small, older model | Repository | MIT | 2026-06 |
 
 <a id="courses"></a>
 

@@ -4,7 +4,7 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Automation](#automation) · [Communication](#communication) · [Meetings](#meetings) · [Notes](#notes) · [Planning](#planning)
+[Automation](#automation) · [Capture](#capture) · [Communication](#communication) · [Documents](#documents) · [Meetings](#meetings) · [Notes](#notes) · [Planning](#planning)
 
 <a id="automation"></a>
 
@@ -55,6 +55,33 @@ Compare the time saved with building, upkeep and the harm of a silent mistake.
 
 <sub>`productivity.automation.automation-worth-it` · Unverified</sub>
 
+<a id="capture"></a>
+
+## Capture
+
+<a id="productivity-capture-voice-to-task"></a>
+
+### Voice capture to tasks
+
+Speak once, and a short automation writes the text, finds the date and files the task.
+
+**Problem:** Voice notes pile up and nobody listens to them.
+
+**How**
+
+1. Use the voice assistant of the phone or one button, so that no app must be opened.
+2. Set it up and test it while parked. Speaking to a phone also distracts, so in traffic wait or stop first, and follow the local law.
+3. Turn speech into text on the phone, and send it to the task app through its own shortcut, email address or interface.
+4. Let the task app read the date, and put tasks without one into the inbox.
+5. Keep the original recording for a week, and check the inbox once a day.
+
+**Quality checks**
+
+- Ten spoken notes with names and dates arrive, and the wrong ones are counted.
+- It works with the phone locked and with a poor connection.
+
+<sub>`productivity.capture.voice-to-task` · Unverified</sub>
+
 <a id="communication"></a>
 
 ## Communication
@@ -100,6 +127,55 @@ Decide once for each message: answer, plan, hand over or delete.
 - Nothing in the inbox is older than a week.
 
 <sub>`productivity.communication.email-triage` · Unverified</sub>
+
+<a id="documents"></a>
+
+## Documents
+
+<a id="productivity-documents-automatic-numbering"></a>
+
+### Automatic numbering
+
+Numbers come from heading styles and references, never from typing.
+
+**Problem:** Chapter numbers and references are wrong after each edit.
+
+**How**
+
+1. Use the built-in heading styles, linked to one multilevel list.
+2. Insert references to headings, figures and tables as fields.
+3. Paste simple paragraphs as plain text and then set the style. For text with footnotes, tables, pictures or references, use the styles of the target document and check that nothing was lost.
+4. Keep one clean template, and start each document from it.
+5. Update all fields before sending, and search for error messages.
+
+**Quality checks**
+
+- Move a chapter and update. All numbers and references are right.
+
+<sub>`productivity.documents.automatic-numbering` · Unverified</sub>
+
+<a id="productivity-documents-co-writing-a-long-document"></a>
+
+### Co-writing a long document
+
+One place, one owner for each chapter and separate rounds for content, style and form.
+
+**Problem:** Several people send versions around, and changes and numbers break.
+
+**How**
+
+1. Agree on one shared document that people edit at the same time, never by email.
+2. Give each chapter one owner. Others comment, and only the owner changes the text.
+3. Work in rounds: outline, content, one voice, then form. At the end of each round the owner reviews every change, accepts or rejects it, saves a dated copy and then locks the text.
+4. Fix structure, terms and template before writing.
+5. Try 20 real pages with all writers before moving to another program.
+
+**Quality checks**
+
+- There is one current version at every moment.
+- Everyone, also the least technical writer, finished the test pages without help.
+
+<sub>`productivity.documents.co-writing-a-long-document` · Unverified</sub>
 
 <a id="meetings"></a>
 

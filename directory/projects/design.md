@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[3D printing](#3d-printing) · [Cad](#cad) · [Color](#color) · [Components](#components) · [Design systems](#design-systems) · [Icons](#icons) · [Lists](#lists) · [Motion](#motion) · [Typography](#typography)
+[3D printing](#3d-printing) · [Cad](#cad) · [Color](#color) · [Components](#components) · [Design systems](#design-systems) · [Icons](#icons) · [Lists](#lists) · [Motion](#motion) · [Prototyping](#prototyping) · [Typography](#typography)
 
 <a id="3d-printing"></a>
 
@@ -104,6 +104,14 @@
 | <a id="project-react-native-reanimated"></a>[React Native Reanimated](https://github.com/software-mansion/react-native-reanimated) | Animations that run on the native UI thread in React Native. | Library | MIT | 2026-12 |
 | <a id="project-react-native-gesture-handler"></a>[react-native-gesture-handler](https://github.com/software-mansion/react-native-gesture-handler) | Native touch and gesture handling for React Native. | Library | MIT | 2026-12 |
 | <a id="project-react-spring"></a>[react-spring](https://github.com/pmndrs/react-spring) | Spring-physics animation for React. | Library | MIT | 2026-12 |
+
+<a id="prototyping"></a>
+
+## Prototyping
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-quant-ux"></a>[Quant-UX](https://github.com/KlausSchaefers/quant-ux) | Draw app screens in the browser, link them and test them with people. | Tool | GPL-3.0 | 2026-11 |
 
 <a id="typography"></a>
 

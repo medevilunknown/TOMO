@@ -1,0 +1,810 @@
+[
+ {
+  "request": "our checkout page works fine all day and then around 9pm when orders pile up some customers get charged twice. logs show nothing weird. node + postgres, 2 instances behind a load balancer",
+  "intent": "fix",
+  "area": [
+   "development",
+   "business"
+  ],
+  "platform": "Node.js",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Django admin list page for our 14M row shipments table takes 40 seconds to open. I've already added select_related and indexes on the filter columns. What else can I do without moving off MySQL?",
+  "intent": "improve",
+  "area": [
+   "development"
+  ],
+  "platform": "Django",
+  "avoid": [
+   "moving off MySQL"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Inherited a VB6 app that runs the weighbridge at a cement plant. It talks to a serial port and writes to an Access file. Only one old PC can still run it. We can't stop operations for more than a few hours, so I don't want a big bang rewrite. How would you move this to something current, piece by piece?",
+  "intent": "modernize",
+  "area": [
+   "development"
+  ],
+  "platform": "VB6",
+  "avoid": [
+   "big bang rewrite"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "need to sync edits between phones of field workers who lose signal for hours, then two people change the same form. what should i use to keep the data from getting clobbered? flutter app, team of 2, no firebase pls",
+  "intent": "choose",
+  "area": [
+   "development"
+  ],
+  "platform": "Flutter",
+  "avoid": [
+   "Firebase"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I'm about to merge a 3,000 line PR from a contractor that rewrites how our Go service handles retries and timeouts. Tests pass but I have a bad feeling. How should I go through it so I catch the stuff tests won't?",
+  "intent": "review",
+  "area": [
+   "development"
+  ],
+  "platform": "Go",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "my poster looks amazing on my laptop but the print shop sent it back and the bright blue came out like dull purple. they want the file again by tomorrow. made it in canva free",
+  "intent": "fix",
+  "area": [
+   "design"
+  ],
+  "platform": "Canva",
+  "avoid": [],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "Want to make a set of 40 tiny icons for a hospital wayfinding system, must be readable by elderly patients from 6 metres and still look like one family. I work in Figma. No AI generated icons, the client has forbidden it.",
+  "intent": "create",
+  "area": [
+   "design"
+  ],
+  "platform": "Figma",
+  "avoid": [
+   "AI generated icons"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Our internal claims software looks like it's from 2006: grey boxes, 30 fields per screen, everything in tabs. The users are fast with it and will revolt if we slow them down. How do we bring the interface up to date without killing their keyboard speed or adding loads of white space?",
+  "intent": "modernize",
+  "area": [
+   "design",
+   "development"
+  ],
+  "platform": null,
+  "avoid": [
+   "slowing down keyboard users",
+   "loads of white space"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "i can code but everything i make looks ugly and i cant tell why. friends say 'something is off'. how do i train my eye?? dont want a 6 month course, maybe 20 min a day",
+  "intent": "learn",
+  "area": [
+   "design"
+  ],
+  "platform": null,
+  "avoid": [
+   "long course"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Recorded a 50 min interview in a cafe and the coffee machine screams over the best answer. Also my guest's voice sounds like it's inside a bucket. Can't re-record, they've flown home. I have Audacity and zero money",
+  "intent": "fix",
+  "area": [
+   "creative"
+  ],
+  "platform": "Audacity",
+  "avoid": [
+   "re-recording"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "Mujhe apni dadi ki kahaniyon pe ek 3 minute ki animated short film banani hai, paper cutout jaisa look. Drawing thodi aati hai, animation bilkul nahi. Laptop me 8gb ram hai aur graphics card nahi hai. Kaise shuru karu?",
+  "intent": "create",
+  "area": [
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Second act of my feature script sags. Readers all say they 'put it down around page 55' but nobody can say what's wrong. It's a slow-burn thriller set in a lighthouse with two characters. I don't want beat-sheet formulas, I'd like ways to diagnose and tighten it.",
+  "intent": "improve",
+  "area": [
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [
+   "beat-sheet formulas"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Trying to get image generation running on my own machine, M2 MacBook Air 16GB. The photos are of clients' unreleased jewellery so nothing can be uploaded anywhere. I need consistent product backgrounds, not fantasy art. Walk me through what to install.",
+  "intent": "setup",
+  "area": [
+   "creative"
+  ],
+  "platform": "macOS",
+  "avoid": [
+   "uploading images",
+   "fantasy art"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I shoot weddings on two Sony bodies and a drone, and matching the colours between them eats my whole week. Premiere or Resolve or something else? Editing on a 2019 Intel iMac, and I'm not paying another monthly subscription.",
+  "intent": "choose",
+  "area": [
+   "creative"
+  ],
+  "platform": null,
+  "avoid": [
+   "monthly subscription"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "in my unity game the guy goes through thin walls but only when he's dashing, and only on my friends slower laptop. on mine its ok. pls help im 14",
+  "intent": "fix",
+  "area": [
+   "gaming",
+   "development"
+  ],
+  "platform": "Unity",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Building a 4 player couch co-op cooking-in-zero-gravity thing in Godot and now everyone's asking to play over the internet. Physics objects everywhere. How do I do the online part so that a player in Brazil and one in Poland both feel ok? Can't afford dedicated servers.",
+  "intent": "build",
+  "area": [
+   "gaming",
+   "development"
+  ],
+  "platform": "Godot",
+  "avoid": [
+   "dedicated servers"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Playtesters quit my deckbuilder at the third boss. The win rate there is 22%, but making the boss weaker makes the good players bored. No difficulty menu please, I want something subtler.",
+  "intent": "improve",
+  "area": [
+   "gaming"
+  ],
+  "platform": null,
+  "avoid": [
+   "difficulty menu"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "How do people make those worlds in games where every cave is different but it always makes sense and you never get stuck? I know some Python and want to understand the ideas behind it, not just download a plugin",
+  "intent": "learn",
+  "area": [
+   "gaming",
+   "development"
+  ],
+  "platform": "Python",
+  "avoid": [
+   "ready-made plugin"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I run a tabletop campaign set in 1920s Calcutta and need a mystery for 5 players that doesn't fall apart if they miss a clue or accuse the wrong person in the first hour. Three sessions max.",
+  "intent": "create",
+  "area": [
+   "gaming"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Our support bot is great for the first 10 or so messages, then it forgets the customer already gave their order number and starts asking again. Sometimes it calls the refund lookup five times in a row. LangGraph, about 2k chats a day.",
+  "intent": "fix",
+  "area": [
+   "ai-agents"
+  ],
+  "platform": "LangGraph",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "want something that reads tender notices from 30 govt websites every morning, decides which ones suit our small electrical contracting firm, and drafts a summary on whatsapp. should ask me before it submits or sends anything outside. i know basic python",
+  "intent": "build",
+  "area": [
+   "ai-agents",
+   "business"
+  ],
+  "platform": "WhatsApp",
+  "avoid": [
+   "submitting or sending without approval"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Law office, 6 people. We'd like to ask questions of our own case files (approx 90k PDFs, many scanned crooked) and get answers that show the page they came from. Nothing may leave the building. We have one server with an RTX 4090. What's the setup?",
+  "intent": "setup",
+  "area": [
+   "ai-agents",
+   "data-research"
+  ],
+  "platform": null,
+  "avoid": [
+   "data leaving the building"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Which model for pulling line items out of handwritten Hindi and Marathi kirana bills? Around 5000 a day, budget is about ₹10k per month, and wrong amounts are far worse than missing ones",
+  "intent": "choose",
+  "area": [
+   "ai-agents",
+   "data-research"
+  ],
+  "platform": null,
+  "avoid": [
+   "wrong amounts"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "We changed the prompt on our insurance triage assistant and the team 'feels' it's better. I have to sign off on it Friday. How do I check that properly when there's no single right answer and I've got 200 old transcripts and two nurses who can spare an hour each?",
+  "intent": "review",
+  "area": [
+   "ai-agents"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I have 11 years of handwritten rainfall notebooks from my village plus the district's official numbers, and they disagree a lot. I'd like to make one trustworthy series out of the two and show where the gaps are. Comfortable in R.",
+  "intent": "build",
+  "area": [
+   "data-research"
+  ],
+  "platform": "R",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Monthly report = 17 Excel files linked to each other, one macro written by a guy who left in 2015, and if anyone renames a sheet everything goes #REF. Finance refuses to leave Excel as the final output. How do I replace the guts of this?",
+  "intent": "modernize",
+  "area": [
+   "data-research",
+   "business"
+  ],
+  "platform": "Excel",
+  "avoid": [
+   "changing the final output from Excel"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Shops that got our new fridge sold more, but we gave the fridges to the shops that were already doing well. My boss wants to know if the fridge worked. We can't run an experiment now. What do I need to study to answer this honestly? My stats stopped at regression.",
+  "intent": "learn",
+  "area": [
+   "data-research"
+  ],
+  "platform": null,
+  "avoid": [
+   "running an experiment"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Reviewer 2 says our survey analysis is 'underpowered and suffers from flexible choices'. n=143, 12 outcomes, mixed models in lme4. Before I answer, I want someone to go over the analysis plan and tell me what's actually defensible.",
+  "intent": "review",
+  "area": [
+   "data-research"
+  ],
+  "platform": "lme4",
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "small dental clinic, 9 computers, everybody uses the same password and its on a sticky note. the insurance company now says we need to 'do something'. no IT person. what do i put in place first and in what order",
+  "intent": "setup",
+  "area": [
+   "security",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I'm a backend dev who keeps getting stuck on the easy-medium boxes in CTFs. I find the open ports and then stare at the screen. How do I get better at the bit after that? Free resources only, and I don't want to just read writeups.",
+  "intent": "learn",
+  "area": [
+   "security"
+  ],
+  "platform": null,
+  "avoid": [
+   "only reading writeups"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "Can you help me go through our own Terraform before the auditors do? About 300 files, AWS, four accounts. I'm mostly worried about who can become whom, and storage nobody remembers. The code can't be sent to a SaaS scanner.",
+  "intent": "review",
+  "area": [
+   "security",
+   "development"
+  ],
+  "platform": "Terraform",
+  "avoid": [
+   "SaaS scanners"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "We still ship long-lived API keys to 400 customer devices in the field, baked into the firmware. If one leaks we'd have to rotate all of them. The devices have 256KB of RAM and connect maybe once a day. What does a sane current approach look like, and how do we migrate without bricking anything?",
+  "intent": "modernize",
+  "area": [
+   "security",
+   "development"
+  ],
+  "platform": null,
+  "avoid": [
+   "bricking devices"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "every week i copy the same numbers from supplier emails into a google sheet, then make a doc, then email 8 ppl. takes me all of monday morning. i cant code. can this just happen by itself?",
+  "intent": "build",
+  "area": [
+   "productivity"
+  ],
+  "platform": "Google Sheets",
+  "avoid": [
+   "coding"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Set me up with a way to keep notes from about 600 papers and link ideas between them. Plain files on my own disk, has to work on a ship with no internet for 3 months, Linux. I tried Notion and hated it.",
+  "intent": "setup",
+  "area": [
+   "productivity",
+   "data-research"
+  ],
+  "platform": "Linux",
+  "avoid": [
+   "Notion"
+  ],
+  "offline": true,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Our charity still tracks volunteers with a paper diary, a whiteboard and one lady named Joan who remembers everything. Joan retires in April. 70 volunteers, half don't have smartphones. We've got no money for software.",
+  "intent": "modernize",
+  "area": [
+   "productivity",
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "I have ADHD and 4 kinds of todo apps, all abandoned after 2 weeks. The tasks aren't the problem, it's that I never look at the list again. How can I make what I already have in Apple Reminders actually stick? Not another app please.",
+  "intent": "improve",
+  "area": [
+   "productivity"
+  ],
+  "platform": "Apple Reminders",
+  "avoid": [
+   "another app"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "bhai meri tiffin service hai, 85 customers, sab WhatsApp pe order karte hai aur mahine ke end me hisaab gadbad ho jata hai. Koi simple system banana hai jisme pata chale kisne kitne din khaya aur kitna baki hai. Customers koi app download nahi karenge",
+  "intent": "build",
+  "area": [
+   "business",
+   "productivity"
+  ],
+  "platform": "WhatsApp",
+  "avoid": [
+   "customers downloading an app"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "How should I price a bookkeeping service for restaurants? Hourly punishes me for being fast, flat fee got me burned by one client with 3 locations. I'm a one-person shop and hate haggling.",
+  "intent": "choose",
+  "area": [
+   "business"
+  ],
+  "platform": null,
+  "avoid": [
+   "hourly pricing",
+   "haggling"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Please poke holes in my plan: buy a second-hand ice cream van, £18k, seaside town, break even in the second summer. I've got a spreadsheet, but I made up the number of cones per day. I'd rather hear it's bad now than in August.",
+  "intent": "review",
+  "area": [
+   "business"
+  ],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I need to present to our board why we should shut down a product that makes money. Ten minutes, hostile room, two of them founded it. I don't want 40 slides with bullets. What's the best way to put this together?",
+  "intent": "create",
+  "area": [
+   "business"
+  ],
+  "platform": null,
+  "avoid": [
+   "bullet-heavy slides"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "launching a hot sauce made by my mum, no budget, i dont want to show my face or do dances. need like a months worth of posts that dont look like every other sauce brand. only have a cracked iphone 11",
+  "intent": "create",
+  "area": [
+   "marketing",
+   "creative"
+  ],
+  "platform": "iPhone",
+  "avoid": [
+   "showing face",
+   "dances",
+   "generic sauce brand look"
+  ],
+  "offline": false,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "People open our newsletter (48%) but almost nobody clicks, and the few who do never buy. 6,200 subscribers, handmade furniture, average order €900. I don't want to run discounts.",
+  "intent": "improve",
+  "area": [
+   "marketing"
+  ],
+  "platform": null,
+  "avoid": [
+   "discounts"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Half our leads say they 'heard about us from a friend' while Google claims credit for everything. We spend $60k a month across podcasts, search and events. With no cookies and only 3 years of weekly numbers, what approach should we pick to decide where the money goes?",
+  "intent": "choose",
+  "area": [
+   "marketing",
+   "data-research"
+  ],
+  "platform": null,
+  "avoid": [
+   "cookies"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Can you look at the front page of my physio clinic's website the way a stranger in pain would? 900 visits a month, 4 bookings. An agency wants £5k for a redesign and I suspect the words are the problem, not the looks",
+  "intent": "review",
+  "area": [
+   "marketing",
+   "design"
+  ],
+  "platform": null,
+  "avoid": [
+   "expensive redesign"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Class 8 students, 52 in one room. They can do fractions in the worksheet, but ask 'which is bigger, 3/7 or 4/9' and it's a blank. I've explained it three times the same way. What do I change?",
+  "intent": "fix",
+  "area": [
+   "education"
+  ],
+  "platform": null,
+  "avoid": [
+   "same explanation again"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "Have to turn a 90-page forklift safety manual into training for warehouse staff who speak Polish, Tigrinya and English. Some read poorly in any language. 15 minute chunks, on a shared tablet, and I need proof that they understood, not just that they clicked next.",
+  "intent": "create",
+  "area": [
+   "education",
+   "business"
+  ],
+  "platform": "tablet",
+  "avoid": [
+   "click-through training"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "I'm 58, passed B1 German years ago, and now I understand the news but freeze the moment someone speaks to me. How do I practise the speaking part alone at home? No streak or cartoon owl apps.",
+  "intent": "learn",
+  "area": [
+   "education"
+  ],
+  "platform": null,
+  "avoid": [
+   "gamified streak apps"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": true
+ },
+ {
+  "request": "gaon ke school me 12 purane laptop mile hai (4GB RAM, windows 7), internet nahi hai. bachho ke liye padhai ka content aur quiz chalana hai, teacher ko bhi zyada computer nahi aata. sab free hona chahiye. kaise setup kare",
+  "intent": "setup",
+  "area": [
+   "education"
+  ],
+  "platform": "Windows 7",
+  "avoid": [],
+  "offline": true,
+  "free": true,
+  "help_expected": true
+ },
+ {
+  "request": "my rice always comes out sticky at the bottom and hard on top, using a steel pot on an induction hob. what am i doing wrong",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Going to Lisbon with my dad who uses a walking stick. Is Alfama a bad idea, or is there a flatter neighbourhood to stay in? 4 nights in March, nothing fancy.",
+  "intent": "choose",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "steep areas",
+   "fancy places"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "neighbours dog barks from 5am every day. we've always been friendly and i dont want to make it a big fight. how do i bring it up",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "big fight"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Leaves on my lemon tree are going yellow but the veins stay green. It's in a pot on a north-facing balcony and I water it every other day",
+  "intent": "fix",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "meri behen ki shaadi me mujhe 2 minute bolna hai, sabke saamne. thoda funny, thoda emotional, par ex-boyfriend wali baat nahi aani chahiye lol. likh do",
+  "intent": "create",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "mentioning the ex-boyfriend"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Is it normal for a 4 month old to suddenly wake up every hour after weeks of sleeping well? We're exhausted. Don't want to do cry it out.",
+  "intent": "improve",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "cry it out"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Want to put up a raised bed for vegetables along a fence, 3m x 1m, on top of old paving slabs. How deep should it be and do I need to line it? No treated wood.",
+  "intent": "build",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "treated wood"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "how do i learn to float on my back, im 34 and panic when water gets in my ears",
+  "intent": "learn",
+  "area": [],
+  "platform": null,
+  "avoid": [],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Here's what I eat in a normal day: toast and tea, a samosa around 11, rice and dal, biscuits, then roti sabzi at 10pm. I'm vegetarian and always tired by 4. Anything obviously off?",
+  "intent": "review",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "non-vegetarian food"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "Inherited my grandmother's dark brown 1970s sideboard. I'd love it to suit a light flat but I can't bring myself to paint it. Any ideas for freshening it up?",
+  "intent": "modernize",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "painting it"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "first time having 8 people over for dinner, tiny kitchen, two burners and no oven. one guest is coeliac. how do i organise the day so im not cooking while they sit there",
+  "intent": "setup",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "gluten",
+   "cooking while guests wait"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ },
+ {
+  "request": "My best friend and I haven't really talked since I forgot her birthday in June. I've written a message to her, can you tell me if it sounds like I'm making excuses? 'Hey, I know I messed up, work was mad and I just lost track, I miss you'",
+  "intent": "review",
+  "area": [],
+  "platform": null,
+  "avoid": [
+   "sounding like excuses"
+  ],
+  "offline": false,
+  "free": false,
+  "help_expected": false
+ }
+]

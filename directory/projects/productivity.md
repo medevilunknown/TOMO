@@ -34,8 +34,10 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-collabora-online"></a>[Collabora Online](https://github.com/CollaboraOnline/online) | LibreOffice in the browser for several writers at once, on your own server. Needs a server and a file platform around it | Tool | other | 2026-12 |
 | <a id="project-docuseal"></a>[DocuSeal](https://github.com/docusealco/docuseal) | Fills and signs documents online, on your own server. Rules for valid signatures differ by country | Tool | AGPL-3.0 | 2026-12 |
 | <a id="project-libreoffice"></a>[LibreOffice](https://github.com/LibreOffice/core) | Free office programs for text, tables and slides. The GitHub repository is a mirror for reading Complex Office files can look different | Tool | GPL-3.0 | 2026-12 |
+| <a id="project-onlyoffice-docs"></a>[ONLYOFFICE Docs](https://github.com/ONLYOFFICE/DocumentServer) | Several people edit Word, Excel and PowerPoint files together in the browser. Needs a server and a file platform around it Test your own long file first | Tool | AGPL-3.0 | 2026-11 |
 | <a id="project-paperless-ngx"></a>[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Scans, reads and files paper documents so that you can search them. Back up its data yourself when you run it | Tool | GPL-3.0 | 2026-12 |
 | <a id="project-stirling-pdf"></a>[Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Merges, splits, signs and converts PDF files on your own computer. Some features need a paid plan | Tool | other | 2026-12 |
 

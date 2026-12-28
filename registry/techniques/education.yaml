@@ -240,3 +240,100 @@
     - A lesson, a video and an article open on every device without internet.
     - Another person restarts it after a power cut.
   verification_status: unverified
+
+- id: education.ai-literacy.language-models-by-hand
+  type: technique
+  name: Language models by hand
+  summary: Count, multiply and choose the next word on paper before reading about large models.
+  category: education
+  subcategory: ai-literacy
+  aliases:
+    - how do chat ais work inside
+    - understand llms without programming
+    - neural network by hand
+    - transformer attention explained
+    - next-token prediction
+    - tokenization and embeddings
+  problem: Someone wants to understand chat AI without becoming a programmer.
+  how:
+    - Count which word follows which in a short text, and write a sentence with dice.
+    - Turn words into two numbers each and draw them on squared paper.
+    - 'Work out one small attention step with three words: compare, turn into shares, mix.'
+    - Correct one weight by hand after a wrong guess, to see what training is.
+    - Then look at a visual model in the browser and name the same steps.
+    - Take one step a week, and explain it aloud before going on.
+  checks:
+    - The learner explains why the next word is a guess with chances.
+    - They work out the three-word example again without notes.
+  verification_status: unverified
+
+- id: education.learning.returning-to-maths
+  type: technique
+  name: Returning to maths
+  summary: Repair only what the next step needs, a little each day.
+  category: education
+  subcategory: learning
+  aliases:
+    - forgot all my maths
+    - relearn maths as an adult
+    - maths after many years
+    - basic algebra refresh
+  problem: An adult was good at maths once and does not know where to restart.
+  how:
+    - Write the goal and the few topics it needs.
+    - Try five short questions for each topic, and start at the first one that fails.
+    - Do ten minutes of old questions and twenty of new ones by hand.
+    - Say in plain words what each symbol does.
+    - Move on after four of five are right on another day.
+  checks:
+    - Questions from two weeks ago are still solved.
+    - The learner reads a formula of the goal aloud in words.
+  verification_status: unverified
+
+- id: education.accessibility.dyslexia-friendly-practice
+  type: technique
+  name: Dyslexia-friendly practice
+  summary: Short, calm practice that shows the right form and never counts mistakes aloud.
+  category: education
+  subcategory: accessibility
+  aliases:
+    - spelling practice for dyslexia
+    - dyslexic child
+    - practice without red crosses
+    - no timer for learning
+    - error-tolerant learning
+  problem: Practice with marks, clocks and long lists upsets a child who finds spelling hard.
+  how:
+    - First ask a specialist teacher which patterns to start with.
+    - Teach one sound pattern at a time with few words, and let the child hear, say, build and write them.
+    - After a miss, show the right word calmly, mark the hard part and let the child build it once.
+    - Let missed words return after a few others, then at the end and the next day.
+    - Use clear large letters, much space and no clock. Let the child choose colours.
+    - Stop after five to ten minutes on a word that goes well. This is extra practice and does not replace structured
+      teaching by a trained person.
+  checks:
+    - The child starts it without being asked and ends calm.
+    - Missed words are right on a later day.
+  verification_status: unverified
+
+- id: education.learning.spaced-retry
+  type: technique
+  name: Spaced retry
+  summary: A missed item returns after a few others, then after days, not at once.
+  category: education
+  subcategory: learning
+  aliases:
+    - repeat missed words later
+    - spaced repetition
+    - leitner box
+    - repeat wrong answers but not straight away
+  problem: Repeating a mistake at once tests only short memory.
+  how:
+    - Keep a queue. Put a missed item back three to five places later.
+    - After a right answer move it further, and to the next day at the end.
+    - Use boxes for one, three, seven and fourteen days, and move one box back after a miss.
+    - Limit new items, so that repeats fit in the time.
+  checks:
+    - An item missed today appears again today after others, and tomorrow.
+    - Most items in the last box are still known.
+  verification_status: unverified

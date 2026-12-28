@@ -4,7 +4,7 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Accessibility](#accessibility) · [Graphic](#graphic) · [Interaction](#interaction) · [Layout](#layout) · [Motion](#motion) · [Navigation](#navigation) · [Presentation](#presentation) · [Research](#research) · [States](#states) · [Systems](#systems)
+[Accessibility](#accessibility) · [Graphic](#graphic) · [Interaction](#interaction) · [Layout](#layout) · [Motion](#motion) · [Navigation](#navigation) · [Presentation](#presentation) · [Prototyping](#prototyping) · [Research](#research) · [States](#states) · [Systems](#systems)
 
 <a id="accessibility"></a>
 
@@ -195,6 +195,29 @@ Show a symbol without words and ask what it means and what people would do.
 
 ## Interaction
 
+<a id="design-interaction-autosave-or-save-button"></a>
+
+### Autosave or save button
+
+One clear rule for when changes count, and no silent loss.
+
+**Problem:** People change something, leave and find it gone.
+
+**How**
+
+1. Save simple switches at once and show that it worked, with a way to undo.
+2. Keep a save button for settings that belong together or are risky, and state exactly what it covers.
+3. Mark changed fields and keep a bar with save and discard in view.
+4. Keep changes when people switch tabs, or ask before they are lost.
+5. Show a failed save where it happened and keep the input.
+
+**Quality checks**
+
+- Change something, leave in every possible way and come back. Nothing vanished without a message.
+- Support messages about lost changes fall in the next weeks.
+
+<sub>`design.interaction.autosave-or-save-button` · Unverified</sub>
+
 <a id="design-interaction-form-design"></a>
 
 ### Form usability
@@ -250,6 +273,29 @@ Works with: [Motion](../projects/design.md#project-motion), [Rive runtime](../pr
 Related to: [Spring interaction](design.md#design-interaction-spring-interaction), [Easing](design.md#design-motion-easing)
 
 <sub>`design.interaction.microinteractions` · Unverified</sub>
+
+<a id="design-interaction-settings-page"></a>
+
+### Settings page structure
+
+Group by the task of the user, show common settings first and make the rest searchable.
+
+**Problem:** A page with dozens of switches makes people guess.
+
+**How**
+
+1. Count which settings are really changed. Remove or preset those that nobody needs, but keep privacy, security and accessibility settings, and do not change the value of people who already chose one.
+2. Group the rest by task, with words from support messages.
+3. Say for each one what happens, and for whom.
+4. Put rare and dangerous ones behind a further step.
+5. Add search, and show the value a setting had by default.
+
+**Quality checks**
+
+- Five people find three given settings without help.
+- Each label can be understood without its help text.
+
+<sub>`design.interaction.settings-page` · Unverified</sub>
 
 <a id="design-interaction-shared-element-transition"></a>
 
@@ -540,6 +586,56 @@ Each title states a conclusion, and the titles alone tell the story.
 - Each number has a source and a date.
 
 <sub>`design.presentation.slide-story` · Unverified</sub>
+
+<a id="prototyping"></a>
+
+## Prototyping
+
+<a id="design-prototyping-developer-handoff"></a>
+
+### Design handoff
+
+Give the developer flows, states, sizes and texts, not only pictures.
+
+**Problem:** The built app differs from the design, or questions never end.
+
+**How**
+
+1. Send one flow drawing with numbered screens.
+2. For each screen show empty, loading, error and full states.
+3. List colours, text sizes and distances once, and reuse the names.
+4. Export pictures and icons in the needed sizes, with their licenses.
+5. Walk through it together and write down open questions.
+
+**Quality checks**
+
+- The developer explains each screen back correctly.
+- No text or state has to be invented while building.
+
+<sub>`design.prototyping.developer-handoff` · Unverified</sub>
+
+<a id="design-prototyping-low-fidelity-wireframes"></a>
+
+### Low-fidelity wireframes
+
+Grey boxes and real words settle the flow before anyone chooses colours.
+
+**Problem:** Time goes into pretty screens before the flow is right, or the design program is too heavy.
+
+**How**
+
+1. List the screens and what a person does on each.
+2. Draw them on paper or in a light whiteboard with boxes and real text.
+3. Connect them with arrows for each task, with empty, error and loading cases.
+4. Let three people walk through with a finger.
+5. Split big files, one for each task, when the computer is slow.
+
+**Quality checks**
+
+- Someone finishes the main task on the sketch without your help.
+- Every arrow ends on a drawn screen.
+
+<sub>`design.prototyping.low-fidelity-wireframes` · Unverified</sub>
 
 <a id="research"></a>
 

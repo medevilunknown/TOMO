@@ -140,6 +140,6 @@
 |---|---|---|---|---|
 | <a id="project-cogvideo"></a>[CogVideo](https://github.com/zai-org/CogVideo) | Text-to-video and image-to-video models. | Model | Apache-2.0 | 2025-11 |
 | <a id="project-hunyuanvideo"></a>[HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | Large open video generation model. | Model | other | 2026-10 |
-| <a id="project-ltx-video"></a>[LTX-Video](https://github.com/Lightricks/LTX-Video) | Video generation model focused on speed. | Model | Apache-2.0 | 2026-11 |
+| <a id="project-ltx-video"></a>[LTX-Video](https://github.com/Lightricks/LTX-Video) | Video generation model focused on speed. | Model | Apache-2.0 | 2026-12 |
 | <a id="project-wan2-2"></a>[Wan2.2](https://github.com/Wan-Video/Wan2.2) | Open video generation models with inference code. | Model | Apache-2.0 | 2026-09 |
 

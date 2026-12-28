@@ -4,7 +4,7 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Accessibility](#accessibility) · [Balance](#balance) · [Design](#design) · [Game AI](#game-ai) · [Game feel](#game-feel) · [Level design](#level-design) · [Multiplayer](#multiplayer) · [Optimization](#optimization) · [Physics](#physics) · [Procedural](#procedural)
+[Accessibility](#accessibility) · [Balance](#balance) · [Design](#design) · [Game AI](#game-ai) · [Game feel](#game-feel) · [Level design](#level-design) · [Multiplayer](#multiplayer) · [Optimization](#optimization) · [Physics](#physics) · [Procedural](#procedural) · [World](#world)
 
 <a id="accessibility"></a>
 
@@ -1726,6 +1726,29 @@ Related to: [Playtesting](gaming.md#gaming-design-playtesting)
 
 ## Multiplayer
 
+<a id="gaming-multiplayer-asynchronous-turns"></a>
+
+### Asynchronous turn-based play
+
+Store the game between moves and wake up only when someone plays.
+
+**Problem:** Two people play over days, so a server that is always on is wasteful.
+
+**How**
+
+1. Save the game as a list of moves plus the current state in a hosted database.
+2. Check every move with a small function on the server side: right player, right turn, allowed move.
+3. Give each state a number, and check the number and save the move in one database transaction, so that a move made on an old state is refused.
+4. Send a message when it is the turn of the other person.
+5. Use a secret link or a login for each player, and check the free limits of the host.
+
+**Quality checks**
+
+- The game continues at the same place after a break longer than the host's pause limit for free projects.
+- The same move sent twice counts once.
+
+<sub>`gaming.multiplayer.asynchronous-turns` · Unverified</sub>
+
 <a id="gaming-multiplayer-client-side-prediction"></a>
 
 ### Client-side prediction
@@ -1778,6 +1801,28 @@ Works with: [lightyear](../projects/gaming.md#project-lightyear), [ggpo](../proj
 Sources: [Fast-paced multiplayer by Gabriel Gambetta](https://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html)
 
 <sub>`gaming.multiplayer.client-side-prediction` · Unverified</sub>
+
+<a id="gaming-multiplayer-hidden-information"></a>
+
+### Hidden information
+
+Send each player only what they may see.
+
+**Problem:** The whole game state is sent to the browser, so anyone can read the other hand.
+
+**How**
+
+1. List what is public, private to one player and secret from all.
+2. Keep the full state where players cannot read it.
+3. Create a separate view for each player, with counts instead of cards.
+4. Shuffle outside the browser and never send the order or the random seed.
+5. Check access with two accounts.
+
+**Quality checks**
+
+- The network messages of one player never contain a hidden card of the other player or of the draw pile.
+
+<sub>`gaming.multiplayer.hidden-information` · Unverified</sub>
 
 <a id="gaming-multiplayer-interest-management"></a>
 
@@ -2071,6 +2116,29 @@ Physics advances in equal steps, however fast the pictures are drawn.
 
 <sub>`gaming.physics.fixed-timestep` · Unverified</sub>
 
+<a id="gaming-physics-moving-platforms"></a>
+
+### Moving platforms
+
+The platform moves in the physics step, and the character takes over its movement.
+
+**Problem:** A character slides, shakes or falls through while standing on a platform.
+
+**How**
+
+1. Move the platform in the physics step with the type of body the engine offers for that, not by changing its position while drawing.
+2. Look up whether your engine carries the character, as CharacterBody in Godot does, or needs your own code. Make sure that it happens exactly once.
+3. Use the engine's snapping to the floor, long enough for the fastest way down in one step, and turn it off while jumping.
+4. Test the order: platform first, character second.
+5. Decide what happens on leaving: keep the speed or not.
+
+**Quality checks**
+
+- The character stands still on the platform for a minute in all directions, also at a low frame rate.
+- Jumping from a falling platform still works.
+
+<sub>`gaming.physics.moving-platforms` · Unverified</sub>
+
 <a id="procedural"></a>
 
 ## Procedural
@@ -2111,4 +2179,54 @@ Generate worlds from a number so that the same number always gives the same worl
 Works with: [FastNoiseLite](../projects/gaming.md#project-fastnoiselite), [WaveFunctionCollapse](../projects/gaming.md#project-wavefunctioncollapse)
 
 <sub>`gaming.world.seeded-generation` · Unverified</sub>
+
+<a id="world"></a>
+
+## World
+
+<a id="gaming-world-history-simulation"></a>
+
+### History simulation
+
+Run simple peoples through centuries, then show the traces that remain.
+
+**Problem:** A generated map has places but no reasons.
+
+**How**
+
+1. Place peoples where water, food and roads are good.
+2. Step through the years with few rules: grow, trade, quarrel, split, move and fall.
+3. Store each event with year, place, people and cause.
+4. Leave traces on the map: ruins, borders, old roads, names and graves.
+5. Let players find causes from traces, and cut events that leave none.
+
+**Quality checks**
+
+- Choose any ruin. The stored events explain it in three steps.
+- Two seeds give histories that people can tell apart.
+
+<sub>`gaming.world.history-simulation` · Unverified</sub>
+
+<a id="gaming-world-rivers-and-erosion"></a>
+
+### Rivers and erosion
+
+Water shapes the land, so let it flow before you place anything.
+
+**Problem:** Height from noise has hills but no valleys, rivers or coasts that make sense.
+
+**How**
+
+1. Start with large shapes such as plates or a few ridges, then add little noise.
+2. Fill holes with a tiny slope towards the outlet, keep the large ones as lakes, then send water from each cell to its lowest neighbour and add up the flow.
+3. Draw rivers where the flow is large, and cut the valleys there.
+4. Take rain, temperature and plants from height, wind and distance to water.
+5. Put towns at river mouths, crossings and passes.
+
+**Quality checks**
+
+- Every river runs downhill and ends in a lake or the sea.
+- People point to places for a town and mostly agree with the map.
+
+<sub>`gaming.world.rivers-and-erosion` · Unverified</sub>
 

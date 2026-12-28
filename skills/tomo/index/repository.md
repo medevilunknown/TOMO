@@ -33,6 +33,7 @@ project.inter | Inter | Typeface designed for screens. | ui font
 project.kinoglitch | KinoGlitch | Glitch image effects for Unity. | glitch effect unity
 project.learn-claude-code | Learn Claude Code | Builds a small coding agent step by step to show how a harness works. | build my own claude code, how do coding agents work
 project.learn-harness-engineering | Learn harness engineering | Beginner course about instructions, state, checks and limits for coding agents. | harness engineering course, learn harness engineering
+project.llm-viz | LLM Visualization | A 3D walk through every calculation of a small language model. | inside a language model, large language models explained, llm in 3d
 project.lucide | lucide | Consistent open source icon set. | icons, svg icons
 project.magicui | magicui | Animated components and effects for landing pages. | animated components, landing page effects
 project.mcp-reference-servers | MCP reference servers | Reference MCP servers maintained by the protocol project, such as filesystem, fetch, git and memory. | official mcp servers, filesystem mcp
@@ -40,6 +41,7 @@ project.motion-design-skill | Motion design skill | Teaches agents timing, easin
 project.motion-matching | Motion-Matching | Example code for motion matching in character animation. | natural character movement
 project.motion-skills | motion-skills | Skills for explainers, animated charts, captions and code-drawn video. | animated chart video, lower thirds with code
 project.nanolize | nanolize | Skill and system from NVIDIA researchers for making 3D films with code. | code to video research
+project.neural-network-playground | Neural Network Playground | Train a tiny neural network in the browser by moving switches. | neural network without coding, see gradient descent, how training works
 project.onnx | onnx | Open format for exchanging models. | convert model
 project.openai-cookbook | openai-cookbook | Examples and guides for the OpenAI API. | openai examples
 project.openai-skills | OpenAI skills | Skill catalog for OpenAI Codex. | codex skills
@@ -60,6 +62,7 @@ project.system-design-primer | system-design-primer | Study guide for designing 
 project.tabler-icons | tabler-icons | Large set of stroke icons. | free icons
 project.terminal-bench | Terminal-Bench | Set of difficult terminal tasks for measuring agents. | terminal benchmark
 project.thebookofshaders | thebookofshaders | Interactive introduction to fragment shaders. | learn shaders
+project.transformer-explainer | Transformer Explainer | Shows in the browser how a small language model chooses the next word. | see how a language model works, transformer attention, next-token prediction, llm visualization
 project.video-shotcraft | video-shotcraft | Skill that makes product videos from your own screens with tuned shots. | product promo from my website, launch video with claude
-project.wavefunctioncollapse | WaveFunctionCollapse | Generates tile maps and images that resemble an example. | procedural level, wfc
+project.wavefunctioncollapse | WaveFunctionCollapse | Generates tile maps and images that resemble an example. | procedural world generation, procedural level, wfc
 project.wstg | Web Security Testing Guide | Step by step guide to testing the security of web apps. | how to test web security, security test checklist

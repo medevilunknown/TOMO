@@ -279,3 +279,80 @@
   checks:
     - You can explain how to leave and what it costs.
   verification_status: unverified
+
+- id: business.finance.month-end-close
+  type: technique
+  name: Faster month-end close
+  summary: Find the longest chain of tasks, do early what can be early and agree on what is small.
+  category: business
+  subcategory: finance
+  aliases:
+    - month end takes too long
+    - close the books faster
+    - month-end close checklist
+    - soft close
+    - financial close
+  problem: Closing the month takes weeks, and the numbers come too late to use.
+  how:
+    - List each task with owner, start, end and what it waits for, for one real month.
+    - 'Move work into the month: bank matching each week, invoices and standard bookings before the last day.'
+    - Agree with the accountant on an amount below which estimates are fine, add up all small differences, and always
+      explain differences in bank and cash.
+    - Set closing times for other teams.
+    - Remove the longest wait first, and repeat each month.
+  checks:
+    - The next three closes have written times and get shorter.
+    - All later corrections are listed, and their total stays below the agreed amount.
+  verification_status: unverified
+
+- id: business.finance.multi-entity-consolidation
+  type: technique
+  name: Multi-entity consolidation
+  summary: Map every company to one list of accounts, remove dealings between them and check the total.
+  category: business
+  subcategory: finance
+  aliases:
+    - consolidation spreadsheet
+    - several companies one report
+    - chart of accounts mapping
+    - intercompany reconciliation
+    - combine tally and quickbooks
+  problem: Several companies use different programs, and one spreadsheet joins them.
+  how:
+    - First let an accountant settle which companies belong in the report, the ownership shares, the exchange rates
+      and differences in accounting rules or year end.
+    - Agree on one group list of accounts, and map each local account to it once.
+    - Export the same report from each program in the same form.
+    - Match dealings between the companies each month, then remove them, together with the parent's share in each
+      company and profit on goods still inside the group.
+    - Keep exports, mapping, corrections and result on separate sheets, and give each correction a reason.
+    - 'Add checks: both sides equal, no account without a mapping, last month unchanged.'
+  checks:
+    - All checks show zero, and someone has compared the mapping and the total of each company with its own report.
+    - A second person builds last month's result from the notes and gets the same total.
+  verification_status: unverified
+
+- id: business.operations.key-person-risk
+  type: technique
+  name: Key person risk
+  summary: A task that only one person can do is written down and done by someone else, while that person is there.
+  category: business
+  subcategory: operations
+  aliases:
+    - only one person knows how
+    - key person dependency
+    - spreadsheet only one person understands
+    - bus factor
+    - knowledge transfer
+  problem: Work stops when one person is ill or leaves.
+  how:
+    - List the tasks that only one person can do, by damage and how often.
+    - Record the worst one with the person's consent, hide passwords and personal data, and let the learner write
+      the steps with an own login.
+    - The learner does it next time, and the expert only watches.
+    - Ask why behind strange steps. If nobody knows the reason, keep the step until a test on a copy and the people
+      who use the result show that it is not needed.
+    - Swap the roles every few months. Present it as relief, not as replacement.
+  checks:
+    - The second person did it alone once with the right result.
+  verification_status: unverified

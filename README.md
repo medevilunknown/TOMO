@@ -35,7 +35,7 @@ PROMPTS
     prompt.gaming.combat-feel-pass
 ```
 
-There are <!--total-->1450<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-27<!--/-->. Every entry shows how far it has been checked.
+There are <!--total-->1501<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-28<!--/-->. Every entry shows how far it has been checked.
 
 ## Quick start
 
@@ -104,10 +104,10 @@ TOMO picks one method and a few helpers, lists what needs your permission and sa
 
 | By type | Entries |
 |---|---:|
-| [Projects](directory/projects/README.md): tools, libraries, frameworks | <!--n-projects-->770<!--/--> |
-| [Techniques](directory/techniques/README.md): creative and development | <!--n-techniques-->251<!--/--> |
+| [Projects](directory/projects/README.md): tools, libraries, frameworks | <!--n-projects-->787<!--/--> |
+| [Techniques](directory/techniques/README.md): creative and development | <!--n-techniques-->284<!--/--> |
 | [Terminology](directory/terminology/README.md): plain words to proper names | <!--n-terminology-->149<!--/--> |
-| [Models](directory/models/README.md) from Hugging Face | <!--n-models-->51<!--/--> |
+| [Models](directory/models/README.md) from Hugging Face | <!--n-models-->52<!--/--> |
 | [Datasets](directory/datasets/README.md) | <!--n-datasets-->31<!--/--> |
 | [Prompts](directory/prompts/README.md) with variables and checks | <!--n-prompts-->36<!--/--> |
 | [Skills](directory/skills/README.md) for assistants | <!--n-skills-->26<!--/--> |
@@ -118,17 +118,17 @@ TOMO picks one method and a few helpers, lists what needs your permission and sa
 
 | By category | Entries | Start with |
 |---|---:|---|
-| Development | <!--c-development-->340<!--/--> | [Projects](directory/projects/development.md), [techniques](directory/techniques/development.md) |
-| AI and agents | <!--c-ai-agents-->330<!--/--> | [Projects](directory/projects/ai-agents.md), [techniques](directory/techniques/ai-agents.md) |
-| Gaming | <!--c-gaming-->150<!--/--> | [Projects](directory/projects/gaming.md), [techniques](directory/techniques/gaming.md) |
-| Creative | <!--c-creative-->201<!--/--> | [Projects](directory/projects/creative.md), [techniques](directory/techniques/creative.md) |
-| Design | <!--c-design-->95<!--/--> | [Projects](directory/projects/design.md), [techniques](directory/techniques/design.md) |
-| Data and research | <!--c-data-research-->173<!--/--> | [Projects](directory/projects/data-research.md), [techniques](directory/techniques/data-research.md) |
+| Development | <!--c-development-->351<!--/--> | [Projects](directory/projects/development.md), [techniques](directory/techniques/development.md) |
+| AI and agents | <!--c-ai-agents-->333<!--/--> | [Projects](directory/projects/ai-agents.md), [techniques](directory/techniques/ai-agents.md) |
+| Gaming | <!--c-gaming-->158<!--/--> | [Projects](directory/projects/gaming.md), [techniques](directory/techniques/gaming.md) |
+| Creative | <!--c-creative-->204<!--/--> | [Projects](directory/projects/creative.md), [techniques](directory/techniques/creative.md) |
+| Design | <!--c-design-->100<!--/--> | [Projects](directory/projects/design.md), [techniques](directory/techniques/design.md) |
+| Data and research | <!--c-data-research-->179<!--/--> | [Projects](directory/projects/data-research.md), [techniques](directory/techniques/data-research.md) |
 | Security | <!--c-security-->46<!--/--> | [Projects](directory/projects/security.md), [techniques](directory/techniques/security.md) |
-| Business | <!--c-business-->43<!--/--> | [Projects](directory/projects/business.md), [prompts](directory/prompts/business.md) |
-| Productivity | <!--c-productivity-->35<!--/--> | [Projects](directory/projects/productivity.md), [prompts](directory/prompts/productivity.md) |
+| Business | <!--c-business-->46<!--/--> | [Projects](directory/projects/business.md), [prompts](directory/prompts/business.md) |
+| Productivity | <!--c-productivity-->40<!--/--> | [Projects](directory/projects/productivity.md), [prompts](directory/prompts/productivity.md) |
 | Marketing | <!--c-marketing-->18<!--/--> | [Techniques](directory/techniques/marketing.md), [prompts](directory/prompts/marketing.md) |
-| Education | <!--c-education-->19<!--/--> | [Techniques](directory/techniques/education.md), [prompts](directory/prompts/education.md) |
+| Education | <!--c-education-->26<!--/--> | [Techniques](directory/techniques/education.md), [prompts](directory/prompts/education.md) |
 
 | If you are a | Start here |
 |---|---|

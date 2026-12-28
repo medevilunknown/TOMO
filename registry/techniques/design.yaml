@@ -707,3 +707,99 @@
     - Finish it on a phone with one hand and with the keyboard only.
     - Count where people stop, before and after.
   verification_status: unverified
+
+- id: design.interaction.autosave-or-save-button
+  type: technique
+  name: Autosave or save button
+  summary: One clear rule for when changes count, and no silent loss.
+  category: design
+  subcategory: interaction
+  aliases:
+    - lost changes
+    - unsaved changes warning
+    - save button only saves one tab
+    - autosave vs explicit save
+    - save scope
+  problem: People change something, leave and find it gone.
+  how:
+    - Save simple switches at once and show that it worked, with a way to undo.
+    - Keep a save button for settings that belong together or are risky, and state exactly what it covers.
+    - Mark changed fields and keep a bar with save and discard in view.
+    - Keep changes when people switch tabs, or ask before they are lost.
+    - Show a failed save where it happened and keep the input.
+  checks:
+    - Change something, leave in every possible way and come back. Nothing vanished without a message.
+    - Support messages about lost changes fall in the next weeks.
+  verification_status: unverified
+
+- id: design.interaction.settings-page
+  type: technique
+  name: Settings page structure
+  summary: Group by the task of the user, show common settings first and make the rest searchable.
+  category: design
+  subcategory: interaction
+  aliases:
+    - too many settings
+    - settings information architecture
+    - toggles everywhere
+    - admin panel settings
+    - settings search
+  problem: A page with dozens of switches makes people guess.
+  how:
+    - Count which settings are really changed. Remove or preset those that nobody needs, but keep privacy, security
+      and accessibility settings, and do not change the value of people who already chose one.
+    - Group the rest by task, with words from support messages.
+    - Say for each one what happens, and for whom.
+    - Put rare and dangerous ones behind a further step.
+    - Add search, and show the value a setting had by default.
+  checks:
+    - Five people find three given settings without help.
+    - Each label can be understood without its help text.
+  verification_status: unverified
+
+- id: design.prototyping.low-fidelity-wireframes
+  type: technique
+  name: Low-fidelity wireframes
+  summary: Grey boxes and real words settle the flow before anyone chooses colours.
+  category: design
+  subcategory: prototyping
+  aliases:
+    - wireframing tool
+    - draw app screens
+    - sketch screens before development
+    - prototype without figma
+    - mockup on a slow computer
+  problem: Time goes into pretty screens before the flow is right, or the design program is too heavy.
+  how:
+    - List the screens and what a person does on each.
+    - Draw them on paper or in a light whiteboard with boxes and real text.
+    - Connect them with arrows for each task, with empty, error and loading cases.
+    - Let three people walk through with a finger.
+    - Split big files, one for each task, when the computer is slow.
+  checks:
+    - Someone finishes the main task on the sketch without your help.
+    - Every arrow ends on a drawn screen.
+  verification_status: unverified
+
+- id: design.prototyping.developer-handoff
+  type: technique
+  name: Design handoff
+  summary: Give the developer flows, states, sizes and texts, not only pictures.
+  category: design
+  subcategory: prototyping
+  aliases:
+    - developer handoff
+    - give design to developer
+    - design specs
+    - what does a developer need from my design
+  problem: The built app differs from the design, or questions never end.
+  how:
+    - Send one flow drawing with numbered screens.
+    - For each screen show empty, loading, error and full states.
+    - List colours, text sizes and distances once, and reuse the names.
+    - Export pictures and icons in the needed sizes, with their licenses.
+    - Walk through it together and write down open questions.
+  checks:
+    - The developer explains each screen back correctly.
+    - No text or state has to be invented while building.
+  verification_status: unverified

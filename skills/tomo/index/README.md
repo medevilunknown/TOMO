@@ -10,12 +10,12 @@ Full records are in resources.jsonl, one JSON object per line. Search it for `"i
 | [Prompts](prompt.md) | 36 | creative 10, development 6, gaming 5, ai-agents 3, design 3, business 2, data-research 2, security 2, education 1, marketing 1, productivity 1 |
 | [Skills](skill.md) | 26 | development 15, business 3, design 2, creative 2, gaming 1, data-research 1, security 1, ai-agents 1 |
 | [Harnesses](harness.md) | 23 | development 12, ai-agents 5, creative 2, data-research 2, design 1, gaming 1 |
-| [Repositories](repository.md) | 63 | ai-agents 21, design 16, creative 10, development 6, gaming 5, security 4, data-research 1 |
-| [Tools](tool.md) | 365 | ai-agents 107, development 94, data-research 47, creative 33, productivity 22, business 18, security 17, gaming 11, design 9, education 4, marketing 3 |
-| [Libraries](library.md) | 203 | development 59, data-research 54, gaming 31, ai-agents 22, design 20, creative 14, security 2, business 1 |
-| [Frameworks](framework.md) | 100 | development 40, ai-agents 31, gaming 16, data-research 8, creative 3, business 2 |
-| [Techniques](technique.md) | 251 | creative 48, gaming 47, ai-agents 27, development 27, design 26, data-research 15, business 13, security 13, marketing 12, productivity 12, education 11 |
-| [Models](model.md) | 64 | creative 33, ai-agents 31 |
+| [Repositories](repository.md) | 66 | ai-agents 21, design 16, creative 10, development 6, gaming 5, security 4, education 3, data-research 1 |
+| [Tools](tool.md) | 375 | ai-agents 107, development 98, data-research 48, creative 33, productivity 24, business 18, security 17, gaming 13, design 10, education 4, marketing 3 |
+| [Libraries](library.md) | 206 | development 59, data-research 57, gaming 31, ai-agents 22, design 20, creative 14, security 2, business 1 |
+| [Frameworks](framework.md) | 101 | development 40, ai-agents 31, gaming 17, data-research 8, creative 3, business 2 |
+| [Techniques](technique.md) | 284 | gaming 52, creative 50, development 34, ai-agents 30, design 30, data-research 17, business 16, education 15, productivity 15, security 13, marketing 12 |
+| [Models](model.md) | 65 | creative 34, ai-agents 31 |
 | [Datasets](dataset.md) | 31 | data-research 30, creative 1 |
 | [MCP servers](mcp-server.md) | 26 | ai-agents 24, gaming 1, creative 1 |
 | [AI setups](setup.md) | 21 | ai-agents 9, development 5, creative 3, design 1, gaming 1, data-research 1, education 1 |

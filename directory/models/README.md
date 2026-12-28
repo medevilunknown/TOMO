@@ -77,6 +77,7 @@ Read from the Hugging Face API. The size is the parameter count stored in the pu
 | Model | What it is for | Stored parameters | License | Access |
 |---|---|---|---|---|
 | <a id="model-indic-parler-tts"></a>[ai4bharat/indic-parler-tts](https://huggingface.co/ai4bharat/indic-parler-tts) | Text to speech for Indian languages. | 938M | apache-2.0 | gated |
+| <a id="model-indicf5"></a>[ai4bharat/IndicF5](https://huggingface.co/ai4bharat/IndicF5) | Text to speech for eleven Indian languages that follows a sample voice. | not stated | mit | gated |
 | <a id="model-kokoro-82m"></a>[hexgrad/Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | Small text-to-speech model. | not stated | apache-2.0 | open |
 
 ## Text embedding

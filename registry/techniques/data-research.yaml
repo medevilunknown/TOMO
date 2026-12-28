@@ -345,3 +345,53 @@
   checks:
     - Another person repeats the search and finds about the same list.
   verification_status: unverified
+
+- id: data-research.reproducibility.porting-an-analysis
+  type: technique
+  name: Porting an old analysis
+  summary: Move one step at a time and prove each result against the old one.
+  category: data-research
+  subcategory: reproducibility
+  aliases:
+    - move from spss to r
+    - spss syntax to python
+    - same numbers as the old analysis
+    - numerical equivalence
+    - rewrite legacy statistics code
+  problem: An old script holds years of results, and nobody dares to replace it.
+  how:
+    - Freeze the old script, its data and its output with the version of the program.
+    - Split it into steps, and save the table after each step.
+    - 'Rewrite one step and compare: rows, missing values, labels, sums and results within a tolerance chosen before.'
+    - 'Check known differences: missing values, weights, rounding, sort order, reference groups, types of sums of
+      squares, percentile methods and random numbers.'
+    - Explain every difference in a list. The old script may be the wrong one.
+  checks:
+    - All steps match within the written tolerance, or the list says why not.
+    - A second person runs the new version on another computer and gets the same tables.
+  verification_status: unverified
+
+- id: data-research.reproducibility.reproducible-analysis
+  type: technique
+  name: Reproducible analysis
+  summary: One command goes from raw data to every number in the paper.
+  category: data-research
+  subcategory: reproducibility
+  aliases:
+    - reviewers ask for code
+    - reproducible research
+    - reproducible code for a paper
+    - share analysis code
+    - run my analysis on another computer
+  problem: Nobody else can repeat the numbers, not even the author a year later.
+  how:
+    - Keep raw data unchanged and separate from results.
+    - Put all steps in scripts with one starting point, and set the random seed.
+    - Record exact package versions in a lock file.
+    - Create tables and figures from code, never by copying.
+    - Say how others get the data. Do not publish personal data, also not in saved outputs or old versions of the
+      files, and remember that data without names can still identify people.
+  checks:
+    - On a clean computer one command rebuilds the tables and figures.
+    - The numbers in the text match the created files.
+  verification_status: unverified
