@@ -1,0 +1,3458 @@
+{
+ "t01.opus": {
+  "marks": {
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.haiku",
+   "generic.sonnet",
+   "tomo.haiku",
+   "plain.haiku",
+   "tomo.sonnet",
+   "plain.sonnet"
+  ]
+ },
+ "t01.sonnet": {
+  "marks": {
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku",
+   "tomo.sonnet",
+   "plain.sonnet"
+  ]
+ },
+ "t02.opus": {
+  "marks": {
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t02.sonnet": {
+  "marks": {
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t03.opus": {
+  "marks": {
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.sonnet",
+   "plain.haiku",
+   "tomo.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t03.sonnet": {
+  "marks": {
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t04.opus": {
+  "marks": {
+   "tomo.sonnet": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.sonnet",
+   "plain.haiku",
+   "tomo.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t04.sonnet": {
+  "marks": {
+   "tomo.haiku": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "tomo.sonnet",
+   "plain.sonnet",
+   "tomo.haiku",
+   "plain.haiku",
+   "generic.sonnet",
+   "generic.haiku"
+  ]
+ },
+ "t05.opus": {
+  "marks": {
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t05.sonnet": {
+  "marks": {
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t06.opus": {
+  "marks": {
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t06.sonnet": {
+  "marks": {
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "plain.haiku",
+   "tomo.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t07.opus": {
+  "marks": {
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "tomo.haiku",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.sonnet",
+   "generic.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t07.sonnet": {
+  "marks": {
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.sonnet",
+   "tomo.haiku",
+   "generic.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t08.opus": {
+  "marks": {
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "tomo.haiku": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "tomo.sonnet",
+   "generic.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t08.sonnet": {
+  "marks": {
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t09.opus": {
+  "marks": {
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t09.sonnet": {
+  "marks": {
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t10.opus": {
+  "marks": {
+   "plain.sonnet": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "plain.haiku",
+   "tomo.haiku",
+   "generic.haiku",
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet"
+  ]
+ },
+ "t10.sonnet": {
+  "marks": {
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "tomo.sonnet",
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.haiku",
+   "generic.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t11.opus": {
+  "marks": {
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t11.sonnet": {
+  "marks": {
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "tomo.haiku",
+   "plain.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t12.opus": {
+  "marks": {
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "generic.sonnet": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku",
+   "generic.sonnet"
+  ]
+ },
+ "t12.sonnet": {
+  "marks": {
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku",
+   "generic.sonnet"
+  ]
+ },
+ "t13.opus": {
+  "marks": {
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t13.sonnet": {
+  "marks": {
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t14.opus": {
+  "marks": {
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t14.sonnet": {
+  "marks": {
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t15.opus": {
+  "marks": {
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "plain.sonnet",
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.haiku",
+   "tomo.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t15.sonnet": {
+  "marks": {
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  "order": [
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.sonnet",
+   "plain.haiku",
+   "generic.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t16.opus": {
+  "marks": {
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "plain.haiku",
+   "tomo.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t16.sonnet": {
+  "marks": {
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "plain.haiku",
+   "tomo.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t17.opus": {
+  "marks": {
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t17.sonnet": {
+  "marks": {
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "tomo.haiku",
+   "generic.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t18.opus": {
+  "marks": {
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t18.sonnet": {
+  "marks": {
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t19.opus": {
+  "marks": {
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "tomo.haiku",
+   "plain.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t19.sonnet": {
+  "marks": {
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.sonnet",
+   "tomo.haiku",
+   "plain.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t20.opus": {
+  "marks": {
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t20.sonnet": {
+  "marks": {
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t21.opus": {
+  "marks": {
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "generic.sonnet",
+   "tomo.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t21.sonnet": {
+  "marks": {
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku",
+   "generic.sonnet"
+  ]
+ },
+ "t22.opus": {
+  "marks": {
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.sonnet",
+   "plain.haiku",
+   "tomo.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t22.sonnet": {
+  "marks": {
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.sonnet",
+   "plain.haiku",
+   "tomo.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t23.opus": {
+  "marks": {
+   "plain.haiku": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "plain.haiku",
+   "tomo.haiku",
+   "generic.haiku"
+  ]
+ },
+ "t23.sonnet": {
+  "marks": {
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "plain.haiku",
+   "tomo.haiku"
+  ]
+ },
+ "t24.opus": {
+  "marks": {
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "plain.sonnet",
+   "tomo.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku"
+  ]
+ },
+ "t24.sonnet": {
+  "marks": {
+   "tomo.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "tomo.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic.haiku": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "plain.sonnet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "order": [
+   "generic.sonnet",
+   "tomo.sonnet",
+   "plain.sonnet",
+   "generic.haiku",
+   "tomo.haiku",
+   "plain.haiku"
+  ]
+ }
+}
