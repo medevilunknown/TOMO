@@ -26,7 +26,8 @@
 - A guide to [fewer tokens](docs/tokens.md) and a check for [bought stars](docs/stars.md)
 
 - The [harness](docs/harness.md): `tomo harness compose`, `check` and `compare`, and two server tools. It turns a request into one method, a few helpers, permissions and checks
-- `tomo translate`, which turns a look in everyday words into the professional words, with a prompt to paste. It knows graphics, lighting, camera, animation and website looks
+- `tomo translate`, which turns a look in everyday words into the professional words, with a prompt to paste. It knows graphics, lighting, camera, animation and website looks. In a [blind test](docs/usefulness.md) it found the right word for 49 of 60 new wishes. The prompts did not lead to better pictures
+- 242 professional terms for these areas, with everyday descriptions, and 31 looks
 - 94 techniques and 55 projects for fields that had few entries: business, marketing, education, productivity, statistics, security, sound, writing and game balance
 - 33 techniques, 17 projects and one model for requests that still found nothing useful, such as a slow month-end close, moving platforms or porting an old analysis
 - `tomo connect`, which prints how to connect Scrapling and OpenBB. It installs nothing

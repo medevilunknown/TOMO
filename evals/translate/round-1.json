@@ -1,0 +1,1961 @@
+{
+ "words": [
+  {
+   "wish": "the edges of everything look like tiny staircases, especially the roof and the fence. why is it so jagged like a saw",
+   "area": "graphics",
+   "expert": [
+    "aliasing"
+   ],
+   "sure": true,
+   "words": [
+    "Anti-aliasing"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "bro jab main character ko deewar ke paas le jaata hu to uska haath deewar ke andar ghus jaata hai jaise bhoot ho, ye kaise theek karu",
+   "area": "graphics",
+   "expert": [
+    "clipping",
+    "collision detection"
+   ],
+   "sure": true,
+   "words": [
+    "Camera collision",
+    "Motion warping"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "where two flat things sit on top of each other, like the poster on my wall in the game, they flicker and fight and keep swapping wen i move. looks like a broken tubelight",
+   "area": "graphics",
+   "expert": [
+    "z-fighting"
+   ],
+   "sure": true,
+   "words": [
+    "Z-fighting"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "when my guy walks his feet slide on the floor like hes on ice or doing moonwalk. the legs move but it dosnt match how far he goes",
+   "area": "graphics",
+   "expert": [
+    "foot sliding",
+    "root motion"
+   ],
+   "sure": true,
+   "words": [
+    "Foot planting"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "far away trees and houses just suddenly appear out of nowhere as I drive closer. Like someone is placing them just before I reach. Very distracting, I want them to be there from the start or at least arrive quietly",
+   "area": "graphics",
+   "expert": [
+    "pop-in",
+    "draw distance",
+    "LOD"
+   ],
+   "sure": true,
+   "words": [
+    "Pop-in"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "my cup looks like its floating a lil bit above the table even tho its touching. there's no darkness where they meet, like a sticker pasted on a photo",
+   "area": "graphics",
+   "expert": [
+    "ambient occlusion",
+    "contact shadows"
+   ],
+   "sure": true,
+   "words": [
+    "Contact shadows"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "Yaar floor pe jo tiles hain woh door jaake ajeeb lehron jaisi ban jaati hain, jaise TV pe kisi ki checks wali shirt dikhti hai. Paas se bilkul theek hai.",
+   "area": "graphics",
+   "expert": [
+    "moiré",
+    "mipmapping"
+   ],
+   "sure": true,
+   "words": [
+    "Mipmapping",
+    "Seamless texture",
+    "Anisotropic filtering"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "when i turn the camera fast the picture splits in half sideways, top part is ahead and bottom part is behind, like a torn newspaper stuck back wrong",
+   "area": "graphics",
+   "expert": [
+    "screen tearing",
+    "V-Sync"
+   ],
+   "sure": true,
+   "words": [
+    "Vertical sync",
+    "Rolling shutter"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the shadows on my character's face have weird stripy lines all over, kind of like a zebra or those fingerprint swirls. The light is just one sun, nothing fancy, and it happens on the flat ground too when the sun is low.",
+   "area": "graphics",
+   "expert": [
+    "shadow acne",
+    "shadow bias"
+   ],
+   "sure": true,
+   "words": [
+    "Shadow acne",
+    "Underlighting",
+    "Golden hour",
+    "Contact shadows"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the skin looks like plastic doll or a candle thats been painted. real ears go a bit red and glowy when the sun is behind them, mine just stay dead",
+   "area": "graphics",
+   "expert": [
+    "subsurface scattering"
+   ],
+   "sure": true,
+   "words": [
+    "Subsurface scattering"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "when something moves quickly it leaves a faded ghost copy trailing behind, like my eyes are drunk. its worst on the thin wires against the sky",
+   "area": "graphics",
+   "expert": [
+    "ghosting",
+    "temporal anti-aliasing"
+   ],
+   "sure": true,
+   "words": [
+    "Temporal ghosting"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the grass and leaves are just flat cardboard pieces, when i walk around them they keep turning to face me like sunflowers or those creepy paintings whose eyes follow you. can they stay still and have actual thickness",
+   "area": "graphics",
+   "expert": [
+    "billboarding",
+    "3D foliage"
+   ],
+   "sure": true,
+   "words": [
+    "Look-at control",
+    "Environmental feedback"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "can u make it look like that time just after the sun goes down and everything goes kinda blue and quiet but the shop signs are already on",
+   "area": "lighting",
+   "expert": [
+    "blue hour"
+   ],
+   "sure": false,
+   "words": [
+    "Blue hour",
+    "Neon noir",
+    "Golden hour",
+    "Overlapping action"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "in my render the spot where the ball touches the floor looks wrong, its like its floating. there should be that lil dark bit squished underneath",
+   "area": "lighting",
+   "expert": [
+    "contact shadow",
+    "ambient occlusion"
+   ],
+   "sure": true,
+   "words": [
+    "Contact shadows",
+    "Inverse kinematics",
+    "Realistic product image",
+    "Believable physics"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "bhai photo mein dost ke baal ke kinare pe peeche se woh golden outline chahiye, jaise movie mein hero ki entry hoti hai",
+   "area": "lighting",
+   "expert": [
+    "rim light"
+   ],
+   "sure": true,
+   "words": [
+    "Slow motion",
+    "Complementary colour contrast",
+    "Chromatic aberration",
+    "Backlight"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": true
+    },
+    {
+     "first": false,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "why is there a purpley green fringe around the tree branches against the sky?? looks like a bad 3d movie without the glasses",
+   "area": "lighting",
+   "expert": [
+    "chromatic aberration"
+   ],
+   "sure": true,
+   "words": [
+    "Chromatic aberration"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "I want the wiggly bright net thing you see on the bottom of a swimming pool, but on my underwater scene's sand",
+   "area": "lighting",
+   "expert": [
+    "caustics"
+   ],
+   "sure": true,
+   "words": [
+    "Caustics"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "my painting of an apple: the shadow side looks dead. in real life there's a faint warm glow on the underside like the red tablecloth is kind of throwing colour back up onto it. how do i paint that",
+   "area": "lighting",
+   "expert": [
+    "reflected light",
+    "color bleed"
+   ],
+   "sure": true,
+   "words": [
+    "Global illumination",
+    "Ray tracing"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "wen i film my tv or the tubelite there r black bars rolling up the screen plz fix",
+   "area": "lighting",
+   "expert": [
+    "flicker",
+    "banding"
+   ],
+   "sure": true,
+   "words": [
+    "Light flicker",
+    "Anamorphic look",
+    "Motivated lighting",
+    "Shallow depth of field",
+    "Color grading",
+    "Film grain",
+    "Camera movement language"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "Yaar meri video mein jab main window ke saamne baithti hoon toh mera face ekdum kaala aa jata hai aur bahar sab safed. Dono theek kaise dikhein?",
+   "area": "lighting",
+   "expert": [
+    "backlighting",
+    "dynamic range",
+    "fill light"
+   ],
+   "sure": true,
+   "words": [
+    "Tone mapping",
+    "White balance",
+    "Point-of-view shot"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "you know in old church paintings or those dusty barn photos where you can actually SEE the beams coming down like solid sticks? i want that in my forest scene but when i just add more brightness the whole thing goes washed out and flat",
+   "area": "lighting",
+   "expert": [
+    "god rays",
+    "volumetric lighting"
+   ],
+   "sure": true,
+   "words": [
+    "Volumetric lighting",
+    "Haze"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "ears in my character look like plastic. when my kid holds a torch behind her hand it goes all red and glowy, the skin should do that a bit",
+   "area": "lighting",
+   "expert": [
+    "subsurface scattering"
+   ],
+   "sure": true,
+   "words": [
+    "Subsurface scattering"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the sky in my sunset pic has stripes, like steps of colour instead of smooth, kind of like a cheap paint sample card",
+   "area": "lighting",
+   "expert": [
+    "color banding",
+    "posterization"
+   ],
+   "sure": true,
+   "words": [
+    "Color banding"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "In the film we watched last night, when the detective sits in his office, there are stripey shadows all over his face and the wall, and you can't see half of him. My husband says it's just blinds but I want my photos of my dad to have that whole moody thing, not only the stripes.",
+   "area": "lighting",
+   "expert": [
+    "film noir",
+    "low-key",
+    "gobo"
+   ],
+   "sure": true,
+   "words": [
+    "Film noir",
+    "Low-key lighting",
+    "Split lighting",
+    "Hard light"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "why does the background go all blurry and dreamy behind my dog in those nice pics, mine has everything sharp including the bins lol i want the bins to melt",
+   "area": "camera",
+   "expert": [
+    "shallow depth of field"
+   ],
+   "sure": true,
+   "words": [
+    "Shallow depth of field",
+    "Bokeh",
+    "Mesh gradient"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "bhai video me jab main chalta hu toh poora screen hilta rehta hai jaise auto me baithke shoot kiya ho, isko theek karo",
+   "area": "camera",
+   "expert": [
+    "stabilization"
+   ],
+   "sure": false,
+   "words": [
+    "Handheld camera",
+    "Caption timing",
+    "Light flicker",
+    "Long take"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "can u make it so we hear grandma start talking while its still showing the old photos, then her face comes after",
+   "area": "camera",
+   "expert": [
+    "J-cut"
+   ],
+   "sure": true,
+   "words": [
+    "Image to video",
+    "Close-up",
+    "Shot reverse shot",
+    "Freeze frame"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "the ceiling fan in my clip looks like its spinning backwards and there r weird black bands rolling on the tv. is my phone haunted",
+   "area": "camera",
+   "expert": [
+    "frame rate",
+    "shutter speed"
+   ],
+   "sure": false,
+   "words": [
+    "Light flicker",
+    "Match cut",
+    "Aspect ratio"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "I want that thing from the old Hindi movies and also Jaws, where the hero stays the same size but the whole room behind him sort of stretches away and you feel sick in your stomach",
+   "area": "camera",
+   "expert": [
+    "dolly zoom"
+   ],
+   "sure": true,
+   "words": [
+    "Dolly zoom"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "too much empty sky above everyones heads, my uncle looks like hes sinking",
+   "area": "camera",
+   "expert": [
+    "headroom"
+   ],
+   "sure": false,
+   "words": [
+    "Bird's-eye view",
+    "Determinate progress bar",
+    "Outpainting"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "when i cut between two bits of me talking my head just JUMPS a little, looks so glitchy, how do ppl hide that",
+   "area": "camera",
+   "expert": [
+    "jump cut",
+    "B-roll"
+   ],
+   "sure": true,
+   "words": [
+    "Jump cut",
+    "Whip pan",
+    "Shot reverse shot"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "Shaadi ki video me ek shot chahiye jisme dulha ghoomke dekhta hai aur agla scene seedha wahi se shuru ho jahan wo dekh raha tha, jaise hum uski aankhon se dekh rahe ho",
+   "area": "camera",
+   "expert": [
+    "point-of-view shot",
+    "eyeline match"
+   ],
+   "sure": true,
+   "words": [
+    "Point-of-view shot",
+    "Match cut",
+    "Bird's-eye view"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "I filmed my two kids chatting at the table, one then the other, but in the edit it looks like they're both facing the same way, like they're talking to a wall instead of each other. What did I do wrong?",
+   "area": "camera",
+   "expert": [
+    "180-degree rule"
+   ],
+   "sure": true,
+   "words": [
+    "Shot reverse shot",
+    "Screen direction"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": true
+    },
+    {
+     "first": false,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the window behind me is pure white like a nuclear blast and my face is a dark potato",
+   "area": "camera",
+   "expert": [
+    "backlit",
+    "dynamic range",
+    "fill light"
+   ],
+   "sure": true,
+   "words": [
+    "Blown highlights",
+    "Tone mapping",
+    "Backlight",
+    "Silhouette"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "my buildings look like theyre falling backwards when i take them from the street, fix pls",
+   "area": "camera",
+   "expert": [
+    "keystone correction"
+   ],
+   "sure": false,
+   "words": [
+    "Two-point perspective",
+    "Timing and weight",
+    "Ragdoll physics"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "In the cricket highlights they slow it right down just as the ball hits the stumps and then it goes normal speed again, all in one go without any break. I want that for my daughter's cartwheel.",
+   "area": "camera",
+   "expert": [
+    "speed ramping"
+   ],
+   "sure": true,
+   "words": [
+    "Speed ramp",
+    "Slow motion"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "when i pull down on my list to refresh it, can it stretch a bit like chewing gum and then snap back? right now it just stops dead and feels broken",
+   "area": "animation",
+   "expert": [
+    "rubber banding",
+    "overscroll"
+   ],
+   "sure": true,
+   "words": [
+    "Smear frame",
+    "Skin weights",
+    "Triplanar mapping"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "the girl in my game walks but her feet slide on the floor like shes on ice 😭 pls fix",
+   "area": "animation",
+   "expert": [
+    "foot sliding",
+    "root motion"
+   ],
+   "sure": true,
+   "words": [
+    "Foot planting"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "yaar jab character jump karke neeche aata hai na, toh ekdum patthar jaisa ruk jaata hai. thoda sa pichak ke wapas uthna chahiye, jaise gaadi ke shocker",
+   "area": "animation",
+   "expert": [
+    "squash and stretch",
+    "landing recovery"
+   ],
+   "sure": true,
+   "words": [
+    "Squash and stretch",
+    "Spring interaction"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "On our product page I'd like the background mountains to move slower than the text when you scroll, so it feels deep, like looking out of a train window.",
+   "area": "animation",
+   "expert": [
+    "parallax scrolling"
+   ],
+   "sure": true,
+   "words": [
+    "Parallax"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the cape just sticks to him like cardboard. when he stops running it should keep going for a sec and then settle",
+   "area": "animation",
+   "expert": [
+    "follow through",
+    "cloth simulation"
+   ],
+   "sure": false,
+   "words": [
+    "Mesh clipping",
+    "Cloth simulation",
+    "Blend space"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": true
+    },
+    {
+     "first": false,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "before the cartoon cat runs off i want it to lean back first, you know like a bowler before the run or a slingshot being pulled. otherwise it just teleports basically",
+   "area": "animation",
+   "expert": [
+    "anticipation"
+   ],
+   "sure": false,
+   "words": [
+    "Overlapping action",
+    "Telegraph",
+    "Swipe to dismiss",
+    "Animation blending"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "menu ke saare options ek saath dhap se aa jaate hain. ek ke baad ek aayein na, line se, jaise bachche assembly mein ghuste hain",
+   "area": "animation",
+   "expert": [
+    "staggered animation"
+   ],
+   "sure": true,
+   "words": [
+    "Staggered animation",
+    "Hamburger menu",
+    "Bottom sheet"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "when i tap a photo in the grid it vanishes and a big one appears from nowhere. i want THAT same little picture to grow into the big one, and shrink back into its spot when i close it, so i dont lose where i was",
+   "area": "animation",
+   "expert": [
+    "shared element transition"
+   ],
+   "sure": true,
+   "words": [
+    "Shared element transition"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the robot arm in my video moves at exacly the same speed the whole way and stops instantly, looks so fake. real things take a moment to get going and slow down near the end",
+   "area": "animation",
+   "expert": [
+    "ease in out",
+    "easing"
+   ],
+   "sure": true,
+   "words": [
+    "Easing",
+    "Easing in animation",
+    "Speed ramp",
+    "Overlapping action"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "my character just stands there like a statue when im not pressing anything. can he breathe or shift his weight or something so he looks alive",
+   "area": "animation",
+   "expert": [
+    "idle animation"
+   ],
+   "sure": true,
+   "words": [
+    "Idle animation"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "While the feed is loading we show a spinning circle. I'd rather have grey blank shapes where the posts will be, with a sort of shine sweeping across them, like Facebook does.",
+   "area": "animation",
+   "expert": [
+    "skeleton screen",
+    "shimmer effect"
+   ],
+   "sure": true,
+   "words": [
+    "Skeleton screen",
+    "Infinite scroll"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "wen the guy picks up the cup his hand goes thru it n the fingers dont curl round the handel, it just floats next to his palm like a magnet",
+   "area": "animation",
+   "expert": [
+    "inverse kinematics",
+    "hand pose",
+    "object attachment"
+   ],
+   "sure": true,
+   "words": [
+    "Third-person camera",
+    "Spacing scale",
+    "Believable physics"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "when i scroll down on my bakery site the top part with the menu just disappears and ppl have to go all the way back up to click order. can it just stay there, following them like a lost puppy",
+   "area": "website",
+   "expert": [
+    "sticky header"
+   ],
+   "sure": true,
+   "words": [
+    "Sticky header"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the page is loading and i see these grey blobby boxes where stuff will be, like a ghost of the page, sometimes they shimmer. i want that on mine instead of the spinny circle",
+   "area": "website",
+   "expert": [
+    "skeleton screen"
+   ],
+   "sure": true,
+   "words": [
+    "Skeleton screen"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "yaar jab main app mein kuch delete karta hu toh neeche ek chhoti si kaali patti aati hai 'undo' ke saath aur khud gayab ho jaati hai, gmail jaisa. woh chahiye mujhe",
+   "area": "website",
+   "expert": [
+    "snackbar",
+    "toast"
+   ],
+   "sure": true,
+   "words": [
+    "Toast notification"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "SO ANNOYING. i go to tap 'login' and then an ad or picture loads late and the whole page jumps and i tap the wrong thing!!! every. single. time. fix it",
+   "area": "website",
+   "expert": [
+    "layout shift",
+    "CLS"
+   ],
+   "sure": true,
+   "words": [
+    "Layout shift"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "on my phone when im reading the popup thing and scroll, the page behind it moves too and i loose my place. make the back one stay frozen",
+   "area": "website",
+   "expert": [
+    "scroll lock",
+    "scroll chaining"
+   ],
+   "sure": true,
+   "words": [
+    "Sticky header",
+    "Scroll-driven animation",
+    "Scrollytelling",
+    "Horizontal overflow"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "the little faded words inside the box that say 'your email' vanish as soon as i type and then i forget what the box was for. my mum does this too. can the words float up and sit on top instead",
+   "area": "website",
+   "expert": [
+    "floating label"
+   ],
+   "sure": true,
+   "words": [
+    "Command palette",
+    "Sticky header",
+    "Toast notification",
+    "Elevation"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "sign up page pe password likhte hi turant laal rang mein gussa karne lagta hai 'invalid' jabki maine abhi poora likha bhi nahi hai, jaise teacher beech mein tok de. pehle likhne toh do",
+   "area": "website",
+   "expert": [
+    "inline validation",
+    "on blur"
+   ],
+   "sure": true,
+   "words": [
+    "Spring interaction",
+    "Animation cancellation",
+    "Telegraph",
+    "Hover and press states"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "you know how on netflix the row of movies slides sideways and you can see half of the next one peeking out so you know theres more? i want my recipes like that",
+   "area": "website",
+   "expert": [
+    "carousel",
+    "peek"
+   ],
+   "sure": true,
+   "words": [
+    "Carousel"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "when i click a button with my mouse theres no ring around it but my husband uses only the keyboard cos of his wrist and he cant tell where he is on the page at all. its like walking in the dark",
+   "area": "website",
+   "expert": [
+    "focus indicator",
+    "focus-visible"
+   ],
+   "sure": true,
+   "words": [
+    "Keyboard and focus",
+    "Hover and press states"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the site flashes bright white for half a second before going dark, at night its like someone turning on the tubelight in my face. why",
+   "area": "website",
+   "expert": [
+    "FOUC",
+    "theme flash"
+   ],
+   "sure": true,
+   "words": [
+    "Direct flash",
+    "Split lighting",
+    "Film noir",
+    "Dark theme"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "in my shopping list app pls make it so i can put my finger on an item and push it left and a red bin shows up behind, like in whatsapp chats",
+   "area": "website",
+   "expert": [
+    "swipe actions",
+    "swipe to delete"
+   ],
+   "sure": true,
+   "words": [
+    "Realistic product image",
+    "Empty states",
+    "Layout animation",
+    "Subsurface scattering"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "the last word of my headline keeps falling onto the next line all by itself, looks so lonely and silly. only on some screens tho. how do i make it bring a friend with it",
+   "area": "website",
+   "expert": [
+    "widow",
+    "orphan",
+    "text-wrap balance"
+   ],
+   "sure": true,
+   "words": [
+    "Typewriter effect",
+    "Line length"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "my landlord is keeping my whole deposit saying the walls need repainting. i lived there 3 years. can they actually do that?",
+   "area": "none",
+   "expert": [],
+   "sure": null,
+   "words": null,
+   "maybe": null
+  },
+  {
+   "wish": "bhai mera salary 42k hai aur har mahine 25 tarikh tak khatam ho jata hai, kuch budget bana ke de na",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [
+    "Pose and structure control"
+   ],
+   "maybe": []
+  },
+  {
+   "wish": "what can i make for dinner with eggs, half an onion, rice and some sad spinach",
+   "area": "none",
+   "expert": [],
+   "sure": null,
+   "words": null,
+   "maybe": null
+  },
+  {
+   "wish": "TypeError: Cannot read properties of undefined (reading 'map') keeps showing up when my page loads. The data comes from an API call inside useEffect. How do I fix it?",
+   "area": "none",
+   "expert": [],
+   "sure": true,
+   "words": [
+    "Loading states",
+    "Layout shift"
+   ],
+   "maybe": []
+  },
+  {
+   "wish": "Explain photosynthesis like I'm 12, my test is tomorrow and the textbook makes no sense",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [
+    "Low-fidelity wireframes"
+   ],
+   "maybe": []
+  },
+  {
+   "wish": "I've had a headache behind my right eye for four days now. Painkillers help for a few hours and then it comes back. Should I be worried or just drink more water?",
+   "area": "none",
+   "expert": [],
+   "sure": true,
+   "words": [
+    "Time-lapse",
+    "Image to video",
+    "Temporal consistency"
+   ],
+   "maybe": []
+  },
+  {
+   "wish": "help me write an email to my manager asking for a raise. ive been here 2 years, took over two peoples work after layoffs, and havent had any increase. dont want to sound desperate or like im threatening to leave",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [
+    "Form usability",
+    "Global illumination",
+    "Physically based rendering",
+    "Reflections",
+    "Ambient occlusion",
+    "Soft shadows",
+    "Surface imperfections",
+    "Tone mapping"
+   ],
+   "maybe": []
+  },
+  {
+   "wish": "Visa kitne din pehle apply karna chahiye Japan ke liye? April mein jaana hai, aur documents kya kya lagenge?",
+   "area": "none",
+   "expert": [],
+   "sure": null,
+   "words": null,
+   "maybe": null
+  },
+  {
+   "wish": "my best friend didn't invite me to her birthday and posted about it. do i say something or just let it go",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [
+    "Dynamic field of view",
+    "Motion blur",
+    "Particle effects",
+    "Camera lag",
+    "Parallax"
+   ],
+   "maybe": []
+  },
+  {
+   "wish": "is it better to pay off my credit card or put money in savings first",
+   "area": "none",
+   "expert": [],
+   "sure": null,
+   "words": null,
+   "maybe": null
+  },
+  {
+   "wish": "We're a family of four, two kids aged 6 and 9, and we have five days in the first week of June with a budget of about $2,000 excluding flights. We want somewhere not too hot, with things for the kids to do, and my husband hates long drives. Where should we go and what would a rough day by day plan look like?",
+   "area": "none",
+   "expert": [],
+   "sure": true,
+   "words": [
+    "Blocking",
+    "Low-fidelity wireframes",
+    "Production design",
+    "Aspect ratio"
+   ],
+   "maybe": []
+  },
+  {
+   "wish": "excel formula to add up column C only if column A says \"paid\"",
+   "area": "none",
+   "expert": [],
+   "sure": null,
+   "words": null,
+   "maybe": null
+  },
+  {
+   "wish": "my washing machine is making a loud banging noise during spin, what's wrong with it",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [
+    "Watercolor"
+   ],
+   "maybe": []
+  },
+  {
+   "wish": "I got a parking ticket but the sign was completely covered by a tree branch. I took photos. How do I write an appeal?",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [
+    "Chromatic aberration"
+   ],
+   "maybe": []
+  },
+  {
+   "wish": "I have a job interview on Thursday for a warehouse supervisor role and I've never managed anyone officially. I did train new starters and ran the night shift when our lead was off. Can you ask me the likely questions one at a time and tell me how my answers sound?",
+   "area": "none",
+   "expert": [],
+   "sure": true,
+   "words": [
+    "Form usability",
+    "Accordion",
+    "Modal dialog",
+    "Color roles"
+   ],
+   "maybe": []
+  }
+ ],
+ "pictures": [
+  {
+   "wish": "A little bakery on a rainy evening, with warm light spilling from the window and a cat curled up inside. I want it to feel snug and safe.",
+   "prompt": "A little bakery on a rainy evening, with warm light spilling from the window and a cat curled up inside. I want it to feel snug and safe.\n\nUse these techniques:\n- Mixed lighting: Set indoor lamps to about 3000 K and window light to about 7000 K. Set the white balance between them so that one side looks warm and the other looks cool.\n- Practical lights: Put visible lamps and candles in the scene and match each with a small warm light.\n- Colour temperature: Make the main light warm and the shade cooler, and keep the difference the same in every scene.\n- Soft light: Use a large area light close to the subject, with soft shadows.\n- Shallow depth of field: Add depth of field for menus, dialogue and cutscenes. Keep it off while the player needs to see far.\n- Tactile texture: Add faint paper or grain behind the content, slightly uneven shapes and one hand-drawn detail. Keep text on calm areas.\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Picture 2 feels much snugger, with candlelight, glowing loaves, rain outside and a cat curled on a cushion, while picture 1 shows the light spilling from the window more literally but has a stiff, badly built cat, floating bread and a flat shopfront with no door."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Picture 1 feels far more snug, with its candlelit glow, rain outside the window and a cat resting on a cushion, while picture 2 matches the light-spilling-from-the-window idea more literally but has a crude, misshapen cat, loaves floating above their shelves and a clumsy light patch."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 2 is cleaner and cozier, with a charming sleeping cat, glowing window, curtains and rainy reflections, while picture 1 has rough, distorted edges, a clumsy chalkboard and a stray cut-off bush."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 1 is cleaner and cozier, with a brightly glowing window, a charming sleeping cat and crisp rainy reflections, while picture 2 has ragged, wobbly edges, a muddier interior and a stray cut-off bush in the corner."
+    }
+   ]
+  },
+  {
+   "wish": "A poster for our neighborhood yard sale that looks cheerful and homemade, like someone's kid helped, with the date and street name big enough to read from a car.",
+   "prompt": "A poster for our neighborhood yard sale that looks cheerful and homemade, like someone's kid helped, with the date and street name big enough to read from a car.\n\nUse these techniques:\n- Dashboard hierarchy: Put the number or alert that needs a decision at the top in the largest text. Place the charts that explain it below, and put detailed tables last or behind a click.\n- Visual hierarchy: Make the main message clearly largest, the action second and all else quiet.\n- Display typeface: Choose one display typeface with character for headings and a quiet, readable one for text. Check the license and load only the needed weights.\n- Typewriter effect: Show the text one letter at a time, about 30 to 40 letters per second, with a short pause after full stops. Reserve the full space first and let a tap show it all.\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Despite the tagline colliding with a partly covered title, its date and street name are big, complete and readable from a car with a charming sun and balloons, while picture 1 cuts off the date line at both edges and has random blobs running into its text."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Its date and street name are big, complete and easy to read from a car, and the sun and balloons feel cheerful and homemade, while picture 2 cuts off the date line at both edges and has plain blobs under its text, though picture 1's title is also partly covered."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Picture 1 has a bigger date and street name that read easily from a car and a cleaner kid-drawn look, while picture 2 is more charming but its \"i helped!\" text visibly collides with the opening time and \"YARDSALE\" runs together and touches the balloons."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Its date and street name are bigger and easier to read from a car, and it still looks cheerfully kid-made, while picture 1 has \"i helped!\" colliding with the \"9 to 2\" time and a title that runs together as \"YARDSALE\"."
+    }
+   ]
+  },
+  {
+   "wish": "My grandma's vegetable garden in late summer, full of fat tomatoes and crooked fences, looking a bit messy but loved.",
+   "prompt": "My grandma's vegetable garden in late summer, full of fat tomatoes and crooked fences, looking a bit messy but loved.\n\nUse these techniques:\n- Backlight: Place the strongest light behind the subject and a weak fill in front.\n- Bloom: Add bloom with a high threshold, so that only real light sources glow and text stays sharp.\n- Soft light: Use a large area light close to the subject, with soft shadows.\n- Golden hour: Set the sun low and warm, with long shadows and a slightly cool sky.\n- Shallow depth of field: Add depth of field for menus, dialogue and cutscenes. Keep it off while the player needs to see far.\n- Slow motion: Slow time for a short key moment, then return with a quick ease. Keep menus and input at normal speed.\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": false,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Its full, unruly rows of tomato-laden plants, leaning fence and warm low sun feel like a messy, loved late-summer garden, while picture 1 has fatter tomatoes but looks sparse, with oversized fruit stuck on tiny stems and big empty areas."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 2 has clearly recognizable fat tomatoes, a crooked fence and a warm, cheerful late-summer garden, while picture 1's plants are messy blobs of circles with small, berry-like fruit."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "It feels like a full, loved late-summer garden with abundant fat tomatoes, a crooked fence, sunflowers and grandma's house, despite flowers covering part of the sign, while picture 1 looks barer with blocky leaf clumps and distracting blurry blobs."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "It shows a full, cheerful, messy garden bursting with fat tomatoes, a crooked fence and grandma's house, while the other looks sparse with bare soil and odd blurry blobs, though picture 1's sign is partly hidden by flowers."
+    }
+   ]
+  },
+  {
+   "wish": "The top part of a website for my dog walking business, friendly and bouncy, showing a few happy dogs on leashes and a button to book a walk.",
+   "prompt": "The top part of a website for my dog walking business, friendly and bouncy, showing a few happy dogs on leashes and a button to book a walk.\n\nUse these techniques:\n- Hero section: Build a top section with one h1, one short sentence, one main button and one image. Keep the headline and button visible without scrolling on a common phone screen.\n- Spring interaction: Use a spring with strong damping for things people drag or press, with one tiny overshoot at most.\n- Juice: Add small reactions to each action: a scale pop, a sound and a few particles, all short.\n- Limited colour palette: Choose one main colour, neutral tones and one accent for what matters. Use nothing else.\n- Microinteractions: Answer each important action with one small, quick reaction.\n- Morph transition: Turn one shape into the other over about 300 ms, with matching points, and offer an instant change for reduced motion.\n- Idle animation: Add a slow idle loop with breathing, blinking and shifting weight, and a rare second one, so that it does not look like a loop.\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Picture 1 is livelier and more colourful, but a dog and its leash cover the Book a Walk button and text, while picture 2 is plainer yet clean, with a readable button and three dogs clearly on leashes."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Picture 2 is livelier and its dogs look more like dogs, but one dog covers the booking button and a leash cuts through the text, while picture 1 is plain with slightly cat-like dogs but clean, readable and with a clear button."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 1 shows a walker out with three happy leashed dogs in a bright, bouncy scene with a clear booking button and site header, which fits the wish better than picture 2's cleaner but calmer seated dogs, despite a few small stray marks."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "It shows a cheerful walker out with three happy leashed dogs in a bright, bouncy scene with a logo, menu and clear booking button, so it feels more like a real dog walking site than the plainer, more static first picture, despite a few stray marks."
+    }
+   ]
+  },
+  {
+   "wish": "A lonely lighthouse at night with a huge sky full of stars. Make it feel quiet and a little sad, but still hopeful.",
+   "prompt": "A lonely lighthouse at night with a huge sky full of stars. Make it feel quiet and a little sad, but still hopeful.\n\nUse these techniques:\n- Time-lapse: Take photos from a fixed camera, about every 5 seconds for clouds and every few minutes for plants or building work, then join them at 24 frames per second. Lock the exposure only if the daylight does not change.\n- Skybox: Load a six-sided cube map or a 360 degree sky image as the scene background. Keep it centered on the camera, draw it behind everything, and match the main light to the sun in the picture.\n- Day for night: Take the daytime scene, lower the exposure strongly, reduce saturation and shift the colours to blue. Darken the sky, then add warm light in windows and lamps.\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 1 is calm, cohesive and lonely with a gentle beam under a wide starry sky, while picture 2 has a beam awkwardly pointing down across the tower and house, a misplaced reflection on the rock and stars showing over the lighthouse."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 2 is calm, cohesive and lonely with a soft hopeful beam, while picture 1 has a broken-looking beam cutting down across the tower and house, stars showing through the lighthouse, and a misplaced reflection."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 1 has a cleaner, quieter composition with a vast Milky Way sky, a small isolated lighthouse and a soft beam, while picture 2 has a blocky cliff texture, a hard-edged glow patch on the water and an awkward tilted beam."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 2 has a vast, quiet sky with a soft, natural beam and a small, lonely lighthouse, while picture 1 has a stiff diagonal beam, a patchy cliff texture and a hard-edged glow on the water."
+    }
+   ]
+  },
+  {
+   "wish": "A price list for my barber shop that feels old-timey and manly without being too serious, so people can find a haircut and its cost quickly.",
+   "prompt": "A price list for my barber shop that feels old-timey and manly without being too serious, so people can find a haircut and its cost quickly.\n\nUse these techniques:\n- Low-key lighting: Keep the scene dark with few, small lights and almost no ambient light. Make sure that the way forward and all dangers stay readable.\n- Rim light: Add a rim light from behind, so that characters stand out from dark backgrounds.\n- Reflections: Add reflections: probes for the whole room, screen-space reflections for floors and puddles. Lower the roughness only where the surface is wet or polished.\n- Macro shot: Move the camera very close with a narrow field of view and a very shallow depth of field, so that only a thin slice is sharp.\n- Orbit shot: Turn the camera around the subject at constant distance and speed, slowly.\n- Material roughness: Set the roughness of each material on purpose. Few real surfaces are perfectly smooth.\n- Negative space: Leave a large quiet area around the one thing that matters.\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Its dark wood-toned sign, barber-pole stripes and short single list feel more old-timey and manly and scan instantly, while picture 1 is clear and more detailed but plainer, with uneven dotted lines and an empty gap at the bottom."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "Its large, bright vintage-poster layout groups cuts and extras with short, lightly witty descriptions and bold prices, so it feels old-timey and scans faster than the small, dim, more solemn card in picture 1, despite some empty space near the bottom."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Its large, high-contrast two-column list makes cuts and prices much quicker to find, with a convincing old-timey poster look and light humor, despite a slightly off-center footer and moustache touching the title, while picture 1 is moodier but has smaller, cramped text and an awkward mug and brush."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Its lit barbershop scene and jokes feel more old-timey, manly and playful while prices stay easy to find, whereas picture 1 reads larger but has a mustache colliding with the title, off-center header text and a footer running past its rule."
+    }
+   ]
+  },
+  {
+   "wish": "A treehouse where I'd have wanted to hide as a child, with a rope ladder, little flags and a lantern. It should feel like a secret adventure.",
+   "prompt": null,
+   "sure": false,
+   "judged": []
+  },
+  {
+   "wish": "A wedding invitation for Sam and Priya that feels soft and romantic but not frilly, with little wildflowers around the edges and our names standing out.",
+   "prompt": "A wedding invitation for Sam and Priya that feels soft and romantic but not frilly, with little wildflowers around the edges and our names standing out.\n\nUse these techniques:\n- Golden hour: Set the sun low and warm, with long shadows and a slightly cool sky.\n- Vignette: Add a full-screen effect that darkens the image softly from the centre to the corners. Give it strength and softness sliders, and draw it below the HUD.\n- Backlight: Place the strongest light behind the subject and a weak fill in front.\n- Bloom: Add bloom with a high threshold, so that only real light sources glow and text stays sharp.\n- Soft light: Use a large area light close to the subject, with soft shadows.\n- Shallow depth of field: Add depth of field for menus, dialogue and cutscenes. Keep it off while the player needs to see far.\n- Slow motion: Slow time for a short key moment, then return with a quick ease. Keep menus and input at normal speed.\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": false,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 2 reads as a clean, soft, romantic invitation with clear names and full wording, while picture 1 has a line cutting through \"Sam\", cramped names and a murky, blurry background, which outweighs picture 2's sparse flowers and one half-hidden bloom."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 1 is clean, soft and romantic with clearly readable names and only one flower awkwardly cut by the card, while picture 2 has a line running through \"Sam\", cramped names, and a murky background with blurry flowers."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Its soft cream background with delicate wildflowers around every edge and clear, prominent names feels like a real romantic invitation, while the first is a busier sunset scene with odd trees and blurry blobs."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 1 reads as a real wedding invitation, with delicate wildflowers framing every edge and the names clear on soft cream, while picture 2's sunset meadow is heavier and busier, with odd lollipop trees and blurry blobs."
+    }
+   ]
+  },
+  {
+   "wish": "A snowy mountain village just before bedtime, every window glowing orange, the snow looking thick and soft like frosting.",
+   "prompt": "A snowy mountain village just before bedtime, every window glowing orange, the snow looking thick and soft like frosting.\n\nUse these techniques:\n- White balance: Add temperature and tint sliders to the image editor. Add a picker that lets the user click something grey or white, then scale red, green and blue until that spot is neutral.\n- Haze: Add volumetric fog with a low, even density across the whole room. Keep nearby objects clear and let only the distance and the light beams look milky.\n- Golden hour: Set the sun low and warm, with long shadows and a slightly cool sky.\n- Glassmorphism: Use translucent panels with background blur, a thin light edge and enough contrast for text.\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": false,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Picture 1 has thick, frosting-like snow on the roofs and warm glowing windows in a cozy mountain village, despite an out-of-place editor panel, while picture 2 has broken snow discs floating above bare roofs and trees covering windows."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Picture 2 has thick, frosting-like snow on the roofs and a cohesive, warmly glowing village, despite an unasked-for editor panel and a sunset sky, while picture 1's roof snow floats as detached discs above bare roofs and its trees cover windows."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Its starry moonlit night feels like bedtime, the orange windows stand out, and the thick puffy roof snow looks like frosting, while picture 1 is hazy and washed out with oddly cut mountains, despite some overlapping houses in picture 2."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 1 reads clearly as bedtime with its dark starry sky and moon, brightly glowing orange windows and thick, puffy frosting-like snow, while picture 2 looks washed-out and dusky with oddly cut mountains and thinner snow, despite picture 1's few overlapping houses."
+    }
+   ]
+  },
+  {
+   "wish": "A part of our animal shelter page showing three pets waiting for homes, each with a name and a short story, that makes people want to take one home.",
+   "prompt": "A part of our animal shelter page showing three pets waiting for homes, each with a name and a short story, that makes people want to take one home.\n\nUse these techniques:\n- Loading states: Show nothing extra for very short waits, grey placeholder shapes for waits of a few seconds, and a progress bar with a cancel button for long ones. Keep the layout from jumping.\n- Scrollytelling: Pin one scene and change it in three to five steps as people scroll. Never take over scrolling itself, and show a still version for reduced motion.\n- Page transition: Join pages with a short fade or a shared element, below 300 ms, and never delay the loading of the page.\n- Tab bar: Fix a bar to the bottom with three to five items, each with an icon and a text label. Mark the current item clearly and add padding with env(safe-area-inset-bottom).\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": false,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 1 feels warmer and more finished, with a custom scene for each pet, an inviting headline and evenly aligned cards, while picture 2 uses generic emoji (a yellow cat labelled white), misaligned cards and buttons crammed against the text."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 2 has a warmer headline, custom illustrated pets in little scenes and neatly aligned cards, while picture 1 uses stock emoji (a yellow cat labelled white), has uneven image heights and buttons crammed against the text."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Its moving stories, days-waiting badges and warmer buttons make you want to take a pet home more than picture 2 does, despite a badge clipping the cat's ear and a tight footer."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Its moving stories, days-waiting badges and warm personal buttons make you want to adopt far more, and the pets look more polished, despite a badge slightly covering the cat's ear."
+    }
+   ]
+  },
+  {
+   "wish": "A messy desk of a wizard who never cleans, with potion bottles, open books and a sleeping owl. Funny and a bit magical, not scary.",
+   "prompt": "A messy desk of a wizard who never cleans, with potion bottles, open books and a sleeping owl. Funny and a bit magical, not scary.\n\nUse these techniques:\n- Contact shadows: Turn on screen-space contact shadows for the main light and keep their length short. On slow devices, place a soft dark blob under each character and fade it as they leave the ground.\n- Whitespace: Remove what does not help, double the space between sections, and keep related things close.\n- Visual hierarchy: Make the main message clearly largest, the action second and all else quiet.\n- Layout grid: Set one column grid with fixed gaps, and line up every edge with it. Break it once, on purpose.\n- Type scale: Limit text to four or five sizes with a clear step between them.\n- Monochrome palette: Build the page from one colour in five to seven steps, plus one accent for the main action, with enough contrast for text.\n- Color roles: Name colours by their job and use the accent only for the main action.\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": false,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Its owl dozing on a stack of books, open book and potion bottles are cleanly drawn and easy to recognise, while picture 1 has a crude owl, a stray brown patch on its book and floating bits, though picture 2 is too tidy and muted for a messy desk."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 2 feels like a warm, funny, magical messy desk with colourful potions, scattered papers, glowing sparks and jokes, while picture 1 is cleaner drawn but looks like a sparse, tidy, monochrome web page with a headline and button."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 1 is a colorful, truly cluttered wizard's desk full of jokes and magic with a clear sleeping owl, while picture 2 is tidier, nearly one color, and gives much of its space to web-page text and a button nobody asked for."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "It shows a truly messy, colorful, magical desk full of funny details like Kevin the frog and the to-do list, while picture 1 is a tidier, nearly single-color scene that gives much of its space to website text and a button nobody asked for."
+    }
+   ]
+  },
+  {
+   "wish": "A sign-up box for my weekly recipe emails that looks like a stained card from mom's kitchen drawer, cozy and welcoming, nothing shiny or corporate.",
+   "prompt": "A sign-up box for my weekly recipe emails that looks like a stained card from mom's kitchen drawer, cozy and welcoming, nothing shiny or corporate.\n\nUse these techniques:\n- Card layout: Use CSS grid with repeat(auto-fill, minmax(min(100%, 260px), 1fr)) and an even gap. Give every card the same order of image, title and text, and the same padding.\n- Reflections: Add reflections: probes for the whole room, screen-space reflections for floors and puddles. Lower the roughness only where the surface is wet or polished.\n- Surface imperfections: Vary the roughness of materials with subtle dust, scratches and worn edges. Avoid the same pattern repeating.\n- Practical lights: Put visible lamps and candles in the scene and match each with a small warm light.\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": false,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "plain",
+     "why": "It is a single taped, stained recipe card with a warm, clear sign-up as asked, and despite slightly clipped card edges it beats picture 2, which buries the sign-up in a three-card layout with crude blob illustrations and empty space."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "It is a single taped, stained, tilted recipe card with a warm, clear sign-up as the focus, and despite slightly clipped card edges it fits far better than picture 1, which buries the sign-up in a three-card row with crude blob art and an out-of-place candle."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "It reads as one real stained, handwritten recipe card with a clear sign-up and cozy kitchen props, while the first is busier, with a glossy lamp, a candle and extra cards that distract from the sign-up box."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 1 is one focused, believable stained recipe card with handwriting on ruled lines, tape and matte kitchen props, while picture 2 adds glossy lamp, candle and food cards that feel busier, shinier and beyond the sign-up box requested."
+    }
+   ]
+  }
+ ]
+}

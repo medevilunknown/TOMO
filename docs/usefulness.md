@@ -1,6 +1,39 @@
 # Does an AI do better work with TOMO?
 
-Two tests, and neither shows a benefit. Plans from TOMO made no measurable difference to finished work. In an older test, searching TOMO made written advice worse.
+Three tests, and none shows better results. TOMO is good at one thing that was measured: it finds the professional word for something described in everyday words. Prompts made from those words did not lead to better pictures. Plans from TOMO made no measurable difference to finished work. In an older test, searching TOMO made written advice worse.
+
+## Test 3: everyday words to professional words
+
+On 2026-12-28, `tomo translate` was tested twice. After the first round it was improved, frozen again and tested on new wishes.
+
+**Finding the word works.** Another AI wrote 60 wishes such as "the menu items all show up at once, I'd like them one after another". Two judges checked the words without knowing where they came from.
+
+| 60 new wishes in each round | Round 1 | Round 2 |
+|---|---:|---:|
+| Firm answer, and the first word is right | 42 | **37** |
+| Not sure, but the right word is offered as a question | not possible yet | **11** |
+| Right word somewhere in the answer | 45 | **49** |
+| Firm answer with a wrong first word | 14 | **6** |
+| Firm answer to one of 15 unrelated questions | 4 | **1** |
+
+In round 1 half of all words were beside the point, so round 2 shows fewer words and asks when it is not sure. It is weakest for website behaviour, with 7 of 12.
+
+**The finished prompt did not help.** Claude Haiku and Claude Sonnet drew scenes and pages as code, once from the plain wish and once from the prompt that TOMO made of it. Two judges compared the pictures.
+
+| Pictures judged better by both judges | Plain wish | TOMO prompt | Split |
+|---|---:|---:|---:|
+| Round 1, 22 pairs | **13** | 5 | 4 |
+| Round 2, 20 pairs, only firm answers | **10** | 6 | 4 |
+
+In round 2, prompts with a whole list of techniques did worst (2 against 8). Prompts with one word did not (4 against 2). This split was made afterwards and is small, so it is only a hint.
+
+**What this means**
+- Use `tomo translate` to learn what something is called, so that you can search for it, ask for it or talk to a professional.
+- If you can already describe the picture you want, your own description does as well or better.
+
+**Limits:** all writers, workers and judges were Claude models. The pictures were drawn with code. Image tools, video tools and game engines were not tested, and neither were real beginners. Both rounds had the same writer, and common faults such as sliding feet appear in more than one set. The pictures themselves are not stored.
+
+Rules, wishes, prompts and verdicts are in [evals/translate](../evals/translate).
 
 ## Test 2: finished work with a TOMO plan
 

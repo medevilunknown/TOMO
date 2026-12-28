@@ -246,7 +246,7 @@ def _translate(s, a):
     if not out["words"] and not out["maybe"]:
         raise Refused("The entries for this are switched off in the settings.")
     if out["words"]:
-        return dict(out, prompt=say_it(out["wish"], out["for"], out["words"]), next="Tell the user the words with their meaning. Use the prompt if they fit the wish. `maybe` holds others that could be meant.")
+        return dict(out, prompt=say_it(out["wish"], out["for"], out["words"]), next="Tell the user the words with their meaning. Use the prompt only if the wish says little about the look. If the user already described it well, keep their description, because a long list of techniques can make the result worse. `maybe` holds others that could be meant.")
     return dict(out, sure=False, prompt=None, next="TOMO is not sure. If you know the professional word, call again with it in `terms`. Otherwise ask the user whether one of the `maybe` words is meant. Do not use them unasked.")
 
 

@@ -1,0 +1,1963 @@
+{
+ "words": [
+  {
+   "wish": "the edges of everything look like tiny staircases, especially the rooftops. can u smooth it",
+   "area": "graphics",
+   "expert": [
+    "aliasing",
+    "anti-aliasing"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Anti-aliasing"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "bhai character chalta hai toh pair zameen pe phisalte hai jaise barf pe chal raha ho, theek karo",
+   "area": "graphics",
+   "expert": [
+    "foot sliding"
+   ],
+   "sure": true,
+   "words": [
+    "Foot planting"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "when i walk up to the wall the painting on it keeps flickering with the wall behind, like theyre fighting over who gets to be in front",
+   "area": "graphics",
+   "expert": [
+    "z-fighting"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Z-fighting"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "trees and houses far away just POP into existence while im driving. one second empty field, next second a whole village. its so distracting and honestly ruins the whole feeling of exploring",
+   "area": "graphics",
+   "expert": [
+    "pop-in",
+    "draw distance"
+   ],
+   "sure": true,
+   "words": [
+    "Pop-in"
+   ],
+   "maybe": [
+    "Level of detail"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "everything looks like its floating a bit, the chairs dont feel like theyre actually sitting on the floor, no darkness under them",
+   "area": "graphics",
+   "expert": [
+    "contact shadows",
+    "ambient occlusion"
+   ],
+   "sure": true,
+   "words": [
+    "Contact shadows"
+   ],
+   "maybe": [
+    "Ambient occlusion"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "skin looks like plastic doll. if light is behind the ear it should glow reddish na, like when u put torch on ur finger",
+   "area": "graphics",
+   "expert": [
+    "subsurface scattering"
+   ],
+   "sure": true,
+   "words": [
+    "Subsurface scattering"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the grass field looks like the same bathroom tile copy pasted 500 times from up top",
+   "area": "graphics",
+   "expert": [
+    "texture tiling"
+   ],
+   "sure": true,
+   "words": [
+    "Texture tiling breakup"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "gaadi ke peeche ek bhoot jaisi parchai reh jaati hai jab camera ghumate hai, saaf image chahiye yaar",
+   "area": "graphics",
+   "expert": [
+    "TAA ghosting"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Motion blur",
+    "Temporal ghosting",
+    "Vertical sync"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": true
+    },
+    {
+     "first": false,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "wen the guy wears a jacket his shirt keeps poking thru it at teh elbows",
+   "area": "graphics",
+   "expert": [
+    "mesh clipping"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "White balance",
+    "Garment continuity",
+    "Skin weights"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": true
+    },
+    {
+     "first": false,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "in the shadows on the flat floor there are weird stripey lines, like a zebra or fingerprint pattern, moves when the sun moves",
+   "area": "graphics",
+   "expert": [
+    "shadow acne"
+   ],
+   "sure": true,
+   "words": [
+    "Shadow acne"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the dark blue sky has these visible stripes going from one shade to the next instead of a nice smooth fade, kinda like a cheap paint sample card",
+   "area": "graphics",
+   "expert": [
+    "color banding",
+    "dithering"
+   ],
+   "sure": true,
+   "words": [
+    "Color banding"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "can you make those sun beams you see coming through the window in a dusty old room, where you can actually see the light in the air",
+   "area": "graphics",
+   "expert": [
+    "volumetric lighting",
+    "god rays"
+   ],
+   "sure": true,
+   "words": [
+    "Volumetric lighting"
+   ],
+   "maybe": [
+    "Haze"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the sun in my pic is coming thru the trees in those lines like god is about to talk, how do i get that in my forest render",
+   "area": "lighting",
+   "expert": [
+    "crepuscular rays",
+    "volumetric lighting"
+   ],
+   "sure": true,
+   "words": [
+    "Volumetric lighting"
+   ],
+   "maybe": [
+    "Dappled light"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "bro photo me meri aankhon me woh chhoti si safed chamak nahi hai, aankhen ekdum dead lag rahi hai jaise machli ki. add kardo",
+   "area": "lighting",
+   "expert": [
+    "catchlight"
+   ],
+   "sure": true,
+   "words": [
+    "Catchlight"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "theres a thin glowing outline around her hair n shoulders in movie shots, she pops off the background. want that",
+   "area": "lighting",
+   "expert": [
+    "rim light",
+    "backlight"
+   ],
+   "sure": true,
+   "words": [
+    "Rim light"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "My white shirt looks green on one side because I was standing next to the lawn. It's subtle but now I can't unsee it and my face has it too, a bit around the jaw. Can you fix it without making the grass grey?",
+   "area": "lighting",
+   "expert": [
+    "color spill",
+    "bounce light"
+   ],
+   "sure": true,
+   "words": [
+    "Colour spill"
+   ],
+   "maybe": [
+    "Blown highlights",
+    "Exposure compensation"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "wen i made this cup in blender the bottom looks like its floating, theres no lil dark bit where it touches the table",
+   "area": "lighting",
+   "expert": [
+    "contact shadows",
+    "ambient occlusion"
+   ],
+   "sure": true,
+   "words": [
+    "Contact shadows"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "i want those wiggly bright net patterns that dance on the floor of a swimming pool, on my underwater scene",
+   "area": "lighting",
+   "expert": [
+    "caustics"
+   ],
+   "sure": true,
+   "words": [
+    "Caustics"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "Painting a portrait and the ear looks like plastic. In real life when the sun is behind someone their ears go all reddish orange like when you put a torch under your fingers. How do I paint that?",
+   "area": "lighting",
+   "expert": [
+    "subsurface scattering"
+   ],
+   "sure": true,
+   "words": [
+    "Subsurface scattering"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "yaar meri painting me ball ke shadow wale side pe neeche ek halki si roshni honi chahiye na? table se wapas aati hui. uske bina sticker jaisa lag raha",
+   "area": "lighting",
+   "expert": [
+    "reflected light"
+   ],
+   "sure": true,
+   "words": [
+    "Chiaroscuro"
+   ],
+   "maybe": [
+    "Rembrandt lighting",
+    "Decal",
+    "Soft light"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "the streetlamp in my night shot has a soft foggy glow bleeding all around it, kinda dreamy. my game scene lamps just look like white stickers",
+   "area": "lighting",
+   "expert": [
+    "bloom",
+    "halation"
+   ],
+   "sure": true,
+   "words": [
+    "Bloom"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "corners of my old film scan are darker than the middle, like looking through a tube. can u even it out",
+   "area": "lighting",
+   "expert": [
+    "vignetting"
+   ],
+   "sure": true,
+   "words": [
+    "Vignette"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "In the old painting my gran has, one candle lights up the faces and then everything else just drops into pitch black really fast. No greys lingering around, the room basically disappears a few steps from the flame. I want my family photo to feel like that.",
+   "area": "lighting",
+   "expert": [
+    "chiaroscuro",
+    "light falloff",
+    "tenebrism"
+   ],
+   "sure": true,
+   "words": [
+    "Low-key lighting"
+   ],
+   "maybe": [
+    "Chiaroscuro"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "why does the shadow of my hand have a sharp edge near the wall but goes all mushy further away?? my 3d one is same sharpness everywhere n looks fake",
+   "area": "lighting",
+   "expert": [
+    "penumbra",
+    "contact hardening"
+   ],
+   "sure": true,
+   "words": [
+    "Soft shadows"
+   ],
+   "maybe": [
+    "Hard light",
+    "Cel shading"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "why does the background go all swirly and bigger when she stays the same size?? like in that shark movie on the beach, i want that for when my dog sees the vet",
+   "area": "camera",
+   "expert": [
+    "dolly zoom",
+    "vertigo effect"
+   ],
+   "sure": true,
+   "words": [
+    "Dolly zoom"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the lines on my dads striped shirt are doing this weird rainbow wiggle thing in teh video, shirt doesnt do that in real life",
+   "area": "camera",
+   "expert": [
+    "moiré",
+    "aliasing"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Light flicker",
+    "Temporal consistency",
+    "Color banding"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "bhai jab main phone ko jaldi ghumata hu to building tedhi ho jati hai, jelly jaisi hilti hai. ye theek karo",
+   "area": "camera",
+   "expert": [
+    "rolling shutter",
+    "jello effect"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Rolling shutter"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "Can you make it so we start hearing my grandma talking about the next story while we're still looking at the old photo of the house, and only after a few seconds we see her? Feels less choppy that way I think.",
+   "area": "camera",
+   "expert": [
+    "J-cut",
+    "split edit"
+   ],
+   "sure": true,
+   "words": [
+    "J-cut"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "when he jumps off the wall i want it going normal then suddenly super slow in the air then fast again as he lands",
+   "area": "camera",
+   "expert": [
+    "speed ramp"
+   ],
+   "sure": true,
+   "words": [
+    "Speed ramp"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "theres too much empty sky above everyones heads and their feet are chopped off, looks like i was aiming at a cloud",
+   "area": "camera",
+   "expert": [
+    "headroom",
+    "framing",
+    "reframe"
+   ],
+   "sure": true,
+   "words": [
+    "Headroom"
+   ],
+   "maybe": [
+    "Full shot"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "I filmed my two friends chatting, first from one side of the table and then from the other, and now when I put it together it looks like they've swapped seats and are both talking to the wall. What did I do wrong?",
+   "area": "camera",
+   "expert": [
+    "180-degree rule",
+    "crossing the line",
+    "eyeline match"
+   ],
+   "sure": true,
+   "words": [
+    "Shot reverse shot"
+   ],
+   "maybe": [
+    "Screen direction",
+    "Split screen",
+    "Double exposure"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": true
+    },
+    {
+     "first": false,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the lights in my kitchen keep blinking in the video in slow-mo, like a disco, but my eyes dont see any blinking",
+   "area": "camera",
+   "expert": [
+    "flicker",
+    "shutter speed",
+    "banding"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Light flicker",
+    "Finishing slow motion"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "meri beti ki photo me peeche wali lights gol gol dhundhli ho jayein, jaise shaadi ke photos me hota hai, aur wo ekdum saaf rahe",
+   "area": "camera",
+   "expert": [
+    "bokeh",
+    "shallow depth of field"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Bokeh",
+    "Texel density"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "in my clip I'm stirring the pot and then suddenly I'm at the other side of the kitchen holding a plate, same camera spot, it just teleports me. I kind of like it on youtubers but mine looks like a mistake, how do they do it properly",
+   "area": "camera",
+   "expert": [
+    "jump cut"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Color grading",
+    "Jump cut",
+    "Food photography"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": true
+    },
+    {
+     "first": false,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the window behind me is just a white blob and my face is like a shadow puppet",
+   "area": "camera",
+   "expert": [
+    "backlit",
+    "blown highlights",
+    "dynamic range",
+    "exposure"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Soft light",
+    "Blown highlights",
+    "Fill light"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": true
+    },
+    {
+     "first": false,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "want the end of one bit to be a round spinny ceiling fan and the next bit starts on my bike wheel spinning in the exact same spot on screen, so it sort of turns into it. u know what i mean?? its hard to explain",
+   "area": "camera",
+   "expert": [
+    "match cut",
+    "graphic match"
+   ],
+   "sure": true,
+   "words": [
+    "Match cut"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "when i tap the card it just BOOM appears. can it like grow out from the spot i touched? like how apps open on my phone",
+   "area": "animation",
+   "expert": [
+    "container transform",
+    "shared element transition"
+   ],
+   "sure": true,
+   "words": [
+    "Shared element transition"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the guy in my game runs and stops like a robot, the second i let go of the key hes a statue. real people skid a lil bit na",
+   "area": "animation",
+   "expert": [
+    "deceleration",
+    "easing",
+    "inertia"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Moving hold",
+    "Momentum",
+    "Overlapping action"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": true
+    },
+    {
+     "first": false,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "yaar jab list ke end pe pahunchta hu toh wo thoda sa rubber jaisa kheech ke wapas aana chahiye, abhi deewar ki tarah ruk jata hai",
+   "area": "animation",
+   "expert": [
+    "rubber banding",
+    "overscroll bounce"
+   ],
+   "sure": true,
+   "words": [
+    "Rubber banding"
+   ],
+   "maybe": [
+    "Spring interaction"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "her ponytail is stuck to her head like its made of wood. when she turns it should come after, a bit late, and swing some more",
+   "area": "animation",
+   "expert": [
+    "follow-through",
+    "overlapping action",
+    "secondary motion"
+   ],
+   "sure": true,
+   "words": [
+    "Spring bones"
+   ],
+   "maybe": [
+    "Overlapping action",
+    "Secondary motion"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "The menu items all show up at once and it's a lot. I'd like them to come one after another really fast, like dominoes.",
+   "area": "animation",
+   "expert": [
+    "stagger"
+   ],
+   "sure": true,
+   "words": [
+    "Staggered animation"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "bhai character jab jump karta hai toh ekdum se upar chala jata hai, pehle thoda jhukna chahiye jaise hum karte hai kudne se pehle",
+   "area": "animation",
+   "expert": [
+    "anticipation",
+    "squash"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Caption timing",
+    "Floating label",
+    "Squash and stretch"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "his feet slide around on the floor when he walks, looks like hes on ice or doing moonwalk but going forward. pls fix",
+   "area": "animation",
+   "expert": [
+    "foot sliding",
+    "foot locking",
+    "root motion"
+   ],
+   "sure": true,
+   "words": [
+    "Foot planting"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "wrong password should make the box do a lil \"no no\" like shaking its head",
+   "area": "animation",
+   "expert": [
+    "shake",
+    "wiggle"
+   ],
+   "sure": true,
+   "words": [
+    "Microinteractions"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "So on our website when you scroll down, the mountains in the back and the trees in front all move together like one flat poster. My nephew showed me a site where the far stuff goes slower and it felt like looking out of a train window. Can ours do that?",
+   "area": "animation",
+   "expert": [
+    "parallax"
+   ],
+   "sure": true,
+   "words": [
+    "Parallax"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the grey boxes while its loading just sit there, looks frozen. can a shiny thing pass over them like light on a car",
+   "area": "animation",
+   "expert": [
+    "shimmer",
+    "skeleton loader"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Reflections",
+    "Skeleton screen",
+    "Environment map"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "when i drag one tile the other ones just jump to there new places. i want them to slide over n make room, like ppl shifting on a bench",
+   "area": "animation",
+   "expert": [
+    "layout animation",
+    "reflow",
+    "FLIP"
+   ],
+   "sure": true,
+   "words": [
+    "Layout animation"
+   ],
+   "maybe": [
+    "Drag and drop"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "The coin I throw in the game flies in a perfectly straight line and then drops straight down, like it's on two wires. It looks silly.",
+   "area": "animation",
+   "expert": [
+    "arc",
+    "projectile motion",
+    "gravity"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Macro shot",
+    "Two-point perspective",
+    "Anti-aliasing"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "when i open my shop site theres these grey blinky boxes before the stuff shows up, like on youtube. i want that, mine just stays white and ppl think its broken",
+   "area": "website",
+   "expert": [
+    "skeleton screen"
+   ],
+   "sure": true,
+   "words": [
+    "Skeleton screen"
+   ],
+   "maybe": [
+    "Empty states"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "why does the page jump right when im about to press something?? i keep clicking the wrong thing",
+   "area": "website",
+   "expert": [
+    "layout shift"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Layout shift",
+    "Form usability",
+    "Microinteractions"
+   ],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "bhai jab main popup ke andar scroll karta hu toh peeche wala page bhi scroll hone lagta hai, bahut irritating hai yaar. isko band karo",
+   "area": "website",
+   "expert": [
+    "scroll chaining",
+    "scroll lock"
+   ],
+   "sure": true,
+   "words": [
+    "Scroll chaining"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "on my iphone when i tap the box to type my email the whole screen zooms in and then stays zoomed, i have to pinch it back every single time",
+   "area": "website",
+   "expert": [
+    "input auto-zoom"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Shared element transition",
+    "Inline validation",
+    "Typewriter effect"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "you know how on instagram you pull the top down with ur thumb and it spins and new posts come? want that",
+   "area": "website",
+   "expert": [
+    "pull to refresh"
+   ],
+   "sure": true,
+   "words": [
+    "Pull to refresh"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "the last word of my heading sits alone on the next line looking so sad. happens on like half the titles. can u make it not do that",
+   "area": "website",
+   "expert": [
+    "typographic widow",
+    "text wrap balance"
+   ],
+   "sure": true,
+   "words": [
+    "Widows and orphans"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "when i switch to dark mode and refresh, it flashes super white for half a second first and blinds me at night lol",
+   "area": "website",
+   "expert": [
+    "theme flash",
+    "FOUC"
+   ],
+   "sure": true,
+   "words": [
+    "Flash of incorrect theme"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "Dropdown menu ka problem hai. Mouse ko submenu ki taraf tirchha le jaata hu toh beech mein hi menu band ho jaata hai 😤 Amazon pe aisa nahi hota",
+   "area": "website",
+   "expert": [
+    "menu aim",
+    "safe triangle"
+   ],
+   "sure": true,
+   "words": [
+    "Hover and press states"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "i want the header to be like frosted bathroom glass, so u can kinda see the colours of stuff going behind it but all blurry",
+   "area": "website",
+   "expert": [
+    "glassmorphism",
+    "backdrop blur"
+   ],
+   "sure": true,
+   "words": [
+    "Glassmorphism"
+   ],
+   "maybe": [],
+   "judges": [
+    {
+     "first": true,
+     "any": true
+    },
+    {
+     "first": true,
+     "any": true
+    }
+   ]
+  },
+  {
+   "wish": "in my list of prices the numbers wiggle left and right while the timer counts down, the 1s are skinnier or smth. looks cheap",
+   "area": "website",
+   "expert": [
+    "tabular figures"
+   ],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Horizontal overflow",
+    "Count-up animation",
+    "Infinite scroll"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "I read halfway down a long list of flats, open one, press back and it dumps me at the very top again!!! I have to scroll the whole thing again, its so annoying I just close the app.",
+   "area": "website",
+   "expert": [
+    "scroll restoration"
+   ],
+   "sure": true,
+   "words": [
+    "Accordion"
+   ],
+   "maybe": [
+    "Sticky header",
+    "Infinite scroll",
+    "Scroll chaining"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "when I fill the form my chrome puts the saved details and the box turns this ugly light blue/yellow colour that doesnt match anythin. how to stop",
+   "area": "website",
+   "expert": [
+    "autofill styling"
+   ],
+   "sure": true,
+   "words": [
+    "Color grading"
+   ],
+   "maybe": [
+    "Mixed lighting",
+    "Form usability",
+    "Colour gel"
+   ],
+   "judges": [
+    {
+     "first": false,
+     "any": false
+    },
+    {
+     "first": false,
+     "any": false
+    }
+   ]
+  },
+  {
+   "wish": "my landlord says he's keeping my whole deposit because of \"wear and tear\". can he actually do that? I lived there 3 years and left it clean",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Determinate progress bar",
+    "Inverse kinematics",
+    "Swiss style"
+   ]
+  },
+  {
+   "wish": "TypeError: Cannot read properties of undefined (reading 'map') why is this happening, it worked yesterday",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Hover and press states",
+    "Toast notification"
+   ]
+  },
+  {
+   "wish": "what can I make for dinner with eggs, half an onion, rice and some sad looking spinach",
+   "area": "none",
+   "expert": [],
+   "sure": null,
+   "words": null,
+   "maybe": null
+  },
+  {
+   "wish": "Yaar mera boss har weekend pe kaam bhej deta hai aur mana karne mein darr lagta hai. Usko politely kaise bolun ki main Saturday Sunday available nahi hoon?",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Character consistency",
+    "Telegraph",
+    "Anticipation"
+   ]
+  },
+  {
+   "wish": "explain photosynthesis like I'm 12, I have a test tomorrow",
+   "area": "none",
+   "expert": [],
+   "sure": null,
+   "words": null,
+   "maybe": null
+  },
+  {
+   "wish": "I have about 40k in credit card debt across three cards and I make 3200 a month after tax. I've been paying minimums for over a year and the balance barely moves. I'm honestly embarrassed. Can you help me figure out a plan that doesn't involve me eating only bread",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Input buffering",
+    "Coyote time",
+    "Rule of thirds"
+   ]
+  },
+  {
+   "wish": "is it normal to have a headache for 4 days straight",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Type scale"
+   ]
+  },
+  {
+   "wish": "Write an email to my professor asking for a 3 day extension on my essay. My grandma was in hospital and I couldn't focus.",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Line height",
+    "Inline validation"
+   ]
+  },
+  {
+   "wish": "Me and my best friend haven't talked in two months after a stupid argument about her wedding. I miss her but I also feel like she should apologise first. Am I being childish?",
+   "area": "none",
+   "expert": [],
+   "sure": true,
+   "words": [
+    "Shot reverse shot"
+   ],
+   "maybe": []
+  },
+  {
+   "wish": "do I need a visa for japan if I have an indian passport",
+   "area": "none",
+   "expert": [],
+   "sure": null,
+   "words": null,
+   "maybe": null
+  },
+  {
+   "wish": "bhai ye excel mein VLOOKUP #N/A de raha hai jabki naam list mein hai, kya galat kar raha hoon?",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Autocomplete"
+   ]
+  },
+  {
+   "wish": "how do I ask for a raise when I've only been here 8 months but I'm doing the work of two people since someone left",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Modal dialog",
+    "Coyote time",
+    "Screen direction"
+   ]
+  },
+  {
+   "wish": "my flight got cancelled and the airline only offered a voucher. what am I owed",
+   "area": "none",
+   "expert": [],
+   "sure": null,
+   "words": null,
+   "maybe": null
+  },
+  {
+   "wish": "git says I have a merge conflict and I'm scared to touch anything. walk me through it slowly pls",
+   "area": "none",
+   "expert": [],
+   "sure": false,
+   "words": [],
+   "maybe": [
+    "Auto exposure"
+   ]
+  },
+  {
+   "wish": "My dad keeps forgetting things lately, like where he parked or that we spoke yesterday. He's 68 and gets angry if I mention a doctor. How do I bring it up without a fight?",
+   "area": "none",
+   "expert": [],
+   "sure": null,
+   "words": null,
+   "maybe": null
+  }
+ ],
+ "pictures": [
+  {
+   "wish": "My cottage scene with a garden looks like stickers on paper. I want the far hills to feel really far away, hazy and soft.",
+   "prompt": null,
+   "sure": false,
+   "judged": []
+  },
+  {
+   "wish": "I drew a snowy village at night, but the windows look like yellow squares. I want warm light spilling out onto the snow around them.",
+   "prompt": "I drew a snowy village at night, but the windows look like yellow squares. I want warm light spilling out onto the snow around them.\n\nUse these techniques:\n- Practical lights: Put visible lamps and candles in the scene and match each with a small warm light.\n- Colour temperature: Make the main light warm and the shade cooler, and keep the difference the same in every scene.\n- Soft light: Use a large area light close to the subject, with soft shadows.\n- Shallow depth of field: Add depth of field for menus, dialogue and cutscenes. Keep it off while the player needs to see far.\n- Tactile texture: Add faint paper or grain behind the content, slightly uneven shapes and one hand-drawn detail. Keep text on calm areas.\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Picture 2 reads as a cohesive, cozy night village with softly glowing windows and lamps, though its light on the snow is faint, while picture 1's glow is blown out into hard-edged white ovals that overlap the house walls and look broken."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Picture 1 has soft, believable window glow and gentle warm patches on the snow in a cohesive night scene, while picture 2's light is blown-out white ovals with hard edges that overlap the house walls and look broken."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 1 reads as a full village with bright, warm window light clearly glowing on the snow, while picture 2's light is duller and patchy, and its moon has an obvious dark disc stuck over it."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 2 reads as a real village with bright, warm window light clearly pooling on the snow by each house, while picture 1's light is duller and patchy and its moon has a visible dark disc pasted over it."
+    }
+   ]
+  },
+  {
+   "wish": "The teapot on my page looks like grey plastic. I want it shiny like real china, with little bright spots where the light hits.",
+   "prompt": null,
+   "sure": false,
+   "judged": []
+  },
+  {
+   "wish": "My cartoon forest looks messy and busy. I want it to look like layers of cut coloured paper stacked up, each casting a little shadow.",
+   "prompt": "My cartoon forest looks messy and busy. I want it to look like layers of cut coloured paper stacked up, each casting a little shadow.\n\nUse these techniques:\n- Elevation: Define three heights with soft, layered shadows, and use a higher one only for what truly lies above.\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Its trees have recognisable cut-paper shapes with trunks, soft shadows and clear depth on a calm paper-toned background, while picture 1 uses plain triangles that float awkwardly over the hills."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 2 has bolder, more distinct stacked layers from pale to dark that read as layered cut paper with depth, while picture 1 has sparse small trees, some floating off the hills, and one tree awkwardly hidden behind another."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Picture 2 has richer paper layers and shadows, but its fox is cut off with no head, which looks plainly broken, while picture 1 is clean, complete and still reads as layered cut paper with small shadows."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Picture 1 has stronger layered-paper depth, but its fox is badly broken with the head and upper body missing, while picture 2 is clean, complete and still reads as stacked cut paper with small shadows."
+    }
+   ]
+  },
+  {
+   "wish": "This bedroom scene feels fake because everything floats. The bed and chair should look like they are actually sitting on the floor.",
+   "prompt": null,
+   "sure": false,
+   "judged": []
+  },
+  {
+   "wish": "My desert landscape is just flat orange shapes. I want it like an old travel poster, few bold colours, smooth bands in the sky, grainy texture.",
+   "prompt": null,
+   "sure": false,
+   "judged": []
+  },
+  {
+   "wish": "The game island with little houses looks dull. I want it to look like a tiny toy model you could pick up, seen from above at an angle.",
+   "prompt": "The game island with little houses looks dull. I want it to look like a tiny toy model you could pick up, seen from above at an angle.\n\nUse these techniques:\n- Isometric view: Use an orthographic camera turned 45 degrees sideways and tilted down about 35 degrees. Zoom by changing the orthographic size, and turn movement input to match the view.\n- Low poly: Model with few faces, flat shading and one small colour palette. Let light and colour do the work of texture.\n- Limited colour palette: Choose one main colour, neutral tones and one accent for what matters. Use nothing else.\n- Golden hour: Set the sun low and warm, with long shadows and a slightly cool sky.\n- Soft shadows: Use soft shadows that widen with distance, and keep a small contact shadow so that things do not float.\n- Practical lights: Put visible lamps and candles in the scene and match each with a small warm light.\n- Colour temperature: Make the main light warm and the shade cooler, and keep the difference the same in every scene.\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 1 is a bright, colorful toy-like diorama on a wooden base with clear houses, trees and a pond, while picture 2 is muted and murky with a tree blocking a house, though 1 has slightly skewed roofs."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 2 is bright and full of charming detail (colorful houses, trees, pond, wooden base), so it reads as a pick-up-able toy model, while picture 1 is darker and muddier, with a tree overlapping a house, despite its cozy glow."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 2 looks like a colourful, lively toy model sitting on a wooden table, while picture 1 is more muted and has a visible grey box glitch behind the lighthouse."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 1 is a bright, lively toy island on a wooden table that clearly fixes the dullness, despite slightly odd boats and ball-like rocks, while picture 2 has convincing 3D lighting but is more muted and has an obvious grey box glitch behind the lighthouse."
+    }
+   ]
+  },
+  {
+   "wish": "My underwater scene looks like a blue rectangle with fish stickers. I want beams of light coming down from the top and murkier depths below.",
+   "prompt": "My underwater scene looks like a blue rectangle with fish stickers. I want beams of light coming down from the top and murkier depths below.\n\nUse these techniques:\n- Haze: Add volumetric fog with a low, even density across the whole room. Keep nearby objects clear and let only the distance and the light beams look milky.\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "It keeps the fish and blends them into the water with depth fading, adds bright layered light beams and darker depths, while picture 1 has no fish and only flat, hard-edged beams."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Picture 1 has bright layered light beams, darkening depths and fish that fade into the murk with distance, while picture 2 has good murk but no fish at all, so the scene feels empty."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Its soft beams fan out from a bright surface and fade into truly dark, murky depths with fish tinted to match the water, while picture 1 is richer in detail but its bright orange fish still look pasted on and one overlaps another fish."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Both have strong light beams and dark depths, but picture 2 feels like a fuller, richer real scene with detailed fish, a caustic-lit seabed, rocks and plants, while picture 1's fish are flat and grey with detached-looking tails and its school reads as blobs."
+    }
+   ]
+  },
+  {
+   "wish": "I made a glass of lemonade but it looks solid yellow. I want to see through it, with ice and wet droplets on the outside.",
+   "prompt": null,
+   "sure": false,
+   "judged": []
+  },
+  {
+   "wish": "The city street at night looks cheap. I want that rainy look where the pink and blue shop signs smear into reflections on the pavement.",
+   "prompt": "The city street at night looks cheap. I want that rainy look where the pink and blue shop signs smear into reflections on the pavement.\n\nUse these techniques:\n- Neon noir: Light a dark street mainly with glowing pink, blue and red signs. Give each sign a matching coloured light, make the ground wet and reflective, and keep fill light very low.\n- Emissive material: Use emissive materials for signs, screens and lamps. Place a real light beside each important one, because many engines do not let emissive surfaces light the scene in real time.\n- Bloom: Add bloom with a high threshold, so that only real light sources glow and text stays sharp.\n- Reflections: Add reflections: probes for the whole room, screen-space reflections for floors and puddles. Lower the roughness only where the surface is wet or polished.\n- Volumetric lighting: Add volumetric light in a few places with thin fog, at low resolution to keep it fast.\n- Low-key lighting: Keep the scene dark with few, small lights and almost no ambient light. Make sure that the way forward and all dangers stay readable.\n- Complementary colour contrast: Grade shadows slightly cool and highlights slightly warm, and check that skin still looks natural.\n- Particle effects: Add particles for dust, sparks or rain with varied size, speed and life. Keep large transparent ones few, because they are costly to draw.\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 1 has vivid pink and blue signs with bright colour smears on the wet ground, despite some overlapping signs and stripy reflections, while picture 2 has unreadable blown-out signs, windows floating over the street, hard light cones and only faint reflections."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "Its bright pink and blue signs cast vivid smeared color bands on the wet ground, and although several signs overlap, picture 1 has unreadable blown-out signs, faint unsmeared reflections and crude light cones."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 1 shows a rainy night street with pink and blue neon signs smearing into reflections on the wet pavement, while picture 2 is just an empty black screen."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 1 is just an empty black screen, while picture 2 shows a rainy night street with pink and blue neon signs smearing into reflections on the wet pavement, exactly as wished."
+    }
+   ]
+  },
+  {
+   "wish": "My mountain lake picture looks like clip art. I want it painted like soft watery paint that bleeds at the edges onto rough paper.",
+   "prompt": null,
+   "sure": false,
+   "judged": []
+  },
+  {
+   "wish": "The dungeon room in my game looks evenly lit and boring. I want one torch glowing, with deep darkness in the corners and long dramatic shadows.",
+   "prompt": "The dungeon room in my game looks evenly lit and boring. I want one torch glowing, with deep darkness in the corners and long dramatic shadows.\n\nUse these techniques:\n- Chiaroscuro: Light from one side only and leave the other side dark.\n- Low-key lighting: Keep the scene dark with few, small lights and almost no ambient light. Make sure that the way forward and all dangers stay readable.\n- Hard light: Use one small, strong light with crisp shadows and little fill.\n- Negative space: Leave a large quiet area around the one thing that matters.\n- Push-in: Move the camera slowly forward during the key line, with soft start and stop.\n- Film grain: Add faint grain that changes each frame. It also hides colour bands in skies.\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Picture 2 reads as a real, moody dungeon room with textured bricks, a doorway and deep darkness, while picture 1's glow is stronger but its shadows are disconnected floating black bars in an otherwise empty scene."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Picture 1 reads as a real, moody dungeon room with textured bricks, a doorway and deep darkness, while picture 2's shadows are disconnected black shards floating with no objects casting them, despite its stronger torch glow."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 1 has a warmer, more convincing torch glow with darker corners and bold shadows fanning out from it, while picture 2 stays fairly evenly lit, with floating eyes on a lit wall and faint, unreadable text at the bottom."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 2 has a clearly glowing central torch with long shadows radiating toward dark corners and a richer room, while picture 1 stays more evenly lit, with bright walls and a garbled, barely readable caption on the floor."
+    }
+   ]
+  },
+  {
+   "wish": "My bakery homepage top section looks crammed and cheap. I want it calm and expensive, lots of empty room around a few big elegant words.",
+   "prompt": "My bakery homepage top section looks crammed and cheap. I want it calm and expensive, lots of empty room around a few big elegant words.\n\nUse these techniques:\n- Whitespace: Remove what does not help, double the space between sections, and keep related things close.\n- Display typeface: Choose one display typeface with character for headings and a quiet, readable one for text. Check the license and load only the needed weights.\n- Layout grid: Set one column grid with fixed gaps, and line up every edge with it. Break it once, on purpose.\n- Limited colour palette: Choose one main colour, neutral tones and one accent for what matters. Use nothing else.\n- Full-bleed image: Let one strong picture fill the first screen. Keep text readable over it, and load a small version first.\n- Spacing scale: Use one spacing scale, such as 4, 8, 16, 32 and 64, and nothing between.\n- Easing: Use an ease-out curve for things that enter and an ease-in curve for things that leave, mostly 150 to 300 ms.\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 2 is airy, balanced and refined with generous empty space around an elegant headline, while picture 1 has a misaligned headline, oddly bunched navigation and a blurry orange glow that looks unfinished."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 1 is airy, balanced and refined with generous empty space around one elegant headline, while picture 2 has a misaligned headline and nav and a murky orange glow that looks less expensive."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 2 surrounds a few big elegant words with generous empty space and feels calm and expensive, while picture 1 is busier and its artificial-looking loaf has a visible texture seam and is cut off at the edge."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 1 is calm and refined, with generous empty room around two big elegant words, while picture 2 is busier and its crude, artificial-looking loaf with a visible seam cheapens it."
+    }
+   ]
+  },
+  {
+   "wish": "The pricing cards on my site all look the same and flat. I want them to look like frosted bathroom glass floating over colourful blobs.",
+   "prompt": "The pricing cards on my site all look the same and flat. I want them to look like frosted bathroom glass floating over colourful blobs.\n\nUse these techniques:\n- Glassmorphism: Use translucent panels with background blur, a thin light edge and enough contrast for text.\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "plain",
+     "why": "Its cards read more clearly as milky frosted glass, with colourful blobs glowing through every card, while picture 1 has large dark areas that leave the Starter and Pro cards looking greyer and less frosted."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Both show convincing frosted glass over colourful blobs, but 2 has clearer blobs against the dark background, more readable text, and a badge and checkmarks that make the cards feel more distinct and polished."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Its cards look like real translucent frosted glass with the colourful blobs softly distorted through them, while picture 1's cards look like grey rough stucco that hides the blobs and makes text harder to read."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 1 reads as real frosted bathroom glass with the colourful blobs glowing and distorting through it and text staying clear, while picture 2's cards look like grey stucco that hides the colours and makes the text harder to read."
+    }
+   ]
+  },
+  {
+   "wish": "My concert poster looks too neat and corporate. I want it rough, like it was photocopied, torn and taped up on a wall by a band.",
+   "prompt": null,
+   "sure": false,
+   "judged": []
+  },
+  {
+   "wish": "This birthday card looks plain. I want the lettering to look like puffy shiny party balloons you want to squeeze.",
+   "prompt": null,
+   "sure": false,
+   "judged": []
+  },
+  {
+   "wish": "My portfolio page is a jumble of boxes. I want everything lined up like a fancy magazine spread, with one huge headline and neat columns.",
+   "prompt": "My portfolio page is a jumble of boxes. I want everything lined up like a fancy magazine spread, with one huge headline and neat columns.\n\nUse these techniques:\n- Editorial layout: Use large type, strong photos, uneven columns and captions, as in a magazine, with one reading order on a phone.\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "plain",
+     "why": "Picture 1 has a huge headline over three neat, aligned columns like a magazine spread, while picture 2 has a big empty gap, a squashed sliver of an image, misaligned columns and placeholder text."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "plain",
+     "why": "Picture 2 has one huge headline over three neatly aligned columns like a magazine spread, while picture 1 has a squashed sliver of an image, a big empty gap and misaligned columns."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Both have a huge headline and tidy columns, but the first feels more like a fancy magazine spread, with a rich cover image, varied column sizes and a fuller page, while the second is neat but plainer with empty space at the bottom."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Its large cover image, two-tone headline and varied but aligned columns feel like a real, rich magazine spread, while picture 1 is neat but plainer, with empty space under its columns."
+    }
+   ]
+  },
+  {
+   "wish": "The recipe card looks like a boring office form. I want it to feel like grandma's handwritten one, yellowed, stained and a bit crooked.",
+   "prompt": null,
+   "sure": false,
+   "judged": []
+  },
+  {
+   "wish": "My app's settings section looks dead. I want the buttons to look like soft squishy bumps pushed up out of the same background.",
+   "prompt": null,
+   "sure": false,
+   "judged": []
+  },
+  {
+   "wish": "My museum exhibit poster looks cluttered and random. I want it strict and clean, simple shapes, a few strong colours, text sitting on an invisible grid.",
+   "prompt": "My museum exhibit poster looks cluttered and random. I want it strict and clean, simple shapes, a few strong colours, text sitting on an invisible grid.\n\nUse these techniques:\n- Swiss style: Use a 12 column grid, one sans-serif font in two weights, and left-aligned text. Limit colours to black, white and one accent, with no shadows, gradients or rounded corners.\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.",
+   "sure": true,
+   "judged": [
+    {
+     "model": "haiku",
+     "judge": 0,
+     "better": "tomo",
+     "why": "Its text sits cleanly on a clear three-column grid with generous margins, while picture 1 has bolder shapes and colours but its title and details are jammed against the colour blocks and the subtitle looks randomly placed, though picture 2 has placeholder text and a stray black square."
+    },
+    {
+     "model": "haiku",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Picture 1 is strict and clean with text clearly aligned to a grid, despite placeholder copy and a stray black square, while picture 2 has bolder colours but its title and small text jam against the colour blocks and its subtitle sits awkwardly."
+    },
+    {
+     "model": "sonnet",
+     "judge": 0,
+     "better": "plain",
+     "why": "Both are clean and grid-aligned, but 1 delivers the 'few strong colours' and simple shapes with a bolder, more striking poster composition, while 2 is stricter but plainer with only red and black."
+    },
+    {
+     "model": "sonnet",
+     "judge": 1,
+     "better": "tomo",
+     "why": "Its text and shapes all lock to one clear four-column grid with only red, black and white, so it reads as stricter and cleaner, while picture 2 is bolder and more colourful but busier and less strictly aligned."
+    }
+   ]
+  }
+ ]
+}
