@@ -12,6 +12,7 @@ Nothing here needs an account. Commands that change files show a preview first a
 | `tomo find "multiplayer mobile game"` | Splits a broad goal into parts and finds something for each |
 | `tomo repos "animate a landing page"` | Finds projects only |
 | `tomo suggest "build a 3D game"` | Names useful things you may not know about |
+| `tomo translate "realistic graphics"` | Turns everyday words into the professional ones, with a prompt to paste. `--for picture` or `--for build` |
 | `tomo explain "hit stop"` | Explains a term or effect |
 | `tomo get gaming.game-feel.hit-stop` | Prints one full entry |
 | `tomo related gaming.game-feel.hit-stop --depth 2` | Follows its connections |

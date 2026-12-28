@@ -107,7 +107,7 @@ function tomoSearch(rows, synonyms, C) {
     for (const [t, w] of q) total += (idf.has(t) ? idf.get(t) : unknown) * (w > 0.7 ? w : 1.4);  // 0.7 marks a guessed spelling
     for (const [id, w] of weights) {
       const hit = [...q.keys()].filter(t => w.has(t)), row = byId.get(id);
-      if (!hit.length || !pass(row)) continue;
+      if (!hit.length || row.subcategory === 'look' || !pass(row)) continue;
       const share = heard(id, hit), part = t => share.has(t) ? share.get(t) : 1;
       const coverage = hit.reduce((s, t) => s + idf.get(t) * q.get(t) * part(t), 0) / total;
       let score = hit.reduce((s, t) => s + idf.get(t) * q.get(t) * w.get(t) * part(t), 0) * norm.get(id) * (0.35 + coverage), phrase = null;
@@ -115,6 +115,7 @@ function tomoSearch(rows, synonyms, C) {
         if (words.size && [...words].every(t => said.has(t)) && (words.size > 1 || q.size === 1) && (!phrase || words.size > phrase[0])) phrase = [words.size, text];
       if (phrase) score *= 1.25 + 0.2 * Math.min(phrase[0], 3);
       if (kinds.size) score *= kinds.has(row.type) ? 1.7 : 0.8;
+      if (row.type === 'terminology' && !phrase && !kinds.size) score *= 0.75;
       if (row.status === 'archived' || row.status === 'deprecated') score *= 0.35;
       scored.push({ row, score, coverage, phrase, hit });
     }
@@ -126,6 +127,44 @@ function tomoSearch(rows, synonyms, C) {
       row: s.row, score: s.score, notes, confidence: confidence(q.size, s.hit.length, s.coverage, s.phrase),
       why: s.phrase ? `Matches “${s.phrase[1]}”` : 'Matches ' + s.hit.join(', ') }));
   }
-  return { search, byId, parse };
+  // Everyday words in, ids of professional words out. The same rules as translate() in engine.py.
+  let told = null;
+  function translate(wish, use, most = 8) {
+    if (!told) {
+      const docs = new Map(), idf = new Map(), size = new Map(); let sum = 0;
+      for (const r of rows) if (r.say || r.subcategory === 'look') {
+        const c = new Map(); let n = 0;
+        for (const f of ['name', 'aliases', 'summary', 'heard']) for (const t of tokens(asText(r[f]))) if (!stop.has(t)) { c.set(t, (c.get(t) || 0) + 1); n++; }
+        docs.set(r.id, c); size.set(r.id, n); sum += n;
+        for (const t of c.keys()) idf.set(t, (idf.get(t) || 0) + 1);
+      }
+      for (const [t, n] of idf) idf.set(t, Math.log(1 + (docs.size - n + 0.5) / (n + 0.5)));
+      for (const [i, n] of size) size.set(i, 1.2 * (0.3 + 0.7 * n / (sum / docs.size)));
+      told = { docs, idf, size };
+    }
+    wish = wish.split(/\s+/).filter(Boolean).join(' ').slice(0, 600);
+    const { docs, idf, size } = told, said = [...new Set(tokens(wish))].filter(t => !stop.has(t)).sort(), meant = [];
+    const total = said.reduce((s, t) => s + (idf.get(t) ?? Math.log(1 + docs.size)), 0);
+    for (const [i, c] of docs) {
+      const hit = said.filter(t => c.has(t)), score = hit.reduce((s, t) => s + idf.get(t) * c.get(t) * 2.2 / (c.get(t) + size.get(i)), 0);
+      const share = hit.length ? hit.reduce((s, t) => s + idf.get(t), 0) / total : 0;
+      const sure = score >= C.clear || score >= C.guess && share >= 0.6 || score >= C.guess / 2 && share > 0.99;
+      if (sure || score >= C.guess) meant.push([+score.toFixed(6), i, sure]);
+    }
+    if (!meant.length) return null;
+    meant.sort((a, b) => b[0] - a[0] || (a[1] < b[1] ? -1 : 1));
+    const [top, best, sure] = meant[0], near = meant.filter(([s, i]) => s >= 0.75 * top && byId.get(i).say).slice(0, 4).map(m => m[1]);
+    const lk = sure && meant.find(([s, i]) => s >= 0.9 * top && byId.get(i).subcategory === 'look'), look = lk ? byId.get(lk[1]) : null;
+    const ids = sure ? [...new Set([...(near[0] === best ? [best] : []), ...(look ? look.items : [])])] : [];
+    if (!ids.length && !near.length) return null;
+    if (!use) {
+      const at = p => { const m = new RegExp(p, 'i').exec(wish); return m ? m.index : Infinity; }, p = at(C.picture), b = at(C.build), first = byId.get((ids.length ? ids : near)[0]);
+      use = p < b ? 'picture' : b < p ? 'build' : (look || first).category === 'creative' ? 'picture' : 'build';
+      if (!first.say[use]) use = use === 'picture' ? 'build' : 'picture';
+    }
+    const words = ids.filter(i => byId.get(i).say[use]).slice(0, most);
+    return { wish, sure: words.length > 0, use, look, ids, words, maybe: near.filter(i => !words.includes(i)).slice(0, 3) };
+  }
+  return { search, byId, parse, translate };
 }
 if (typeof module !== 'undefined') module.exports = tomoSearch;

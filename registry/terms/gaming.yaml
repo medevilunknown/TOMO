@@ -6,6 +6,19 @@
   subcategory: animation
   aliases:
     - mix walk and run
+  say:
+    picture: "A game character goes smoothly from standing to walking to running, with no sudden jump between the movements."
+    build: "Create a blend space with idle, walk and run clips placed by speed, and side steps placed by direction. Feed it the character's real speed and direction in every frame."
+  heard:
+    - "character eases from walk to jog to run as I push the stick"
+    - "mix the walking and running animations depending on how fast he goes"
+    - "he snaps from walking to sprinting with nothing in between"
+    - "a chart with idle in the middle and strafe left and right around it"
+    - "diagonal walking should be part forward clip and part sideways clip"
+    - "legs should match the speed instead of playing one fixed run"
+    - "one graph where speed and direction pick the mix of movements"
+    - "stick thoda dabao toh walk, zyada dabao toh run, beech mein smooth mix"
+    - "player ki speed aur direction ke hisaab se animations aapas mein mil jayein"
   verification_status: unverified
   relations:
     related_to:
@@ -19,6 +32,19 @@
   subcategory: animation
   aliases:
     - natural movement database
+  say:
+    picture: "A game character runs, turns sharply and stops with natural steps, and the feet do not slide on the ground."
+    build: "Record many walks, runs, turns and stops. Several times a second, find the frame that best fits the current pose and the planned path, then blend to it."
+  heard:
+    - "game picks the right recorded move for every step I take"
+    - "character turns and stops like a real person, never skating between clips"
+    - "running to walking looks like two clips glued together, fix that"
+    - "like The Last of Us Part II, where walking around looks so natural"
+    - "huge pile of actor recordings and the game keeps choosing the closest pose"
+    - "my hero's feet slide whenever I suddenly change direction"
+    - "instead of wiring up walk, run and turn clips by hand, let it search"
+    - "player achanak mude toh system khud sahi recorded move dhoondh le"
+    - "hazaron recorded moves mein se game har pal sabse fit pose chune"
   verification_status: unverified
   relations:
     related_to:
@@ -32,6 +58,18 @@
   subcategory: animation
   aliases:
     - add bones to 3d model
+  say:
+    picture: "A 3D character standing with arms out to the sides, with its bones visible inside the body and simple control rings around the joints."
+    build: "Add a skeleton with bones at each joint, attach the model to it, and set how much each bone moves the skin. Bend the elbows, knees and shoulders to check for ugly folds."
+  heard:
+    - "put a skeleton inside my 3D character so it can move"
+    - "my model is a stiff statue, I can't bend its arms"
+    - "add handles I can pull to make the character wave"
+    - "like putting strings and joints on a puppet before the show"
+    - "character stuck with arms out like a scarecrow, make it ready to walk"
+    - "give the face sliders so I can make it smile and blink"
+    - "3D model ke andar haddiyan daalo taaki haath pair hil sakein"
+    - "character ban gaya par kathputli jaise control nahi hai, mudta hi nahi"
   verification_status: unverified
   relations:
     related_to:
@@ -87,6 +125,19 @@
   aliases:
     - juicy
     - satisfying game
+  say:
+    picture: "Playful reactions to every action: pop, shake, sparkle."
+    build: "Add small reactions to each action: a scale pop, a sound and a few particles, all short."
+  heard:
+    - "hitting an enemy feels dead, add shake, sparks and a pop"
+    - "coins should bounce, sparkle and go ding when I grab them"
+    - "like Candy Crush, every match bursts and feels great"
+    - "game works but pressing buttons feels like using a spreadsheet"
+    - "I want each jump to squash, puff dust and make a sound"
+    - "breaking a box should feel so good I do it again"
+    - "nothing reacts when I shoot, no kick, no flash, no crunch"
+    - "maarne mein maza nahi aa raha, thoda dhamaka aur shake daalo"
+    - "coin uthate hi chamke, uchhle aur mast awaaz aaye"
   verification_status: unverified
   relations:
     related_to:
@@ -189,6 +240,19 @@
     - i-frames
     - iframes
     - cannot be hit while dodging
+  say:
+    picture: "A game character blinks between solid and see-through just after being hit, while an enemy passes through without hurting them."
+    build: "After a hit or during a dodge, ignore damage for a short time, for example 0.5 seconds. Make the character blink during that time so the player can see it."
+  heard:
+    - "my hero blinks after being hit and nothing can hurt him briefly"
+    - "one spike drains all my hearts in a second, give me a break"
+    - "rolling through the boss's sword without taking any damage"
+    - "like old platform games where you flash after touching an enemy"
+    - "a second of safety after each hit so I can run away"
+    - "the dodge is useless because I still get hurt while rolling"
+    - "enemy touches me once and I lose health ten times over"
+    - "chot lagne ke baad thodi der tak player ko damage na ho"
+    - "roll karte waqt dushman ka vaar lage hi nahi, aisa chahiye"
   verification_status: unverified
   relations:
     related_to:
@@ -202,6 +266,18 @@
   subcategory: movement
   aliases:
     - animation moves character
+  say:
+    build: "Turn on root motion so the clip moves the character, and switch off the code that moves it during that clip. Use it for attacks, climbs and rolls where feet must not slide."
+  heard:
+    - "feet slide on the floor because the walk and the speed don't match"
+    - "the step in the recording should be what pushes him forward"
+    - "he lunges forward in the attack, then snaps back to where he started"
+    - "character walks on the spot unless I write the speed myself"
+    - "let the animator decide how far the dodge roll goes, not the programmer"
+    - "heavy walk like Dark Souls, each step carries the body along"
+    - "body moves away but his collision box stays behind"
+    - "animation mein jitna kadam badhe, character utna hi aage jaye"
+    - "pair barf pe phisal rahe hain, chalne ki speed animation se aani chahiye"
   verification_status: unverified
   relations:
     related_to:
@@ -215,6 +291,19 @@
   subcategory: movement
   aliases:
     - enemy warning signal
+  say:
+    picture: "A large game monster lifts its glowing club high and holds it for a moment, while a red circle on the ground shows where it will hit."
+    build: "Before each enemy attack, play a clear wind-up pose with a sound and a mark on the ground. Give stronger attacks a longer warning, and always use the same sign for the same attack."
+  heard:
+    - "enemy should raise his arm first so I know to dodge"
+    - "I got hit out of nowhere, with no sign it was coming"
+    - "red circle on the ground showing where the boss will smash"
+    - "like Dark Souls bosses that pull the sword back before swinging"
+    - "the monster's eyes flash just before it charges at me"
+    - "give me half a second to see the punch coming"
+    - "dying feels unfair because the enemy strikes without winding up"
+    - "dushman maarne se pehle koi ishara de, taaki main hat sakun"
+    - "boss achanak maar deta hai, pehle se pata hi nahi chalta"
   verification_status: unverified
   relations:
     related_to:
@@ -282,6 +371,18 @@
   aliases:
     - lightmap
     - cheap shadows
+  say:
+    build: "Bake the light of everything that never moves, so that it looks rich and runs fast."
+  heard:
+    - "work out the shadows once beforehand so the game runs faster"
+    - "the lamp moved but its shadow stayed painted on the floor"
+    - "light and shadow saved into the wall pictures, not worked out live"
+    - "my phone game slows down with many lamps, can the light be pre-made"
+    - "like older shooter games where room shadows never change"
+    - "soft room light that costs nothing while playing because it's already stored"
+    - "I waited an hour for the editor to finish calculating the room's light"
+    - "light pehle se calculate karke deewar pe save kar do, game fast chale"
+    - "lamp hataya phir bhi uski roshni floor pe chipki hui hai"
   verification_status: unverified
   relations:
     related_to:
@@ -295,6 +396,19 @@
   subcategory: rendering
   aliases:
     - bumpy texture without geometry
+  say:
+    picture: "Fine bumps and grooves on surfaces that catch the light."
+    build: "Add normal maps for small bumps such as brick, cloth and pores, instead of more polygons."
+  heard:
+    - "that purple-blue picture you put on a 3D model to make bumps"
+    - "flat wall in the game looks like it has real brick grooves"
+    - "my bricks look like printed wallpaper, light should catch their edges"
+    - "add scratches and dents to the armour without adding more shapes"
+    - "looks bumpy from the front, but the edge is perfectly smooth"
+    - "bumps look pushed in instead of out when the lamp moves"
+    - "3D model pe neeli-baingani photo lagti hai jisse khurdura dikhta hai"
+    - "deewar flat hai par light padte hi eent ubhri hui lage"
+    - "skin pores and cloth weave on a simple model, only a light trick"
   verification_status: unverified
 
 - id: term.occlusion-culling
@@ -332,6 +446,19 @@
   aliases:
     - pbr
     - realistic material game
+  say:
+    picture: "Physically based materials: metal, wood, skin and cloth each react to light as in real life."
+    build: "Use physically based materials with measured base colours, and set metalness and roughness for each surface."
+  heard:
+    - "metal should look like metal and wood like wood in any light"
+    - "my gold looks like yellow plastic"
+    - "materials that react to light the way they do in real life"
+    - "the object looks right indoors but fake when I move it outside"
+    - "set how rough or metallic a thing is and let light do the rest"
+    - "like modern games where wet stone, leather and steel all look real"
+    - "rough things look dull and smooth things reflect, just like at home"
+    - "loha loha lage aur kapda kapda lage, chahe light koi bhi ho"
+    - "3D model ka steel plastic jaisa dikhta hai, asli material jaisa chahiye"
   verification_status: unverified
   relations:
     related_to:
@@ -344,8 +471,1787 @@
   category: gaming
   subcategory: rendering
   aliases:
-    - toon shader
-    - cel shading
     - stylized graphics
     - cartoon look
+  say:
+    picture: "A clear art style instead of realism: simplified shapes, chosen colours."
+    build: "Decide on a few style rules for shape, colour and light, and apply them to every asset."
+  heard:
+    - "3D that looks painted, not like a real photo"
+    - "like Zelda Breath of the Wild, soft simple shading and clean colours"
+    - "my game looks like a cheap attempt at realism, make it artistic"
+    - "looks like Fortnite or Overwatch, exaggerated and colourful, not lifelike"
+    - "I want the 3D scene to feel like an illustration come alive"
+    - "like the Arcane series, 3D people with brush strokes on their faces"
+    - "asli jaisa nahi, painting ya cartoon jaisa 3D look chahiye"
+    - "game real life jaisa mat banao, apna alag art wala andaaz do"
+  verification_status: unverified
+
+- id: term.global-illumination
+  type: terminology
+  name: Global illumination
+  summary: Light bounces from surface to surface, so shadows are filled with soft, coloured light.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - light bounces around the room
+    - light that behaves like real life
+    - colour from the wall on other things
+    - gi lighting
+  say:
+    picture: 'Global illumination: light bounces off walls and floor, fills the shadows softly and carries a little
+      of their colour.'
+    build: Turn on global illumination. Bake it for things that never move, use light probes for things that do,
+      and real-time bounce light only where the device can carry it.
+  heard:
+    - "the red wall should throw a little red onto the white floor nearby"
+    - "corners of my 3D room are pitch black though sunlight comes in the window"
+    - "light should bounce around the room, not just hit one spot"
+    - "one window should brighten the whole room like in real life"
+    - "sunlight hits the floor but the ceiling stays dead black in my render"
+    - "like holding a yellow flower under your chin and seeing yellow skin"
+    - "my 3D house looks fake because light stops at the first thing it touches"
+    - "dhoop farsh se takra ke poore kamre ko halka roshan kare"
+    - "laal deewar ka rang paas wali safed deewar pe bhi thoda aaye"
+  verification_status: unverified
+
+- id: term.ray-tracing
+  type: terminology
+  name: Ray tracing
+  summary: Following paths of light to get exact reflections, shadows and bounced light.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - rtx graphics
+    - real reflections and shadows
+  say:
+    picture: 'Path-traced look: physically exact reflections, refractions and soft shadows.'
+    build: Offer ray-traced reflections and shadows as an option for strong graphics cards, with a cheaper fallback
+      for all others.
+  heard:
+    - "puddles show the real neon signs, even ones behind me"
+    - "game light that bounces around the room like in real life"
+    - "the fancy RTX setting that makes my graphics card cry"
+    - "mirror in the game should show my character and the whole room"
+    - "red wall should throw a little red glow on the white floor"
+    - "reflection in the car disappears when the building leaves the screen"
+    - "Cyberpunk with the shiny realistic lights turned all the way up"
+    - "game ke sheeshe aur paani mein asli jaisi reflection dikhni chahiye"
+    - "RTX on wala look, jahan roshni deewar se takra ke kamre mein phaile"
+  verification_status: unverified
+
+- id: term.reflections
+  type: terminology
+  name: Reflections
+  summary: Shiny surfaces show their surroundings, sharper when smooth and blurrier when rough.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - shiny wet floor
+    - floor like a mirror
+    - puddles reflect lights
+    - surface reflects the room
+  say:
+    picture: Wet, glossy ground with clear reflections that stretch and blur over rough spots.
+    build: 'Add reflections: probes for the whole room, screen-space reflections for floors and puddles. Lower the
+      roughness only where the surface is wet or polished.'
+  heard:
+    - "wet road shows the shop signs upside down"
+    - "I can see the room in the shiny car door"
+    - "the mirror in my game shows nothing, just a grey surface"
+    - "polished floor shows the chairs clearly, rough floor shows only a smudge"
+    - "still lake with the mountains showing upside down in the water"
+    - "my metal ball looks like grey plastic because nothing around shows on it"
+    - "sunglasses where you can see the beach in front of the person"
+    - "geeli sadak par gaadi ki lights ulti dikhni chahiye"
+    - "chamakte steel ke glass mein aas paas ka kamra nazar aaye"
+  verification_status: unverified
+
+- id: term.emissive-material
+  type: terminology
+  name: Emissive material
+  summary: A surface that shows its own light, such as a screen, neon tube or lava.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - glowing object
+    - neon sign material
+    - thing that lights up by itself
+  say:
+    picture: Glowing surfaces that are the light source themselves and cast their colour on things nearby.
+    build: Use emissive materials for signs, screens and lamps. Place a real light beside each important one, because
+      many engines do not let emissive surfaces light the scene in real time.
+  heard:
+    - "the lava should look lit from inside, even at night"
+    - "TV screen in my 3D room looks like grey plastic, not switched on"
+    - "neon tube looks like painted pipe, it needs to shine itself"
+    - "robot eyes that stay bright when all the lamps are off"
+    - "stripes on the suit light up like in Tron"
+    - "make this object shine by itself without putting a lamp near it"
+    - "glow-in-the-dark mushrooms, the caps themselves are bright"
+    - "andhere kamre mein bhi phone ki screen khud chamakti dikhe"
+    - "sign board pe light mat daalo, board khud jalna chahiye"
+  verification_status: unverified
+
+- id: term.bloom
+  type: terminology
+  name: Bloom
+  summary: Very bright parts bleed a soft glow into their surroundings.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - glow around lights
+    - neon glow effect
+    - lights look dreamy
+  say:
+    picture: A soft bloom around the brightest lights only.
+    build: Add bloom with a high threshold, so that only real light sources glow and text stays sharp.
+  heard:
+    - "bright lamps have a soft haze spilling around them"
+    - "neon signs look flat, the shine should leak past the edges"
+    - "sun in the game is so bright it smears over the rooftops"
+    - "everything white looks foggy and hurts my eyes, turn the shine down"
+    - "like looking at street lights with sleepy, watery eyes"
+    - "dreamy shine around the windows, like old 2000s Xbox games"
+    - "the lightsaber needs a fuzzy halo around the blade"
+    - "bulb ke aas paas halki si chamak failni chahiye"
+    - "game mein har safed cheez itni chamakti hai ki kinare dhundhle hain"
+  verification_status: unverified
+
+- id: term.tone-mapping
+  type: terminology
+  name: Tone mapping
+  summary: Squeezes a large range of brightness into what a screen can show.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - bright areas are plain white
+    - game colours look flat or burnt
+    - sky is blown out
+  say:
+    picture: Balanced exposure with detail in both the bright sky and the dark shadows.
+    build: Render in high dynamic range with linear colour, and apply a filmic tone mapper. Set the exposure before
+      you change any light.
+  heard:
+    - "the sky is pure white and the room is pure black in my render"
+    - "bright lamps turn into flat white blobs with no detail"
+    - "fit very bright sun and dark shade into one picture my monitor can show"
+    - "my game's explosions burn out to white instead of rolling off gently"
+    - "like how a phone photo keeps both the window view and the room visible"
+    - "make super bright values fade softly like film, not clip suddenly"
+    - "the scene's light is far brighter than the screen, bring it down nicely"
+    - "suraj wala hissa poora safed ho jata hai, detail bachao"
+    - "bahut tez light aur andhera dono screen pe theek se dikhne chahiye"
+  verification_status: unverified
+
+- id: term.environment-map
+  type: terminology
+  name: Environment map
+  summary: A picture of the whole surroundings that lights a scene and appears in reflections.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - hdri
+    - light the 3d scene with a photo
+    - metal looks black in 3d
+  say:
+    picture: Lit by a real sky and surroundings, visible as soft reflections on metal and glass.
+    build: Light the scene with a high dynamic range environment map, so that metal and glass have something to
+      reflect.
+  heard:
+    - "a 360 photo wrapped around my 3D scene to light it"
+    - "my chrome ball has nothing around it to mirror"
+    - "the 3D car should show sky and buildings in its shiny paint"
+    - "metal looks dull grey because the space around it is empty"
+    - "like standing inside a giant painted ball that glows on the object"
+    - "use a round panorama of a sunset to light my 3D model"
+    - "make the 3D ring sparkle as if it sits in a real studio"
+    - "3D gaadi ki body par aas paas ka aasman chamakna chahiye"
+    - "poore kamre ki gol photo lagao jisse 3D model par roshni pade"
+  verification_status: unverified
+
+- id: term.anti-aliasing
+  type: terminology
+  name: Anti-aliasing
+  summary: Smooths stair-shaped edges.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - jagged edges
+    - stairs on diagonal lines
+    - edges flicker when moving
+    - pixelated edges on 3d model
+  say:
+    picture: Clean, smooth edges without stair steps.
+    build: Turn on anti-aliasing. Compare a temporal method, which is smooth but can blur or smear, with multisampling,
+      which is sharp but misses shimmer inside textures.
+  heard:
+    - "edges in my game look like tiny staircases"
+    - "diagonal lines are jagged, make them smooth"
+    - "fences and wires look like saw teeth in the distance"
+    - "looks like Minecraft blocks along the edge of a round circle"
+    - "game setting that removes the jaggies around characters"
+    - "slanted roof lines flicker and crawl when I move the camera"
+    - "blend the edge pixels a bit so the curve looks round"
+    - "game mein tedhi lines seedhi jaisi kati kati dikhti hain, smooth karo"
+    - "circle ke kinare pe chhote chhote steps dikh rahe hain"
+  verification_status: unverified
+
+- id: term.texel-density
+  type: terminology
+  name: Texel density
+  summary: How much texture detail falls on each piece of surface. It should match between neighbouring things.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - textures blurry up close
+    - some objects sharp and others blurry
+    - texture quality does not match
+  say:
+    picture: Fine, even surface detail on everything at the same distance.
+    build: Keep texel density equal on things seen from the same distance, and give more to what the camera comes
+      close to.
+  heard:
+    - "the crate is crisp but the wall beside it is blurry"
+    - "one prop looks blocky up close while the others look sharp"
+    - "bricks on this house are giant compared with the house next door"
+    - "my gun has fine scratches but the hand holding it is mush"
+    - "spread picture detail evenly so all the game objects look equally sharp"
+    - "like a sharp photo pasted next to a blown up thumbnail"
+    - "checker squares are tiny on the door and huge on the floor"
+    - "game mein deewar dhundhli hai par paas ka dabba ekdum saaf dikhta hai"
+    - "har object par texture ki detail barabar honi chahiye, kahin kam kahin zyada nahi"
+  verification_status: unverified
+
+- id: term.surface-imperfections
+  type: terminology
+  name: Surface imperfections
+  summary: Dust, scratches, fingerprints and worn edges that make a surface look used.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - everything looks too clean
+    - 3d looks like plastic
+    - objects look fake and new
+  say:
+    picture: 'Small flaws: fingerprints, dust, fine scratches and worn edges where hands would touch.'
+    build: Vary the roughness of materials with subtle dust, scratches and worn edges. Avoid the same pattern repeating.
+  heard:
+    - "my 3D table looks too clean, like nobody ever touched it"
+    - "add fingerprints and smudges on the glass of the 3D phone"
+    - "paint should be chipped at the corners where hands grab it"
+    - "everything looks like fresh plastic straight out of the box"
+    - "like the dented, grubby spaceships in Star Wars"
+    - "tiny scratches that show when light slides across the metal"
+    - "put some dust and water stains on the 3D kitchen tap"
+    - "3D model bilkul naya lagta hai, thode kharonch aur dhool daalo"
+    - "purane steel ke dabbe jaisa ghisa hua dikhna chahiye"
+  verification_status: unverified
+
+- id: term.soft-shadows
+  type: terminology
+  name: Soft shadows
+  summary: Shadows are sharp near the object and blurrier farther away, as with a large light.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - shadows look too hard
+    - shadow edges like cut paper
+    - natural shadows
+  say:
+    picture: Soft shadows, crisp at the point of contact and blurrier farther away.
+    build: Use soft shadows that widen with distance, and keep a small contact shadow so that things do not float.
+  heard:
+    - "shadow edges in my game look cut with scissors, they should blur out"
+    - "sharp where the pole meets the ground, fuzzy at the far end"
+    - "like shade on a cloudy day or beside a big window"
+    - "the tree's shade is a hard black cut-out, real ones fade at the edges"
+    - "photo studio look with a big white umbrella light, no harsh dark edges"
+    - "the shade under the cup should melt gently into the table"
+    - "the further the shade falls from the chair, the fuzzier it should get"
+    - "parchhai ke kinare bahut tez hain, thode dhundhle hone chahiye"
+    - "khambe ke paas parchhai saaf ho aur door jaake phail jaye"
+  verification_status: unverified
+
+- id: term.atmospheric-perspective
+  type: terminology
+  name: Atmospheric perspective
+  summary: Far things look paler, bluer and less sharp because of the air.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - make the world look huge
+    - distance fog
+    - far mountains look flat
+    - feeling of depth outdoors
+  say:
+    picture: 'Atmospheric perspective: far layers fade into pale, bluish haze.'
+    build: Add height fog that thickens with distance, in the colour of the sky at the horizon. It also hides where
+      the world ends.
+  heard:
+    - "far mountains should look pale and bluish, near ones dark and clear"
+    - "hills fade into the sky the further away they are"
+    - "my landscape looks flat because distant trees are as dark as near ones"
+    - "like looking across a valley in the Himalayas on a hazy morning"
+    - "make the distant city look washed out by miles of air"
+    - "each row of hills gets lighter and softer towards the horizon"
+    - "castle in the distance looks pasted on, too sharp and too dark"
+    - "door ke pahad halke neele aur dhundhle dikhne chahiye, paas wale gehre"
+    - "painting mein doori feel nahi hoti, peeche ke pahad bhi utne hi dark hain"
+  verification_status: unverified
+
+- id: term.motion-blur
+  type: terminology
+  name: Motion blur
+  summary: Fast things leave a soft streak, as in film.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - fast movement looks choppy
+    - speed feeling
+    - streaks when moving fast
+  say:
+    picture: Motion blur on the fast parts, while the subject stays sharp.
+    build: Add light motion blur to fast objects and offer a switch to turn it off, because camera blur makes some
+      people feel sick.
+  heard:
+    - "passing cars should leave a soft streak, not look frozen"
+    - "fast spinning wheel looks like a still photo in every frame"
+    - "wave your hand quickly and the camera shows a ghostly trail"
+    - "my 3D animation looks choppy because every frame is razor sharp"
+    - "game setting that makes everything fuzzy when I turn the camera"
+    - "like a photo of a train rushing past a station"
+    - "the sword swing should look soft and streaky as in films"
+    - "tez bhaagti gaadi ke peeche halki dhundhli lakeer dikhni chahiye"
+    - "game mein camera ghumate hi sab dhundhla ho jata hai, band karna hai"
+  verification_status: unverified
+
+- id: term.cel-shading
+  type: terminology
+  name: Cel shading
+  summary: Light falls in flat steps with hard edges, like a drawn cartoon.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - looks like anime but 3d
+    - cartoon game graphics
+    - borderlands style
+    - flat cartoon shadows
+  say:
+    picture: 'Cel-shaded: two or three flat tones for each colour, hard shadow edges and clean outlines.'
+    build: Write a toon shader with two or three light steps, a small rim light and outlines that keep an even width.
+  heard:
+    - "3D game that looks like a hand drawn anime"
+    - "shadows have a sharp edge, just one light and one dark tone"
+    - "like Zelda Wind Waker, 3D but looks like a cartoon"
+    - "my 3D model has soft smooth shadows, I want flat comic ones"
+    - "colour looks filled in with markers, with black outlines around characters"
+    - "make the 3D hero look like he stepped out of a comic book"
+    - "no gradual shadow on the ball, only two or three flat bands"
+    - "3D game ko cartoon jaisa banana hai, anime wali flat shadow ke saath"
+    - "shadow dheere dheere fade na ho, seedha kata hua edge dikhe"
+  verification_status: unverified
+
+- id: term.low-poly
+  type: terminology
+  name: Low poly
+  summary: Few, visible flat faces used as a style.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - simple 3d shapes style
+    - flat triangle look
+    - cute simple 3d world
+  say:
+    picture: 'Low-poly style: simple shapes with visible flat faces, few colours and soft light.'
+    build: Model with few faces, flat shading and one small colour palette. Let light and colour do the work of
+      texture.
+  heard:
+    - "3D trees made from a few flat triangles, like folded paper"
+    - "mountains look cut from cardboard with big flat sides"
+    - "like origami animals, you can see every flat face"
+    - "simple 3D world with sharp corners and plain colours"
+    - "model came out too smooth and detailed, I want chunky facets"
+    - "looks like the 3D characters on the first PlayStation, but on purpose"
+    - "a fox shaped like a cut gemstone with few sides"
+    - "3D model kam tukdon wala, kagaz modke banaya ho jaisa"
+    - "pahad aur ped seedhe flat triangles se bane dikhein, zyada detail nahi"
+  verification_status: unverified
+
+- id: term.pixel-art
+  type: terminology
+  name: Pixel art
+  summary: Pictures built from visible pixels on a small fixed grid.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - old nintendo look
+    - retro 8 bit graphics
+    - 16 bit game style
+  say:
+    picture: True pixel art on a small grid, limited palette, no blur and no mixed pixel sizes.
+    build: Draw at a small fixed resolution, scale only by whole numbers, turn off texture smoothing and snap the
+      camera to pixels.
+  heard:
+    - "blocky little characters made of squares, like the old Mario games"
+    - "drawing where you can count every tiny square"
+    - "looks like a cross stitch pattern, but for a game"
+    - "make my hero 16 squares wide, like Nintendo games from the eighties"
+    - "my tiny square drawing goes blurry when I enlarge it"
+    - "colour one small box at a time on graph paper to make a sword"
+    - "purane video game jaisa chaukor dabbon wala character banao"
+    - "chhote chhote square se bani tasveer, jaise bachpan ka Mario"
+    - "Stardew Valley style farm with chunky square trees and houses"
+  verification_status: unverified
+
+- id: term.dithering
+  type: terminology
+  name: Dithering
+  summary: Dots of few colours that look like more colours from a distance.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - dotted shading
+    - old computer look
+  say:
+    picture: Ordered dithering with a palette of few colours.
+    build: Add an ordered dithering step at the end, with a fixed palette, at the same low resolution as the picture.
+  heard:
+    - "picture made of tiny dots, only black and white but looks grey"
+    - "old Game Boy or early Mac pictures with speckled shading"
+    - "sky shows ugly colour stripes, scatter dots to make it blend smoothly"
+    - "checkerboard dots between two colours so they seem to mix"
+    - "from far it looks shaded, up close it is only specks"
+    - "I have just four colours but want it to look like many"
+    - "chhote chhote dots se shading, jaise purane computer ki photo"
+    - "do hi rang hain par dots milke teesra rang lagta hai"
+    - "grainy dotted look like a photo on a cheap receipt printer"
+  verification_status: unverified
+
+- id: term.particle-effects
+  type: terminology
+  name: Particle effects
+  summary: Many tiny moving pictures that together form smoke, sparks, rain or dust.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - smoke and sparks
+    - dust in the air
+    - rain in game
+    - magic sparkles
+  say:
+    picture: 'Fine particles in the air: dust, sparks or rain, some close and out of focus.'
+    build: Add particles for dust, sparks or rain with varied size, speed and life. Keep large transparent ones
+      few, because they are costly to draw.
+  heard:
+    - "add dust puffs under the feet when the hero lands"
+    - "hundreds of tiny bits that together look like smoke"
+    - "magic spell should leave a cloud of glittering specks"
+    - "explosion looks empty without flying embers and bits of ash"
+    - "confetti bursting everywhere when the player wins the level"
+    - "falling snow and drifting leaves made of many little moving pictures"
+    - "jaadu karte waqt chhote chhote chamakte kan hawa mein failein"
+  verification_status: unverified
+
+- id: term.z-fighting
+  type: terminology
+  name: Z-fighting
+  summary: Flicker where two surfaces sit in almost the same place and the computer cannot tell which is in front.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - flickering surfaces
+    - depth fighting
+    - two walls flashing through each other
+  say:
+    build: Find surfaces that overlap at the same depth. Move them slightly apart or delete the hidden one, use
+      a depth offset for thin layers, and raise the camera near plane as far as looks fine.
+  heard:
+    - "poster on the wall flickers with the wall when I move"
+    - "two flat pieces in the same spot keep flashing through each other"
+    - "zebra stripes jump around where the road lies on the ground"
+    - "floor and carpet keep swapping, like they can't decide who's on top"
+    - "far away buildings shimmer with jagged patches when the camera moves"
+    - "fixed it by lifting the sticker a tiny bit off the wall"
+    - "torn, buzzing pattern where I put one box face exactly on another"
+    - "deewar aur poster ek hi jagah hain, dono baari baari jhilmilate hain"
+    - "camera hilate hi zameen pe sadak phati phati si flicker karti hai"
+  verification_status: unverified
+
+- id: term.pop-in
+  type: terminology
+  name: Pop-in
+  summary: Objects or details suddenly appear in view instead of showing up smoothly as you get closer.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - things appear out of nowhere
+    - object popping
+    - late loading scenery
+  say:
+    build: Load objects before they come into view and raise their draw distance. Fade them in with a short dithered
+      cross-fade, and use distance fog to hide the far edge.
+  heard:
+    - "trees appear out of nowhere when I drive forward in the game"
+    - "buildings suddenly show up right in front of my car"
+    - "grass keeps appearing a few metres ahead as I walk"
+    - "the rock changes from blurry lump to detailed rock in one snap"
+    - "like stagehands dropping scenery in front of me at the last second"
+    - "far houses are missing, then blink into place when I get near"
+    - "I want distant things to fade in so nobody notices them arriving"
+    - "game mein gaadi chalate hue ped achanak saamne aa jaate hain"
+    - "paas jaate hi building ekdum se prakat hoti hai, dheere dikhni chahiye"
+  verification_status: unverified
+
+- id: term.mipmapping
+  type: terminology
+  name: Mipmapping
+  summary: Using smaller copies of a texture far away so that distant surfaces do not shimmer or crawl.
+  category: gaming
+  subcategory: textures
+  aliases:
+    - mipmaps
+    - shimmering textures
+    - sparkling distant ground
+  say:
+    build: Turn on mipmaps for all textures used in the 3D world and use trilinear filtering. If far surfaces look
+      too blurry, adjust the mip bias in small steps and check for shimmer while moving.
+  heard:
+    - "faraway floor tiles flicker and sparkle when I move"
+    - "the distant road looks like crawling ants as the car drives"
+    - "use a smaller version of the picture when the wall is far away"
+    - "brick walls far off make weird wavy patterns"
+    - "the ground looks fine up close but buzzes with noise near the horizon"
+    - "like old PlayStation games where distant ground shimmered all the time"
+    - "the grass picture turns into glittering dots in the distance"
+    - "door ki zameen jhilmil karti hai jab camera hilta hai"
+    - "paas ka tile theek hai par door wala tile chamakta aur kaanpta hai"
+  verification_status: unverified
+
+- id: term.anisotropic-filtering
+  type: terminology
+  name: Anisotropic filtering
+  summary: A texture setting that keeps floors and roads sharp when you see them at a low angle.
+  category: gaming
+  subcategory: textures
+  aliases:
+    - blurry floor in the distance
+    - blurry road texture
+    - AF
+  say:
+    picture: A long brick road seen from close to the ground, with every brick staying sharp and clear far into
+      the distance.
+    build: Keep mipmaps on and set anisotropic filtering to 8x or 16x for ground, road and wall textures. Offer
+      a lower setting for slow devices.
+  heard:
+    - "the road is sharp near my car but turns to mush further ahead"
+    - "floor tiles go muddy when I look along them towards the far wall"
+    - "game setting with 2x 4x 8x 16x that makes the ground clearer"
+    - "road lane lines melt into grey a few metres ahead of me"
+    - "walls look fine straight on but smudgy when seen from the side"
+    - "brick path looks smeared with grease as it stretches into the distance"
+    - "keep the long corridor floor crisp all the way to the end"
+    - "game mein door ki sadak dhundhli ho jati hai, paas ki saaf hai"
+    - "zameen ko tirchha dekho toh tiles ka design gayab ho jata hai"
+  verification_status: unverified
+
+- id: term.texture-tiling-breakup
+  type: terminology
+  name: Texture tiling breakup
+  summary: Hiding the obvious repeated pattern when one texture covers a large area.
+  category: gaming
+  subcategory: textures
+  aliases:
+    - repeating ground pattern
+    - texture repetition
+    - grass looks like a grid
+  say:
+    picture: A wide grassy field seen from above with uneven patches of dirt, dry grass and small stones, and no
+      repeating pattern.
+    build: In the ground shader, blend two copies of the texture at different scales and rotations using a large
+      noise mask. Add slow color changes and a few decals to hide the repeats.
+  heard:
+    - "grass field looks like the same square stamped again and again"
+    - "I can see a grid on the ground from up high"
+    - "same dark patch keeps showing up every few metres on the terrain"
+    - "like bathroom floor tiles, but it's supposed to be natural dirt"
+    - "mix in some mud and stains so the ground stops repeating"
+    - "brick wall shows the identical cracked brick in every row"
+    - "like cheap wallpaper where you spot the same flower everywhere"
+    - "zameen par ek hi pattern baar baar dikh raha hai, chhupao isko"
+    - "ghaas copy paste lagti hai, thoda alag alag dikhna chahiye"
+  verification_status: unverified
+
+- id: term.color-banding
+  type: terminology
+  name: Color banding
+  summary: Visible steps or stripes in a sky, shadow or glow that should fade smoothly.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - stripes in the sky
+    - gradient steps
+    - lines in a smooth fade
+  say:
+    picture: A clear evening sky that fades smoothly from orange to deep blue, with very fine grain and no visible
+      stripes or steps.
+    build: Render into a 16-bit float buffer, then add a tiny amount of noise just before the final 8-bit output.
+      Check that gradient textures are not heavily compressed.
+  heard:
+    - "sunset sky shows ugly stripes instead of fading smoothly"
+    - "I can see steps in the dark background like contour lines on a map"
+    - "blue sky in my exported video breaks into flat strips"
+    - "glow around the lamp has visible rings instead of a soft fade"
+    - "dark scenes on my TV show blocky layers of grey in the shadows"
+    - "gradient looks like a staircase of shades after I save the picture"
+    - "make the fade from orange to purple smooth, with no lines in it"
+    - "aasmaan mein rang ki dhaariyan dikh rahi hain, smooth fade nahi ho raha"
+    - "video export ke baad gradient mein patti patti lines aa jaati hain"
+  verification_status: unverified
+
+- id: term.contact-shadows
+  type: terminology
+  name: Contact shadows
+  summary: Small dark shadows where an object touches the ground, so it does not seem to float.
+  category: gaming
+  subcategory: lighting
+  aliases:
+    - object looks like it floats
+    - grounding shadow
+    - missing shadow under feet
+  say:
+    picture: A wooden chair standing firmly on a floor, with a thin dark shadow right where each leg touches the
+      ground.
+    build: Turn on screen-space contact shadows for the main light and keep their length short. On slow devices,
+      place a soft dark blob under each character and fade it as they leave the ground.
+  heard:
+    - "my chair looks like it's floating slightly above the floor"
+    - "add a thin dark patch right under the shoes where they meet the ground"
+    - "the cup looks pasted onto the table, not sitting on it"
+    - "the small dark line where a box meets the floor is missing"
+    - "characters seem to hover because nothing is dark beneath their feet"
+    - "product photo looks cut out, needs a bit of darkness under its base"
+    - "like the tight dark edge under a real book lying on a desk"
+    - "pair ke neeche halka kaala nahi hai, isliye hawa mein lagta hai"
+    - "table pe rakha glass chipkaya hua lagta hai, neeche thoda dark karo"
+  verification_status: unverified
+
+- id: term.vertical-sync
+  type: terminology
+  name: Vertical sync
+  summary: Showing new frames only when the screen is ready, which stops the picture from splitting.
+  category: gaming
+  subcategory: display
+  aliases:
+    - VSync
+    - "fix for screen tearing"
+    - picture splits when I turn
+  say:
+    build: Turn on vertical sync and add an on/off choice in the video settings. Support variable refresh rate where
+      the screen allows it, and check that controls do not feel late.
+  heard:
+    - "game picture splits in half when I turn the camera quickly"
+    - "a sideways line runs across the screen and the two halves do not line up"
+    - "top of the screen shows the new picture, bottom still shows the old one"
+    - "game setting that stops the screen tearing but makes the mouse feel slow"
+    - "my graphics card sends pictures faster than the monitor can show them"
+    - "walls look sliced and shifted when I spin around in a shooter"
+    - "make the game wait for the monitor before showing the next picture"
+    - "camera ghumate hi screen beech se kati hui dikhti hai game mein"
+    - "game ki picture do hisson mein phat jaati hai, monitor ke saath chale"
+  verification_status: unverified
+
+- id: term.shadow-acne
+  type: terminology
+  name: Shadow acne
+  summary: Dark stripes or dots on lit surfaces, caused by a surface wrongly casting a shadow on itself.
+  category: gaming
+  subcategory: lighting
+  aliases:
+    - striped shadows
+    - shadow bias problem
+    - dotted lines on lit walls
+  say:
+    build: Raise the shadow depth bias and normal bias in small steps until the stripes go away. Stop before shadows
+      pull away from objects, and shorten the shadow distance to get finer detail.
+  heard:
+    - "ugly dark stripes all over the floor where the sun should hit"
+    - "black dots flicker on walls that should be fully lit in my game"
+    - "wall looks like it has zebra lines when I turn the sun on"
+    - "strange ripple pattern on the sunny ground, like dirty cloth weave"
+    - "the surface is shading itself in tiny lines for no reason"
+    - "striped dark pattern crawls over my 3D model when the light moves"
+    - "smooth ball has rows of thin black lines on its bright side"
+    - "dhoop wali zameen par kaali dhaariyan aa rahi hain mere game mein"
+    - "3D model par light daalte hi kaale daane aur lakeerein dikhti hain"
+  verification_status: unverified
+
+- id: term.temporal-ghosting
+  type: terminology
+  name: Temporal ghosting
+  summary: Faint smeared copies behind moving things, left by effects that reuse earlier frames.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - ghost trails
+    - smearing behind moving objects
+    - TAA ghosting
+  say:
+    build: Make every moving object, including animated and shader-moved ones, write correct motion vectors. Clamp
+      old frame colors to nearby current colors and lower the weight of old frames.
+  heard:
+    - "faint smeary copies trail behind my car when I drive in the game"
+    - "turning on the upscaling setting leaves a blurry tail behind moving enemies"
+    - "birds flying across the sky leave dirty streaks for a moment"
+    - "like an old mouse pointer leaving trails, but on game characters"
+    - "the sword's old position stays faintly visible after I swing"
+    - "game is sharp standing still, but running people have see-through doubles"
+    - "game mein bhaagte player ke peeche uski dhundhli parchhai reh jaati hai"
+    - "gaadi nikal gayi par uska halka nishaan screen pe dikhta rehta hai"
+    - "a fence smears behind my character because old frames haven't cleared"
+  verification_status: unverified
+
+- id: term.affine-texture-mapping
+  type: terminology
+  name: Affine texture mapping
+  summary: Old console texture drawing that ignores depth, so textures bend and swim as the camera moves.
+  category: gaming
+  subcategory: retro
+  aliases:
+    - warping textures
+    - swimming textures
+    - PS1 texture wobble
+  say:
+    picture: A low detail 3D hallway in 1990s console style, with pixelated floor tiles that bend and zigzag along
+      the triangle edges.
+    build: For the retro look, turn off perspective correction for texture coordinates in the shader. To cure unwanted
+      warping, turn it back on or split large faces into smaller ones.
+  heard:
+    - "PlayStation 1 floors that wobble and bend when you walk"
+    - "the brick pattern on the wall goes zigzag when I get close"
+    - "pictures on the walls slide and swim as the camera turns"
+    - "floor tiles look bent along a diagonal line in old 3D games"
+    - "I want that warped wall look from 1990s console horror games"
+    - "straight lines painted on the road twist when seen at a slant"
+    - "surface pattern stretches wrongly because the game forgets how far away it is"
+    - "PS1 game jaisa floor, jo camera ghumane par tedha medha hota hai"
+    - "deewar ka pattern paas jaane par lehrata aur mudta hua dikhta hai"
+  verification_status: unverified
+
+- id: term.vertex-snapping
+  type: terminology
+  name: Vertex snapping
+  summary: Locking model corners to a coarse grid so shapes shake a little, as on early 3D consoles.
+  category: gaming
+  subcategory: retro
+  aliases:
+    - PS1 jitter
+    - wobbly polygons
+    - shaky retro models
+  say:
+    picture: A blocky 1990s console style character walking through a dark street, with model edges that jitter
+      slightly as the camera moves.
+    build: In the vertex shader, convert each corner to screen position, round it to a low resolution grid such
+      as 320 by 240, then convert it back. Add a slider for the grid size.
+  heard:
+    - "walls and faces jitter a little when the camera moves, like PlayStation 1"
+    - "I want that shaky old 3D look from 1990s console games"
+    - "the 3D shapes wobble and jump in tiny steps instead of moving smoothly"
+    - "my retro horror game looks too steady, the models should tremble like old ones"
+    - "edges of the box pop from spot to spot as I walk past"
+    - "like the first Tomb Raider, where the blocky models never sat quite still"
+    - "make the points of the model jump between fixed spots so it shivers"
+    - "purane PS1 game jaisa, chalte waqt deewarein thodi kaanpti hui dikhe"
+    - "3D model ke kone jhatke se hile, 90s ke game jaise"
+  verification_status: unverified
+
+- id: term.parallax-occlusion-mapping
+  type: terminology
+  name: Parallax occlusion mapping
+  summary: A shader trick that makes a flat surface look deep, with bumps that hide what is behind them.
+  category: gaming
+  subcategory: textures
+  aliases:
+    - fake depth on a flat wall
+    - POM
+    - 3D looking bricks
+  say:
+    picture: A close view along an old cobblestone path, with rounded stones that stand up and deep dark gaps between
+      them.
+    build: Add a height map to the material and step along the view ray in the shader to find the visible point.
+      Use more steps at low angles and fade the effect out far away.
+  heard:
+    - "brick wall in the game looks deep though it is really flat"
+    - "cobblestones stick up and hide the gaps behind them as I walk past"
+    - "stone floor looks like a printed sticker when I look from low down"
+    - "fake deep cracks in the ground without adding more 3D shapes"
+    - "bricks should cover each other when I view the wall from the side"
+    - "bumps catch the light but still look painted on up close"
+    - "holes in the wall shift as the camera moves, but the wall is flat"
+    - "deewar flat hai par eentein bahar nikli hui dikhni chahiye, side se bhi"
+    - "game ke raaste ke patthar sticker jaise lagte hain, asli gehrai chahiye"
+  verification_status: unverified
+
+- id: term.triplanar-mapping
+  type: terminology
+  name: Triplanar mapping
+  summary: Placing a texture from three sides and blending it, so cliffs and odd shapes do not look stretched.
+  category: gaming
+  subcategory: textures
+  aliases:
+    - stretched texture on cliffs
+    - texture without UVs
+    - box projection
+  say:
+    picture: A steep rocky cliff with even, natural stone detail on every side and no stretched or smeared areas.
+    build: In the shader, sample the texture along the world X, Y and Z axes and blend the three results by the
+      surface normal. Use it on cliffs, caves and generated terrain.
+  heard:
+    - "rock picture smears into long streaks down the side of my cliff"
+    - "wrap the stone pattern from top, front and side and mix the edges"
+    - "grass looks fine on flat ground but stretches like gum on steep hills"
+    - "cover a lumpy cave with rock without unwrapping it by hand"
+    - "like shining three slide projectors at a boulder from different sides"
+    - "my sculpted terrain has ugly pulled pixels wherever it goes vertical"
+    - "I want moss on odd shaped rocks with no seams or stretching"
+    - "pahaad ki khadi side par texture khinch jaata hai, usse theek karo"
+    - "patthar par teen taraf se texture lagao aur beech mein mila do"
+  verification_status: unverified
+
+- id: term.decal
+  type: terminology
+  name: Decal
+  summary: A picture placed on top of a surface, such as a crack, stain, poster or bullet hole.
+  category: gaming
+  subcategory: textures
+  aliases:
+    - bullet hole mark
+    - sticker on a wall
+    - projected texture
+  say:
+    picture: 'A plain concrete wall with a few added marks on it: a long crack, a water stain, a torn poster and
+      some faded paint.'
+    build: Project a transparent texture onto the surface with a decal projector, lined up with the surface normal.
+      Limit how many exist at once and fade out the oldest ones.
+  heard:
+    - "stick a bullet hole on the wall where the player shoots"
+    - "like a sticker put on a wall in the game, but it's a crack"
+    - "add blood splats and dirt patches on the floor without remaking the floor"
+    - "shots leave no mark on the wall, it stays perfectly clean"
+    - "slap a torn poster and graffiti on top of the plain bricks"
+    - "put an oil stain on the road without changing the road texture"
+    - "like the number and flame stickers on the side of a race car"
+    - "deewar pe goli ka nishaan chipkana hai, deewar badle bina"
+    - "sadak ke upar tel ka daag sticker jaisa lagana hai"
+  verification_status: unverified
+
+- id: term.skybox
+  type: terminology
+  name: Skybox
+  summary: A sky picture wrapped around the whole scene so it always looks far away.
+  category: gaming
+  subcategory: sky
+  aliases:
+    - sky background
+    - sky dome
+    - sky around the level
+  say:
+    picture: A full 360 degree view of an open sky with scattered clouds, a low sun and a clear horizon all the
+      way around.
+    build: Load a six-sided cube map or a 360 degree sky image as the scene background. Keep it centered on the
+      camera, draw it behind everything, and match the main light to the sun in the picture.
+  heard:
+    - "clouds and far mountains painted all around my game level"
+    - "I look up in my game and see plain grey nothing"
+    - "a giant painted box around the map with stars on the inside"
+    - "like standing inside a planetarium dome, you never reach the stars"
+    - "distant sky that never gets nearer however far I walk"
+    - "I can see seams in the corners where the sky pictures meet"
+    - "swap the daytime clouds around the whole world for a night of stars"
+    - "game mein upar dekho toh khali hai, charon taraf aasman ki photo lagao"
+    - "kitna bhi chalo, badal aur pahad utne hi door dikhne chahiye"
+  verification_status: unverified
+
+- id: term.gerstner-waves
+  type: terminology
+  name: Gerstner waves
+  summary: A way to move a water surface so waves have sharp tops and wide, smooth dips.
+  category: gaming
+  subcategory: water
+  aliases:
+    - realistic ocean waves
+    - moving water surface
+    - rolling sea shader
+  say:
+    picture: A wide open sea with rolling waves of different sizes, pointed at the top and smooth in the dips, under
+      a cloudy sky.
+    build: In the vertex shader, add 4 to 8 Gerstner waves with different directions, lengths and speeds to a finely
+      divided plane. Work out the normals from the same formula and keep steepness low to avoid loops.
+  heard:
+    - "my 3D sea looks like round hills, I want pointy wave tops"
+    - "ocean surface with pinched peaks and long shallow valleys between them"
+    - "water that rolls in circles, not just bobbing up and down"
+    - "the game sea looks like a wobbling bedsheet instead of an ocean"
+    - "like the rolling open sea in Sea of Thieves"
+    - "wave tops should bunch together and get narrow, with broad low parts"
+    - "formula for rolling sea swells that move sideways as well as up"
+    - "samundar ki lehrein upar se nukili aur neeche se chaudi honi chahiye"
+    - "game ka paani chaadar jaisa hilta hai, asli samundar jaisi lehar chahiye"
+  verification_status: unverified
+
+- id: term.shoreline-foam
+  type: terminology
+  name: Shoreline foam
+  summary: White foam where water meets land or objects, which hides the hard line between them.
+  category: gaming
+  subcategory: water
+  aliases:
+    - foam around rocks
+    - white water edge
+    - hard line where water meets land
+  say:
+    picture: Clear shallow water touching a sandy beach, with a thin, broken line of white foam along the shore
+      and around the rocks.
+    build: In the water shader, compare the scene depth with the water surface depth. Where the gap is small, show
+      foam broken up by scrolling noise, and fade the water to clear at the very edge.
+  heard:
+    - "white bubbly edge where the sea touches the beach"
+    - "my water cuts into the sand with a hard straight line"
+    - "add white froth around the rocks standing in the lake"
+    - "like the white ring around islands in Zelda Wind Waker"
+    - "the sea looks like a blue sheet stuck through the land"
+    - "waves should leave a white lacy border on the sand"
+    - "white splashy outline around the boat and the pier legs"
+    - "samundar kinare pe safed jhaag chahiye, abhi seedhi line dikhti hai"
+    - "paani aur patthar jahan milte hain wahan white bubbles dikhao"
+  verification_status: unverified
+
+- id: term.hair-cards
+  type: terminology
+  name: Hair cards
+  summary: Flat strips with pictures of hair strands, layered to look like a full head of hair.
+  category: gaming
+  subcategory: hair
+  aliases:
+    - game hair strips
+    - hair planes
+    - hair made of flat pieces
+  say:
+    picture: A 3D game character with shoulder length hair built from many thin, layered strips, with fine strands
+      visible at the ends.
+    build: Place layered strips over the scalp, from full lower layers to thin top strands, with a strand texture
+      that has transparency. Use alpha testing with dithering to avoid sorting errors, plus a hair shader.
+  heard:
+    - "game character's hair is made of flat strips with strands painted on"
+    - "up close the hair looks like paper ribbons stuck on the head"
+    - "many thin see-through pieces stacked to look like a full hairstyle"
+    - "I can see bald gaps between the hair strips from the side"
+    - "like gluing strips of printed hair onto a doll's head"
+    - "drawing every single hair is too slow for my game, need flat pieces"
+    - "ponytail built from bent flat sheets with hair pictures on them"
+    - "game character ke baal patli pattiyon se bane hain, asli strands nahi"
+    - "baalon ki photo wali strips sir par layer karke ghane baal dikhana"
+  verification_status: unverified
+
+- id: term.cloth-simulation
+  type: terminology
+  name: Cloth simulation
+  summary: Making capes, flags and clothes move and fold by physics instead of by hand.
+  category: gaming
+  subcategory: cloth
+  aliases:
+    - moving cape
+    - fabric physics
+    - clothes that flow
+  say:
+    picture: A person in a long red cape on a windy hill, with the cloth lifting, folding and rippling behind them.
+    build: Add a cloth component to the cape mesh, pin the points at the shoulders, and add simple capsule colliders
+      to the body. Tune stiffness, damping and wind, and turn it off for far characters.
+  heard:
+    - "the cape should flap and fold by itself when the hero runs"
+    - "her skirt looks like a metal cone, it never folds or swings"
+    - "make the flag wave in the wind without drawing every fold"
+    - "like Batman's cape falling and creasing on its own in the games"
+    - "drop a tablecloth on a table and have it drape naturally"
+    - "the shirt goes straight through his arm instead of wrapping around it"
+    - "I want curtains that billow and crumple when wind or people hit them"
+    - "saree ka pallu hawa mein apne aap lehraye aur mude"
+    - "kapda patthar jaisa sakht lag raha hai, asli jaisa girna chahiye"
+  verification_status: unverified
+
+- id: term.mesh-clipping
+  type: terminology
+  name: Mesh clipping
+  summary: When one 3D object passes through another, such as a sword through a cape or a hand through a wall.
+  category: gaming
+  subcategory: models
+  aliases:
+    - clothes going through the body
+    - objects pass through each other
+    - hair through armor
+  say:
+    build: Hide body parts that are fully covered by clothes, and copy the body's skin weights to the clothing.
+      Add colliders for loose parts, then test the most extreme poses and fix what still pokes through.
+  heard:
+    - "sword goes straight through the cape when my character runs"
+    - "hand sinks into the wall as if it were a ghost"
+    - "hair pokes out through the helmet on my game character"
+    - "knees come through the long dress when she walks"
+    - "character's feet are buried inside the stairs instead of standing on them"
+    - "shield passes through his back like both were made of air"
+    - "stop the jacket and body from cutting into each other in 3D"
+    - "character ka haath deewar ke aar paar nikal raha hai"
+    - "chalte waqt taang kapdon ke bahar nikal aati hai 3D model mein"
+  verification_status: unverified
+
+- id: term.outline-shader
+  type: terminology
+  name: Outline shader
+  summary: A shader that draws a line around 3D objects, for a comic look or to show what is selected.
+  category: gaming
+  subcategory: outlines
+  aliases:
+    - black lines around characters
+    - inverted hull outline
+    - highlight a selected object
+  say:
+    picture: A 3D cartoon character with an even black line around the body and clear dark lines where the arms
+      and clothes overlap.
+    build: Draw the mesh a second time, pushed out along smooth normals, in one flat color with front faces hidden.
+      For lines on inner edges too, use a screen effect that finds jumps in depth and normals.
+  heard:
+    - "black ink line around my 3D characters like a comic book"
+    - "item glows with a white edge when I look at it"
+    - "like Borderlands, dark lines around everybody"
+    - "can't tell which object I picked, draw a coloured border round it"
+    - "enemies show a red edge around their body through walls"
+    - "make the 3D model look traced with a marker pen"
+    - "the line around my model breaks at the sharp corners"
+    - "3D character ke charon taraf comic jaisi kaali line chahiye"
+    - "jis cheez ko select karun uske kinare par chamakti border aaye"
+  verification_status: unverified
+
+- id: term.light-leaking
+  type: terminology
+  name: Light leaking
+  summary: A 3D fault where light shows through walls or corners that should block it.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - light coming through walls
+    - bright lines in room corners
+    - light bleeding
+  say:
+    picture: A closed 3D room with dark, clean corners, where light enters only through the open door and no bright
+      lines show along the walls.
+    build: Give walls real thickness and make them overlap at corners and floors. Then lower the shadow bias step
+      by step, raise lightmap resolution and bake the lighting again.
+  heard:
+    - "bright line glowing at the bottom of the wall in my 3D room"
+    - "sun comes through the solid wall inside my game house"
+    - "closed dark room but the corners are glowing for no reason"
+    - "the cave should be black but daylight sneaks in at the seams"
+    - "like a badly built box with gaps, only my walls have none"
+    - "lamp in the next room lights up this room's floor through the wall"
+    - "glowing strips where the ceiling meets the wall after baking the scene"
+    - "3D kamra band hai phir bhi deewar ke aar paar roshni aa rahi hai"
+    - "game mein ghar ke kone chamak rahe hain, wahan andhera hona chahiye"
+  verification_status: unverified
+
+- id: term.auto-exposure
+  type: terminology
+  name: Auto exposure
+  summary: The picture slowly gets brighter or darker by itself to fit the light, much like our eyes do.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - eye adaptation
+    - blinded when leaving a cave
+    - screen adjusts to bright light
+  say:
+    build: Turn on auto exposure in the camera effects. Set a lowest and highest brightness limit, and let the change
+      take about one to two seconds when moving between dark and bright areas.
+  heard:
+    - "walk out of a dark cave and the screen is blinding, then settles"
+    - "phone video goes darker on its own when I point at the window"
+    - "game screen slowly adjusts after I enter a dim tunnel"
+    - "like your eyes getting used to a cinema hall after sunshine"
+    - "brightness keeps drifting up and down while I film, nobody touched it"
+    - "dark room stays pitch black, it should gradually become visible after a moment"
+    - "face turns dark whenever a bright lamp comes into my video"
+    - "andhere se bahar aate hi screen safed, phir dheere dheere normal ho"
+    - "video ki brightness apne aap kam zyada hoti rehti hai"
+  verification_status: unverified
+
+- id: term.third-person-camera
+  type: terminology
+  name: Third-person camera
+  summary: A game camera that follows behind the character, so you can see their whole body.
+  category: gaming
+  subcategory: camera
+  aliases:
+    - camera behind the character
+    - follow camera
+    - see your own character
+  say:
+    picture: Game view from behind and slightly above a hero with a backpack, who runs along a mountain path toward
+      a distant castle.
+    build: Place the camera behind and slightly above the player. Let the mouse or right stick turn it around them,
+      limit the up and down angle, and smooth the follow.
+  heard:
+    - "I want to see my character's back while I play"
+    - "like GTA, the view stays behind him as he walks"
+    - "view goes inside the wall when my guy backs into it"
+    - "not through his eyes, I want to see his whole outfit"
+    - "view floats over the shoulder and follows her around"
+    - "his body blocks what I'm trying to aim at"
+    - "like Tomb Raider, you watch her run and climb from behind"
+    - "PUBG mein jaise apna player peeche se poora dikhta hai"
+    - "camera hero ke peeche peeche chale, uski aankhon se nahi dekhna"
+  verification_status: unverified
+
+- id: term.camera-collision
+  type: terminology
+  name: Camera collision
+  summary: Stops a game camera from going through walls by moving it closer to the player.
+  category: gaming
+  subcategory: camera
+  aliases:
+    - camera goes through walls
+    - camera clipping
+    - spring arm
+  say:
+    build: Cast a small sphere from the player to the wanted camera position. If it hits a wall, put the camera
+      just before the hit, then ease it back when the way is clear.
+  heard:
+    - "view goes inside the wall when my character stands with his back to it"
+    - "in narrow rooms the view should slide closer behind the player"
+    - "I can see through the house because the view slipped outside it"
+    - "third person game where the view zooms in near a corner"
+    - "backing into a rock makes me see the inside of the rock"
+    - "stop the view behind my hero from poking through buildings"
+    - "view should bump against the ceiling, not pass through it"
+    - "deewar ke paas jaate hi camera deewar ke andar ghus jata hai"
+    - "player kone mein ho to camera uske paas aa jaye, deewar paar na kare"
+  verification_status: unverified
+
+- id: term.isometric-view
+  type: terminology
+  name: Isometric view
+  summary: A slanted view from above where things stay the same size, however far away they are.
+  category: gaming
+  subcategory: camera
+  aliases:
+    - angled top-down view
+    - 2.5D view
+    - diagonal city builder view
+  say:
+    picture: Isometric view of a small village on a square tile of land, seen from above at an angle, with parallel
+      lines that never meet.
+    build: Use an orthographic camera turned 45 degrees sideways and tilted down about 35 degrees. Zoom by changing
+      the orthographic size, and turn movement input to match the view.
+  heard:
+    - "looking down at the town from a corner, like old SimCity"
+    - "tiny 3D room seen from above at a slant, like a dollhouse"
+    - "far buildings are drawn just as big as near ones"
+    - "game camera like Age of Empires, diamond shaped floor tiles"
+    - "those office drawings with little cube desks seen from a high corner"
+    - "I can see the top and two sides of every block"
+    - "my map lines shrink into the distance, they should stay parallel"
+    - "upar se tirchha view, jaise Clash of Clans ka gaon dikhta hai"
+    - "door wali cheez bhi same size ki dikhe, upar kone se dekha hua"
+  verification_status: unverified
+
+- id: term.spring-bones
+  type: terminology
+  name: Spring bones
+  summary: Extra bones that swing and settle by themselves, used for hair, tails, ears and straps.
+  category: gaming
+  subcategory: physics
+  aliases:
+    - jiggle bones
+    - bouncy hair
+    - swinging ponytail
+  say:
+    picture: A character with a long ponytail turns their head fast, and the hair swings after it, passes the middle,
+      then slowly settles.
+    build: Add a chain of bones along the hair and move each one with a damped spring that follows its parent. Limit
+      the bend angle and add head and shoulder colliders.
+  heard:
+    - "her ponytail should swing when she runs and then settle"
+    - "the hair is stiff like a helmet when the character turns"
+    - "make the fox's tail wobble by itself without animating it by hand"
+    - "bunny ears that flop and bounce after each jump"
+    - "bag straps should dangle and sway as he walks"
+    - "like anime VTuber models whose hair bounces when they tilt their head"
+    - "the tail keeps jiggling forever, it should calm down after a moment"
+    - "character bhaage to choti apne aap jhoole, phir dheere se ruk jaye"
+    - "baal lakdi jaise akde hue hain, chalne pe hilte hi nahi"
+  verification_status: unverified
+
+- id: term.ragdoll-physics
+  type: terminology
+  name: Ragdoll physics
+  summary: A body goes limp and falls by physics instead of playing a fixed fall animation.
+  category: gaming
+  subcategory: physics
+  aliases:
+    - limp body fall
+    - floppy body
+    - physics fall
+  say:
+    picture: A crash test dummy tumbles down a staircase, its loose arms and legs bending and flopping at each step.
+    build: Give each main bone a rigid body, a collider and a joint with angle limits. When the character is knocked
+      out, turn off the animator and pass on its current speed.
+  heard:
+    - "enemy goes floppy and tumbles down the stairs when he dies"
+    - "bodies flop around like a puppet with its strings cut"
+    - "every enemy dies with the same fall, I want each one different"
+    - "like GTA when a car hits you and you roll over the bonnet"
+    - "his dead body lies stiff in the air over the edge of the cliff"
+    - "arms and legs should swing loose when the explosion throws him"
+    - "those funny games where the wobbly man crashes and crumples"
+    - "dushman marte hi dheela hoke gire, jaise kapde ki gudiya"
+    - "gaadi takraye toh aadmi ke haath pair latakte hue ludhak jaye"
+  verification_status: unverified
+
+- id: term.blend-shapes
+  type: terminology
+  name: Blend shapes
+  summary: "Saved versions of a 3D model's shape that can be mixed smoothly, most often to make a face smile, frown or blink."
+  category: gaming
+  subcategory: face
+  aliases:
+    - morph targets
+    - shape keys
+    - face sliders
+  say:
+    picture: A 3D character's face changes smoothly from calm to a wide smile, with the cheeks lifting and the eyes
+      narrowing slightly.
+    build: Make separate face shapes for smile, frown, blink and brow raise, all with the same vertices. Animate
+      each weight from 0 to 1 and mix them for expressions.
+  heard:
+    - "sliders that make the 3D face smile, frown or blink"
+    - "mix half a smile with raised eyebrows on my character"
+    - "the character talks but his mouth and cheeks never move"
+    - "sculpt a happy face and an angry face, then slide between them"
+    - "like the iPhone emoji that copies your face expressions"
+    - "store different mouth positions for A, O and M sounds"
+    - "the head model needs an eyes closed version it can move to"
+    - "3D character ke chehre par smile aur gussa slider se laana hai"
+    - "character ki aankh jhapakni chahiye, face ke alag alag version mix karke"
+  verification_status: unverified
+
+- id: term.animation-masking
+  type: terminology
+  name: Animation masking
+  summary: Playing one animation on part of the body while another plays on the rest.
+  category: gaming
+  subcategory: animation
+  aliases:
+    - upper body layer
+    - wave while walking
+    - avatar mask
+  say:
+    picture: A character walks forward at a steady pace while the upper body waves one hand, and the legs keep their
+      normal walking rhythm.
+    build: Put the wave on a second animation layer with a mask that covers only the spine, arms and head. Keep
+      walking on the base layer and fade the second layer in and out.
+  heard:
+    - "legs keep running while the arms reload the gun"
+    - "he stops walking every time he waves, I want both together"
+    - "top half swings the sword, bottom half keeps walking"
+    - "drinking a potion freezes his feet, only the arm should move"
+    - "use the wave only from the shoulder down to the hand"
+    - "like shooters where you jog and throw a grenade together"
+    - "the punch takes over his whole body and his legs slide"
+    - "pair bhaagte rahein aur haath se goli chale, dono saath mein"
+    - "sirf upar ka shareer attack kare, neeche wala chalta rahe"
+  verification_status: unverified
+
+- id: term.look-at-control
+  type: terminology
+  name: Look-at control
+  summary: The eyes, head and upper body turn by themselves to face a chosen point.
+  category: gaming
+  subcategory: animation
+  aliases:
+    - head tracking
+    - eyes follow you
+    - aim constraint
+  say:
+    picture: A seated character watches a butterfly fly past, the eyes moving first, then the head, then the shoulders
+      turning a little.
+    build: Turn the eyes first, then the head, then the spine toward the target. Smooth the turn, limit each angle,
+      and return to the normal pose if the target is behind.
+  heard:
+    - "the character's head should follow me when I walk past"
+    - "make the guard's eyes and neck turn towards the noise"
+    - "shopkeeper stares at the wall while talking to me"
+    - "like a painting whose eyes follow you around the room"
+    - "when an item is nearby, the hero glances at it on their own"
+    - "her head twists too far, like an owl, when I go behind her"
+    - "I want the robot's face to track the mouse pointer"
+    - "main jahan jaun, character ki gardan aur aankhein udhar ghoomein"
+    - "baat karte waqt NPC meri taraf dekhta hi nahi, kahin aur dekhta hai"
+  verification_status: unverified
+
+- id: term.turn-in-place
+  type: terminology
+  name: Turn in place
+  summary: A character takes small steps to face a new way instead of spinning on the spot.
+  category: gaming
+  subcategory: movement
+  aliases:
+    - standing turn
+    - turning without sliding
+    - pivot steps
+  say:
+    picture: A standing character turns to face the other way by lifting and placing each foot, with the head and
+      shoulders leading the turn.
+    build: When the character stands still and the aim angle passes about 60 degrees, play a left or right turn
+      clip with steps. Rotate the body in time with that clip.
+  heard:
+    - "character spins on the spot like a statue on a turntable"
+    - "his feet slide on the floor when I look around while standing"
+    - "he should shuffle his feet to face the other way"
+    - "when I move the camera behind him, he should step round to face it"
+    - "like a soldier doing an about face with proper foot movement"
+    - "standing guard rotates like a chess piece, legs never move"
+    - "small steps when changing direction without walking anywhere"
+    - "player khade khade lattu jaisa ghoomta hai, pair bhi chalne chahiye"
+    - "ek jagah khada hokar mude toh chhote kadam lekar mude"
+  verification_status: unverified
+
+- id: term.hit-reaction
+  type: terminology
+  name: Hit reaction
+  summary: The short flinch or stumble a character makes when something strikes them.
+  category: gaming
+  subcategory: combat
+  aliases:
+    - flinch
+    - stagger
+    - getting hit animation
+  say:
+    picture: An armored knight takes a blow to the left shoulder, the upper body twists back, one foot steps behind,
+      then the knight regains balance.
+    build: On a hit, compare the hit direction with the way the character faces and play a front, back, left or
+      right flinch. Use a small flinch for light hits and a stumble for heavy ones.
+  heard:
+    - "enemy should jerk back when my punch lands"
+    - "I shoot him and he keeps walking like nothing happened"
+    - "his head snaps sideways when the fist connects"
+    - "zombie staggers a step when a bullet gets his shoulder"
+    - "feels like I'm punching a statue, the guy doesn't even wince"
+    - "like boxers in a fighting game folding over from a belly blow"
+    - "character grabs his arm and stumbles after the arrow lands"
+    - "mukka lagte hi dushman thoda ladkhadaye, abhi khamba bana khada hai"
+    - "goli lagi par enemy ko farak hi nahi pada, jhatka toh lage"
+  verification_status: unverified
+
+- id: term.skin-weights
+  type: terminology
+  name: Skin weights
+  summary: Values that set how much each bone pulls on each part of a 3D character's skin.
+  category: gaming
+  subcategory: rigging
+  aliases:
+    - weight painting
+    - skinning
+    - bad elbow bends
+  say:
+    picture: A 3D character bends an elbow and a knee, and both joints keep their full shape with smooth skin and
+      no pinching.
+    build: Paint smooth weights across each joint, make each vertex's weights add up to 1, and test with full bends.
+      Add twist bones if the wrist or shoulder collapses.
+  heard:
+    - "when the arm bends, the elbow collapses like a crushed straw"
+    - "moving the leg also drags part of the belly with it"
+    - "paint which part of the body follows which bone"
+    - "the shoulder tears and stretches like chewing gum when he lifts his arm"
+    - "some points stay behind in the air when my character walks"
+    - "the head bone turns and the chest twists too, it should not"
+    - "red and blue colours on the model showing how strongly a bone pulls"
+    - "haath uthane par character ka pet bhi khinch raha hai"
+    - "ghutna modne par 3D body pichak jaati hai, haddi ka asar theek karo"
+  verification_status: unverified
+
+- id: term.texture-streaming
+  type: terminology
+  name: Texture streaming
+  summary: Loading sharp surface images only when they are needed. When it falls behind, things look blurry for
+    a few seconds.
+  category: gaming
+  subcategory: textures
+  aliases:
+    - Mip streaming
+  say:
+    picture: A game street seen up close where every wall, sign and road surface is already sharp and full of fine
+      detail.
+    build: Turn on texture streaming, raise its memory pool to fit the graphics card, and preload the sharp textures
+      near the player before showing the scene.
+  heard:
+    - walls look blurry first then suddenly turn sharp
+    - everything looks like mud for a few seconds after loading
+    - the picture on the wall takes ages to become clear
+    - character's face is smudgy when the cutscene starts
+    - signs cannot be read until I stand there and wait
+    - game shows low quality surfaces when I move fast
+    - I want surfaces to be sharp before I get there
+    - pehle sab dhundhla dikhta hai, phir achanak saaf hota hai
+    - deewar ki photo late load hoti hai game mein
+  verification_status: unverified
+
+- id: term.peter-panning
+  type: terminology
+  name: Peter panning
+  summary: A shadow fault where the shadow is pulled away from its object, so the object seems to float above the
+    ground.
+  category: gaming
+  subcategory: shadows
+  aliases:
+    - Detached shadows
+    - Shadow offset gap
+    - Floating shadow fault
+  say:
+    picture: A wooden crate standing on a stone floor in sunlight, its dark shadow starting exactly at the bottom
+      edge with no gap.
+    build: Lower the light's shadow depth bias and normal bias in small steps until shadows touch the objects, and
+      stop before dark stripes appear. Give very thin walls some thickness.
+  heard:
+    - the shadow is not joined to the feet
+    - there is a gap between the box and its shadow
+    - my character looks like he is hovering over the floor
+    - shadow starts a little away from the wall
+    - objects sit on the ground but look like they float
+    - a line of light shows under the wall where it should be dark
+    - I want the shadow to begin right where the object stands
+    - parchhai pair se alag dikh rahi hai
+    - dabba zameen par hai par hawa mein lagta hai
+  verification_status: unverified
+
+- id: term.shadow-map-resolution
+  type: terminology
+  name: Shadow map resolution
+  summary: How much detail the stored shadow image has. When it is too low, shadow edges look blocky, jagged or
+    crawling.
+  category: gaming
+  subcategory: shadows
+  aliases:
+    - Shadow resolution
+    - Shadow quality
+  say:
+    picture: A tree in clear sunlight casting a clean shadow on a path, with each branch and leaf edge smooth and
+      easy to see.
+    build: "Raise the shadow map size, shorten the shadow distance, and use shadow cascades so the area near the camera gets the most detail. Snap cascades to whole texels to stop crawling when the camera moves."
+  heard:
+    - shadow edges look like stairs or little squares
+    - the shadows look like they are made of blocks
+    - shadow of my character is just a chunky blob
+    - edges of the shadows crawl when the sun moves
+    - shadows look fine far away but ugly up close
+    - tree shadow looks like a low quality picture
+    - I want clean shadow edges without the zigzag
+    - parchhai ke kinare seedhi jaise kate hue dikhte hain
+    - shadow mein chhote chhote dabbe dikh rahe hain
+  verification_status: unverified
+
+- id: term.transparency-sorting
+  type: terminology
+  name: Transparency sorting
+  summary: Drawing see-through things from back to front. When the order is wrong, glass, hair or smoke shows in
+    front of the wrong thing.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - Alpha sorting
+    - Transparent draw order
+    - Depth sorting
+  say:
+    picture: Three coloured glass bottles in a row, each one correctly seen through the one in front, with smoke
+      drifting behind them.
+    build: Draw solid objects first, then transparent ones from back to front with depth writing off. Use alpha
+      cutout for leaves and hair, and split large see-through meshes into parts.
+  heard:
+    - things behind the window vanish when I look through it
+    - the back of the hair shows in front of the face
+    - smoke disappears when it is behind the glass
+    - see-through objects flip in front of each other when I turn
+    - water hides the glass that should be in front
+    - leaves far away are drawn over the near leaves
+    - I want to see one glass properly through another
+    - sheeshe ke peeche ki cheez gayab ho jati hai
+    - peeche wale baal aage dikh rahe hain
+  verification_status: unverified
+
+- id: term.backface-culling
+  type: terminology
+  name: Backface culling
+  summary: Skipping the back side of each surface to save work. It can make thin or flipped surfaces invisible from
+    one side.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - Back-face removal
+    - One-sided surfaces
+    - Single-sided rendering
+  say:
+    picture: A thin red cape and an open cardboard box in a game scene, solid and visible from both the inside and
+      the outside.
+    build: Recalculate the mesh normals so they all face outward. For cloth, leaves and paper, set the material
+      to double-sided, and keep culling on for closed solid objects.
+  heard:
+    - the wall is there from outside but gone from inside
+    - I can see through my model from one side
+    - cape disappears when I look at it from behind
+    - some parts of my model look like holes
+    - inside of the house has no walls when I enter
+    - the flat leaf only shows from the front
+    - my imported model looks inside out
+    - ek taraf se dikhta hai, doosri taraf se gayab
+    - model ke andar jao to deewar nahi dikhti
+  verification_status: unverified
+
+- id: term.billboarding
+  type: terminology
+  name: Billboarding
+  summary: Using a flat picture that always turns to face the camera, often for far trees, smoke, grass or old game
+    enemies.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - Camera-facing sprite
+    - Billboard sprite
+  say:
+    picture: An old 3D shooter hallway where the enemies and barrels are flat pixel pictures that face the viewer
+      inside a 3D room.
+    build: Put the image on a flat quad and rotate it toward the camera every frame. For trees and characters, turn
+      it only around the upright axis so it does not tilt when seen from above.
+  heard:
+    - flat picture that always looks at me when I move
+    - trees far away turn with me as I walk
+    - enemies in old shooters look like paper cutouts
+    - I walk around it but only ever see its front
+    - 2D characters standing inside a 3D world
+    - the tree spins when I look down from above
+    - I want cheap far trees made from one image
+    - ped ki photo hamesha meri taraf ghoomti hai
+    - 3D game mein kagaz jaise flat dushman
+  verification_status: unverified
+
+- id: term.foliage-wind-animation
+  type: terminology
+  name: Foliage wind animation
+  summary: Making grass, leaves and branches bend and sway as if wind blows through them, usually by moving points
+    in a shader.
+  category: gaming
+  subcategory: foliage
+  aliases:
+    - Wind sway
+    - Grass sway shader
+    - Vegetation wind
+  say:
+    picture: A wide field of tall grass bending in soft waves as wind passes over it, with tree branches and leaves
+      gently moving behind.
+    build: In the vertex shader, shift each plant's points with scrolling noise based on world position. Scale the
+      movement by height so roots stay still and tips move the most.
+  heard:
+    - grass stands still like plastic and looks dead
+    - I want the trees to move a little in the breeze
+    - leaves should shake softly instead of being frozen
+    - waves moving across a big field of grass
+    - all my plants move exactly the same way together
+    - the whole bush slides around instead of just the top
+    - forest feels like a photo because nothing moves
+    - ghaas hawa mein lehrati hui dikhni chahiye
+    - ped bilkul patthar jaise khade hain, hilte nahi
+  verification_status: unverified
+
+- id: term.shader-compilation-stutter
+  type: terminology
+  name: Shader compilation stutter
+  summary: Short freezes when a game prepares the graphics code for a new effect or material at the moment it first
+    appears.
+  category: gaming
+  subcategory: performance
+  aliases:
+    - Shader stutter
+    - Pipeline compilation hitch
+    - First-time effect freeze
+  say:
+    build: Record the shader and pipeline variants used during play, then compile them behind a loading screen before
+      the level starts. Remove unused variants to keep the wait short.
+  heard:
+    - game freezes for a moment the first time I shoot
+    - new effects make it hang once, then it is fine
+    - it hitches whenever I enter a new area
+    - first explosion always jerks but the second one is smooth
+    - strong computer but the game still has tiny freezes
+    - after an update the game is choppy for the first hour
+    - I want it to prepare everything before the level begins
+    - pehli baar goli chalate hi game atak jata hai
+    - naya effect aate hi ek second hang hota hai
+  verification_status: unverified
+
+- id: term.smooth-shading
+  type: terminology
+  name: Smooth shading
+  summary: Blending light across the faces of a model so it looks round, instead of showing each flat piece.
+  category: gaming
+  subcategory: surfaces
+  aliases:
+    - Smoothed normals
+    - Gouraud or Phong shading
+    - Shade smooth
+  say:
+    picture: A round clay-coloured ball and a curved vase with light fading evenly over them, with no flat patches
+      or hard lines visible.
+    build: Average the vertex normals across curved areas and mark sharp corners as hard edges. In a modelling tool,
+      use shade smooth with an angle limit, then export the normals.
+  heard:
+    - my ball looks like a disco ball with flat patches
+    - I can see every little square on the round part
+    - the face of my character looks cut from paper
+    - I want it to look round without adding more pieces
+    - curved pipe shows hard lines along its side
+    - my box has strange dark smudges near its corners
+    - model looks chiselled but it should look soft
+    - gol cheez par chapte tukde dikh rahe hain
+    - model ko chikna aur gol dikhana hai
+  verification_status: unverified
+
+- id: term.nearest-neighbor-filtering
+  type: terminology
+  name: Nearest-neighbor filtering
+  summary: Showing the closest texture pixel without blending, so small images stay crisp and blocky when made bigger.
+  category: gaming
+  subcategory: textures
+  aliases:
+    - Point filtering
+    - Point sampling
+    - Unfiltered textures
+  say:
+    picture: A 3D room in an early console style, with crisp square pixels clearly visible on the brick walls, floor
+      and wooden door.
+    build: Set the texture filter mode to point or nearest, turn off compression for small pixel textures, and scale
+      the picture by whole numbers so every pixel stays the same size.
+  heard:
+    - my tiny drawing goes blurry when I make it bigger
+    - I want to see the sharp little squares on walls
+    - small game art looks smeared inside the engine
+    - old console look with chunky blocks on every surface
+    - block game walls should be crisp and not soft
+    - my 16 by 16 picture looks like fog on the cube
+    - edges of my sprite look soft but I drew them hard
+    - chhoti image badi karne par dhundhli ho jati hai
+    - purane game jaise saaf chaukor dabbe chahiye
+  verification_status: unverified
+
+- id: term.candy-wrapper-effect
+  type: terminology
+  name: Candy wrapper effect
+  summary: A fault where a 3D wrist or arm pinches thin when it twists, like the twisted end of a sweet wrapper.
+  category: gaming
+  subcategory: deformation
+  aliases:
+    - candy wrapper artifact
+    - twist collapse
+    - skinning twist pinch
+  say:
+    picture: A 3D character turning its palm up, with the forearm and wrist keeping their full round thickness and
+      the skin twisting evenly.
+    build: Add two or three twist bones along the forearm and share the wrist roll between them, with skin weights
+      spread evenly. If it still pinches, try dual quaternion skinning.
+  heard:
+    - the wrist gets super thin when the hand turns
+    - my character's arm looks wrung out like a wet towel
+    - forearm squeezes to nothing when the palm flips over
+    - the arm looks like the twisted end of a toffee
+    - shoulder shrinks when I rotate the arm around
+    - I want the arm to stay thick when it turns
+    - the hand turns but the skin at the wrist crumples
+    - haath ghumate hi kalai ekdum patli ho jati hai
+    - character ka haath toffee ke kagaz jaisa mud jata hai
+  verification_status: unverified
+
+- id: term.knee-popping
+  type: terminology
+  name: Knee popping
+  summary: A fault where a character's knee snaps suddenly as the leg becomes fully straight or starts to bend.
+  category: gaming
+  subcategory: legs
+  aliases:
+    - IK pop
+    - knee snap
+  say:
+    picture: Side view of a 3D character walking, each knee staying slightly bent and opening and closing smoothly
+      through every step.
+    build: Keep the foot target a little closer than full leg length so the knee never locks straight. Lower the
+      hips or use soft IK near full reach, then smooth the knee curve frame by frame.
+  heard:
+    - the leg jerks when it goes fully straight
+    - knee snaps for one frame in every step
+    - his leg suddenly locks like a stick while walking
+    - the walk is smooth except a small jump in the leg
+    - legs click straight like a folding ruler
+    - knee flicks when the foot reaches too far
+    - I want the leg to straighten softly without a jump
+    - chalte waqt ghutna achanak jhatka maarta hai
+    - pair seedha hote hi ek dum se jhatak jata hai
+  verification_status: unverified
+
+- id: term.grip-pose
+  type: terminology
+  name: Grip pose
+  summary: A hand shape made to fit an object, so the fingers wrap around it and do not float above or cut through
+    it.
+  category: gaming
+  subcategory: hands
+  aliases:
+    - hand grip pose
+    - grab pose
+    - holding pose
+  say:
+    picture: Close view of a character's hand holding a wooden sword handle, fingers wrapped around it, thumb closed
+      over, no gaps or overlap.
+    build: Make one finger pose for each object type and add a grip point to every object. On pickup, snap the object's
+      grip point to the hand socket and blend the fingers into that pose.
+  heard:
+    - the sword floats next to his open hand
+    - fingers go right through the cup she is holding
+    - hand does not close around the gun
+    - he carries the bag but his fingers stay flat
+    - looks like the tool is glued to his palm
+    - fingers should wrap around whatever he picks up
+    - the hand looks like a stiff toy holding a stick
+    - talwar haath mein hawa mein latki hui lagti hai
+    - ungliyan cup ke aar paar nikal rahi hain
+  verification_status: unverified
+
+- id: term.animation-state-machine
+  type: terminology
+  name: Animation state machine
+  summary: A map of a character's moves, such as idle, run and jump, with rules for when one may change to another.
+  category: gaming
+  subcategory: control
+  aliases:
+    - animation state graph
+    - animator controller
+    - anim state machine
+  say:
+    picture: A diagram of rounded boxes labelled Idle, Walk, Run, Jump and Land, joined by arrows that show which
+      move can follow which.
+    build: Create states for idle, walk, run, jump and land. Switch between them using speed and on-ground values,
+      give each change a short blend, and allow only one active state per layer.
+  heard:
+    - my character keeps running even after he stops
+    - he gets stuck in the jump and never lands
+    - how does the game know which move to play next
+    - walk and jump moves fight and he starts shaking
+    - I need rules for when standing turns into running
+    - boxes and arrows that decide what the character does
+    - the falling move plays while he is on the ground
+    - rukne ke baad bhi character bhaagta rehta hai
+    - kaunsa move kab chalega ye kaise set karun
   verification_status: unverified

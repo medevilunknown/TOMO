@@ -8,12 +8,12 @@ from .base import INDEX, ROOT, HomeCase
 from tomo.mcp import LEGACY, MODERN, TOOLS, Server, check, serve
 
 META = {"io.modelcontextprotocol/protocolVersion": MODERN, "io.modelcontextprotocol/clientInfo": {"name": "test", "version": "1"}, "io.modelcontextprotocol/clientCapabilities": {}}
-WANTED = "tomo_search tomo_get_resource tomo_find_skill tomo_find_repository tomo_find_tool tomo_find_model tomo_find_setup tomo_explain_term tomo_recommend_workflow tomo_get_harness tomo_compose_harness tomo_check_result tomo_get_related tomo_check_compatibility tomo_get_current_practice tomo_generate_prompt tomo_suggest_resources".split()
+WANTED = "tomo_search tomo_get_resource tomo_find_skill tomo_find_repository tomo_find_tool tomo_find_model tomo_find_setup tomo_explain_term tomo_translate tomo_recommend_workflow tomo_get_harness tomo_compose_harness tomo_check_result tomo_get_related tomo_check_compatibility tomo_get_current_practice tomo_generate_prompt tomo_suggest_resources".split()
 CALLS = {"tomo_search": {"query": "my attacks feel weak"}, "tomo_get_resource": {"id": "gaming.game-feel.hit-stop"}, "tomo_find_skill": {"query": "launch readiness"}, "tomo_find_repository": {"query": "3d browser"},
          "tomo_find_tool": {"query": "animation library react"}, "tomo_find_model": {"query": "offline coding"}, "tomo_find_setup": {"query": "offline coding macbook"}, "tomo_explain_term": {"term": "background stretches"},
          "tomo_recommend_workflow": {"goal": "create a multiplayer mobile game"}, "tomo_get_harness": {"task": "prepare my app for launch"},
          "tomo_compose_harness": {"request": "my hits feel weak", "intent": "improve", "areas": ["gaming"], "terms": ["hit stop"]}, "tomo_check_result": {"checks": [{"id": "c1", "text": "Tests pass"}], "evidence": {"c1": {"passed": True, "evidence": "12 tests passed"}}},
-         "tomo_get_related": {"id": "project.motion"},
+         "tomo_get_related": {"id": "project.motion"}, "tomo_translate": {"wish": "i want realistic graphics in my game"},
          "tomo_check_compatibility": {"ids": ["project.motion", "project.gsap"], "platform": "React"}, "tomo_get_current_practice": {"code": "color.withOpacity(0.5)"},
          "tomo_generate_prompt": {"id": "prompt.creative.product-key-frame", "values": {"product": "a clay mug"}}, "tomo_suggest_resources": {"task": "animated landing page", "using": ["GSAP"]}}
 

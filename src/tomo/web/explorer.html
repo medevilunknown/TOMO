@@ -128,7 +128,7 @@ for (const [key, name, icon] of KINDS) { const b = el($('kinds'), 'button', null
 for (const c of [...new Set(ROWS.map(r => r.category))].sort((a, b) => topicName(a).localeCompare(topicName(b)))) $('cat').add(new Option(topicName(c), c));
 const licenses = {}; for (const r of ROWS) if (r.license && !/LICENSING|unknown|other/i.test(r.license)) licenses[r.license] = (licenses[r.license] || 0) + 1;
 for (const [l] of Object.entries(licenses).sort((a, b) => b[1] - a[1]).slice(0, 14)) $('lic').add(new Option(l, l));
-for (const t of ['my attacks feel weak', 'offline coding model', 'plastic AI image', 'my UI looks generic', 'animated landing page', 'too many tokens']) el($('tries'), 'button', t, { type: 'button', onclick() { $('q').value = t; list(); } });
+for (const t of ['my attacks feel weak', 'realistic graphics', 'offline coding model', 'plastic AI image', 'my UI looks generic', 'animated landing page', 'too many tokens']) el($('tries'), 'button', t, { type: 'button', onclick() { $('q').value = t; list(); } });
 
 function pass(r) {
   const types = KINDS.find(k => k[0] === kind)[3];
@@ -138,11 +138,17 @@ const START = ['collection', 'workflow', 'setup', 'harness', 'technique', 'promp
 function list() {
   const q = $('q').value.trim();
   const all = q ? tomo.search(q, 60, pass) : ROWS.filter(pass).sort((a, b) => ((START.indexOf(a.type) + 9) % 9) - ((START.indexOf(b.type) + 9) % 9) || a.name.localeCompare(b.name)).map(row => ({ row, why: '', notes: [] }));
+  const said = q && !kind && !$('cat').value && !$('lic').value && !$('off').checked && !$('saved').checked ? tomo.translate(q) : null, sure = said && said.sure;
   const shown = all.slice(0, q ? 60 : 80), shelf = $('shelf');
   for (const b of $('kinds').children) b.setAttribute('aria-pressed', b.dataset.k === kind);
   shelf.replaceChildren();
   $('count').textContent = all.length ? (all.length === 1 ? '1 entry' : `${all.length} entries`) + (all.length > shown.length ? `, first ${shown.length} shown` : '') + (all[0].notes.length ? ` (${all[0].notes.join(', ')})` : '') : '';
-  if (!all.length) {
+  if (sure) {
+    const b = el(el(shelf, 'li'), 'button', null, { className: 'book', type: 'button' }); b.dataset.id = ''; b.style.setProperty('--spine', 'var(--red)');
+    el(b, 'b', 'The words for it: ' + said.words.slice(0, 3).map(i => byId.get(i).name).join(', ') + (said.words.length > 3 ? ' and more' : '')); el(b, 'span', 'What professionals call this, in plain words, with a prompt to copy.');
+    b.onclick = () => openWords(said);
+  }
+  if (!all.length && !sure) {
     const box = el(el(shelf, 'li'), 'div', null, { className: 'empty' });
     el(box, 'img', null, { src: 'IMG_TIGER_SLEEP_', alt: 'A small tiger asleep on a stack of books' });
     el(box, 'p', $('saved').checked ? 'Nothing saved here yet. Open an entry and choose Save.' : 'Nothing matches. Describe what you see or want in other words, or clear the filters.');
@@ -191,6 +197,30 @@ function drawGraph(box, r) {
   }
 }
 
+function sayWords(box, ids, wish, use) {
+  const words = u => ids.map(i => byId.get(i)).filter(w => w && w.say && w.say[u]).slice(0, 8);
+  const uses = [['picture', 'For images and video'], ['build', 'For a game, app or website']].filter(([u]) => words(u).length);
+  if (!uses.some(([u]) => u === use)) use = uses[0][0];
+  const list = el(box, 'ul'); el(box, 'h3', 'Prompt to paste');
+  const bar = el(box, 'div', null, { className: 'row' }), pre = el(box, 'pre'), buttons = [];
+  const show = () => {
+    const ws = words(use), start = wish.charAt(0).toUpperCase() + wish.slice(1).replace(/[ .]+$/, '');
+    list.replaceChildren(); for (const w of ws) { const li = el(list, 'li'); jump(li, w.id); el(li, 'div', w.say.means || w.summary); }
+    pre.textContent = use === 'picture' ? start + '. ' + ws.map(w => w.say[use]).join(' ') : start + '.\n\nUse these techniques:\n' + ws.map(w => `- ${w.name}: ${w.say[use]}`).join('\n') + '\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.';
+    for (const [b, u] of buttons) b.setAttribute('aria-pressed', u === use);
+  };
+  if (uses.length > 1) for (const [u, name] of uses) buttons.push([el(bar, 'button', name, { className: 'act', type: 'button', onclick() { use = u; show(); } }), u]);
+  show(); const cp = el(el(box, 'div', null, { className: 'row' }), 'button', 'Copy prompt', { className: 'act main', type: 'button' }); cp.onclick = () => copy(cp, pre.textContent, pre);
+}
+function openWords(t) {
+  const box = $('open'); current = null; history.replaceState(null, '', location.pathname + location.search); box.replaceChildren(); box.scrollTop = 0; box.style.setProperty('--spine', 'var(--red)'); document.body.classList.add('reading'); document.title = 'The words for it, TOMO';
+  el(box, 'button', 'Back to results', { id: 'back', className: 'act', type: 'button', onclick: close });
+  el(box, 'h2', 'The words for it'); el(box, 'p', 'You said “' + t.wish + '”. Professionals would say:');
+  sayWords(box, t.ids, t.wish, t.use);
+  if (t.maybe.length) { el(box, 'h3', 'Maybe also'); const ul = el(box, 'ul'); for (const i of t.maybe) { const li = el(ul, 'li'), w = byId.get(i); jump(li, i); el(li, 'div', w.say.means || w.summary); } }
+  for (const b of document.querySelectorAll('.book')) b.dataset.id === '' ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current');
+  if (matchMedia('(max-width:820px)').matches) box.scrollIntoView(); box.focus({ preventScroll: true });
+}
 function open(id, focus) {
   const r = byId.get(id), box = $('open'); if (!r) return;
   current = r; box.replaceChildren(); box.scrollTop = 0; box.style.setProperty('--spine', `var(--${SPINE[r.type] || 'ochre'})`); document.body.classList.add('reading');
@@ -218,10 +248,12 @@ function open(id, focus) {
   bullets(box, 'Needs', r.context); bullets(box, 'Allowed', r.allowed); bullets(box, 'Ask a person first', r.approval);
   if (r.stages) { el(box, 'h3', 'Stages'); const ol = el(box, 'ol'); for (const st of r.stages) { const li = el(ol, 'li'); el(li, 'b', st.name + ': '); li.append(st.do + (st.check ? ' Check: ' + st.check : '')); if (st.use) { const d = el(li, 'div', null, { className: 'row', style: 'margin:2px 0;gap:2px 14px' }); st.use.forEach(u => jump(d, u)); } } }
   if (r.technology) { code(box, 'Before', r.previous); code(box, 'Now', r.current); para(box, 'Applies to', r.requires_version); bullets(box, 'Risks', r.risks); para(box, 'Go back', r.rollback); }
+  if (r.say) bullets(box, 'How to ask for it', [r.say.picture && 'Image or video: ' + r.say.picture, r.say.build && 'Game, app or website: ' + r.say.build].filter(Boolean));
+  if (r.subcategory === 'look') { el(box, 'h3', 'The words'); sayWords(box, r.items, '[What you are making]', r.category === 'creative' ? 'picture' : 'build'); }
   if (r.engines) bullets(box, 'Engine notes', Object.entries(r.engines).map(([k, v]) => k + ': ' + v));
   bullets(box, 'Required', r.required_software); bullets(box, 'Optional', r.optional_software); bullets(box, 'Install', r.install, true); code(box, 'Settings', r.config); bullets(box, 'Check that it works', r.verify); bullets(box, 'Remove it', r.remove);
   para(box, 'Performance', r.performance); para(box, 'Accessibility', r.accessibility); para(box, 'Compare before and after', r.evaluate); para(box, 'Expected result', r.output); bullets(box, 'Quality checks', r.checks); bullets(box, 'Done when', r.done_when); bullets(box, 'Stop when', r.stop_when); bullets(box, 'Known failures', r.failure_cases); bullets(box, 'Limits', r.limitations); para(box, 'Cost', r.cost_note); bullets(box, 'Next', r.follow_ups);
-  if (r.items) { el(box, 'h3', 'In this collection'); const ul = el(box, 'ul'); for (const i of r.items) { const li = el(ul, 'li'); jump(li, i); el(li, 'div', byId.get(i)?.summary); } }
+  if (r.items && r.subcategory !== 'look') { el(box, 'h3', 'In this collection'); const ul = el(box, 'ul'); for (const i of r.items) { const li = el(ul, 'li'); jump(li, i); el(li, 'div', byId.get(i)?.summary); } }
   if (r.path) { el(box, 'h3', 'Skill folder'); el(box, 'p', r.path); }
   if (r.repo || r.hub_id) bullets(box, 'Facts from upstream', [r.repo || r.hub_id, 'License: ' + r.license, r.language && 'Language: ' + r.language, r.release && 'Release: ' + r.release, r.last_push && 'Last change: ' + r.last_push, r.parameters && 'Stored parameters: ' + r.parameters.toLocaleString('en'), r.gated && 'Access must be requested'].filter(Boolean));
   drawGraph(box, r);
@@ -250,7 +282,7 @@ $('compare').onclick = () => {
 function go(id) { if (decodeURIComponent(location.hash.slice(1)) === id) open(id, true); else location.hash = encodeURIComponent(id); }
 addEventListener('hashchange', () => { const id = decodeURIComponent(location.hash.slice(1)); byId.has(id) ? open(id, true) : close(); });
 let wait; $('q').oninput = () => { clearTimeout(wait); wait = setTimeout(() => { document.body.classList.remove('reading'); list(); }, 90); };
-$('q').onkeydown = e => { if (e.key === 'Enter') { clearTimeout(wait); list(); const b = document.querySelector('.book'); if (b) go(b.dataset.id); } };
+$('q').onkeydown = e => { if (e.key === 'Enter') { clearTimeout(wait); list(); const b = document.querySelector('.book'); if (b) b.click(); } };
 for (const i of ['cat', 'lic', 'off', 'saved']) $(i).onchange = list;
 addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); $('q').focus(); } if (e.key === 'Escape' && document.body.classList.contains('reading')) close(); });
 const start = decodeURIComponent(location.hash.slice(1)); list(); byId.has(start) ? open(start) : welcome();

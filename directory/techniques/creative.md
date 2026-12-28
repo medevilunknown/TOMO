@@ -12,7 +12,7 @@
 
 <a id="creative-animation-code-made-animation"></a>
 
-### Animation made with code
+### Programmatic animation
 
 Let an agent write a scene as code, so that a change edits one line instead of generating a new video.
 
@@ -30,6 +30,10 @@ Let an agent write a scene as code, so that a change edits one line instead of g
 2. Ask for a still image first and correct the composition.
 3. Set time from the frame number and use fixed random seeds.
 4. Render a small preview, then the final size.
+
+**How to ask for it**
+
+- Game, app or website: Write this scene as code, with each object, colour, position and time as a named value at the top. When I ask for a change, edit only that value and render again.
 
 **Quality checks**
 
@@ -53,6 +57,11 @@ Selected parts move while other layers hold.
 1. Choose the one part that carries the meaning, such as eyes, mouth or a hand.
 2. Hold strong poses and spend the drawings on the moments between them.
 3. Use camera moves and layered backgrounds to keep a held frame alive.
+
+**How to ask for it**
+
+- Image or video: A flat 2D cartoon character talks while only the mouth, eyes and one hand move, and the body and background stay perfectly still.
+- Game, app or website: Split the character into layers for body, eyes, mouth and arms. Animate only the layers that need to move and hold all the others on one drawing.
 
 | Variable | What to put there |
 |---|---|
@@ -87,6 +96,11 @@ A level view keeps vertical edges parallel.
 1. Keep the camera level and at about chest height.
 2. Move back or shift the lens instead of tilting it up.
 3. Correct any remaining lean by aligning known vertical edges.
+
+**How to ask for it**
+
+- Image or video: A building seen from its corner at eye level, all upright edges straight and parallel, the two sides shrinking toward two points on the horizon.
+- Game, app or website: Keep the camera level with no tilt up or down, and turn it to face the corner of the building. Check that all upright edges stay parallel in the picture.
 
 | Variable | What to put there |
 |---|---|
@@ -329,6 +343,11 @@ Plan where people stand and move in relation to the camera.
 3. Use depth: one person near, one far.
 4. Mark start and end positions on a simple plan.
 
+**How to ask for it**
+
+- Image or video: Wide shot of a kitchen: one person stands close to the camera on the left, while another walks from the back door to the table on the right.
+- Game, app or website: Place a marker on the floor for each spot where a character stops. Move the characters between markers on cue, and check that nobody hides another person from the camera.
+
 **Quality checks**
 
 - The relationship is clear with the sound off.
@@ -355,6 +374,11 @@ Correct shots to match first, then add one overall look.
 2. Match shots to one reference shot.
 3. Protect skin tones, then add the look.
 4. Check on a phone and on a calibrated screen.
+
+**How to ask for it**
+
+- Image or video: One consistent colour grade over everything.
+- Game, app or website: Match all scenes first, then apply one subtle colour grade over the whole picture.
 
 **Quality checks**
 
@@ -383,6 +407,11 @@ Camera travel and opposing focal length changes preserve subject size while pers
 **Avoid when**
 
 - The background is flat and has no depth to distort
+
+**How to ask for it**
+
+- Image or video: Dolly zoom: the subject keeps its size while the background stretches.
+- Game, app or website: Move the camera forward while the field of view widens, so that the subject keeps its size.
 
 | Variable | What to put there |
 |---|---|
@@ -413,6 +442,11 @@ Focus moves between subjects within one shot.
 1. Place the subjects at clearly different distances.
 2. Use a wide aperture or a long lens so that only one is sharp.
 3. Move the focus on a cue, such as a look or a line of dialogue.
+
+**How to ask for it**
+
+- Image or video: The focus shifts from the front to the back during the shot.
+- Game, app or website: Move the focus distance from the first thing to the second over about one second.
 
 | Variable | What to put there |
 |---|---|
@@ -452,6 +486,11 @@ Keep movement and eye lines on a consistent side of the frame.
 2. Keep left-to-right movement going the same way in the next shot.
 3. Cross the line only with a visible camera move or a neutral shot.
 
+**How to ask for it**
+
+- Image or video: A runner moves from left to right across the frame, seen from the side, and keeps moving left to right in every shot.
+- Game, app or website: Draw a line along the movement or between the two people talking. Keep every camera on the same side of that line, so left and right never swap between shots.
+
 **Quality checks**
 
 - Each person looks towards the other across the cut.
@@ -477,6 +516,11 @@ Cut between two people in matching frames during a conversation.
 1. Match lens, height and distance for both sides.
 2. Keep eye lines crossing correctly.
 3. Hold on the listener when the reaction matters more than the words.
+
+**How to ask for it**
+
+- Image or video: Two people talk at a table, shown in turn over each other's shoulder, with the same face size, one looking left and the other looking right.
+- Game, app or website: Set up two cameras on the same side of the two speakers, with equal distance, height and zoom. Switch to the camera that faces the person who is speaking or reacting.
 
 **Quality checks**
 
@@ -532,6 +576,11 @@ Move the camera with the subject.
 2. Put objects in the foreground to show speed.
 3. Plan the end frame before you start.
 
+**How to ask for it**
+
+- Image or video: Tracking shot, the camera moves beside the subject.
+- Game, app or website: Move the camera beside the character on a smooth path.
+
 **Quality checks**
 
 - The subject stays in the planned part of the frame.
@@ -557,6 +606,10 @@ Seams and construction landmarks stay stable across views.
 1. Write a short list of landmarks: collar, closures, seams, hem and pattern direction.
 2. Start every view from the same reference picture.
 3. Compare the landmarks in each view before you judge the style.
+
+**How to ask for it**
+
+- Image or video: The same blue jacket seen from the front, side and back, with seams, pockets, buttons and collar in the same places in every view.
 
 | Variable | What to put there |
 |---|---|
@@ -591,6 +644,10 @@ Opaque paint forms broad shapes with visible dry edges.
 1. Build the picture from flat, opaque shapes with few colours.
 2. Leave dry brush edges and slight unevenness inside the shapes.
 3. Avoid shine, soft airbrush shading and fine outlines.
+
+**How to ask for it**
+
+- Image or video: Gouache: flat opaque shapes, visible dry brush at the edges.
 
 | Variable | What to put there |
 |---|---|
@@ -627,6 +684,11 @@ Guide the eye through panels with size, gaps and direction of movement.
 3. Point movement and gaze towards the next panel.
 4. Keep text balloons in reading order.
 
+**How to ask for it**
+
+- Image or video: A black and white manga page read from right to left, with one large action panel, smaller panels around it, clear gaps and speed lines leading to the next panel.
+- Game, app or website: Lay out the page from right to left and top to bottom. Make the key moment the largest panel, use wider gaps between rows than between panels, and point movement toward the next panel.
+
 **Quality checks**
 
 - Someone can follow the page without words.
@@ -638,7 +700,7 @@ Guide the eye through panels with size, gaps and direction of movement.
 
 ### Watercolor
 
-Describe how water, pigment and paper behave instead of only naming the style.
+Painting with pigment thinned in water, so that see-through washes, soft bleeding and white paper show.
 
 **Problem:** A watercolor image looks like a digital filter.
 
@@ -655,6 +717,10 @@ Describe how water, pigment and paper behave instead of only naming the style.
 1. Ask for transparent layers, pigment gathering at edges and visible paper.
 2. Leave white paper for highlights.
 3. Limit the palette to three or four pigments.
+
+**How to ask for it**
+
+- Image or video: Watercolour: pigment pools at the edges, soft bleeding, white paper shows through.
 
 **Quality checks**
 
@@ -692,6 +758,10 @@ Keep the same person or character across many images.
 3. Use the model's own reference or adapter feature when it has one.
 4. Change only one thing per image, such as pose or place.
 
+**How to ask for it**
+
+- Image or video: The same girl with short red hair, round glasses, freckles and a yellow raincoat in four different scenes, with the same face and clothes in each.
+
 **Quality checks**
 
 - Compare eyes, hairline and three clothing details with the reference.
@@ -725,6 +795,11 @@ Decide subject size, position and empty space before style.
 2. Place the subject and say which area must stay empty.
 3. Name what is in front, in the middle and behind.
 
+**How to ask for it**
+
+- Image or video: Subject placed on a third of the frame, looking into the open side.
+- Game, app or website: Frame the important thing on a third of the screen, not always in the middle.
+
 **Quality checks**
 
 - The subject is obvious in a thumbnail.
@@ -755,6 +830,11 @@ Use focal length and distance to control perspective and background.
 1. Use about 85 mm for calm portraits, 35 mm for context and 24 mm for space.
 2. State the camera distance and height, not only the lens.
 3. State what is in focus and how quickly focus falls off.
+
+**How to ask for it**
+
+- Image or video: Photographed with an 85 mm lens for calm proportions.
+- Game, app or website: Use a narrower field of view for faces, about 25 to 35 degrees, and a wider one for places.
 
 **Quality checks**
 
@@ -787,6 +867,11 @@ Describe how rough or polished each surface is so light behaves believably.
 2. Say how sharp the reflections are on each main surface.
 3. Add one sign of use, such as a fingerprint or a worn edge.
 
+**How to ask for it**
+
+- Image or video: Clear difference between rough, satin and polished surfaces.
+- Game, app or website: Set the roughness of each material on purpose. Few real surfaces are perfectly smooth.
+
 **Quality checks**
 
 - Reflections differ between two materials in the same image.
@@ -817,6 +902,11 @@ Give every light a visible or believable source.
 1. Name one main source, its direction and its size.
 2. Say what fills the shadows and how dark they are.
 3. Leave out words that contradict each other, such as harsh and diffuse.
+
+**How to ask for it**
+
+- Image or video: Every light has a visible or believable source.
+- Game, app or website: Give every light a source in the scene, and remove those without one.
 
 **Quality checks**
 
@@ -849,6 +939,11 @@ Guide an image with a pose, edge or depth map instead of words.
 2. Start with moderate strength and lower it if the result looks stiff.
 3. Use a control model made for the same base model.
 
+**How to ask for it**
+
+- Image or video: A person in the same pose as the reference image, with arms, legs and head in the same places, in new clothes and a new setting.
+- Game, app or website: Make a pose, edge or depth map from the reference picture and feed it to the image model as a control input. Use the text prompt only for style, clothes and setting.
+
 **Quality checks**
 
 - Joints and main edges match the control image.
@@ -877,6 +972,11 @@ Fine detail and coherent light help skin look believable.
 **Avoid when**
 
 - A stylized or illustrated look is intended
+
+**How to ask for it**
+
+- Image or video: Real skin with visible pores, fine hairs and small unevenness, no smoothing.
+- Game, app or website: Add fine pores and uneven shine to skin for close views.
 
 | Variable | What to put there |
 |---|---|
@@ -916,6 +1016,10 @@ One place, one light and a short list make many pictures that belong together.
 4. Edit one picture, then copy the same settings to all.
 5. Ask people before you show them.
 
+**How to ask for it**
+
+- Image or video: A set of six photos taken at the same wooden table by one window, all with soft light from the left, the same angle and the same calm colors.
+
 **Quality checks**
 
 - Nine pictures in a grid look like one set.
@@ -945,6 +1049,11 @@ Show freshness with side or back light, texture and one clear hero.
 2. Choose one angle: overhead for flat dishes, low for tall ones.
 3. Add only props that belong to the recipe.
 
+**How to ask for it**
+
+- Image or video: A bowl of fresh soup on a wooden table, soft window light from behind, steam rising, shiny wet herbs on top, plain blurred background.
+- Game, app or website: Put one main dish in focus and place a soft light behind it or to its side. Add a white card in front to lift the shadows, and keep the props few and plain.
+
 **Quality checks**
 
 - The dish matches what customers get.
@@ -966,6 +1075,11 @@ Lighting isolates product shape and label.
 2. Light from the side or behind to draw the edge, then add a soft light for the label.
 3. Keep reflections long and simple by using large light surfaces.
 4. Remove everything that does not support the message.
+
+**How to ask for it**
+
+- Image or video: One glass bottle in the center on a plain grey background, a soft light from the side, a thin bright edge around its shape, and a sharp, readable label.
+- Game, app or website: Place the product alone on a plain background. Add a large soft light at the side and a weaker light behind it to show the edge, and keep reflections off the label.
 
 | Variable | What to put there |
 |---|---|
@@ -1007,6 +1121,11 @@ Combine real scale, material, contact shadow and one light plan.
 4. Describe the finish of each material.
 5. Put the real label back as a separate layer.
 
+**How to ask for it**
+
+- Image or video: A ceramic mug at true size on a wooden table, soft light from the left, a dark thin shadow where it touches the wood, small marks in the glaze.
+- Game, app or website: Set the product to its real size, give it a material with slight roughness, and use one main light. Add a soft shadow that is darkest where the product touches the surface.
+
 **Quality checks**
 
 - The logo and text match the original exactly.
@@ -1041,6 +1160,11 @@ Show short captions with the speech and keep them on screen long enough to read.
 2. Break lines at natural pauses, with one or two lines at a time.
 3. Keep captions out of the areas covered by app controls.
 4. Provide a normal subtitle file as well.
+
+**How to ask for it**
+
+- Image or video: Vertical video of a person talking, with one short line of large white text on a dark box that changes in time with the spoken words.
+- Game, app or website: Show captions of one or two short lines, starting when the words are spoken. Keep each one on screen long enough to read, and never show two captions on top of each other.
 
 **Quality checks**
 
@@ -1098,6 +1222,11 @@ Text motion controls emphasis and reading rhythm.
 3. Use one movement style and keep every line readable for long enough.
 4. Offer a version with less movement.
 
+**How to ask for it**
+
+- Image or video: Large white words appear one by one on a dark background, and the most important word grows bigger and stays still for a moment.
+- Game, app or website: Animate the text word by word in reading order. Give only the key word a larger size or stronger movement, then hold the full line still long enough to read.
+
 | Variable | What to put there |
 |---|---|
 | `project` | Your task, project or scene in one or two sentences |
@@ -1129,6 +1258,11 @@ A cut continues a movement across shots.
 1. Film the whole action in both shots.
 2. Cut in the middle of the movement, not before or after it.
 3. Match direction, speed and the hand that is used.
+
+**How to ask for it**
+
+- Image or video: A hand starts to push a door open in a wide shot, then the view cuts to a close shot where the same push continues without a break.
+- Game, app or website: Cut in the middle of a movement, not before or after it. Start the next shot at the same point of the movement, with the same direction and speed.
 
 | Variable | What to put there |
 |---|---|
@@ -1164,6 +1298,11 @@ End a clip where it began so it can repeat unnoticed.
 2. Let the last words lead into the first.
 3. Fade the sound across the join.
 
+**How to ask for it**
+
+- Image or video: A seamless loop, the last frame matches the first.
+- Game, app or website: Make the end of the clip lead straight into the first frame, with matching position, movement, light and sound. If the last frame is an exact copy of the first, remove it, then loop without a pause.
+
 **Quality checks**
 
 - Three plays in a row show no jump.
@@ -1191,6 +1330,11 @@ Change something meaningful before attention drops.
 3. Change shot size, angle or text when an idea changes, not on a fixed timer.
 4. Leave one longer shot where viewers should look closely.
 
+**How to ask for it**
+
+- Image or video: A short cooking video that moves from a wide kitchen view to close-up hands, then to the steaming pan, with each shot showing a new step.
+- Game, app or website: Cut to a new angle, action or detail each time the current shot has made its point. Remove cuts and effects that show nothing new.
+
 **Quality checks**
 
 - Every cut adds information.
@@ -1217,6 +1361,11 @@ Light scattering makes beams visible in a medium.
 1. Add a thin medium, such as mist or dust, instead of brightening the light.
 2. Place the light behind or beside the subject so that beams cross the view.
 3. Keep the density low, and lower the quality on weak hardware first.
+
+**How to ask for it**
+
+- Image or video: Volumetric light: visible beams through mist or dust.
+- Game, app or website: Add volumetric light in a few places with thin fog, at low resolution to keep it fast.
 
 | Variable | What to put there |
 |---|---|
@@ -1261,6 +1410,11 @@ Describe weight, contact and consequence instead of only the action.
 3. Show cause and effect in one clip, not two events.
 4. Avoid complex hand actions, or hide them with a cut.
 
+**How to ask for it**
+
+- Image or video: Things have weight: they press, bend and bounce on contact.
+- Game, app or website: Let contact show: dents, dust, splashes and a small bounce.
+
 **Quality checks**
 
 - Contact is visible on the frame where something reacts.
@@ -1289,6 +1443,11 @@ Name one camera move, its speed and its reason.
 3. Say what the move reveals.
 4. Ask for a static camera when the subject moves a lot.
 
+**How to ask for it**
+
+- Image or video: One clear camera movement at a named speed.
+- Game, app or website: Use one camera movement in each shot, with a start and an end.
+
 **Quality checks**
 
 - The move has a clear start and end.
@@ -1302,7 +1461,7 @@ Related to: [Dolly zoom](creative.md#creative-cinematography-dolly-zoom), [Track
 
 ### Image to video
 
-Approve a still image first, then animate it with one described movement.
+Making a video clip from a still image, which is used as the first frame or visual reference, usually with a text description of the movement.
 
 **Problem:** Text-to-video gives a different scene every time.
 
@@ -1320,6 +1479,11 @@ Approve a still image first, then animate it with one described movement.
 2. Describe only motion: what moves, how fast and in which direction.
 3. Keep one camera move and one subject action per clip.
 4. Generate short clips and join them in an editor.
+
+**How to ask for it**
+
+- Image or video: The person in this image slowly turns their head to the left while the camera stays still and everything else remains the same.
+- Game, app or website: Make a still image first and wait for my approval. Then use it as the first frame of the video, and describe only one movement and what the camera does.
 
 **Quality checks**
 
@@ -1351,6 +1515,10 @@ Objects retain identity, shape and position over time.
 2. Describe one subject and one movement for each clip.
 3. Keep clips short and join them in an editor.
 4. Check hands, face, text and background at half speed.
+
+**How to ask for it**
+
+- Image or video: A red toy car drives slowly across a table, keeping the same shape, color, wheels and size in every frame, while the background stays steady.
 
 | Variable | What to put there |
 |---|---|

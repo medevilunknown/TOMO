@@ -35,6 +35,37 @@
 - [Ship with confidence](#collection-ship-with-confidence): Test, release and recover.
 - [Research on tokens and cost](#collection-token-research): Studies of what lowers the cost of AI agents, including ideas that made it worse.
 - [Web motion](#collection-web-motion): Libraries and techniques for animated interfaces and landing pages.
+- [Flattering portrait](#look-beautiful-portrait): People look good and natural.
+- [Bold and loud](#look-bold-loud): Raw, strong and hard to ignore.
+- [Bright and friendly ad](#look-bright-commercial): Clean, happy and well lit.
+- [Cartoon world](#look-cartoon-world): Drawn, colourful 3D instead of realism.
+- [Cinematic look](#look-cinematic): Pictures and videos that look like a film.
+- [Clean and simple](#look-clean-minimal): Only what is needed, in good order.
+- [Comic-book animation](#look-comic-animation): Crisp, drawn, graphic movement.
+- [Cosy simple 3D](#look-cozy-low-poly): Small friendly worlds from simple shapes.
+- [Raw and real](#look-documentary-real): Looks filmed on the spot, not staged.
+- [Dark and dramatic](#look-dramatic-mood): Strong contrast and tension.
+- [Dreamy and soft](#look-dreamy): Light, soft and slightly unreal.
+- [Epic trailer shots](#look-epic-trailer): Large, heroic pictures.
+- [Futuristic interface](#look-futuristic-interface): Glass, depth and light on dark.
+- [Warm and handmade](#look-handmade): Feels made by a person.
+- [Horror atmosphere](#look-horror-atmosphere): Dark places that frighten.
+- [Huge epic world](#look-huge-world): Places that feel vast.
+- [Natural, lively animation](#look-lively-animation): Movement that is not stiff.
+- [Expensive product shot](#look-luxury-product): A product that looks valuable.
+- [Neon night city](#look-neon-night): Dark wet streets full of coloured light.
+- [Design with its own character](#look-not-generic): Does not look like every other site.
+- [Old film and tape](#look-old-film): Looks as if filmed decades ago.
+- [Playful interface](#look-playful-interface): Friendly, bouncy and alive.
+- [Powerful action](#look-powerful-action): Hits and attacks that feel strong.
+- [Website that looks expensive](#look-premium-website): Calm, precise and generous.
+- [Looks like a real photo](#look-real-photo): AI pictures that do not look artificial.
+- [Realistic graphics](#look-realistic-graphics): Game and 3D scenes that look like the real world.
+- [Retro pixel game](#look-retro-pixels): The look of early consoles.
+- [Website that feels smooth](#look-smooth-website): Movement that is quick, soft and useful.
+- [Feeling of speed](#look-speed-feeling): Movement that feels fast.
+- [Website that tells a story](#look-story-website): Scrolling unfolds the content.
+- [Warm and cosy](#look-warm-cozy): Homely, warm light.
 
 <a id="collection-agent-foundations"></a>
 
@@ -62,7 +93,7 @@ Direct generated video with the language of cinema.
 
 - [Storyboarding](../techniques/creative.md#creative-cinematography-storyboarding): Draw or generate one frame per shot before producing anything.
 - [Camera movement language](../techniques/creative.md#creative-video-generation-camera-movement-language): Name one camera move, its speed and its reason.
-- [Image to video](../techniques/creative.md#creative-video-generation-image-to-video): Approve a still image first, then animate it with one described movement.
+- [Image to video](../techniques/creative.md#creative-video-generation-image-to-video): Making a video clip from a still image, which is used as the first frame or visual reference, usually with a text description of the movement.
 - [Temporal consistency](../techniques/creative.md#creative-video-generation-temporal-consistency): Objects retain identity, shape and position over time.
 - [Screen direction](../techniques/creative.md#creative-cinematography-screen-direction): Keep movement and eye lines on a consistent side of the frame.
 - [Color grading](../techniques/creative.md#creative-cinematography-color-grading): Correct shots to match first, then add one overall look.
@@ -141,7 +172,7 @@ Write, test and check smart contracts and connect wallets.
 
 Tools and skills that make 3D scenes, motion graphics and video from code instead of a video model.
 
-- [Animation made with code](../techniques/creative.md#creative-animation-code-made-animation): Let an agent write a scene as code, so that a change edits one line instead of generating a new video.
+- [Programmatic animation](../techniques/creative.md#creative-animation-code-made-animation): Let an agent write a scene as code, so that a change edits one line instead of generating a new video.
 - [3D Animator Lite](../projects/creative.md#project-3d-animator-lite): Agent skill that writes short looping 3D scenes in three.js and draws them on your computer.
 - [HyperFrames](../projects/creative.md#project-hyperframes): Writes videos as web pages that people and agents can edit down to a frame.
 - [Remotion](../projects/creative.md#project-remotion): Makes videos with React code. Check its company licence terms.
@@ -315,7 +346,7 @@ Twenty-five techniques that make actions feel responsive and heavy.
 - [Camera framing](../techniques/gaming.md#gaming-game-feel-camera-framing): Place the camera so the player sees what matters next, not only the character.
 - [Camera lag](../techniques/gaming.md#gaming-game-feel-camera-lag): Let the camera follow a moment behind the character so changes of direction are visible.
 - [Combat game feel](../techniques/gaming.md#gaming-game-feel-combat-game-feel): Compare the same 10-damage strike with feedback layers switched on individually.
-- [Controller feedback](../techniques/gaming.md#gaming-game-feel-controller-feedback): Use short vibration patterns that match what happens on screen.
+- [Haptic feedback](../techniques/gaming.md#gaming-game-feel-controller-feedback): Use short vibration patterns that match what happens on screen.
 - [Coyote time](../techniques/gaming.md#gaming-game-feel-coyote-time): A short grace period allows a jump after leaving a ledge.
 - [Dynamic field of view](../techniques/gaming.md#gaming-game-feel-dynamic-field-of-view): Widen the view slightly at high speed and narrow it for focus.
 - [Environmental feedback](../techniques/gaming.md#gaming-game-feel-environmental-feedback): Make the world react to the player with dust, bending grass, marks and moving props.
@@ -652,4 +683,467 @@ Libraries and techniques for animated interfaces and landing pages.
 - [Microinteractions](../techniques/design.md#design-interaction-microinteractions): Use small responses to confirm an action, show state or prevent mistakes.
 
 <sub>`collection.web-motion` · Unverified</sub>
+
+<a id="look-beautiful-portrait"></a>
+
+### Flattering portrait
+
+People look good and natural.
+
+- [Soft light](../terminology/creative.md#term-soft-light): Light from a large source that wraps around the subject with gentle shadows.
+- [Lens choice](../techniques/creative.md#creative-image-generation-lens-choice): Use focal length and distance to control perspective and background.
+- [Shallow depth of field](../terminology/creative.md#term-depth-of-field): Only a thin layer is sharp, and the rest melts into blur.
+- [Rim light](../terminology/creative.md#term-rim-light): Light from behind that outlines the subject.
+- [Close-up](../terminology/creative.md#term-close-up): The face or one detail fills the frame.
+- [Skin microtexture](../techniques/creative.md#creative-image-generation-skin-microtexture): Fine detail and coherent light help skin look believable.
+
+<sub>`look.beautiful-portrait` · Unverified</sub>
+
+<a id="look-bold-loud"></a>
+
+### Bold and loud
+
+Raw, strong and hard to ignore.
+
+- [Neo-brutalism](../terminology/design.md#term-neo-brutalism): Raw design with thick outlines, flat strong colours and hard shadows.
+- [Display typeface](../terminology/design.md#term-display-typeface): A letter style with character for large headings only.
+- [Layout grid](../terminology/design.md#term-layout-grid): Invisible columns that everything lines up with.
+- [Hover and press states](../terminology/design.md#term-hover-state): A control answers when someone points at it or presses it.
+- [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
+
+<sub>`look.bold-loud` · Unverified</sub>
+
+<a id="look-bright-commercial"></a>
+
+### Bright and friendly ad
+
+Clean, happy and well lit.
+
+- [High-key lighting](../terminology/creative.md#term-high-key-lighting): Bright, even light with few shadows.
+- [Soft light](../terminology/creative.md#term-soft-light): Light from a large source that wraps around the subject with gentle shadows.
+- [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
+- [Whitespace](../terminology/design.md#term-whitespace): Generous empty room gives the content calm and importance.
+- [Composition control](../techniques/creative.md#creative-image-generation-composition-control): Decide subject size, position and empty space before style.
+
+<sub>`look.bright-commercial` · Unverified</sub>
+
+<a id="look-cartoon-world"></a>
+
+### Cartoon world
+
+Drawn, colourful 3D instead of realism.
+
+- [Cel shading](../terminology/gaming.md#term-cel-shading): Light falls in flat steps with hard edges, like a drawn cartoon.
+- [Stylized rendering](../terminology/gaming.md#term-stylized-rendering): Shading that favours a clear art style over realism.
+- [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
+- [Rim light](../terminology/creative.md#term-rim-light): Light from behind that outlines the subject.
+- [Soft shadows](../terminology/gaming.md#term-soft-shadows): Shadows are sharp near the object and blurrier farther away, as with a large light.
+- [Squash and stretch](../techniques/gaming.md#gaming-game-feel-squash-and-stretch): A brief shape change conveys weight.
+
+<sub>`look.cartoon-world` · Unverified</sub>
+
+<a id="look-cinematic"></a>
+
+### Cinematic look
+
+Pictures and videos that look like a film.
+
+- [Motivated lighting](../techniques/creative.md#creative-image-generation-motivated-lighting): Give every light a visible or believable source.
+- [Shallow depth of field](../terminology/creative.md#term-depth-of-field): Only a thin layer is sharp, and the rest melts into blur.
+- [Anamorphic look](../terminology/creative.md#term-anamorphic-look): Very wide picture with oval blur and long lens flares.
+- [Color grading](../techniques/creative.md#creative-cinematography-color-grading): Correct shots to match first, then add one overall look.
+- [Film grain](../terminology/creative.md#term-film-grain): Fine random texture as on photographic film.
+- [Camera movement language](../techniques/creative.md#creative-video-generation-camera-movement-language): Name one camera move, its speed and its reason.
+
+<sub>`look.cinematic` · Unverified</sub>
+
+<a id="look-clean-minimal"></a>
+
+### Clean and simple
+
+Only what is needed, in good order.
+
+- [Whitespace](../terminology/design.md#term-whitespace): Generous empty room gives the content calm and importance.
+- [Visual hierarchy](../terminology/design.md#term-visual-hierarchy): Using size, contrast and position to show what matters first.
+- [Layout grid](../terminology/design.md#term-layout-grid): Invisible columns that everything lines up with.
+- [Type scale](../techniques/design.md#design-systems-type-scale): Limit text to a few related sizes with clear jobs.
+- [Monochrome palette](../terminology/design.md#term-monochrome-palette): One colour in several strengths.
+- [Color roles](../techniques/design.md#design-systems-color-roles): Name colours by job, such as surface, text, action and danger.
+
+<sub>`look.clean-minimal` · Unverified</sub>
+
+<a id="look-comic-animation"></a>
+
+### Comic-book animation
+
+Crisp, drawn, graphic movement.
+
+- [Animating on twos](../terminology/creative.md#term-animating-on-twos): Holding each drawing for two frames.
+- [Smear frame](../terminology/creative.md#term-smear-frame): A stretched drawing that stands in for very fast movement.
+- [Cel shading](../terminology/gaming.md#term-cel-shading): Light falls in flat steps with hard edges, like a drawn cartoon.
+- [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
+- [Halftone](../terminology/creative.md#term-halftone): Tones made of small printed dots, larger where the picture is darker.
+
+<sub>`look.comic-animation` · Unverified</sub>
+
+<a id="look-cozy-low-poly"></a>
+
+### Cosy simple 3D
+
+Small friendly worlds from simple shapes.
+
+- [Low poly](../terminology/gaming.md#term-low-poly): Few, visible flat faces used as a style.
+- [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
+- [Golden hour](../terminology/creative.md#term-golden-hour): The time near sunrise and sunset with low, warm light.
+- [Soft shadows](../terminology/gaming.md#term-soft-shadows): Shadows are sharp near the object and blurrier farther away, as with a large light.
+- [Practical lights](../terminology/creative.md#term-practical-lights): Lamps, candles and screens that are visible in the picture and light it.
+- [Colour temperature](../terminology/creative.md#term-color-temperature): How warm or cold light looks, from orange candle to blue shade.
+
+<sub>`look.cozy-low-poly` · Unverified</sub>
+
+<a id="look-documentary-real"></a>
+
+### Raw and real
+
+Looks filmed on the spot, not staged.
+
+- [Handheld camera](../terminology/creative.md#term-handheld-camera): Small natural shakes that feel close and real.
+- [Available light](../terminology/creative.md#term-available-light): Filming or photographing with the light that is already there, without adding lamps.
+- [Long take](../terminology/creative.md#term-long-take): One shot that runs much longer than usual without a cut.
+- [Surface imperfections](../terminology/gaming.md#term-surface-imperfections): Dust, scratches, fingerprints and worn edges that make a surface look used.
+- [Point-of-view shot](../terminology/creative.md#term-point-of-view-shot): The camera sees what a character sees.
+
+<sub>`look.documentary-real` · Unverified</sub>
+
+<a id="look-dramatic-mood"></a>
+
+### Dark and dramatic
+
+Strong contrast and tension.
+
+- [Chiaroscuro](../terminology/creative.md#term-chiaroscuro): Strong contrast between light and dark used to shape the subject.
+- [Low-key lighting](../terminology/creative.md#term-low-key-lighting): Mostly dark picture with a few lit areas.
+- [Hard light](../terminology/creative.md#term-hard-light): Light from a small source with sharp shadow edges.
+- [Negative space](../terminology/creative.md#term-negative-space): Empty area left on purpose around the subject.
+- [Push-in](../terminology/creative.md#term-push-in): The camera moves slowly towards the subject to raise tension.
+- [Film grain](../terminology/creative.md#term-film-grain): Fine random texture as on photographic film.
+
+<sub>`look.dramatic-mood` · Unverified</sub>
+
+<a id="look-dreamy"></a>
+
+### Dreamy and soft
+
+Light, soft and slightly unreal.
+
+- [Backlight](../terminology/creative.md#term-backlight): The main light comes from behind and shapes a glowing edge or a silhouette.
+- [Bloom](../terminology/gaming.md#term-bloom): Very bright parts bleed a soft glow into their surroundings.
+- [Soft light](../terminology/creative.md#term-soft-light): Light from a large source that wraps around the subject with gentle shadows.
+- [Golden hour](../terminology/creative.md#term-golden-hour): The time near sunrise and sunset with low, warm light.
+- [Shallow depth of field](../terminology/creative.md#term-depth-of-field): Only a thin layer is sharp, and the rest melts into blur.
+- [Slow motion](../terminology/creative.md#term-slow-motion): Time runs slower, so that a short moment can be seen.
+
+<sub>`look.dreamy` · Unverified</sub>
+
+<a id="look-epic-trailer"></a>
+
+### Epic trailer shots
+
+Large, heroic pictures.
+
+- [Aerial shot](../terminology/creative.md#term-aerial-shot): A moving view from high above, as from a drone.
+- [Low-angle shot](../terminology/creative.md#term-low-angle-shot): The camera looks up, so the subject seems powerful.
+- [Scale reference](../terminology/creative.md#term-sense-of-scale): A thing of known size placed beside another shows how big or small the other one is.
+- [Backlight](../terminology/creative.md#term-backlight): The main light comes from behind and shapes a glowing edge or a silhouette.
+- [Slow motion](../terminology/creative.md#term-slow-motion): Time runs slower, so that a short moment can be seen.
+- [Anamorphic look](../terminology/creative.md#term-anamorphic-look): Very wide picture with oval blur and long lens flares.
+- [Volumetric lighting](../techniques/creative.md#creative-vfx-volumetric-lighting): Light scattering makes beams visible in a medium.
+
+<sub>`look.epic-trailer` · Unverified</sub>
+
+<a id="look-futuristic-interface"></a>
+
+### Futuristic interface
+
+Glass, depth and light on dark.
+
+- [Dark theme](../terminology/design.md#term-dark-theme): Light text on dark surfaces with several depths.
+- [Glassmorphism](../terminology/design.md#term-glassmorphism): Translucent blurred panels over a colourful background.
+- [Elevation](../terminology/design.md#term-layered-elevation): Shadow and lightness show what lies above what.
+- [Emissive material](../terminology/gaming.md#term-emissive-material): A surface that shows its own light, such as a screen, neon tube or lava.
+- [Bloom](../terminology/gaming.md#term-bloom): Very bright parts bleed a soft glow into their surroundings.
+- [Staggered animation](../terminology/design.md#term-staggered-animation): Items appear one shortly after the other.
+
+<sub>`look.futuristic-interface` · Unverified</sub>
+
+<a id="look-handmade"></a>
+
+### Warm and handmade
+
+Feels made by a person.
+
+- [Tactile texture](../terminology/design.md#term-tactile-texture): Paper, grain or fabric in the picture, so that a design feels touched by hand.
+- [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
+- [Colour temperature](../terminology/creative.md#term-color-temperature): How warm or cold light looks, from orange candle to blue shade.
+- [Display typeface](../terminology/design.md#term-display-typeface): A letter style with character for large headings only.
+- [Whitespace](../terminology/design.md#term-whitespace): Generous empty room gives the content calm and importance.
+
+<sub>`look.handmade` · Unverified</sub>
+
+<a id="look-horror-atmosphere"></a>
+
+### Horror atmosphere
+
+Dark places that frighten.
+
+- [Low-key lighting](../terminology/creative.md#term-low-key-lighting): Mostly dark picture with a few lit areas.
+- [Practical lights](../terminology/creative.md#term-practical-lights): Lamps, candles and screens that are visible in the picture and light it.
+- [Volumetric lighting](../techniques/creative.md#creative-vfx-volumetric-lighting): Light scattering makes beams visible in a medium.
+- [Dutch angle](../terminology/creative.md#term-dutch-angle): A tilted camera that makes a scene feel unstable.
+- [Negative space](../terminology/creative.md#term-negative-space): Empty area left on purpose around the subject.
+- [Film grain](../terminology/creative.md#term-film-grain): Fine random texture as on photographic film.
+- [Handheld camera](../terminology/creative.md#term-handheld-camera): Small natural shakes that feel close and real.
+
+<sub>`look.horror-atmosphere` · Unverified</sub>
+
+<a id="look-huge-world"></a>
+
+### Huge epic world
+
+Places that feel vast.
+
+- [Atmospheric perspective](../terminology/gaming.md#term-atmospheric-perspective): Far things look paler, bluer and less sharp because of the air.
+- [Scale reference](../terminology/creative.md#term-sense-of-scale): A thing of known size placed beside another shows how big or small the other one is.
+- [Leading lines](../terminology/creative.md#term-leading-lines): Lines in the picture that guide the eye to the subject.
+- [Golden hour](../terminology/creative.md#term-golden-hour): The time near sunrise and sunset with low, warm light.
+- [Volumetric lighting](../techniques/creative.md#creative-vfx-volumetric-lighting): Light scattering makes beams visible in a medium.
+- [Low-angle shot](../terminology/creative.md#term-low-angle-shot): The camera looks up, so the subject seems powerful.
+
+<sub>`look.huge-world` · Unverified</sub>
+
+<a id="look-lively-animation"></a>
+
+### Natural, lively animation
+
+Movement that is not stiff.
+
+- [Motion arcs](../terminology/creative.md#term-motion-arcs): Living things move along curves, not straight lines.
+- [Overlapping action](../terminology/creative.md#term-overlapping-action): Parts of a body start and stop at different moments.
+- [Timing and weight](../terminology/creative.md#term-timing-and-weight): Heavy things start and stop slowly, and light ones quickly.
+- [Anticipation](../techniques/gaming.md#gaming-game-feel-anticipation): A readable pose predicts the swing.
+- [Idle animation](../terminology/creative.md#term-idle-animation): Small movement while nothing happens, such as breathing.
+- [Secondary motion](../techniques/gaming.md#gaming-game-feel-secondary-motion): Let hair, cloth, tails and gear follow the body with a small delay.
+
+<sub>`look.lively-animation` · Unverified</sub>
+
+<a id="look-luxury-product"></a>
+
+### Expensive product shot
+
+A product that looks valuable.
+
+- [Low-key lighting](../terminology/creative.md#term-low-key-lighting): Mostly dark picture with a few lit areas.
+- [Rim light](../terminology/creative.md#term-rim-light): Light from behind that outlines the subject.
+- [Reflections](../terminology/gaming.md#term-reflections): Shiny surfaces show their surroundings, sharper when smooth and blurrier when rough.
+- [Macro shot](../terminology/creative.md#term-macro-shot): Very small things shown very large.
+- [Orbit shot](../terminology/creative.md#term-orbit-shot): The camera circles around the subject.
+- [Material roughness](../techniques/creative.md#creative-image-generation-material-roughness): Describe how rough or polished each surface is so light behaves believably.
+- [Negative space](../terminology/creative.md#term-negative-space): Empty area left on purpose around the subject.
+
+<sub>`look.luxury-product` · Unverified</sub>
+
+<a id="look-neon-night"></a>
+
+### Neon night city
+
+Dark wet streets full of coloured light.
+
+- [Emissive material](../terminology/gaming.md#term-emissive-material): A surface that shows its own light, such as a screen, neon tube or lava.
+- [Bloom](../terminology/gaming.md#term-bloom): Very bright parts bleed a soft glow into their surroundings.
+- [Reflections](../terminology/gaming.md#term-reflections): Shiny surfaces show their surroundings, sharper when smooth and blurrier when rough.
+- [Volumetric lighting](../techniques/creative.md#creative-vfx-volumetric-lighting): Light scattering makes beams visible in a medium.
+- [Low-key lighting](../terminology/creative.md#term-low-key-lighting): Mostly dark picture with a few lit areas.
+- [Complementary colour contrast](../terminology/creative.md#term-teal-and-orange): Two opposite colours, often warm skin against a cool background.
+- [Particle effects](../terminology/gaming.md#term-particle-effects): Many tiny moving pictures that together form smoke, sparks, rain or dust.
+
+<sub>`look.neon-night` · Unverified</sub>
+
+<a id="look-not-generic"></a>
+
+### Design with its own character
+
+Does not look like every other site.
+
+- [Distinctive visual direction](../techniques/design.md#design-systems-distinctive-visual-direction): Choose a point of view before choosing components.
+- [Display typeface](../terminology/design.md#term-display-typeface): A letter style with character for large headings only.
+- [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
+- [Editorial layout](../terminology/design.md#term-editorial-layout): A page arranged like a good magazine.
+- [Layout grid](../terminology/design.md#term-layout-grid): Invisible columns that everything lines up with.
+- [Tactile texture](../terminology/design.md#term-tactile-texture): Paper, grain or fabric in the picture, so that a design feels touched by hand.
+
+<sub>`look.not-generic` · Unverified</sub>
+
+<a id="look-old-film"></a>
+
+### Old film and tape
+
+Looks as if filmed decades ago.
+
+- [Analogue video look](../terminology/creative.md#term-analog-video-look): Soft lines, colour bleeding and tracking errors, as on an old tape.
+- [Film grain](../terminology/creative.md#term-film-grain): Fine random texture as on photographic film.
+- [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
+- [Handheld camera](../terminology/creative.md#term-handheld-camera): Small natural shakes that feel close and real.
+- [Production design](../terminology/creative.md#term-production-design): The planned look of sets, props, costumes and colour.
+
+<sub>`look.old-film` · Unverified</sub>
+
+<a id="look-playful-interface"></a>
+
+### Playful interface
+
+Friendly, bouncy and alive.
+
+- [Spring interaction](../techniques/design.md#design-interaction-spring-interaction): A damped return makes a pressed control feel responsive.
+- [Juice](../terminology/gaming.md#term-juice): Extra feedback that makes simple actions satisfying.
+- [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
+- [Microinteractions](../techniques/design.md#design-interaction-microinteractions): Use small responses to confirm an action, show state or prevent mistakes.
+- [Morph transition](../terminology/creative.md#term-morph-transition): One shape turns smoothly into another.
+- [Idle animation](../terminology/creative.md#term-idle-animation): Small movement while nothing happens, such as breathing.
+
+<sub>`look.playful-interface` · Unverified</sub>
+
+<a id="look-powerful-action"></a>
+
+### Powerful action
+
+Hits and attacks that feel strong.
+
+- [Anticipation](../techniques/gaming.md#gaming-game-feel-anticipation): A readable pose predicts the swing.
+- [Hit stop](../techniques/gaming.md#gaming-game-feel-hit-stop): A brief pause emphasizes contact.
+- [Impact particles](../techniques/gaming.md#gaming-game-feel-impact-particles): A burst locates contact.
+- [Screen shake](../techniques/gaming.md#gaming-game-feel-screen-shake): A short camera impulse marks contact.
+- [Timing and weight](../terminology/creative.md#term-timing-and-weight): Heavy things start and stop slowly, and light ones quickly.
+- [Squash and stretch](../techniques/gaming.md#gaming-game-feel-squash-and-stretch): A brief shape change conveys weight.
+
+<sub>`look.powerful-action` · Unverified</sub>
+
+<a id="look-premium-website"></a>
+
+### Website that looks expensive
+
+Calm, precise and generous.
+
+- [Whitespace](../terminology/design.md#term-whitespace): Generous empty room gives the content calm and importance.
+- [Display typeface](../terminology/design.md#term-display-typeface): A letter style with character for large headings only.
+- [Layout grid](../terminology/design.md#term-layout-grid): Invisible columns that everything lines up with.
+- [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
+- [Full-bleed image](../terminology/design.md#term-full-bleed-image): A picture that runs to all edges of the screen or page.
+- [Spacing scale](../techniques/design.md#design-systems-spacing-scale): Use a small set of distances to show what belongs together.
+- [Easing](../techniques/design.md#design-motion-easing): Change speed during a movement so it feels natural.
+
+<sub>`look.premium-website` · Unverified</sub>
+
+<a id="look-real-photo"></a>
+
+### Looks like a real photo
+
+AI pictures that do not look artificial.
+
+- [Skin microtexture](../techniques/creative.md#creative-image-generation-skin-microtexture): Fine detail and coherent light help skin look believable.
+- [Surface imperfections](../terminology/gaming.md#term-surface-imperfections): Dust, scratches, fingerprints and worn edges that make a surface look used.
+- [Soft light](../terminology/creative.md#term-soft-light): Light from a large source that wraps around the subject with gentle shadows.
+- [Lens choice](../techniques/creative.md#creative-image-generation-lens-choice): Use focal length and distance to control perspective and background.
+- [Shallow depth of field](../terminology/creative.md#term-depth-of-field): Only a thin layer is sharp, and the rest melts into blur.
+- [Film grain](../terminology/creative.md#term-film-grain): Fine random texture as on photographic film.
+- [Material roughness](../techniques/creative.md#creative-image-generation-material-roughness): Describe how rough or polished each surface is so light behaves believably.
+
+<sub>`look.real-photo` · Unverified</sub>
+
+<a id="look-realistic-graphics"></a>
+
+### Realistic graphics
+
+Game and 3D scenes that look like the real world.
+
+- [Global illumination](../terminology/gaming.md#term-global-illumination): Light bounces from surface to surface, so shadows are filled with soft, coloured light.
+- [Physically based rendering](../terminology/gaming.md#term-physically-based-rendering): Shading that follows how light and materials behave.
+- [Reflections](../terminology/gaming.md#term-reflections): Shiny surfaces show their surroundings, sharper when smooth and blurrier when rough.
+- [Ambient occlusion](../terminology/creative.md#term-ambient-occlusion): Soft darkening where surfaces meet.
+- [Soft shadows](../terminology/gaming.md#term-soft-shadows): Shadows are sharp near the object and blurrier farther away, as with a large light.
+- [Surface imperfections](../terminology/gaming.md#term-surface-imperfections): Dust, scratches, fingerprints and worn edges that make a surface look used.
+- [Tone mapping](../terminology/gaming.md#term-tone-mapping): Squeezes a large range of brightness into what a screen can show.
+- [Anti-aliasing](../terminology/gaming.md#term-anti-aliasing): Smooths stair-shaped edges.
+
+<sub>`look.realistic-graphics` · Unverified</sub>
+
+<a id="look-retro-pixels"></a>
+
+### Retro pixel game
+
+The look of early consoles.
+
+- [Pixel art](../terminology/gaming.md#term-pixel-art): Pictures built from visible pixels on a small fixed grid.
+- [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
+- [Dithering](../terminology/gaming.md#term-dithering): Dots of few colours that look like more colours from a distance.
+- [Analogue video look](../terminology/creative.md#term-analog-video-look): Soft lines, colour bleeding and tracking errors, as on an old tape.
+
+<sub>`look.retro-pixels` · Unverified</sub>
+
+<a id="look-smooth-website"></a>
+
+### Website that feels smooth
+
+Movement that is quick, soft and useful.
+
+- [Easing](../techniques/design.md#design-motion-easing): Change speed during a movement so it feels natural.
+- [Staggered animation](../terminology/design.md#term-staggered-animation): Items appear one shortly after the other.
+- [Hover and press states](../terminology/design.md#term-hover-state): A control answers when someone points at it or presses it.
+- [Page transition](../terminology/design.md#term-page-transition): A short movement joins two pages.
+- [Shared element transition](../techniques/design.md#design-interaction-shared-element-transition): A persistent element visually links two screens.
+- [Spring interaction](../techniques/design.md#design-interaction-spring-interaction): A damped return makes a pressed control feel responsive.
+
+<sub>`look.smooth-website` · Unverified</sub>
+
+<a id="look-speed-feeling"></a>
+
+### Feeling of speed
+
+Movement that feels fast.
+
+- [Dynamic field of view](../techniques/gaming.md#gaming-game-feel-dynamic-field-of-view): Widen the view slightly at high speed and narrow it for focus.
+- [Motion blur](../terminology/gaming.md#term-motion-blur): Fast things leave a soft streak, as in film.
+- [Particle effects](../terminology/gaming.md#term-particle-effects): Many tiny moving pictures that together form smoke, sparks, rain or dust.
+- [Camera lag](../techniques/gaming.md#gaming-game-feel-camera-lag): Let the camera follow a moment behind the character so changes of direction are visible.
+- [Parallax](../techniques/design.md#design-motion-parallax): Layers move at distinct rates to suggest depth.
+
+<sub>`look.speed-feeling` · Unverified</sub>
+
+<a id="look-story-website"></a>
+
+### Website that tells a story
+
+Scrolling unfolds the content.
+
+- [Scrollytelling](../terminology/design.md#term-scroll-storytelling): The story moves on as people scroll.
+- [Full-bleed image](../terminology/design.md#term-full-bleed-image): A picture that runs to all edges of the screen or page.
+- [Parallax](../techniques/design.md#design-motion-parallax): Layers move at distinct rates to suggest depth.
+- [Scroll-driven animation](../techniques/design.md#design-motion-scroll-driven-animation): Link animation progress to scroll position.
+- [Visual hierarchy](../terminology/design.md#term-visual-hierarchy): Using size, contrast and position to show what matters first.
+- [Editorial layout](../terminology/design.md#term-editorial-layout): A page arranged like a good magazine.
+
+<sub>`look.story-website` · Unverified</sub>
+
+<a id="look-warm-cozy"></a>
+
+### Warm and cosy
+
+Homely, warm light.
+
+- [Practical lights](../terminology/creative.md#term-practical-lights): Lamps, candles and screens that are visible in the picture and light it.
+- [Colour temperature](../terminology/creative.md#term-color-temperature): How warm or cold light looks, from orange candle to blue shade.
+- [Soft light](../terminology/creative.md#term-soft-light): Light from a large source that wraps around the subject with gentle shadows.
+- [Shallow depth of field](../terminology/creative.md#term-depth-of-field): Only a thin layer is sharp, and the rest melts into blur.
+- [Tactile texture](../terminology/design.md#term-tactile-texture): Paper, grain or fabric in the picture, so that a design feels touched by hand.
+
+<sub>`look.warm-cozy` · Unverified</sub>
 

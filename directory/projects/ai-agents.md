@@ -121,7 +121,7 @@
 | <a id="project-eagle"></a>[EAGLE](https://github.com/SafeAILab/EAGLE) | Speculative decoding method that speeds up text generation on your own hardware. Needs a matching draft model Little recent activity | Library | other | 2026-02 |
 | <a id="project-exo"></a>[exo](https://github.com/exo-explore/exo) | Runs models across several everyday devices. | Tool | Apache-2.0 | 2026-11 |
 | <a id="project-gpt4all"></a>[gpt4all](https://github.com/nomic-ai/gpt4all) | Desktop app for running models locally on ordinary computers. Little recent activity | Tool | MIT | 2025-05 |
-| <a id="project-jan"></a>[jan](https://github.com/janhq/jan) | Offline desktop chat app for local models. | Tool | other | 2026-11 |
+| <a id="project-jan"></a>[jan](https://github.com/janhq/jan) | Offline desktop chat app for local models. | Tool | other | 2026-12 |
 | <a id="project-koboldcpp"></a>[koboldcpp](https://github.com/LostRuins/koboldcpp) | Single-file local runner for GGUF models with a story-writing interface. | Tool | AGPL-3.0 | 2026-12 |
 | <a id="project-kvpress"></a>[KVPress](https://github.com/NVIDIA/kvpress) | Research toolkit for shrinking the memory that long prompts need. Compression can lower answer quality | Library | Apache-2.0 | 2026-12 |
 | <a id="project-llama-cpp"></a>[llama.cpp](https://github.com/ggml-org/llama.cpp) | C and C++ inference for GGUF models on CPUs, Apple Silicon and GPUs. | Tool | MIT | 2026-12 |
