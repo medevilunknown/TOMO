@@ -4,17 +4,55 @@
 
 [Terminology](README.md) · [All sections](../README.md)
 
-[Animation](#animation) · [Design](#design) · [Engines](#engines) · [Movement](#movement) · [Networking](#networking) · [Rendering](#rendering)
+[Animation](#animation) · [Camera](#camera) · [Cloth](#cloth) · [Combat](#combat) · [Control](#control) · [Deformation](#deformation) · [Design](#design) · [Display](#display) · [Engines](#engines) · [Face](#face) · [Foliage](#foliage) · [Hair](#hair) · [Hands](#hands) · [Legs](#legs) · [Lighting](#lighting) · [Models](#models) · [Movement](#movement) · [Networking](#networking) · [Outlines](#outlines) · [Performance](#performance) · [Physics](#physics) · [Rendering](#rendering) · [Retro](#retro) · [Rigging](#rigging) · [Shadows](#shadows) · [Sky](#sky) · [Surfaces](#surfaces) · [Textures](#textures) · [Water](#water)
 
 <a id="animation"></a>
 
 ## Animation
 
+<a id="term-animation-masking"></a>**Animation masking**: Playing one animation on part of the body while another plays on the rest.
+
 <a id="term-blend-space"></a>**Blend space**: A set of clips mixed by values such as speed and direction. See [Animation blending](../techniques/gaming.md#gaming-game-feel-animation-blending).
+
+<a id="term-look-at-control"></a>**Look-at control**: The eyes, head and upper body turn by themselves to face a chosen point.
 
 <a id="term-motion-matching"></a>**Motion matching**: Choosing the best frame from a large animation database at every moment. See [Animation blending](../techniques/gaming.md#gaming-game-feel-animation-blending).
 
 <a id="term-rigging"></a>**Rigging**: Adding bones and controls to a model so it can be animated. See [Inverse kinematics](../techniques/gaming.md#gaming-game-feel-inverse-kinematics).
+
+<a id="camera"></a>
+
+## Camera
+
+<a id="term-camera-collision"></a>**Camera collision**: Stops a game camera from going through walls by moving it closer to the player.
+
+<a id="term-isometric-view"></a>**Isometric view**: A slanted view from above where things stay the same size, however far away they are.
+
+<a id="term-third-person-camera"></a>**Third-person camera**: A game camera that follows behind the character, so you can see their whole body.
+
+<a id="cloth"></a>
+
+## Cloth
+
+<a id="term-cloth-simulation"></a>**Cloth simulation**: Making capes, flags and clothes move and fold by physics instead of by hand.
+
+<a id="combat"></a>
+
+## Combat
+
+<a id="term-hit-reaction"></a>**Hit reaction**: The short flinch or stumble a character makes when something strikes them.
+
+<a id="control"></a>
+
+## Control
+
+<a id="term-animation-state-machine"></a>**Animation state machine**: A map of a character's moves, such as idle, run and jump, with rules for when one may change to another.
+
+<a id="deformation"></a>
+
+## Deformation
+
+<a id="term-candy-wrapper-effect"></a>**Candy wrapper effect**: A fault where a 3D wrist or arm pinches thin when it twists, like the twisted end of a sweet wrapper.
 
 <a id="design"></a>
 
@@ -32,6 +70,12 @@
 
 <a id="term-roguelike"></a>**Roguelike**: A game built on repeated runs, random content and lasting loss. See [Seeded generation](../techniques/gaming.md#gaming-world-seeded-generation).
 
+<a id="display"></a>
+
+## Display
+
+<a id="term-vertical-sync"></a>**Vertical sync**: Showing new frames only when the screen is ready, which stops the picture from splitting.
+
 <a id="engines"></a>
 
 ## Engines
@@ -41,6 +85,50 @@
 <a id="term-entity-component-system"></a>**Entity component system**: A design that keeps data in small components and behaviour in systems that process them.
 
 <a id="term-fixed-time-step"></a>**Fixed time step**: Running simulation at a constant rate, separate from drawing. See [Client-side prediction](../techniques/gaming.md#gaming-multiplayer-client-side-prediction).
+
+<a id="face"></a>
+
+## Face
+
+<a id="term-blend-shapes"></a>**Blend shapes**: Saved versions of a 3D model's shape that can be mixed smoothly, most often to make a face smile, frown or blink.
+
+<a id="foliage"></a>
+
+## Foliage
+
+<a id="term-foliage-wind-animation"></a>**Foliage wind animation**: Making grass, leaves and branches bend and sway as if wind blows through them, usually by moving points in a shader.
+
+<a id="hair"></a>
+
+## Hair
+
+<a id="term-hair-cards"></a>**Hair cards**: Flat strips with pictures of hair strands, layered to look like a full head of hair.
+
+<a id="hands"></a>
+
+## Hands
+
+<a id="term-grip-pose"></a>**Grip pose**: A hand shape made to fit an object, so the fingers wrap around it and do not float above or cut through it.
+
+<a id="legs"></a>
+
+## Legs
+
+<a id="term-knee-popping"></a>**Knee popping**: A fault where a character's knee snaps suddenly as the leg becomes fully straight or starts to bend.
+
+<a id="lighting"></a>
+
+## Lighting
+
+<a id="term-contact-shadows"></a>**Contact shadows**: Small dark shadows where an object touches the ground, so it does not seem to float.
+
+<a id="term-shadow-acne"></a>**Shadow acne**: Dark stripes or dots on lit surfaces, caused by a surface wrongly casting a shadow on itself.
+
+<a id="models"></a>
+
+## Models
+
+<a id="term-mesh-clipping"></a>**Mesh clipping**: When one 3D object passes through another, such as a sword through a cape or a hand through a wall.
 
 <a id="movement"></a>
 
@@ -56,6 +144,8 @@
 
 <a id="term-telegraph"></a>**Telegraph**: A clear warning before an enemy attacks. See [Anticipation](../techniques/gaming.md#gaming-game-feel-anticipation).
 
+<a id="term-turn-in-place"></a>**Turn in place**: A character takes small steps to face a new way instead of spinning on the spot.
+
 <a id="networking"></a>
 
 ## Networking
@@ -68,11 +158,61 @@
 
 <a id="term-tick-rate"></a>**Tick rate**: How often a game server updates the world each second. See [Client-side prediction](../techniques/gaming.md#gaming-multiplayer-client-side-prediction).
 
+<a id="outlines"></a>
+
+## Outlines
+
+<a id="term-outline-shader"></a>**Outline shader**: A shader that draws a line around 3D objects, for a comic look or to show what is selected.
+
+<a id="performance"></a>
+
+## Performance
+
+<a id="term-shader-compilation-stutter"></a>**Shader compilation stutter**: Short freezes when a game prepares the graphics code for a new effect or material at the moment it first appears.
+
+<a id="physics"></a>
+
+## Physics
+
+<a id="term-ragdoll-physics"></a>**Ragdoll physics**: A body goes limp and falls by physics instead of playing a fixed fall animation.
+
+<a id="term-spring-bones"></a>**Spring bones**: Extra bones that swing and settle by themselves, used for hair, tails, ears and straps.
+
 <a id="rendering"></a>
 
 ## Rendering
 
+<a id="term-anti-aliasing"></a>**Anti-aliasing**: Smooths stair-shaped edges.
+
+<a id="term-atmospheric-perspective"></a>**Atmospheric perspective**: Far things look paler, bluer and less sharp because of the air.
+
+<a id="term-auto-exposure"></a>**Auto exposure**: The picture slowly gets brighter or darker by itself to fit the light, much like our eyes do.
+
+<a id="term-backface-culling"></a>**Backface culling**: Skipping the back side of each surface to save work. It can make thin or flipped surfaces invisible from one side.
+
 <a id="term-baked-lighting"></a>**Baked lighting**: Light calculated ahead of time and stored in textures. See [Frame budget](../techniques/gaming.md#gaming-optimization-frame-budget).
+
+<a id="term-billboarding"></a>**Billboarding**: Using a flat picture that always turns to face the camera, often for far trees, smoke, grass or old game enemies.
+
+<a id="term-bloom"></a>**Bloom**: Very bright parts bleed a soft glow into their surroundings.
+
+<a id="term-cel-shading"></a>**Cel shading**: Light falls in flat steps with hard edges, like a drawn cartoon.
+
+<a id="term-color-banding"></a>**Color banding**: Visible steps or stripes in a sky, shadow or glow that should fade smoothly.
+
+<a id="term-dithering"></a>**Dithering**: Dots of few colours that look like more colours from a distance.
+
+<a id="term-emissive-material"></a>**Emissive material**: A surface that shows its own light, such as a screen, neon tube or lava.
+
+<a id="term-environment-map"></a>**Environment map**: A picture of the whole surroundings that lights a scene and appears in reflections.
+
+<a id="term-global-illumination"></a>**Global illumination**: Light bounces from surface to surface, so shadows are filled with soft, coloured light.
+
+<a id="term-light-leaking"></a>**Light leaking**: A 3D fault where light shows through walls or corners that should block it.
+
+<a id="term-low-poly"></a>**Low poly**: Few, visible flat faces used as a style.
+
+<a id="term-motion-blur"></a>**Motion blur**: Fast things leave a soft streak, as in film.
 
 <a id="term-normal-map"></a>**Normal map**: A texture that fakes small surface detail with light.
 
@@ -80,7 +220,93 @@
 
 <a id="term-overdraw"></a>**Overdraw**: Drawing the same pixel several times in one frame. See [Frame budget](../techniques/gaming.md#gaming-optimization-frame-budget).
 
+<a id="term-particle-effects"></a>**Particle effects**: Many tiny moving pictures that together form smoke, sparks, rain or dust.
+
 <a id="term-physically-based-rendering"></a>**Physically based rendering**: Shading that follows how light and materials behave. See [Material roughness](../techniques/creative.md#creative-image-generation-material-roughness).
 
+<a id="term-pixel-art"></a>**Pixel art**: Pictures built from visible pixels on a small fixed grid.
+
+<a id="term-pop-in"></a>**Pop-in**: Objects or details suddenly appear in view instead of showing up smoothly as you get closer.
+
+<a id="term-ray-tracing"></a>**Ray tracing**: Following paths of light to get exact reflections, shadows and bounced light.
+
+<a id="term-reflections"></a>**Reflections**: Shiny surfaces show their surroundings, sharper when smooth and blurrier when rough.
+
+<a id="term-soft-shadows"></a>**Soft shadows**: Shadows are sharp near the object and blurrier farther away, as with a large light.
+
 <a id="term-stylized-rendering"></a>**Stylized rendering**: Shading that favours a clear art style over realism.
+
+<a id="term-surface-imperfections"></a>**Surface imperfections**: Dust, scratches, fingerprints and worn edges that make a surface look used.
+
+<a id="term-temporal-ghosting"></a>**Temporal ghosting**: Faint smeared copies behind moving things, left by effects that reuse earlier frames.
+
+<a id="term-texel-density"></a>**Texel density**: How much texture detail falls on each piece of surface. It should match between neighbouring things.
+
+<a id="term-tone-mapping"></a>**Tone mapping**: Squeezes a large range of brightness into what a screen can show.
+
+<a id="term-transparency-sorting"></a>**Transparency sorting**: Drawing see-through things from back to front. When the order is wrong, glass, hair or smoke shows in front of the wrong thing.
+
+<a id="term-z-fighting"></a>**Z-fighting**: Flicker where two surfaces sit in almost the same place and the computer cannot tell which is in front.
+
+<a id="retro"></a>
+
+## Retro
+
+<a id="term-affine-texture-mapping"></a>**Affine texture mapping**: Old console texture drawing that ignores depth, so textures bend and swim as the camera moves.
+
+<a id="term-vertex-snapping"></a>**Vertex snapping**: Locking model corners to a coarse grid so shapes shake a little, as on early 3D consoles.
+
+<a id="rigging"></a>
+
+## Rigging
+
+<a id="term-skin-weights"></a>**Skin weights**: Values that set how much each bone pulls on each part of a 3D character's skin.
+
+<a id="shadows"></a>
+
+## Shadows
+
+<a id="term-peter-panning"></a>**Peter panning**: A shadow fault where the shadow is pulled away from its object, so the object seems to float above the ground.
+
+<a id="term-shadow-map-resolution"></a>**Shadow map resolution**: How much detail the stored shadow image has. When it is too low, shadow edges look blocky, jagged or crawling.
+
+<a id="sky"></a>
+
+## Sky
+
+<a id="term-skybox"></a>**Skybox**: A sky picture wrapped around the whole scene so it always looks far away.
+
+<a id="surfaces"></a>
+
+## Surfaces
+
+<a id="term-smooth-shading"></a>**Smooth shading**: Blending light across the faces of a model so it looks round, instead of showing each flat piece.
+
+<a id="textures"></a>
+
+## Textures
+
+<a id="term-anisotropic-filtering"></a>**Anisotropic filtering**: A texture setting that keeps floors and roads sharp when you see them at a low angle.
+
+<a id="term-decal"></a>**Decal**: A picture placed on top of a surface, such as a crack, stain, poster or bullet hole.
+
+<a id="term-mipmapping"></a>**Mipmapping**: Using smaller copies of a texture far away so that distant surfaces do not shimmer or crawl.
+
+<a id="term-nearest-neighbor-filtering"></a>**Nearest-neighbor filtering**: Showing the closest texture pixel without blending, so small images stay crisp and blocky when made bigger.
+
+<a id="term-parallax-occlusion-mapping"></a>**Parallax occlusion mapping**: A shader trick that makes a flat surface look deep, with bumps that hide what is behind them.
+
+<a id="term-texture-streaming"></a>**Texture streaming**: Loading sharp surface images only when they are needed. When it falls behind, things look blurry for a few seconds.
+
+<a id="term-texture-tiling-breakup"></a>**Texture tiling breakup**: Hiding the obvious repeated pattern when one texture covers a large area.
+
+<a id="term-triplanar-mapping"></a>**Triplanar mapping**: Placing a texture from three sides and blending it, so cliffs and odd shapes do not look stretched.
+
+<a id="water"></a>
+
+## Water
+
+<a id="term-gerstner-waves"></a>**Gerstner waves**: A way to move a water surface so waves have sharp tops and wide, smooth dips.
+
+<a id="term-shoreline-foam"></a>**Shoreline foam**: White foam where water meets land or objects, which hides the hard line between them.
 

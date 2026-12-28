@@ -165,6 +165,18 @@ def cmd_explain(a, c):
     return out, text + ("\n\nsee also: " + ", ".join(x["name"] for x in out["related"]) if out["related"] else ""), 0
 
 
+def cmd_translate(a, c):
+    out = c.index.translate(" ".join(a.wish), a.use)
+    if not out:
+        raise Stop("TOMO knows no words for this yet. Say what you see, for example: tomo translate \"shiny wet street at night\"")
+    rows = lambda ws: "\n".join("  %s: %s" % (w["name"], w["means"]) for w in ws)
+    if not out["sure"]:
+        return out, "NOT SURE WHAT YOU MEAN. IS IT ONE OF THESE?\n%s\n\nIf so, ask again with that name. If not, say what you see in other words." % rows(out["maybe"]), 0
+    here, other, flag = ("image and video tools", "a game, app or website", "build") if out["for"] == "picture" else ("a game, app or website", "image and video tools", "picture")
+    text = "THE WORDS FOR IT%s\n%s\n" % (" (%s)" % out["look"]["name"] if out["look"] else "", rows(out["words"])) + ("\nMAYBE ALSO\n%s\n" % rows(out["maybe"]) if out["maybe"] else "")
+    return out, text + "\nPASTE THIS INTO YOUR AI\n\n%s\n\nWritten for %s. For %s, add: --for %s" % (out["prompt"], here, other, flag), 0
+
+
 def cmd_suggest(a, c):
     plan = c.index.plan(" ".join(a.task), per_group=2, **c.hide)
     hits = [h for group in plan.values() for h in group if h["confidence"] == "strong"][:8]
@@ -632,6 +644,9 @@ def parser():
     s.add_argument("--depth", type=int, default=1, choices=(1, 2, 3))
     s = add("explain", cmd_explain, "Name and explain an effect or term")
     s.add_argument("term", nargs="+")
+    s = add("translate", cmd_translate, "Turn everyday words into the professional ones, with a prompt to paste")
+    s.add_argument("wish", nargs="+")
+    s.add_argument("--for", dest="use", choices=("picture", "build"), help="picture: image and video tools. build: a game, app or website")
     s = add("suggest", cmd_suggest, "Suggest resources you may not know about")
     s.add_argument("task", nargs="+")
     s = add("current", cmd_current, "Replace outdated patterns, with official sources")

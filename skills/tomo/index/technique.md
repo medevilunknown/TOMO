@@ -46,7 +46,7 @@ business.operations.standard-procedure | Standard operating procedure | One page
 business.people.structured-interview | Structured job interview | Ask everyone the same questions and score before you talk about them. | hire my first employee, interview questions, how to choose a candidate
 business.strategy.customer-choice | Customer segmentation | Compare groups by need, money, reach and joy, and pick one to start. | who is my target customer, we try to sell to everyone, find a niche
 business.strategy.questions-for-a-contract | Contract review | Find money, duties, ending and risk, then take the open points to a lawyer. | check a contract, freelance agreement, what should I look for before signing
-creative.animation.code-made-animation | Animation made with code | Let an agent write a scene as code, so that a change edits one line instead of generating a new video. | make animation without ai video credits, deterministic video, three.js video
+creative.animation.code-made-animation | Programmatic animation | Let an agent write a scene as code, so that a change edits one line instead of generating a new video. | animation made with code, make animation without ai video credits, deterministic video, three.js video
 creative.animation.limited-animation | Limited animation | Selected parts move while other layers hold. | held poses anime timing smear
 creative.architecture.two-point-perspective | Two-point perspective | A level view keeps vertical edges parallel. | building verticals lean interior render
 creative.audio.audiobook-production | Audiobook production | Record in short sessions with one fixed setup, then check every chapter against the text. | record an audiobook, narrate a long book, read my book aloud, long narration
@@ -58,28 +58,28 @@ creative.audio.room-treatment | Acoustic treatment | Soft, thick material near t
 creative.audio.sound-design-layers | Sound design layers | Build a scene from ambience, specific effects and music, in that order. | video needs sound, sfx for video, add ambience
 creative.audio.voice-processing-chain | Voice processing chain | One saved order of effects that makes every voice recording sound alike. | podcast sounds amateur, same sound every episode, voice over settings
 creative.cinematography.blocking | Blocking | Plan where people stand and move in relation to the camera. | actors positions, scene feels static, where should characters stand
-creative.cinematography.color-grading | Color grading | Correct shots to match first, then add one overall look. | color correction, film look, teal and orange, video colors look different
+creative.cinematography.color-grading | Color grading | Correct shots to match first, then add one overall look. | film look, video colors look different
 creative.cinematography.dolly-zoom | Dolly zoom | Camera travel and opposing focal length changes preserve subject size while perspective shifts. | background moves while the subject stays the same size, zolly, vertigo shot, jaws shot
 creative.cinematography.rack-focus | Rack focus | Focus moves between subjects within one shot. | blur shift foreground background focus change
 creative.cinematography.screen-direction | Screen direction | Keep movement and eye lines on a consistent side of the frame. | 180 degree rule, people look the wrong way, confusing cuts, crossing the line
-creative.cinematography.shot-reverse-shot | Shot reverse shot | Cut between two people in matching frames during a conversation. | film a conversation, dialogue scene, over the shoulder
+creative.cinematography.shot-reverse-shot | Shot reverse shot | Cut between two people in matching frames during a conversation. | film a conversation, dialogue scene
 creative.cinematography.storyboarding | Storyboarding | Draw or generate one frame per shot before producing anything. | shot list, plan a video, storyboard for ad, create a cinematic product commercial
-creative.cinematography.tracking-shot | Tracking shot | Move the camera with the subject. | follow character, camera follows person, gimbal shot
+creative.cinematography.tracking-shot | Tracking shot | Move the camera with the subject. | follow character, camera follows person
 creative.fashion.garment-continuity | Garment continuity | Seams and construction landmarks stay stable across views. | clothes outfit consistent folds
 creative.illustration.gouache | Gouache | Opaque paint forms broad shapes with visible dry edges. | matte paint storybook handmade cozy art style
-creative.illustration.manga-panel-flow | Manga panel flow | Guide the eye through panels with size, gaps and direction of movement. | manga layout, comic panels, storyboard manga
-creative.illustration.watercolor | Watercolor | Describe how water, pigment and paper behave instead of only naming the style. | watercolour, paint wash style, soft painted look
-creative.image-generation.character-consistency | Character consistency | Keep the same person or character across many images. | keep same character, same face every image, consistent character, reference based generation
+creative.illustration.manga-panel-flow | Manga panel flow | Guide the eye through panels with size, gaps and direction of movement. | manga layout, comic panels
+creative.illustration.watercolor | Watercolor | Painting with pigment thinned in water, so that see-through washes, soft bleeding and white paper show. | watercolour, paint wash style, soft painted look
+creative.image-generation.character-consistency | Character consistency | Keep the same person or character across many images. | keep same character, same face every image, consistent character
 creative.image-generation.composition-control | Composition control | Decide subject size, position and empty space before style. | image is messy, where to put subject, space for text, rule of thirds
 creative.image-generation.lens-choice | Lens choice | Use focal length and distance to control perspective and background. | which lens, portrait looks distorted, focal length, blurry background
 creative.image-generation.material-roughness | Material roughness | Describe how rough or polished each surface is so light behaves believably. | everything looks like plastic, surfaces look fake, make this product image look realistic, realistic materials
-creative.image-generation.motivated-lighting | Motivated lighting | Give every light a visible or believable source. | lighting looks fake, natural light, where should light come from, ai photo looks fake
+creative.image-generation.motivated-lighting | Motivated lighting | Give every light a visible or believable source. | lighting looks fake, where should light come from, ai photo looks fake
 creative.image-generation.pose-and-structure-control | Pose and structure control | Guide an image with a pose, edge or depth map instead of words. | control pose in ai image, sketch to image, depth map guide, exact layout
 creative.image-generation.skin-microtexture | Skin microtexture | Fine detail and coherent light help skin look believable. | my ai image looks plastic, waxy skin, airbrushed portrait, realistic skin
 creative.photography.phone-photo-series | Smartphone photo series | One place, one light and a short list make many pictures that belong together. | good photos with my phone, no stock photos, photos for a small business
 creative.product.food-photography | Food photography | Show freshness with side or back light, texture and one clear hero. | make food look good, restaurant menu photo, recipe photo
 creative.product.product-hero-shot | Product hero shot | Lighting isolates product shape and label. | ad bottle premium glossy product
-creative.product.realistic-product-image | Realistic product image | Combine real scale, material, contact shadow and one light plan. | make this product image look realistic, product looks fake, product photo for shop, product mockup
+creative.product.realistic-product-image | Realistic product image | Combine real scale, material, contact shadow and one light plan. | make this product image look realistic, product looks fake, product photo for shop
 creative.short-form-video.caption-timing | Caption timing | Show short captions with the speech and keep them on screen long enough to read. | subtitles for reels, captions not synced, auto captions
 creative.short-form-video.hook-and-payoff | Hook and payoff | The opening sets a promise the ending delivers. | youtube creator intro retention
 creative.short-form-video.kinetic-typography | Kinetic typography | Text motion controls emphasis and reading rhythm. | words pop captions beat lyrics text
@@ -89,7 +89,7 @@ creative.short-form-video.visual-pacing | Visual pacing | Change something meani
 creative.vfx.volumetric-lighting | Volumetric lighting | Light scattering makes beams visible in a medium. | god rays fog sun light forest
 creative.video-generation.believable-physics | Believable physics | Describe weight, contact and consequence instead of only the action. | ai video looks weird, objects float, unnatural motion, natural motion
 creative.video-generation.camera-movement-language | Camera movement language | Name one camera move, its speed and its reason. | cinematic camera movement, camera moves, pan tilt dolly orbit, how to describe camera
-creative.video-generation.image-to-video | Image to video | Approve a still image first, then animate it with one described movement. | animate a photo, make picture move, video from image
+creative.video-generation.image-to-video | Image to video | Making a video clip from a still image, which is used as the first frame or visual reference, usually with a text description of the movement. | animate a photo, make picture move, video from image
 creative.video-generation.temporal-consistency | Temporal consistency | Objects retain identity, shape and position over time. | face changes between frames, video flickers, objects disappear in ai video, video fake flicker morph face changes identity drift
 creative.writing.midpoint-turn | Midpoint reversal | Something in the middle changes what the story is about, so the second half is not more of the same. | saggy middle, second act problem, readers stop halfway
 creative.writing.picture-book-plan | Picture book storyboard | Plan words and pictures together, one spread at a time, before drawing. | write a children's book, kids story with pictures, story for my child
@@ -114,7 +114,7 @@ data-research.statistics.coding-open-answers | Thematic coding | Read a sample, 
 data-research.statistics.survey-design | Survey design | Ask about real behaviour, one thing at a time, and try it on five people. | make a survey, questionnaire questions, survey results are useless
 data-research.visualization.chart-choice | Chart choice | Choose the chart from the question, not from the look. | which chart to use, data visualization, graph for report
 design.accessibility.contrast | Text contrast | Make text stand out enough from its background. | text hard to read, wcag contrast, accessible colors
-design.accessibility.keyboard-and-focus | Keyboard and focus | Let people reach and use everything without a mouse. | tab key does not work, focus ring, screen reader, accessible website
+design.accessibility.keyboard-and-focus | Keyboard and focus | Let people reach and use everything without a mouse. | tab key does not work, focus ring, accessible website
 design.graphic.brand-basics | Brand kit | One page with logo use, colours, type, picture style and words. | brand identity for small business, make everything look consistent, brand guidelines
 design.graphic.icon-family | Icon system | Shared rules for grid, line, corner and detail make separate icons look related. | make a set of icons, pictograms that match, icons look inconsistent
 design.graphic.optical-alignment | Optical alignment | Visual mass may require an offset from geometric center. | logo centered looks off graphic
@@ -139,9 +139,9 @@ design.research.card-sorting | Card sorting | Let people group and name the cont
 design.research.five-person-usability-test | Usability testing | Watch five people try real tasks and stay silent. | do people understand my app, test my website with users, users get lost
 design.states.empty-states | Empty states | Use an empty screen to explain what belongs there and offer the first step. | blank screen, no data screen, first use screen
 design.states.loading-states | Loading states | Show progress in a way that fits how long the wait is. | skeleton screen, spinner, app feels slow, loading screen
-design.systems.color-roles | Color roles | Name colours by job, such as surface, text, action and danger. | color palette for app, dark mode colors, design tokens, which colors
+design.systems.color-roles | Color roles | Name colours by job, such as surface, text, action and danger. | color palette for app, dark mode colors, semantic color tokens, which colors
 design.systems.distinctive-visual-direction | Distinctive visual direction | Choose a point of view before choosing components. | my ui looks generic, looks ai generated, website looks like template, make ui unique
-design.systems.spacing-scale | Spacing scale | Use a small set of distances to show what belongs together. | spacing looks off, padding margin, layout feels crowded, white space
+design.systems.spacing-scale | Spacing scale | Use a small set of distances to show what belongs together. | spacing looks off, padding margin, layout feels crowded
 design.systems.type-scale | Type scale | Limit text to a few related sizes with clear jobs. | font sizes, typography looks bad, which font size, text hierarchy
 development.architecture.adding-payments | Adding billing to an app | Keep payments in one part, let the provider hold card data and never trust what the browser says about a payment. | add billing, add subscriptions to my app, payment integration, stripe webhook
 development.architecture.module-boundaries | Module boundaries | Each part has one job and a small public door, and dependencies point one way. | circular imports, circular dependencies, import cycle, app boundaries
@@ -208,14 +208,14 @@ gaming.game-feel.anticipation | Anticipation | A readable pose predicts the swin
 gaming.game-feel.camera-framing | Camera framing | Place the camera so the player sees what matters next, not only the character. | camera shows wrong thing, cannot see enemies, look ahead camera, camera feels bad
 gaming.game-feel.camera-lag | Camera lag | Let the camera follow a moment behind the character so changes of direction are visible. | camera follow feels rigid, smooth camera follow, camera smoothing
 gaming.game-feel.combat-game-feel | Combat game feel | Compare the same 10-damage strike with feedback layers switched on individually. | my game feels stiff, attack animation lacks impact, character attacks feel like they have no weight, make combat feel powerful
-gaming.game-feel.controller-feedback | Controller feedback | Use short vibration patterns that match what happens on screen. | rumble, haptics, vibration, phone vibration in game
+gaming.game-feel.controller-feedback | Haptic feedback | Use short vibration patterns that match what happens on screen. | controller feedback, rumble, haptics, vibration
 gaming.game-feel.coyote-time | Coyote time | A short grace period allows a jump after leaving a ledge. | jump does not register at edge, missed jump on ledge, game feels unfair, jump ledge missed late platformer
 gaming.game-feel.dynamic-field-of-view | Dynamic field of view | Widen the view slightly at high speed and narrow it for focus. | sprint does not feel fast, sense of speed, fov kick, racing game feels slow
 gaming.game-feel.environmental-feedback | Environmental feedback | Make the world react to the player with dust, bending grass, marks and moving props. | world feels dead, environment does not react, footprints, grass bending
 gaming.game-feel.finishing-slow-motion | Finishing slow motion | A time stretch emphasizes the final strike. | slow motion kill, final blow effect, last hit finisher slo mo
 gaming.game-feel.foot-planting | Foot planting | Feet stay anchored during the contact phase. | character feet are sliding, foot sliding, ice skating walk, moonwalking animation
 gaming.game-feel.hit-stop | Hit stop | A brief pause emphasizes contact. | attacks feel weak, impact freeze, attack freeze, hitstop
-gaming.game-feel.hud-damage-trail | HUD damage trail | A second fill trails the current health value. | damage numbers, damage indicators, health bar feedback, player does not notice damage
+gaming.game-feel.hud-damage-trail | HUD damage trail | A second fill trails the current health value. | health bar feedback, player does not notice damage, health bar delayed loss overlay
 gaming.game-feel.impact-particles | Impact particles | A burst locates contact. | hit sparks, no visual effect on hit, sparks dust debris
 gaming.game-feel.input-buffering | Input buffering | Remember a button press for a few frames and use it as soon as the action becomes possible. | controls feel unresponsive, button press ignored, inputs get dropped, combo does not come out
 gaming.game-feel.inverse-kinematics | Inverse kinematics | Work out joint angles from where a hand or foot should end up. | IK, hand does not touch the object, feet float on stairs, feet go through floor
@@ -239,7 +239,7 @@ gaming.optimization.level-of-detail | Level of detail | Distant objects can use 
 gaming.optimization.object-pooling | Object pooling | Reuse bullets, particles and enemies instead of creating and destroying them. | game stutters when shooting, garbage collection spikes, spawning causes lag
 gaming.physics.fast-object-collision | Collision tunneling | A fast object can be before a thin wall in one step and behind it in the next. This is called tunneling. | falls through the floor, bullet goes through wall, player goes through ground when fast, collision only fails on slow computer
 gaming.physics.fixed-timestep | Fixed timestep | Physics advances in equal steps, however fast the pictures are drawn. | game runs different on slow pc, jump height changes with fps, physics depends on frame rate
-gaming.physics.moving-platforms | Moving platforms | The platform moves in the physics step, and the character takes over its movement. | slides on moving platform, falls through moving platform, platform velocity inheritance, floor snapping
+gaming.physics.moving-platforms | Moving platforms | The platform moves in the physics step, and the character takes over its movement. | slides on moving platform, falls through moving platform, platform velocity inheritance, stick to platform
 gaming.world.greyboxing | Greyboxing | Build a level from plain blocks to test size, flow and sight lines before art. | blockout, level feels empty, level layout, how to design a level
 gaming.world.history-simulation | History simulation | Run simple peoples through centuries, then show the traces that remain. | world with a past, worlds like dwarf fortress, agent-based civilization simulation, procedural history
 gaming.world.rivers-and-erosion | Rivers and erosion | Water shapes the land, so let it flow before you place anything. | generated map looks like noise, realistic terrain generation, hydraulic erosion, river flow accumulation

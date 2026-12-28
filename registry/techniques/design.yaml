@@ -18,6 +18,18 @@
   checks:
     - An automated check passes.
     - Text is readable on a phone outdoors.
+  say:
+    picture: "A simple app screen with dark, almost black text on a white background, where every word and button label is easy to read."
+    build: "Set text and background colors to a contrast ratio of at least 4.5 to 1, or 3 to 1 for large text. Check every state, including hover, disabled and dark mode."
+  heard:
+    - "pale grey words on white that I can hardly read"
+    - "my dad cannot read the button label because the colours are too similar"
+    - "make the writing darker so it pops off the page"
+    - "I have to squint at the menu words when I am in sunlight"
+    - "yellow writing on a white page, like a faded shop receipt"
+    - "words should be readable even for people with weak eyesight"
+    - "text background mein ghul gaya hai, padha hi nahi ja raha"
+    - "halke grey akshar white page par dikhte nahi, thoda dark karo"
   relations:
     works_with:
       - project.axe-core
@@ -40,7 +52,6 @@
   aliases:
     - tab key does not work
     - focus ring
-    - screen reader
     - accessible website
   problem: Some controls cannot be reached, or focus disappears.
   use_when:
@@ -53,6 +64,18 @@
   checks:
     - The main task can be completed using only the keyboard.
     - Focus is always visible.
+  say:
+    build: "Make every button, link and field reachable with the Tab key in reading order. Show a clear outline on the selected item, and let Enter, Space and Escape work as expected."
+  heard:
+    - "use the whole website with only the Tab and Enter keys"
+    - "I press Tab and cannot see which button I am on"
+    - "my mouse broke and I cannot reach the menu on this site"
+    - "an outline around the button that shows where I am when tabbing"
+    - "pressing Tab jumps around the form in a crazy order"
+    - "I got stuck inside the popup and Escape does not close it"
+    - "like moving through a TV menu with a remote, one highlighted item at a time"
+    - "bina mouse ke poori website chalni chahiye, sirf Tab aur Enter se"
+    - "Tab dabane par pata nahi chalta kaunsa button select hua hai"
   relations:
     works_with:
       - project.radix-primitives
@@ -84,6 +107,16 @@
     - Review monochrome at 16, 32 and 128 px.
   sources:
     - url: https://inkscape.org/
+  say:
+    build: "Align by eye where shapes such as triangles and round letters look off."
+  heard:
+    - "the play triangle looks off centre even though the numbers say it's centred"
+    - "nudge the icon a little until it looks right to the eye"
+    - "measured the middle exactly but the logo still seems to lean left"
+    - "arrow inside the round button feels too far to one side"
+    - "like hanging a picture by eye instead of with a ruler"
+    - "icon beech mein hai phir bhi tedha lagta hai, thoda khiskao"
+    - "ruler se center sahi hai par aankhon ko logo galat lagta hai"
   verification_status: unverified
 
 - id: design.interaction.microinteractions
@@ -110,6 +143,19 @@
   checks:
     - People know the action worked without reading.
     - It works with a keyboard.
+  say:
+    picture: "Small, precise reactions to each touch."
+    build: "Answer each important action with one small, quick reaction."
+  heard:
+    - "the heart pops and turns red when I tap like"
+    - "button gives a tiny bounce so I know my tap worked"
+    - "I pressed save and nothing reacted, so I pressed it again"
+    - "little tick appears beside the password box when it is good enough"
+    - "the switch slides and changes colour with a small click feeling"
+    - "field shakes a bit when you type the wrong PIN"
+    - "like a real light switch that clicks under your finger"
+    - "button dabane par chhota sa reaction aaye, pata chale ki tap hua"
+    - "copy dabao toh icon turant tick ban jaye, bas itna sa"
   relations:
     works_with:
       - project.motion
@@ -144,6 +190,19 @@
     - Test interrupted navigation and reduced motion.
   sources:
     - url: https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API
+  say:
+    picture: "A picture grows from the list into the full page."
+    build: "Let the tapped picture grow into the next page, so that people keep their place."
+  heard:
+    - "tap a photo and that same photo grows into the next page"
+    - "the album cover flies from the list up to the player screen"
+    - "like the iPhone app icon opening up into the whole app"
+    - "the product picture should travel with me to its details page"
+    - "new page just pops up and I lose the card I tapped"
+    - "small thumbnail slides and becomes the big picture at the top"
+    - "when I go back, the picture should shrink into its old spot"
+    - "list wali photo hi badi hokar agle page par pahunch jaye"
+    - "card par click karo toh wahi card khulkar poora page ban jaye"
   verification_status: unverified
 
 - id: design.interaction.spring-interaction
@@ -171,6 +230,19 @@
     return. Preserve focus and touch target. Offer reduced motion.
   checks:
     - Rapidly tap and navigate by keyboard. Verify no layout shift.
+  say:
+    picture: "Soft springy movement with one tiny overshoot."
+    build: "Use a spring with strong damping for things people drag or press, with one tiny overshoot at most."
+  heard:
+    - "button squishes when I press it and bounces back"
+    - "button feels dead when tapped, I want a little bounce"
+    - "like pressing a jelly cube and it wobbles back into shape"
+    - "the switch goes slightly too far, then settles into place"
+    - "icons that pop back like rubber when I let go"
+    - "when I release the button it should jump back softly, not snap"
+    - "feels like pushing a mattress with my finger, but on a button"
+    - "button dabao toh thoda dabke wapas uchhalna chahiye"
+    - "tap karne pe rubber jaisa bounce aaye, abhi button patthar lagta hai"
   relations:
     implements: []
     works_with:
@@ -203,6 +275,19 @@
   checks:
     - A new person answers the main question within ten seconds.
     - Every chart has a unit and a time range.
+  say:
+    picture: "A clean dashboard screen with one large key number at the top, two simple charts below it, and a small detailed table at the bottom."
+    build: "Put the number or alert that needs a decision at the top in the largest text. Place the charts that explain it below, and put detailed tables last or behind a click."
+  heard:
+    - "too many charts and I can't tell which number matters first"
+    - "put the one big number on top and the small tables below"
+    - "my admin screen shouts everything at once, every box is the same size"
+    - "like a car's panel where you see speed first, not every engine reading"
+    - "the boss should open the sales screen and know what to do in five seconds"
+    - "main answer first, then the graphs that prove it, then the full list"
+    - "the important alert is buried under rows of stats and tiny graphs"
+    - "report screen pe sabse zaroori number upar aur bada dikhna chahiye"
+    - "itne saare graph hain, samajh nahi aata pehle kya dekhun"
   relations:
     works_with:
       - project.echarts
@@ -232,6 +317,19 @@
   checks:
     - Nothing scrolls sideways at 320 px.
     - Touch targets are at least 44 px where space allows.
+  say:
+    picture: "The same web page shown wide with three columns, medium with two columns and narrow with one column, with no cut or squeezed text."
+    build: "Start with one column and slowly widen the page. Add a layout change only where the content looks too stretched or too tight, and do not use device names for these points."
+  heard:
+    - "page should rearrange itself when the words no longer fit side by side"
+    - "website looks fine on my laptop but is squeezed on my phone"
+    - "I have to scroll sideways to read the page on a small screen"
+    - "columns should drop under each other once they get too narrow"
+    - "works on iPhone size and desktop but breaks at widths in between"
+    - "like water taking the shape of whatever glass you pour it in"
+    - "text gets crushed into a thin strip when I shrink the browser window"
+    - "phone pe website ke columns dab jaate hain, apne aap neeche aane chahiye"
+    - "browser chhota karo toh page khud ko screen ke hisaab se set kare"
   relations:
     works_with:
       - project.tailwindcss
@@ -264,6 +362,19 @@
   checks:
     - Nothing delays the next action.
     - Reduced motion is respected.
+  say:
+    picture: "Movement starts quickly and settles softly."
+    build: "Use an ease-out curve for things that enter and an ease-in curve for things that leave, mostly 150 to 300 ms."
+  heard:
+    - "the panel slides at one constant speed and feels like a robot"
+    - "start slow, go faster, then settle gently into place"
+    - "like a car braking softly at a light instead of stopping dead"
+    - "menu stops with a jerk, I want it to glide to rest"
+    - "the way a drawer with soft-close slows down just before shutting"
+    - "box moves from left to right too mechanically, make it feel natural"
+    - "popup should shoot in quickly and then slow down as it lands"
+    - "card ek hi speed se sarakta hai, end mein aaram se ruke"
+    - "button ki movement machine jaisi hai, shuru aur end smooth chahiye"
   relations:
     works_with:
       - project.gsap
@@ -295,6 +406,19 @@
     for reduced motion. Add a timeline library only for coordinated scenes.
   checks:
     - Profile low-end scrolling and check keyboard access.
+  say:
+    picture: "Layers at different depths move at different speeds."
+    build: "Move the background slower than the front by a small amount, and stop it for reduced motion."
+  heard:
+    - "far mountains move slowly while near trees rush past"
+    - "background scrolls slower than the text in front of it"
+    - "like looking out of a train window, near poles fly by, hills barely move"
+    - "old side scrolling game where the clouds drift slower than the ground"
+    - "my game background is stuck to the ground and everything looks flat"
+    - "website where pictures slide at different speeds when I scroll down"
+    - "make a flat drawing feel deep by sliding its pieces at different speeds"
+    - "scroll karne par peeche ki photo dheere chale aur aage ka text tez"
+    - "train ki khidki jaisa effect, paas ke ped tez aur door ke pahad slow"
   relations:
     works_with:
       - project.gsap
@@ -328,6 +452,18 @@
   checks:
     - All content is readable without scripts.
     - Scrolling stays smooth on a mid-range phone.
+  say:
+    build: "Tie a few key movements to scrolling, with transform and opacity only."
+  heard:
+    - "things move as I roll the mouse wheel and stop when I stop"
+    - "like Apple product pages where the phone turns as you go down"
+    - "when I go back up the page, the movement plays backwards"
+    - "the page plays like a film while my finger drags it down"
+    - "a bar at the top that fills as I move down the article"
+    - "I want the drawing to build itself bit by bit as people move down"
+    - "the effect plays on its own timer instead of following my finger"
+    - "page neeche karo to product ghoome, ruk jao to wahi ruk jaye"
+    - "mouse wheel ke saath picture khule, upar jao to wapas band ho"
   relations:
     works_with:
       - project.gsap
@@ -364,6 +500,19 @@
     - Test keyboard only, duplicate names and empty results.
   sources:
     - url: https://www.radix-ui.com/
+  say:
+    picture: "An app screen slightly darkened, with a search box in the upper middle and a short list of actions below it, the first one highlighted."
+    build: "Open a search box over the page with Ctrl+K or Cmd+K. Filter the list of actions while the person types, move with the arrow keys, run with Enter and close with Escape."
+  heard:
+    - "press a shortcut and a box opens where you type what to do"
+    - "like Spotlight on a Mac, but inside my own app"
+    - "I hate digging through menus, let me type the action and hit enter"
+    - "the pop-up search bar that runs things instead of only finding pages"
+    - "Ctrl K opens a box listing everything the app can do"
+    - "type 'new invoice' anywhere and the app starts one without the mouse"
+    - "keyboard se box khule, kaam ka naam likho aur ho jaye"
+    - "menu mein dhoondhna na pade, bas type karke enter dabau"
+    - "power users want one typing box to jump anywhere and do anything"
   verification_status: unverified
 
 - id: design.states.empty-states
@@ -385,6 +534,19 @@
     - Treat no results, no data yet and an error differently.
   checks:
     - A new user can act without help.
+  say:
+    picture: "An app screen with no items yet, showing a small simple drawing, one short line that says what will appear here, and one clear button."
+    build: "When a list has no items, show one sentence about what belongs there and one button for the first step. Use a different message when a search finds nothing."
+  heard:
+    - "new users open the app and see just a blank white page"
+    - "when there are no messages yet, tell people what will show here"
+    - "put a friendly drawing and a button where the list has nothing"
+    - "looks broken but really I just haven't added anything yet"
+    - "like walking into a shop with bare shelves and no sign"
+    - "no search results found, so suggest what to try next"
+    - "the first time you open it, show how to add your first item"
+    - "app khola toh kuch nahi dikha, samajh nahi aaya kya karna hai"
+    - "jab list khaali ho toh wahan pehla step batane wala button do"
   relations:
     related_to:
       - development.quality.first-session-checklist
@@ -413,6 +575,19 @@
   checks:
     - The layout does not jump when content arrives.
     - Slow networks still show a clear state.
+  say:
+    picture: "An app screen while it loads, with light grey shapes in the places where the picture, title and text lines will soon appear."
+    build: "Show nothing extra for very short waits, grey placeholder shapes for waits of a few seconds, and a progress bar with a cancel button for long ones. Keep the layout from jumping."
+  heard:
+    - "grey placeholder boxes shimmer until the real posts come in"
+    - "the screen stays blank and I think the app has died"
+    - "spinning circle while it fetches my orders"
+    - "show a bar with percent done when the upload takes minutes"
+    - "tell people to hang on while the data is still coming"
+    - "like the hourglass on old Windows computers while you waited"
+    - "spinner flashes for a split second even when the page is instant"
+    - "data aane tak khali safed screen dikhti hai, kuch ghoomta hua dikhao"
+    - "file upload mein kitna time bacha hai wo bar mein dikhna chahiye"
   relations:
     works_with:
       - project.tanstack-query
@@ -430,7 +605,7 @@
   aliases:
     - color palette for app
     - dark mode colors
-    - design tokens
+    - "semantic color tokens"
     - which colors
   problem: Colours clash, or dark mode breaks.
   use_when:
@@ -443,6 +618,18 @@
   checks:
     - Body text reaches a contrast of 4.5 to 1.
     - No state relies on colour alone.
+  say:
+    build: "Name colours by their job and use the accent only for the main action."
+  heard:
+    - "call it delete-button red, not red number 5"
+    - "every screen uses a different blue for the same kind of button"
+    - "I want to change the background shade once and have it change everywhere"
+    - "dark mode broke because the text shade was typed in by hand"
+    - "name each colour after what it does, not how it looks"
+    - "nobody on the team knows which grey is for writing and which for boxes"
+    - "like labelled paint tins: one for warnings, one for backgrounds, one for links"
+    - "colour ka naam uske kaam se rakho, jaise error wala, background wala"
+    - "kaunsa grey text ke liye hai aur kaunsa card ke liye, samajh nahi aata"
   relations:
     works_with:
       - project.oklch-picker
@@ -477,6 +664,18 @@
   checks:
     - Hide the logo. Can people still tell the product?
     - Contrast and usability did not get worse.
+  say:
+    build: "Write down one clear idea for the look, taken from the subject itself, before you choose components."
+  heard:
+    - "my website looks like every other startup site with purple gradients"
+    - "cover the logo and nobody could tell whose app this is"
+    - "it looks like a ready-made template, I want our own personality"
+    - "decide the overall mood first, then draw the buttons and cards"
+    - "I want people to recognise our app from one screenshot"
+    - "like a shop with its own character, not a mall chain store"
+    - "the page is neat but has no opinion, just boxes and icons"
+    - "sab AI wali websites ek jaisi dikhti hain, meri alag honi chahiye"
+    - "pehle site ka apna andaaz tay karo, buttons baad mein banana"
   relations:
     works_with:
       - project.shadcn-ui
@@ -497,7 +696,6 @@
     - spacing looks off
     - padding margin
     - layout feels crowded
-    - white space
   problem: The layout feels crowded or uneven.
   use_when:
     - The layout feels crowded or uneven
@@ -507,6 +705,18 @@
     - Give the outside more space than the inside.
   checks:
     - Groups are clear without borders.
+  say:
+    build: "Use one spacing scale, such as 4, 8, 16, 32 and 64, and nothing between."
+  heard:
+    - "gaps between boxes are all different, make them follow one pattern"
+    - "every page has random empty space between things"
+    - "title sits too far from its own text and too near the next section"
+    - "pick a few fixed gap sizes and use only those everywhere"
+    - "like measuring cups, but for the empty space on a page"
+    - "I can't tell which label goes with which box, the gaps are equal"
+    - "small gap inside a group, bigger gap between groups, same on all screens"
+    - "har jagah gap alag hai, kahin 10 kahin 17, ek rule chahiye"
+    - "cards ke beech ki jagah sab pages pe same honi chahiye"
   relations:
     related_to:
       - design.systems.type-scale
@@ -535,6 +745,18 @@
   checks:
     - Headings are clear when the page is blurred.
     - Text still works at 200 percent zoom.
+  say:
+    build: "Limit text to four or five sizes with a clear step between them."
+  heard:
+    - "my headings and normal text are all random sizes, it looks messy"
+    - "pick four or five letter sizes and use only those everywhere"
+    - "titles, subtitles and small notes should step down in size evenly"
+    - "every page has a different heading size, 23 here and 27 there"
+    - "like a set of measuring spoons, but for the size of words"
+    - "the title is barely bigger than the paragraph so nothing stands out"
+    - "a fixed list saying how big titles, body text and captions should be"
+    - "heading aur paragraph ke size fix karo, har page pe alag hai"
+    - "text ke sirf 4-5 size rakho, har size ka apna kaam ho"
   relations:
     related_to:
       - design.systems.spacing-scale
@@ -560,6 +782,19 @@
   checks:
     - Shown together in one colour, no icon stands out by weight.
     - Each one still reads at the smallest size or longest distance.
+  say:
+    picture: "A set of twelve simple line icons on a white background, all the same size, with the same line thickness, rounded corners and amount of detail."
+    build: "Draw all icons on a 24 by 24 grid with 2 pixel lines, the same corner radius and the same empty edge. Show them side by side and fix any that look heavier or lighter."
+  heard:
+    - "all the little app symbols should look drawn by the same hand"
+    - "one symbol has thick lines and the next has thin ones, looks messy"
+    - "my menu pictures look collected from five different websites"
+    - "like airport signs, where every small picture clearly belongs to one set"
+    - "the cart, bell and heart symbols need the same corners and line thickness"
+    - "a matching set of small button pictures for my whole app"
+    - "app ke saare chhote symbols ek hi set ke lagne chahiye"
+    - "ghar wala symbol gol hai, phone wala nukila, sab match karo"
+    - "the bin symbol looks bigger and more detailed than the others beside it"
   verification_status: unverified
 
 - id: design.graphic.symbol-comprehension-test
@@ -621,6 +856,19 @@
     - Add one good and one bad example for pictures and wording.
   checks:
     - Another person makes a flyer from the page alone, and it fits.
+  say:
+    picture: "One tidy page showing a logo, a row of five color squares, two sample fonts and three example photos in the same style."
+    build: "Make one style page with the logo, colors, fonts and picture examples. Store the colors and fonts as shared variables and use only those in every screen."
+  heard:
+    - "one sheet that says which logo, colours and fonts our company uses"
+    - "every poster we make looks like it came from a different company"
+    - "a page I can send the printer so they use our correct colours"
+    - "rules for where the logo goes and how small it can get"
+    - "our Instagram, website and visiting card don't look like the same shop"
+    - "a cheat sheet of our look so new designers don't guess"
+    - "write down our colours, letter style, photo style and way of talking"
+    - "company ka logo, colour aur font sab ek page pe chahiye"
+    - "har designer alag colour use karta hai, ek fixed rule sheet bana do"
   verification_status: unverified
 
 - id: design.presentation.slide-story
@@ -706,6 +954,19 @@
   checks:
     - Finish it on a phone with one hand and with the keyboard only.
     - Count where people stop, before and after.
+  say:
+    picture: "A simple one-column form with a label above each field, one field outlined in red with a short error message under it, and one clear button."
+    build: "Ask only for what is needed, in one column with a label above each field. Show each error next to its field, say how to fix it, and keep everything the person typed."
+  heard:
+    - "I pressed submit and everything I typed got wiped out"
+    - "it says something is wrong but not which box is wrong"
+    - "the sign up page asks too many questions, people give up"
+    - "show the mistake right beside the box where I typed it"
+    - "feels like filling government office paperwork on a website"
+    - "why does it need my fax number just to order a pizza"
+    - "make the checkout details quick and easy to fill in"
+    - "itne saare box bharne padte hain, sirf zaroori cheezein poocho"
+    - "ek galti hui aur poora bhara hua data gayab ho gaya"
   verification_status: unverified
 
 - id: design.interaction.autosave-or-save-button
@@ -755,6 +1016,19 @@
   checks:
     - Five people find three given settings without help.
     - Each label can be understood without its help text.
+  say:
+    picture: "A clean settings screen with a search box at the top, common settings first, and clear groups with short headings and simple switches."
+    build: "Group settings by what the user wants to do and put the most used ones first. Add a search box that finds settings by name and by common words."
+  heard:
+    - "too many switches on one page, I can't find the notification one"
+    - "put the options people change most at the top"
+    - "a search box to find the option I want to turn off"
+    - "options are dumped in one long list with no headings"
+    - "like the iPhone page where you change wifi, sound and privacy"
+    - "I just want to change my password and it's buried five menus deep"
+    - "sort all the app's on and off options into sensible sections"
+    - "app ke saare on off options ek jagah, dhang se group karke"
+    - "dark mode ka switch dhoondhne mein hi das minute lag gaye"
   verification_status: unverified
 
 - id: design.prototyping.low-fidelity-wireframes
@@ -779,6 +1053,19 @@
   checks:
     - Someone finishes the main task on the sketch without your help.
     - Every arrow ends on a drawn screen.
+  say:
+    picture: "Simple app screens drawn with grey boxes and thin lines on white, with real button words and headings, and no colors or photos."
+    build: "Build the screens with plain grey boxes, one simple font and real text. Link the buttons so the whole flow can be clicked through, and leave out colors, photos and effects."
+  heard:
+    - "rough grey boxes showing where the buttons and text will go"
+    - "sketch the app screens plainly first, no colours or pictures yet"
+    - "everyone argues about the shade of blue before the steps even work"
+    - "like a house floor plan, but for my website pages"
+    - "simple pencil style screens to check the sign up steps make sense"
+    - "boxes with the real words in them so we can test the order"
+    - "we made pretty screens too early and now must redo everything"
+    - "app ka kachha dhancha banao, sirf dabbe aur text, colour baad mein"
+    - "pehle paper jaisa rough screen dikhao, design ki sajawat nahi chahiye"
   verification_status: unverified
 
 - id: design.prototyping.developer-handoff

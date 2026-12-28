@@ -9,10 +9,10 @@ import sys
 
 try:
     from . import harness
-    from .engine import BUDGETS, Index, estimate_tokens, limitations, link
+    from .engine import BUDGETS, Index, estimate_tokens, limitations, link, say_it
 except ImportError:  # inside the copied skill folder
     import harness
-    from engine import BUDGETS, Index, estimate_tokens, limitations, link
+    from engine import BUDGETS, Index, estimate_tokens, limitations, link, say_it
 
 VERSION = "0.1.0"
 MODERN = "2026-07-28"
@@ -201,6 +201,7 @@ def _get(s, a):
     r = dict(s.record(a["id"]), url=link(s.record(a["id"])), notes=limitations(s.record(a["id"])))
     room = s.limit_tokens(dict(a, budget=a.get("budget") or "deep"))
     # Drop the least important fields until the record fits, and say so.
+    r.pop("heard", None)  # Only the translator needs these.
     dropped = []
     for key in ("tags", "aliases", "example", "follow_ups", "failure_cases", "engines", "relations", "accessibility", "performance", "evaluate", "config"):
         if estimate_tokens(json.dumps(r, ensure_ascii=False)) <= room:
@@ -230,6 +231,22 @@ def _explain(s, a):
         raise Refused("TOMO has no entry for this. Say so instead of guessing.")
     s.record(out["id"])
     return out
+
+
+@tool("tomo_translate", "Find the professional words", "Turn a look or feeling in everyday words, such as 'realistic graphics' or 'website feels expensive', into the professional words, with a plain meaning for each and one ready prompt. For pictures, video, games, animation and websites.",
+      shape(["wish"], wish=dict(QUERY, description="What the user said, in their own words"), use={"type": "string", "enum": ["picture", "build"], "description": "picture for image and video tools, build for a game, app or website"},
+            terms={"type": "array", "items": {"type": "string", "minLength": 2, "maxLength": 80}, "maxItems": 6, "description": "Professional words you already know for it. TOMO adds how to say them"}), ANY)
+def _translate(s, a):
+    out = s.index.translate(a["wish"], a.get("use"), a.get("terms") or ())
+    if not out:
+        raise Refused("TOMO knows no words for this. Use your own, and say that they are yours.")
+    shown = lambda ws: [w for w in ws if s.index.resources[w["id"]]["category"] not in s.hide["exclude_categories"] and s.index.resources[w["id"]]["type"] not in s.hide["exclude_types"]]
+    out.update(words=shown(out["words"]), maybe=shown(out["maybe"]))
+    if not out["words"] and not out["maybe"]:
+        raise Refused("The entries for this are switched off in the settings.")
+    if out["words"]:
+        return dict(out, prompt=say_it(out["wish"], out["for"], out["words"]), next="Tell the user the words with their meaning. Use the prompt only if the wish says little about the look. If the user already described it well, keep their description, because a long list of techniques can make the result worse. `maybe` holds others that could be meant.")
+    return dict(out, sure=False, prompt=None, next="TOMO is not sure. If you know the professional word, call again with it in `terms`. Otherwise ask the user whether one of the `maybe` words is meant. Do not use them unasked.")
 
 
 @tool("tomo_recommend_workflow", "Plan a broad goal", "Break a broad goal into workflows, techniques, projects, skills, prompts and setups. Use for big goals, not single questions.",

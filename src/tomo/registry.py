@@ -149,6 +149,8 @@ def validate(root):
                 errors.append("%s: %s points to '%s', which does not exist" % (where, kind, t))
             elif t == r["id"]:
                 errors.append("%s: %s points to itself" % (where, kind))
+        if r.get("subcategory") == "look":
+            errors += ["%s: '%s' has no 'say', so a look cannot use it" % (where, t) for t in r.get("items") or [] if t in by_id and not by_id[t].get("say")]
         if r.get("prompt"):
             _, used = fill(r["prompt"], {})
             _, short = fill(r.get("short_prompt", ""), {})

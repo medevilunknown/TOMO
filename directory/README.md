@@ -13,9 +13,9 @@ Everything in TOMO, readable without installing anything.
 | [Harnesses](harnesses/README.md) | 23 |
 | [AI setups](setups/README.md) | 21 |
 | [Workflows](workflows/README.md) | 23 |
-| [Terminology](terminology/README.md) | 149 |
+| [Terminology](terminology/README.md) | 391 |
 | [Models](models/README.md) | 52 |
 | [Datasets](datasets/README.md) | 31 |
 | [Research papers](papers/README.md) | 13 |
 | [Migration guides](guides/README.md) | 25 |
-| [Collections](collections/README.md) | 31 |
+| [Collections](collections/README.md) | 62 |

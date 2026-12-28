@@ -23,6 +23,7 @@ Tested with the official Python SDK, version 2.4.1. The printed settings for eac
 | `tomo_search` | Find anything from a description |
 | `tomo_get_resource` | Read one entry |
 | `tomo_find_skill`, `tomo_find_repository`, `tomo_find_tool`, `tomo_find_model`, `tomo_find_setup` | Find one kind of resource |
+| `tomo_translate` | Turn a look in everyday words into the professional words, with a prompt |
 | `tomo_explain_term` | Explain an effect or a term |
 | `tomo_recommend_workflow` | Split a broad goal into parts |
 | `tomo_compose_harness` | Turn a request into a [small plan](harness.md). The assistant says what it understood, then chooses from candidates |

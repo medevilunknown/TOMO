@@ -36,13 +36,15 @@ Last updated on 2026-12-27. This page lists only what exists and what was actual
 | Workflow files | No findings from actionlint |
 | Harness, 60 unseen requests | When the assistant chooses: 54 of 59 helpers useful, none wrong. 35 of 48 requests got a useful one. See [the harness](harness.md) |
 | Scrapling 0.5.4 and OpenBB MCP 2.0.1, macOS | Each answered an MCP client and listed its tools. No website was opened and no data was requested |
+| Translator, 60 unseen wishes | 37 firm and right, 11 offered as a question, 6 firm and wrong. Its prompts did not improve pictures. See [the test](usefulness.md) |
 | Search benchmark | Held-out questions: 60% useful first, 77% in the first five. See [search quality](search.md) |
 
 ## Not checked
 
 - Codex, Cursor, VS Code and Claude Code connecting to the server. Only the printed settings were compared with their documentation
 - Scrapling and OpenBB inside a real assistant, and on Windows or Linux
-- Whether harness plans lead to better work
+- Translator prompts in image tools, video tools and game engines
+- Whether harness plans help with work that is hard for the model. On 24 written tasks they made [no measurable difference](usefulness.md)
 - The [coding benchmark](../evals/coding/protocol.md) is incomplete. 25 of 48 runs finished before a usage limit, and they show no clear difference with TOMO
 - PDF files and screenshots in Scout
 - The weekly report and website workflows on GitHub

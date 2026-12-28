@@ -99,6 +99,8 @@ def entry(r, by_id, here):
             out += "%d. **%s**%s: %s%s%s\n" % (i, plain(s["name"]), " (optional)" if s.get("optional") else "", plain(s["do"]),
                                              " *Check:* " + plain(s["check"]) if s.get("check") else "", use)
         out += "\n"
+    if r.get("say"):
+        out += bullets("How to ask for it", ["%s: %s" % (name, r["say"][k]) for k, name in (("picture", "Image or video"), ("build", "Game, app or website")) if r["say"].get(k)])
     if r.get("engines"):
         out += "| Engine | Notes |\n|---|---|\n" + "".join("| %s | %s |\n" % (cell(k), cell(v)) for k, v in r["engines"].items()) + "\n"
     for key, title in (("performance", "Performance"), ("accessibility", "Accessibility"), ("evaluate", "Before and after")):

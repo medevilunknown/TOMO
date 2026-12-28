@@ -35,7 +35,7 @@ PROMPTS
     prompt.gaming.combat-feel-pass
 ```
 
-There are <!--total-->1501<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-28<!--/-->. Every entry shows how far it has been checked.
+There are <!--total-->1774<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-28<!--/-->. Every entry shows how far it has been checked.
 
 ## Quick start
 
@@ -106,7 +106,7 @@ TOMO picks one method and a few helpers, lists what needs your permission and sa
 |---|---:|
 | [Projects](directory/projects/README.md): tools, libraries, frameworks | <!--n-projects-->787<!--/--> |
 | [Techniques](directory/techniques/README.md): creative and development | <!--n-techniques-->284<!--/--> |
-| [Terminology](directory/terminology/README.md): plain words to proper names | <!--n-terminology-->149<!--/--> |
+| [Terminology](directory/terminology/README.md): plain words to proper names | <!--n-terminology-->391<!--/--> |
 | [Models](directory/models/README.md) from Hugging Face | <!--n-models-->52<!--/--> |
 | [Datasets](directory/datasets/README.md) | <!--n-datasets-->31<!--/--> |
 | [Prompts](directory/prompts/README.md) with variables and checks | <!--n-prompts-->36<!--/--> |
@@ -120,9 +120,9 @@ TOMO picks one method and a few helpers, lists what needs your permission and sa
 |---|---:|---|
 | Development | <!--c-development-->351<!--/--> | [Projects](directory/projects/development.md), [techniques](directory/techniques/development.md) |
 | AI and agents | <!--c-ai-agents-->333<!--/--> | [Projects](directory/projects/ai-agents.md), [techniques](directory/techniques/ai-agents.md) |
-| Gaming | <!--c-gaming-->158<!--/--> | [Projects](directory/projects/gaming.md), [techniques](directory/techniques/gaming.md) |
-| Creative | <!--c-creative-->204<!--/--> | [Projects](directory/projects/creative.md), [techniques](directory/techniques/creative.md) |
-| Design | <!--c-design-->100<!--/--> | [Projects](directory/projects/design.md), [techniques](directory/techniques/design.md) |
+| Gaming | <!--c-gaming-->234<!--/--> | [Projects](directory/projects/gaming.md), [techniques](directory/techniques/gaming.md) |
+| Creative | <!--c-creative-->323<!--/--> | [Projects](directory/projects/creative.md), [techniques](directory/techniques/creative.md) |
+| Design | <!--c-design-->178<!--/--> | [Projects](directory/projects/design.md), [techniques](directory/techniques/design.md) |
 | Data and research | <!--c-data-research-->179<!--/--> | [Projects](directory/projects/data-research.md), [techniques](directory/techniques/data-research.md) |
 | Security | <!--c-security-->46<!--/--> | [Projects](directory/projects/security.md), [techniques](directory/techniques/security.md) |
 | Business | <!--c-business-->46<!--/--> | [Projects](directory/projects/business.md), [prompts](directory/prompts/business.md) |
@@ -145,6 +145,7 @@ TOMO picks one method and a few helpers, lists what needs your permission and sa
 | Command | Result |
 |---|---|
 | `tomo find "multiplayer mobile game"` | The parts of a big goal, with something for each |
+| `tomo translate "realistic graphics"` | The professional words for a look, and a prompt to paste |
 | `tomo explain "hit stop"` | A term in plain words, how to do it and when not to |
 | `tomo prompt prompt.gaming.combat-feel-pass` | A prompt ready to fill in |
 | `tomo current "forwardRef"` | The current pattern, the version it needs and its official source |
@@ -184,7 +185,7 @@ Everything comes from one registry, so the pages, the command and the assistants
 
 **How good is search?** On 30 everyday questions written before tuning and kept out of it, a useful entry came first 60% of the time and appeared in the first five 77% of the time. The [misses are listed](docs/search.md), and new phrases from you are the best way to fix them.
 
-**What TOMO does not do.** It does not retrain or change your AI model. It gives the model short, sourced entries to work with. In [our first test](docs/usefulness.md), a strong model gave better advice without TOMO than with it, so do not expect better answers from it yet. A listing is not an endorsement, and TOMO never installs a listed project for you. Read [the safety model](SECURITY.md).
+**What TOMO does not do.** It does not retrain or change your AI model. It gives the model short, sourced entries to work with. In [our two tests](docs/usefulness.md), a strong model gave better advice without TOMO, and its plans made no measurable difference to finished work. So do not expect better answers from it yet. A listing is not an endorsement, and TOMO never installs a listed project for you. Read [the safety model](SECURITY.md).
 
 ## Contribute
 
