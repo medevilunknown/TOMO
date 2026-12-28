@@ -4,7 +4,7 @@
 
 [Terminology](README.md) · [All sections](../README.md)
 
-[Accessibility](#accessibility) · [Interaction](#interaction) · [Layout](#layout) · [Motion](#motion) · [Systems](#systems)
+[Accessibility](#accessibility) · [Colour](#colour) · [Component](#component) · [Fault](#fault) · [Feedback](#feedback) · [Gestures](#gestures) · [Icons](#icons) · [Illustration](#illustration) · [Interaction](#interaction) · [Layout](#layout) · [Loading](#loading) · [Mobile](#mobile) · [Motion](#motion) · [Navigation](#navigation) · [Numbers](#numbers) · [Readability](#readability) · [Scrolling](#scrolling) · [Style](#style) · [Systems](#systems) · [Text](#text) · [Typography](#typography)
 
 <a id="accessibility"></a>
 
@@ -14,11 +14,57 @@
 
 <a id="term-reduced-motion"></a>**Reduced motion**: A system setting that asks for less animation. See [Easing](../techniques/design.md#design-motion-easing).
 
+<a id="colour"></a>
+
+## Colour
+
+<a id="term-mesh-gradient"></a>**Mesh gradient**: A background where several soft colours melt into each other in uneven, cloudy shapes.
+
+<a id="component"></a>
+
+## Component
+
+<a id="term-accordion"></a>**Accordion**: A list of headings that open to show more text and close again when you click them.
+
+<a id="term-carousel"></a>**Carousel**: A row of pictures or cards shown a few at a time, which you swipe or click through.
+
+<a id="term-modal-dialog"></a>**Modal dialog**: A box that opens on top of the page and must be answered or closed before you go on.
+
+<a id="fault"></a>
+
+## Fault
+
+<a id="term-jank"></a>**Jank**: A fault where movement stutters or skips because some frames arrive too late.
+
+<a id="feedback"></a>
+
+## Feedback
+
+<a id="term-toast-notification"></a>**Toast notification**: A small message that appears for a short time to say what just happened, then goes away.
+
+<a id="gestures"></a>
+
+## Gestures
+
+<a id="term-swipe-to-dismiss"></a>**Swipe to dismiss**: Pushing a card or message off the screen with a finger to close it.
+
+<a id="icons"></a>
+
+## Icons
+
+<a id="term-icon-morphing"></a>**Icon morphing**: One icon smoothly changes its shape into another, such as a menu icon into a cross.
+
+<a id="illustration"></a>
+
+## Illustration
+
+<a id="term-line-drawing-animation"></a>**Line drawing animation**: A line picture that seems to draw itself, stroke by stroke.
+
 <a id="interaction"></a>
 
 ## Interaction
 
-<a id="term-affordance"></a>**Affordance**: A visible hint about what can be done with something. See [Microinteractions](../techniques/design.md#design-interaction-microinteractions).
+<a id="term-affordance"></a>**Affordance**: What an object lets a person do, such as press, pull or drag. The visible hints that show it are called signifiers. See [Microinteractions](../techniques/design.md#design-interaction-microinteractions).
 
 <a id="term-debounce"></a>**Debounce**: Waiting for a pause before reacting to repeated input. See [Interaction performance](../techniques/development.md#development-frontend-interaction-performance).
 
@@ -32,21 +78,51 @@
 
 <a id="term-bento-grid"></a>**Bento grid**: A layout of boxes in different sizes. See [Distinctive visual direction](../techniques/design.md#design-systems-distinctive-visual-direction).
 
+<a id="term-card-layout"></a>**Card layout**: Content split into separate boxes, each holding one item such as a product or a story.
+
 <a id="term-editorial-layout"></a>**Editorial layout**: A page arranged like a good magazine.
 
 <a id="term-full-bleed-image"></a>**Full-bleed image**: A picture that runs to all edges of the screen or page.
 
+<a id="term-hero-section"></a>**Hero section**: The large first area of a page, with a main message, often a picture and one main button.
+
+<a id="term-layout-animation"></a>**Layout animation**: Items glide to their new places when a list or grid changes, instead of jumping.
+
 <a id="term-layout-grid"></a>**Layout grid**: Invisible columns that everything lines up with.
+
+<a id="term-masonry-layout"></a>**Masonry layout**: Columns of items with different heights that fit closely together, like a wall of stones.
 
 <a id="term-safe-area"></a>**Safe area**: The part of a screen not covered by notches or controls. See [Responsive layout](../techniques/design.md#design-layout-responsive-content).
 
-<a id="term-scroll-storytelling"></a>**Scroll storytelling**: The story moves on as people scroll.
+<a id="term-scroll-storytelling"></a>**Scrollytelling**: The story moves on as people scroll.
 
 <a id="term-skeleton-screen"></a>**Skeleton screen**: Grey shapes that hold the place of content while it loads. See [Loading states](../techniques/design.md#design-states-loading-states).
 
 <a id="term-visual-hierarchy"></a>**Visual hierarchy**: Using size, contrast and position to show what matters first. See [Type scale](../techniques/design.md#design-systems-type-scale).
 
 <a id="term-whitespace"></a>**Whitespace**: Generous empty room gives the content calm and importance.
+
+<a id="loading"></a>
+
+## Loading
+
+<a id="term-determinate-progress-bar"></a>**Determinate progress bar**: A bar that fills up to show how much of a task is done and how much is left.
+
+<a id="term-flash-of-unstyled-text"></a>**Flash of unstyled text**: A fault where text first shows in a plain font, then suddenly changes to the right one.
+
+<a id="term-layout-shift"></a>**Layout shift**: A fault where content jumps while the page loads, so you lose your place or tap the wrong thing.
+
+<a id="mobile"></a>
+
+## Mobile
+
+<a id="term-bottom-sheet"></a>**Bottom sheet**: A panel that slides up from the bottom of a phone screen with more choices or details.
+
+<a id="term-horizontal-overflow"></a>**Horizontal overflow**: A fault where something is wider than the screen, so the page slides sideways on a phone.
+
+<a id="term-thumb-zone"></a>**Thumb zone**: The part of a phone screen that a thumb can reach easily when you hold it in one hand.
+
+<a id="term-touch-target"></a>**Touch target**: The area around a button or link that reacts to a finger, which can be larger than what you see.
 
 <a id="motion"></a>
 
@@ -57,6 +133,46 @@
 <a id="term-page-transition"></a>**Page transition**: A short movement joins two pages.
 
 <a id="term-staggered-animation"></a>**Staggered animation**: Items appear one shortly after the other.
+
+<a id="navigation"></a>
+
+## Navigation
+
+<a id="term-hamburger-menu"></a>**Hamburger menu**: A button with three short lines that opens a hidden menu.
+
+<a id="term-sticky-header"></a>**Sticky header**: A top bar that stays in view while the rest of the page scrolls under it.
+
+<a id="term-tab-bar"></a>**Tab bar**: A row of icons at the bottom of an app for moving between its main parts.
+
+<a id="numbers"></a>
+
+## Numbers
+
+<a id="term-count-up-animation"></a>**Count-up animation**: A number runs quickly up to its final value instead of just appearing.
+
+<a id="readability"></a>
+
+## Readability
+
+<a id="term-text-scrim"></a>**Scrim**: A see-through dark or light layer between a photo and text, so the words stay easy to read.
+
+<a id="scrolling"></a>
+
+## Scrolling
+
+<a id="term-infinite-scroll"></a>**Infinite scroll**: A list that keeps loading more items as you get near the end, with no page numbers.
+
+<a id="term-scroll-snap"></a>**Scroll snapping**: Scrolling that settles neatly on the next section or card and does not stop halfway.
+
+<a id="style"></a>
+
+## Style
+
+<a id="term-flat-design"></a>**Flat design**: A simple look with plain colours and basic shapes, and no shadows, shine or fake depth.
+
+<a id="term-neumorphism"></a>**Neumorphism**: A soft look where buttons seem pressed out of the background, with one light and one dark shadow.
+
+<a id="term-swiss-style"></a>**Swiss style**: A clean look with a strict grid, plain sans-serif letters, left-aligned text and few colours.
 
 <a id="systems"></a>
 
@@ -79,4 +195,22 @@
 <a id="term-skeuomorphism"></a>**Skeuomorphism**: Interfaces that imitate real materials and objects. See [Distinctive visual direction](../techniques/design.md#design-systems-distinctive-visual-direction).
 
 <a id="term-tactile-texture"></a>**Tactile texture**: Paper, grain or fabric in the picture, so that a design feels touched by hand.
+
+<a id="text"></a>
+
+## Text
+
+<a id="term-marquee"></a>**Marquee**: A row of text or pictures that keeps sliding sideways across the screen.
+
+<a id="term-masked-text-reveal"></a>**Masked text reveal**: Words slide into view from behind a hidden edge, as if rising out of a slot.
+
+<a id="term-typewriter-effect"></a>**Typewriter effect**: Text that appears one letter at a time, as if someone is typing it.
+
+<a id="typography"></a>
+
+## Typography
+
+<a id="term-line-height"></a>**Line height**: The space from one line of text to the next. Too little makes a paragraph look cramped.
+
+<a id="term-line-length"></a>**Line length**: How wide a line of text runs. Very long lines make it hard to find the start of the next one.
 

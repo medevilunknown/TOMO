@@ -22,6 +22,16 @@
     - term.surface-imperfections
     - term.tone-mapping
     - term.anti-aliasing
+  heard:
+    - "the game should look so real you mistake it for a video"
+    - "skin, wet roads and metal should look like actual photographs"
+    - "my 3D room looks like plastic toys, not a true room"
+    - "like Red Dead Redemption 2, where the world looks alive"
+    - "I want people to ask whether this is a photo or a game"
+    - "trees and faces look fake, like an old PlayStation 2 game"
+    - "no cartoon style, make the city look like the one outside"
+    - "game ke graphics ekdum asli duniya jaise dikhne chahiye"
+    - "3D ghar nakli lag raha hai, photo jaisa asli banao"
   verification_status: unverified
 
 - id: look.neon-night
@@ -44,6 +54,16 @@
     - term.low-key-lighting
     - term.teal-and-orange
     - term.particle-effects
+  heard:
+    - "rainy street after dark with pink and blue signs shining in puddles"
+    - "like Blade Runner, dark city, wet roads and glowing shop signs"
+    - "purple and cyan lights reflecting on a wet road at midnight"
+    - "Tokyo back alley after rain with bright glowing signboards everywhere"
+    - "my city scene is just black, I want colourful signs lighting the rain"
+    - "Cyberpunk 2077 kind of streets, dark but full of electric colours"
+    - "glowing pink tube lights over a dark wet street with taxis"
+    - "raat ki geeli sadak pe pink aur blue board ki chamak"
+    - "barish ke baad andheri gali, rang birangi lights paani mein dikhe"
   verification_status: unverified
 
 - id: look.cartoon-world
@@ -65,6 +85,16 @@
     - term.rim-light
     - term.soft-shadows
     - gaming.game-feel.squash-and-stretch
+  heard:
+    - "3D game that looks like a kids' animated show"
+    - "bright chunky trees and round houses, nothing realistic"
+    - "like Zelda Wind Waker, flat bright colours and simple shapes"
+    - "looks too real, I want it to look drawn by hand"
+    - "characters with big heads and thick outlines in a candy-coloured town"
+    - "fun and colourful like Fortnite, not gritty like a war game"
+    - "grass and clouds should look painted, like a picture book you walk in"
+    - "asli jaisa nahi chahiye, Chhota Bheem jaisa rangeen 3D chahiye"
+    - "ghar, ped, log sab animated film jaise gol matol aur colourful"
   verification_status: unverified
 
 - id: look.retro-pixels
@@ -84,6 +114,16 @@
     - term.limited-palette
     - term.dithering
     - term.analog-video-look
+  heard:
+    - "chunky little squares like the first Mario on Nintendo"
+    - "characters made of tiny blocks with only a few colours"
+    - "looks like an old cartridge game from the eighties"
+    - "like Game Boy graphics, blocky and simple"
+    - "my old-style sprites look blurry, the square edges should be crisp"
+    - "arcade cabinet look, blocky spaceships on a black screen"
+    - "make my photo look like a character from an 8-bit game"
+    - "bachpan ke video game cassette wale chaukor dabbe jaise graphics"
+    - "purane Contra aur Mario jaisa look, chhote chhote square wala"
   verification_status: unverified
 
 - id: look.cozy-low-poly
@@ -104,6 +144,16 @@
     - term.soft-shadows
     - term.practical-lights
     - term.color-temperature
+  heard:
+    - "cute little world made of chunky blocks and soft warm colours"
+    - "tiny island with simple trees like folded paper and a small cabin"
+    - "game that looks like a wooden toy village on a table"
+    - "simple shapes with flat sides, but warm and friendly, not cold"
+    - "small farm with blocky animals and evening light, very relaxing"
+    - "my 3D village is too detailed and serious, make it toy like"
+    - "gentle feeling like Animal Crossing but with simpler, chunkier shapes"
+    - "chhota sa pyara gaon, simple 3D shapes wala, khilone jaisa"
+    - "seedhe saade blocks se bana ghar aur ped, dekh ke sukoon mile"
   verification_status: unverified
 
 - id: look.huge-world
@@ -125,6 +175,16 @@
     - term.golden-hour
     - creative.vfx.volumetric-lighting
     - term.low-angle-shot
+  heard:
+    - "I want to feel tiny standing in front of those mountains"
+    - "map feels like a small box, I want it to go on forever"
+    - "like Lord of the Rings, tiny riders crossing an enormous valley"
+    - "see a castle far away and know I can walk there"
+    - "giant statues and cliffs that make the player look like an ant"
+    - "stepping out of the cave and the whole land opens up"
+    - "the city looks like a toy model, it should tower over me"
+    - "itna bada maidan ki hero cheenti jaisa lage"
+    - "Baahubali ke jharne jaisa vishal, dekh ke muh khula reh jaye"
   verification_status: unverified
 
 - id: look.powerful-action
@@ -146,6 +206,16 @@
     - gaming.game-feel.screen-shake
     - term.timing-and-weight
     - gaming.game-feel.squash-and-stretch
+  heard:
+    - "when the hero punches, I want to feel it in my chest"
+    - "my sword hits feel like slapping the enemy with a wet noodle"
+    - "the screen should shake and the enemy should fly back when hit"
+    - "like Dragon Ball fights where one punch cracks the ground"
+    - "kicks land with no weight, as if nobody got touched"
+    - "freeze for a blink when the hammer lands, then throw dust everywhere"
+    - "big smashing blows like the fights in God of War"
+    - "maar mein dum nahi hai, punch lage to zor se lage"
+    - "South Indian film jaisa fight, ek mukka aur gunda hawa mein"
   verification_status: unverified
 
 - id: look.speed-feeling
@@ -165,6 +235,16 @@
     - term.particle-effects
     - gaming.game-feel.camera-lag
     - design.motion.parallax
+  heard:
+    - "the car says 200 but it feels like a slow bicycle"
+    - "I want my stomach to drop when the bike goes full throttle"
+    - "like Need for Speed when you press the nitro button"
+    - "trees and lamp posts should whip past the window"
+    - "the view should stretch and shake when the player sprints"
+    - "running in my game feels like walking through mud"
+    - "make the train ride feel like it is rushing past everything"
+    - "gaadi tez chal rahi hai par tez lagti nahi"
+    - "nitro dabate hi lage ki hawa se baatein kar rahe hain"
   verification_status: unverified
 
 - id: look.horror-atmosphere
@@ -187,6 +267,16 @@
     - term.negative-space
     - term.film-grain
     - term.handheld-camera
+  heard:
+    - "creepy empty corridor with one flickering bulb and black doorways"
+    - "make it feel like something is hiding in the dark"
+    - "like walking through the old mansion in Resident Evil at night"
+    - "my haunted house looks cosy, nobody gets scared"
+    - "fog, rotten walls and shadows that make you scared to go on"
+    - "feels like an abandoned hospital at three in the morning"
+    - "I want players to dread opening the next door"
+    - "bhoot bangla jaisa mahaul, andhera aur darr lagna chahiye"
+    - "scene dekh kar darr nahi lagta, thoda andhera aur sunsaan banao"
   verification_status: unverified
 
 - id: look.cinematic
@@ -209,6 +299,16 @@
     - creative.cinematography.color-grading
     - term.film-grain
     - creative.video-generation.camera-movement-language
+  heard:
+    - "make my phone video look like a real movie"
+    - "like a still from a Hollywood film, with black bars and rich colours"
+    - "my clip looks like a home video, not something from a theatre"
+    - "I want the photo to feel like a scene from Blade Runner"
+    - "moody light, soft background and colours like on the big screen"
+    - "looks like cheap TV serial footage, make it look like a feature"
+    - "a travel video that feels like the opening of a big film"
+    - "mera video bilkul picture hall wali film jaisa dikhna chahiye"
+    - "photo aisi lage jaise kisi badi movie ka scene ho"
   verification_status: unverified
 
 - id: look.real-photo
@@ -231,6 +331,16 @@
     - term.depth-of-field
     - term.film-grain
     - creative.image-generation.material-roughness
+  heard:
+    - "make the AI picture look like someone took it with a phone"
+    - "everyone can tell it's AI because the skin is too smooth"
+    - "it looks like a shiny cartoon render, I wanted a true snapshot"
+    - "add small flaws, grain and messy hair so it seems genuine"
+    - "the generated picture is too perfect, like a wax museum"
+    - "like a picture from a family album, not computer made"
+    - "people should not guess that a computer made this picture"
+    - "AI wali photo asli camera se kheenchi hui lagni chahiye"
+    - "image dekhte hi AI lagti hai, bilkul real jaisi banao"
   verification_status: unverified
 
 - id: look.beautiful-portrait
@@ -252,6 +362,16 @@
     - term.rim-light
     - term.close-up
     - creative.image-generation.skin-microtexture
+  heard:
+    - "make her face look lovely but still like herself"
+    - "my nose looks huge and my skin looks grey in this photo"
+    - "soft window light on the face, bright eyes, blurry background"
+    - "skin looks like plastic, I want real pores but still pretty"
+    - "a nice profile picture where I don't look tired"
+    - "like a magazine cover face, but not overly edited"
+    - "the shadows under his eyes make him look ill, fix the lighting"
+    - "photo mein chehra sundar lage par nakli na lage"
+    - "meri aisi photo chahiye jisme face natural aur glowing dikhe"
   verification_status: unverified
 
 - id: look.dramatic-mood
@@ -273,6 +393,16 @@
     - term.negative-space
     - term.push-in
     - term.film-grain
+  heard:
+    - "deep black shadows with one strong light on the face"
+    - "looks tense, like something bad is about to happen"
+    - "my picture is too bright and cheerful for a serious story"
+    - "like a Batman film poster, mostly black and very serious"
+    - "stormy sky, heavy shadows, a person standing alone and worried"
+    - "everything is evenly lit and grey, I want it moody and intense"
+    - "like an old painting where faces come out of a black room"
+    - "photo mein andhera aur tension chahiye, jaise thriller film ka poster"
+    - "aadha chehra kaale andhere mein, aadha tez roshni mein, ekdum serious feel"
   verification_status: unverified
 
 - id: look.dreamy
@@ -294,6 +424,16 @@
     - term.golden-hour
     - term.depth-of-field
     - term.slow-motion
+  heard:
+    - "hazy glowing picture like a memory of a summer morning"
+    - "everything a bit blurry and pale, like floating in clouds"
+    - "like a Studio Ghibli meadow with gentle light and drifting petals"
+    - "the photo is too sharp and harsh, make it feel half asleep"
+    - "milky light, pastel sky and a glow around her hair"
+    - "feels like a fairy tale seen through a thin white curtain"
+    - "I want it gentle and not quite real, like just waking up"
+    - "sapne jaisa look chahiye, halki dhundh aur pyaari si roshni"
+    - "Bollywood ke romantic song jaisa, dhundhla background aur naram glow"
   verification_status: unverified
 
 - id: look.warm-cozy
@@ -314,6 +454,16 @@
     - term.soft-light
     - term.depth-of-field
     - term.tactile-texture
+  heard:
+    - "feels like sitting by a fireplace with a blanket and hot chocolate"
+    - "golden lamp light in a small room with wooden furniture"
+    - "my room picture looks cold like a hospital, make it feel like home"
+    - "like grandma's kitchen in the evening with yellow bulbs and fresh bread"
+    - "candles, knitted blankets and orange light on a winter evening"
+    - "a little cafe with yellow lamps while it snows outside"
+    - "make people want to curl up on that sofa with a book"
+    - "ghar jaisa sukoon wala feel, peeli light aur razai"
+    - "sardi ki shaam, chai aur lamp ki halki peeli roshni jaisa"
   verification_status: unverified
 
 - id: look.old-film
@@ -334,6 +484,16 @@
     - term.limited-palette
     - term.handheld-camera
     - term.production-design
+  heard:
+    - "scratches, dust and flicker like grandpa's home movies"
+    - "make my clip look like a worn VHS cassette from the eighties"
+    - "faded colours and dancing specks as if shot in the sixties"
+    - "wobbly lines across the picture like a rented video cassette"
+    - "my new phone video looks too clean, make it look decades aged"
+    - "like black and white silent comedies with jumpy, scratched pictures"
+    - "family wedding cassette look with bleeding colours and fuzzy edges"
+    - "video purane zamane ki reel jaisa lage, scratches aur daag ke saath"
+    - "nabbe ke dashak ki shaadi ki cassette wala look chahiye"
   verification_status: unverified
 
 - id: look.documentary-real
@@ -350,10 +510,20 @@
     - authentic video
   items:
     - term.handheld-camera
-    - creative.image-generation.motivated-lighting
+    - term.available-light
     - term.long-take
     - term.surface-imperfections
     - term.point-of-view-shot
+  heard:
+    - "looks like someone just grabbed a camera and filmed what really happened"
+    - "people not posing, messy room, normal light, nothing arranged"
+    - "like news footage from the street, not a studio advert"
+    - "my video feels acted and fake, I want it honest"
+    - "handheld camera following a real worker through a real day"
+    - "the actors look too polished, make it feel like we were there"
+    - "like a wildlife or crime programme that follows real people around"
+    - "aisa lage ki sach mein mauke par shoot hua, acting nahi"
+    - "bina makeup, bina set, jaise asli zindagi chupke se record ki ho"
   verification_status: unverified
 
 - id: look.luxury-product
@@ -376,6 +546,16 @@
     - term.orbit-shot
     - creative.image-generation.material-roughness
     - term.negative-space
+  heard:
+    - "make my perfume bottle look like it costs a fortune"
+    - "watch on black stone with one bright glint along the edge"
+    - "my product photo looks like a cheap marketplace listing"
+    - "like the jewellery ads in an airport magazine"
+    - "dark background, gold shine, the bottle standing alone like a trophy"
+    - "people should think this cream is pricey before seeing the price tag"
+    - "like a handbag in a Paris boutique window with its own lamp"
+    - "product ki photo aisi ho ki dekhte hi mehenga lage"
+    - "ghadi ka ad Rolex jaisa dikhe, sasta wala feel nahi"
   verification_status: unverified
 
 - id: look.bright-commercial
@@ -395,6 +575,16 @@
     - term.limited-palette
     - term.whitespace
     - creative.image-generation.composition-control
+  heard:
+    - "smiling family at breakfast with sun pouring in, like a cereal spot on TV"
+    - "clean white kitchen, happy people, no dark corners"
+    - "like a toothpaste advert where everyone is fresh and cheerful"
+    - "my product video looks gloomy, make it sunny and welcoming"
+    - "soft even light, cheerful colours, everybody looks healthy"
+    - "the feel of a supermarket or detergent promo on television"
+    - "get rid of the moody shadows so customers feel good about buying"
+    - "Surf Excel ke TV ad jaisa, saaf, khush aur roshni se bhara"
+    - "video udaas lag raha hai, product wala khushnuma clean look chahiye"
   verification_status: unverified
 
 - id: look.epic-trailer
@@ -417,6 +607,16 @@
     - term.slow-motion
     - term.anamorphic-look
     - creative.vfx.volumetric-lighting
+  heard:
+    - "tiny hero standing before a giant burning city, like a big cinema advert"
+    - "make it feel like the two-minute preview of a huge war film"
+    - "shots so grand they give you goosebumps before the film even releases"
+    - "my video looks small and homely, I want armies, mountains and stormy skies"
+    - "hero from below, cape blowing, sun breaking through clouds behind him"
+    - "like Lord of the Rings battle scenes, huge land and brave faces"
+    - "Baahubali jaisa bada scene, hero akela khada aur peeche poori sena"
+    - "aisa shot ki theatre mein log seeti maarein, sab kuch vishaal lage"
+    - "slow, massive pictures with deep booms, ending on the film's name"
   verification_status: unverified
 
 - id: look.lively-animation
@@ -438,6 +638,16 @@
     - gaming.game-feel.anticipation
     - term.idle-animation
     - gaming.game-feel.secondary-motion
+  heard:
+    - "my character moves like a robot, make him move like a person"
+    - "the walk looks like a wooden puppet on strings"
+    - "arms and legs all start and stop at the same moment"
+    - "make it bouncy and full of life like Pixar characters"
+    - "when he stands still he looks like a shop mannequin"
+    - "the head turns like a machine, with no ease or breathing"
+    - "hair and clothes should follow a little after the body moves"
+    - "character lakdi jaisa akda hua hai, usme jaan daalo"
+    - "cartoon ka hilna natural lage, robot jaisa nahi"
   verification_status: unverified
 
 - id: look.comic-animation
@@ -456,7 +666,17 @@
     - term.smear-frame
     - term.cel-shading
     - term.limited-palette
-    - term.dithering
+    - term.halftone
+  heard:
+    - "like the Spider-Verse films, drawn pages that started moving"
+    - "thick ink outlines, dots in the colours and punchy snappy moves"
+    - "I want it to look like superhero panels came to life"
+    - "moves in crisp drawn poses, not smooth like normal 3D cartoons"
+    - "bold black lines and flat colours with POW style bursts when he punches"
+    - "my video looks like plastic 3D, I want hand-inked superhero pages moving"
+    - "printed superhero magazine look, but the characters run and fight"
+    - "Raj aur Nagraj wali kitaab ke panel jaise chalte hue dikhe"
+    - "mota kaala outline, halftone dots, aur drawing jaisa action chahiye"
   verification_status: unverified
 
 - id: look.premium-website
@@ -480,6 +700,16 @@
     - term.full-bleed-image
     - design.systems.spacing-scale
     - design.motion.easing
+  heard:
+    - "my site looks cheap, I want it to feel like a luxury watch shop"
+    - "like Apple's pages, lots of empty space and one beautiful product photo"
+    - "visitors should believe we charge high prices as soon as the page opens"
+    - "too many banners and loud colours, make the homepage quiet and classy"
+    - "a homepage that feels like walking into a five star hotel lobby"
+    - "everything lined up perfectly, few words, big photos, nothing shouting at me"
+    - "website dekh ke lage ki mehenga brand hai, sasta template nahi"
+    - "site pe khaali jagah ho, achhe font ho, ekdum rich feel aaye"
+    - "our page looks like a discount flyer, but we sell fine jewellery"
   verification_status: unverified
 
 - id: look.smooth-website
@@ -502,6 +732,16 @@
     - term.page-transition
     - design.interaction.shared-element-transition
     - design.interaction.spring-interaction
+  heard:
+    - "page glides when I scroll instead of jerking"
+    - "menus should slide open softly, not just pop up"
+    - "site feels stuck and jumpy when I click things"
+    - "like Apple's product pages, everything eases in as you scroll"
+    - "buttons react right away with a tiny gentle movement"
+    - "going from one page to the next should not flash white"
+    - "too many flying things on the site, keep it soft and quick"
+    - "site makkhan jaisi chale, scroll karte time atke nahi"
+    - "click karte hi page aaram se khule, jhatka na lage"
   verification_status: unverified
 
 - id: look.not-generic
@@ -524,6 +764,16 @@
     - term.editorial-layout
     - term.layout-grid
     - term.tactile-texture
+  heard:
+    - "my site looks like every other startup page with a purple gradient"
+    - "people should remember our page after closing it"
+    - "looks like a ready made template with only the logo swapped"
+    - "you can tell straight away that an AI made this website"
+    - "give the page a personality that belongs only to our brand"
+    - "same three cards and big heading I see everywhere, so boring"
+    - "like a small shop with its own charm, not a chain store"
+    - "website sabke jaisi lagti hai, kuch apna alag style chahiye"
+    - "template wali feeling hatao, dekhte hi lage ki yeh hamara brand hai"
   verification_status: unverified
 
 - id: look.clean-minimal
@@ -545,6 +795,16 @@
     - design.systems.type-scale
     - term.monochrome-palette
     - design.systems.color-roles
+  heard:
+    - "lots of white space and only the few things I need"
+    - "page is too crowded, throw out everything extra"
+    - "looks like the Apple website, tidy and calm"
+    - "like an empty room with one good chair in it"
+    - "too many colours, boxes and banners, I can't find anything"
+    - "one heading, one picture, one button, nothing else"
+    - "like a tidy desk with just a notebook and a pen"
+    - "faltu cheezein hatao, bas zaroori cheez dikhni chahiye"
+    - "page pe itni bheed hai, thoda khaali aur saaf rakho"
   verification_status: unverified
 
 - id: look.bold-loud
@@ -565,6 +825,16 @@
     - term.layout-grid
     - term.hover-state
     - term.limited-palette
+  heard:
+    - "giant thick letters that shout at you from the page"
+    - "make it scream, with clashing colours and heavy black borders"
+    - "my poster is too polite, nobody stops to look at it"
+    - "like a punk concert flyer stuck on a street wall"
+    - "I want a website that punches you in the face"
+    - "rough blocks, huge type, no soft corners or gentle pastels"
+    - "it should grab people from across the road like a wrestling poster"
+    - "design itna dumdaar ho ki koi ignore na kar sake"
+    - "bade mote akshar aur tez colours, ekdum dhamaakedaar poster jaisa"
   verification_status: unverified
 
 - id: look.futuristic-interface
@@ -587,6 +857,16 @@
     - term.emissive-material
     - term.bloom
     - term.staggered-animation
+  heard:
+    - "see through glass panels floating over a dark background with glowing edges"
+    - "make my app look like a spaceship control screen"
+    - "like the hologram screens the hero waves around in superhero films"
+    - "my dashboard looks like old office software, I want it from 2080"
+    - "thin glowing blue lines and numbers on a black screen"
+    - "frosted see-through cards stacked in layers with light shining behind"
+    - "screen like the inside of a robot helmet, with glowing dials"
+    - "app ka screen sci-fi film jaisa ho, kaala background aur chamakti lines"
+    - "kaanch jaise panel chahiye jo hawa mein tairte dikhein, future wali feel"
   verification_status: unverified
 
 - id: look.playful-interface
@@ -608,6 +888,16 @@
     - design.interaction.microinteractions
     - term.morph-transition
     - term.idle-animation
+  heard:
+    - "buttons that squish and bounce when I tap them"
+    - "app that feels like a toy, with round shapes and happy colours"
+    - "my app feels like a bank form, I want it to smile"
+    - "like Duolingo, with a cute character cheering when I finish"
+    - "icons wiggle and jump a little when you touch them"
+    - "screen feels dead and stiff, nothing reacts in a fun way"
+    - "kids should enjoy pressing things in the app, with confetti and funny faces"
+    - "app mazedaar lage, button dabao to uchhle jaise rubber ki ball"
+    - "boring office wala app nahi, cute aur masti bhara design chahiye"
   verification_status: unverified
 
 - id: look.story-website
@@ -629,6 +919,16 @@
     - design.motion.scroll-driven-animation
     - term.visual-hierarchy
     - term.editorial-layout
+  heard:
+    - "as I scroll down, the page tells me what happened step by step"
+    - "pictures change and chapters appear while I move down the page"
+    - "like those big newspaper articles where maps move as you scroll"
+    - "our company history is a boring wall of text, make it a journey"
+    - "site that feels like turning the pages of a picture book"
+    - "start at the seed and scroll until it becomes a coffee cup"
+    - "visitors leave halfway, I want them curious about the next part"
+    - "scroll karte jao aur kahani khulti jaye, aisi site chahiye"
+    - "website pe brand ki kahani film jaisi chale, neeche jaate jaate"
   verification_status: unverified
 
 - id: look.handmade
@@ -649,4 +949,14 @@
     - term.color-temperature
     - term.display-typeface
     - term.whitespace
+  heard:
+    - "looks like somebody cut it from paper and glued it down"
+    - "wobbly pencil lines and paper texture, not perfect computer shapes"
+    - "it feels cold and corporate, I want a human touch"
+    - "like a jam jar label written by grandma"
+    - "like a stall at a craft fair with wool and clay"
+    - "small mistakes left in so you can tell a person drew it"
+    - "cosy earthy colours with stitched edges and brush marks"
+    - "aisa lage jaise kisi ne haath se pyaar se banaya ho"
+    - "machine wala perfect look nahi, ghar ke bane card jaisa chahiye"
   verification_status: unverified

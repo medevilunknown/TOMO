@@ -28,6 +28,11 @@ Make text stand out enough from its background.
 2. Aim for at least 4.5 to 1, or 3 to 1 for large text.
 3. Check text over images at the brightest point.
 
+**How to ask for it**
+
+- Image or video: A simple app screen with dark, almost black text on a white background, where every word and button label is easy to read.
+- Game, app or website: Set text and background colors to a contrast ratio of at least 4.5 to 1, or 3 to 1 for large text. Check every state, including hover, disabled and dark mode.
+
 **Quality checks**
 
 - An automated check passes.
@@ -60,6 +65,10 @@ Let people reach and use everything without a mouse.
 3. Show a strong focus outline.
 4. Move focus into dialogs and back when they close.
 
+**How to ask for it**
+
+- Game, app or website: Make every button, link and field reachable with the Tab key in reading order. Show a clear outline on the selected item, and let Enter, Space and Escape work as expected.
+
 **Quality checks**
 
 - The main task can be completed using only the keyboard.
@@ -90,6 +99,11 @@ One page with logo use, colours, type, picture style and words.
 3. Show the logo at its smallest size and with its free space.
 4. Add one good and one bad example for pictures and wording.
 
+**How to ask for it**
+
+- Image or video: One tidy page showing a logo, a row of five color squares, two sample fonts and three example photos in the same style.
+- Game, app or website: Make one style page with the logo, colors, fonts and picture examples. Store the colors and fonts as shared variables and use only those in every screen.
+
 **Quality checks**
 
 - Another person makes a flyer from the page alone, and it fits.
@@ -110,6 +124,11 @@ Shared rules for grid, line, corner and detail make separate icons look related.
 2. Fix line weight, corner radius, gap size and viewing angle.
 3. Design the five hardest icons first, and correct the rules with them.
 4. Adjust by eye, because equal sizes do not look equal.
+
+**How to ask for it**
+
+- Image or video: A set of twelve simple line icons on a white background, all the same size, with the same line thickness, rounded corners and amount of detail.
+- Game, app or website: Draw all icons on a 24 by 24 grid with 2 pixel lines, the same corner radius and the same empty edge. Show them side by side and fix any that look heavier or lighter.
 
 **Quality checks**
 
@@ -237,6 +256,11 @@ Ask less, explain errors next to the field and never lose what was typed.
 3. Check a field when the person leaves it, and say how to fix it.
 4. Keep the answers after an error or a lost connection, but never store passwords, card numbers or security codes this way.
 
+**How to ask for it**
+
+- Image or video: A simple one-column form with a label above each field, one field outlined in red with a short error message under it, and one clear button.
+- Game, app or website: Ask only for what is needed, in one column with a label above each field. Show each error next to its field, say how to fix it, and keep everything the person typed.
+
 **Quality checks**
 
 - Finish it on a phone with one hand and with the keyboard only.
@@ -298,6 +322,11 @@ Group by the task of the user, show common settings first and make the rest sear
 3. Say for each one what happens, and for whom.
 4. Put rare and dangerous ones behind a further step.
 5. Add search, and show the value a setting had by default.
+
+**How to ask for it**
+
+- Image or video: A clean settings screen with a search box at the top, common settings first, and clear groups with short headings and simple switches.
+- Game, app or website: Group settings by what the user wants to do and put the most used ones first. Add a search box that finds settings by name and by common words.
 
 **Quality checks**
 
@@ -404,6 +433,11 @@ Put the decision first, then the evidence, then the detail.
 3. Use one chart type per question and label it directly.
 4. Move rare filters out of sight.
 
+**How to ask for it**
+
+- Image or video: A clean dashboard screen with one large key number at the top, two simple charts below it, and a small detailed table at the bottom.
+- Game, app or website: Put the number or alert that needs a decision at the top in the largest text. Place the charts that explain it below, and put detailed tables last or behind a click.
+
 **Quality checks**
 
 - A new person answers the main question within ten seconds.
@@ -431,6 +465,11 @@ Let content decide where a layout changes, not device names.
 2. Widen it until it looks wrong and add a change there.
 3. Use container queries for reused components.
 4. Test with long words and large text.
+
+**How to ask for it**
+
+- Image or video: The same web page shown wide with three columns, medium with two columns and narrow with one column, with no cut or squeezed text.
+- Game, app or website: Start with one column and slowly widen the page. Add a layout change only where the content looks too stretched or too tight, and do not use device names for these points.
 
 **Quality checks**
 
@@ -578,6 +617,11 @@ A keyboard launcher exposes indexed actions.
 2. Open it with one shortcut and also with a visible button.
 3. Show recent actions first and explain when nothing matches.
 
+**How to ask for it**
+
+- Image or video: An app screen slightly darkened, with a search box in the upper middle and a short list of actions below it, the first one highlighted.
+- Game, app or website: Open a search box over the page with Ctrl+K or Cmd+K. Filter the list of actions while the person types, move with the arrow keys, run with Enter and close with Escape.
+
 | Variable | What to put there |
 |---|---|
 | `project` | Your task, project or scene in one or two sentences |
@@ -663,6 +707,11 @@ Grey boxes and real words settle the flow before anyone chooses colours.
 4. Let three people walk through with a finger.
 5. Split big files, one for each task, when the computer is slow.
 
+**How to ask for it**
+
+- Image or video: Simple app screens drawn with grey boxes and thin lines on white, with real button words and headings, and no colors or photos.
+- Game, app or website: Build the screens with plain grey boxes, one simple font and real text. Link the buttons so the whole flow can be clicked through, and leave out colors, photos and effects.
+
 **Quality checks**
 
 - Someone finishes the main task on the sketch without your help.
@@ -739,6 +788,11 @@ Use an empty screen to explain what belongs there and offer the first step.
 2. Offer one action that fills it.
 3. Treat no results, no data yet and an error differently.
 
+**How to ask for it**
+
+- Image or video: An app screen with no items yet, showing a small simple drawing, one short line that says what will appear here, and one clear button.
+- Game, app or website: When a list has no items, show one sentence about what belongs there and one button for the first step. Use a different message when a search finds nothing.
+
 **Quality checks**
 
 - A new user can act without help.
@@ -765,6 +819,11 @@ Show progress in a way that fits how long the wait is.
 2. Use a skeleton when the layout is known.
 3. Use real progress and a cancel option for long work.
 4. Keep old content visible while refreshing.
+
+**How to ask for it**
+
+- Image or video: An app screen while it loads, with light grey shapes in the places where the picture, title and text lines will soon appear.
+- Game, app or website: Show nothing extra for very short waits, grey placeholder shapes for waits of a few seconds, and a progress bar with a cancel button for long ones. Keep the layout from jumping.
 
 **Quality checks**
 

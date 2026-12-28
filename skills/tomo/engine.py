@@ -97,6 +97,7 @@ def estimate_tokens(text):
 
 PICTURE = re.compile(r"\b(?:images?|pictures?|photos?|posters?|portraits?|selfie|videos?|films?|movies?|reels?|clips?|trailers?|shots?|covers?|wallpapers?|illustrations?|midjourney|thumbnails?|adverts?|ads?|commercials?)\b", re.I)
 BUILD = re.compile(r"\b(?:games?|unity|unreal|godot|engine|websites?|sites?|webpages?|pages?|apps?|ui|interface|three\.?js|webgl|buttons?|menus?|level|code|dashboard)\b", re.I)
+CLEAR, GUESS = 12.7, 8  # translate() is sure from the first score on, and offers a guess from the second. Few questions about other things reach the first.
 HEARD = 0.5  # How hard a half-said search phrase is discounted. 0 is not at all.
 
 
@@ -104,6 +105,7 @@ class Index:
     def __init__(self, resources, synonyms=None):
         self.resources = {r["id"]: r for r in resources}
         self.words = synonyms or {}
+        self._told = None  # The translator's own small index, built when it is first needed.
         self.synonyms = {tuple(tokens(k)): [stem(t) for t in str(v).lower().split()] for k, v in (synonyms or {}).items()}
         self.weights, self.where, self.phrases = {}, {}, {}
         df = Counter()
@@ -384,31 +386,60 @@ class Index:
         return dict({k: r[k] for k in keep if r.get(k)}, confidence=hits[0]["confidence"], related=self.related(r["id"], limit=5),
                     also=[{"id": h["id"], "name": h["name"]} for h in hits[1:]])
 
+    def _meant(self, wish):
+        """Entries that people describe in words like these, best first: (score, id, sure). Long, rambling wishes are fine.
+
+        A usual BM25 ranking over names, search phrases, summaries and `heard`, with only the entries that translate() can use."""
+        if self._told is None:
+            docs = {}
+            for r in self.resources.values():
+                if r.get("say") or r["subcategory"] == "look":
+                    docs[r["id"]] = Counter(t for f in ("name", "aliases", "summary", "heard") for t in tokens(as_text(r.get(f))) if t not in STOP_STEMS)
+            df = Counter(t for c in docs.values() for t in c)
+            size = {i: sum(c.values()) for i, c in docs.items()}
+            mean = sum(size.values()) / max(1, len(size))
+            self._told = docs, {t: math.log(1 + (len(docs) - n + 0.5) / (n + 0.5)) for t, n in df.items()}, {i: 1.2 * (0.3 + 0.7 * n / mean) for i, n in size.items()}
+        docs, idf, size = self._told
+        said = sorted({t for t in tokens(wish) if t not in STOP_STEMS})
+        total, out = sum(idf.get(t, math.log(1 + len(docs))) for t in said), []
+        for i, c in docs.items():
+            hit = [t for t in said if t in c]
+            score = sum(idf[t] * c[t] * 2.2 / (c[t] + size[i]) for t in hit)
+            share = sum(idf[t] for t in hit) / total if hit else 0
+            sure = score >= CLEAR or score >= GUESS and share >= 0.6 or score >= GUESS / 2 and share > 0.99
+            if sure or score >= GUESS:
+                out.append((round(score, 6), i, sure))
+        return sorted(out, key=lambda x: (-x[0], x[1]))
+
     def translate(self, wish, use=None, terms=(), most=8):
         """Everyday words in, professional words and one ready prompt out. `use` is "picture" (image and video tools) or "build" (games, apps, websites).
 
         `terms` are professional words that an assistant already thought of. TOMO adds how to say them."""
         wish = " ".join(str(wish).split())[:600]
-        looks = [h for h in self.search(wish, limit=2, types=("collection",), subcategory="look") if h["confidence"] != "weak"][:1] if self.parse(wish)[0] else []
-        words = []
+        words, look = [], None
         for t in terms:
             words += [h["id"] for h in self.search(t, limit=1, types=("terminology", "technique"), sayable=True) if h["confidence"] == "strong"]
-        parts = [p.strip() for p in re.split(r"[,.;]|\b(?:and|but|with|aur)\b", wish, flags=re.I)]
-        for part in dict.fromkeys(p for p in parts if len(self.parse(p)[0]) > (p.lower() != wish.lower())):
-            words += [h["id"] for h in self.search(part, limit=1, types=("terminology", "technique"), sayable=True) if h["confidence"] != "weak"]
-        if not words and not looks:
+        meant = self._meant(wish)
+        if meant:
+            top = meant[0][0]
+            looks = [(s, i) for s, i, _ in meant if self.resources[i]["subcategory"] == "look"]
+            if looks and looks[0][0] >= 0.85 * top:
+                look = self.resources[looks[0][1]]
+            words += [i for s, i, _ in meant if s >= 0.7 * top and self.resources[i].get("say")][:2 if look else 4]
+        if not words and not look:
             return None
-        look = self.resources[looks[0]["id"]] if looks else None
         ids = list(dict.fromkeys(words + (look["items"] if look else [])))
         if use not in ("picture", "build"):
             found = sorted((m.start(), k) for k, m in (("picture", PICTURE.search(wish)), ("build", BUILD.search(wish))) if m)
             use = found[0][1] if found else "picture" if (look or self.resources[ids[0]])["category"] == "creative" else "build"
+            if words and use not in self.resources[words[0]]["say"]:
+                use = "build" if use == "picture" else "picture"  # The best word only makes sense in the other one.
         rows = [self.resources[i] for i in ids]
         rows = [r for r in rows if (r.get("say") or {}).get(use)][:most]
         if not rows:
             return None
-        said = [{"id": r["id"], "name": r["name"], "means": r["summary"], "say": r["say"][use]} for r in rows]
-        return {"wish": wish, "for": use, "look": look and {"id": look["id"], "name": look["name"]}, "words": said, "prompt": say_it(wish, use, said)}
+        said = [{"id": r["id"], "name": r["name"], "means": r["say"].get("means") or r["summary"], "say": r["say"][use]} for r in rows]
+        return {"wish": wish, "sure": bool(terms) or meant[0][2], "for": use, "look": look and {"id": look["id"], "name": look["name"]}, "words": said, "prompt": say_it(wish, use, said)}
 
     def current(self, technology="", code="", query=""):
         """Migration guides for a technology or snippet. Never assumes which version is installed."""

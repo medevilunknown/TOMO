@@ -224,6 +224,18 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "A game character goes from walking to running in one smooth movement, with no sudden jump in the arms, legs or body."
+    build: "Crossfade between animation clips over about 0.1 to 0.25 seconds instead of switching at once. Mix walk and run by speed, and line up the foot steps of both clips."
+  heard:
+    - "character snaps from walking to running with an ugly jerk"
+    - "legs should ease from standing into a jog, not pop into it"
+    - "one move should melt into the next move over a split second"
+    - "my hero looks like a puppet switching poses when I press jump"
+    - "body teleports into the attack pose instead of moving into it"
+    - "smooth body movement between moves like in Assassin's Creed or Uncharted"
+    - "player idle se run mein jhatke se jaata hai, smooth hona chahiye"
+    - "walk aur run ke beech pose achanak badalta hai, dheere se mile"
   relations:
     related_to:
       - gaming.game-feel.foot-planting
@@ -278,6 +290,18 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    build: "Mark a point near the end of each attack animation. After that point, let a dodge, jump or next attack stop the animation at once and blend quickly into the new move."
+  heard:
+    - "let me dodge before the sword swing has completely finished"
+    - "my fighter is stuck finishing his punch while the enemy hits me"
+    - "pressing jump should cut off the last part of the attack"
+    - "fighting game trick where one move cuts into the next for combos"
+    - "I press roll but he first puts his axe back slowly"
+    - "skip the slow recovery after a shot by quickly switching weapons"
+    - "character ignores my buttons until the whole kick is over"
+    - "attack khatam hone se pehle hi dodge dabau to turant dodge ho"
+    - "talwar ghumane ke baad player atak jata hai, beech mein roll karne do"
   relations:
     related_to:
       - gaming.game-feel.input-buffering
@@ -336,6 +360,16 @@
   say:
     picture: "A clear wind-up before each strong movement."
     build: "Add a short wind-up before each strong action, shorter for the player than for enemies."
+  heard:
+    - "enemy pulls his arm back before he hits so I can dodge"
+    - "the boss hits me with no warning, it feels unfair"
+    - "character crouches a little before the big jump"
+    - "like a cricketer lifting the bat back before the shot"
+    - "Dark Souls style boss who raises the sword slowly before slamming it down"
+    - "the punch comes out of nowhere, the arm just appears forward"
+    - "I want players to see the attack coming and have time to roll"
+    - "maarne se pehle enemy haath peeche le jaye, taaki player samajh jaye"
+    - "boss achanak maar deta hai, pehle koi ishara hi nahi milta"
   relations:
     related_to:
       - gaming.game-feel.hit-stop
@@ -386,6 +420,19 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "A game view from behind a character who stands to one side of the frame, with the path and the next goal clearly visible ahead."
+    build: "Move the camera target a little ahead of the player in the direction of movement. Keep the next goal or enemy in view, and smooth the camera so it does not jerk."
+  heard:
+    - "my character fills the screen and I can't see the enemies ahead"
+    - "show more of the road in front, not the player's back"
+    - "I keep jumping blind because the landing spot is off screen"
+    - "the view should shift to show the big door I must reach"
+    - "like God of War where the view sits over the shoulder but shows the fight"
+    - "pull the view back when the boss arrives so both of us fit"
+    - "in the side scroller, keep the hero off centre so I see what's coming"
+    - "aage kya aa raha hai dikhta nahi, sirf player ki peeth dikhti hai"
+    - "boss fight mein view thoda peeche karo taaki dono screen pe dikhein"
   relations:
     related_to:
       - gaming.game-feel.camera-lag
@@ -437,6 +484,16 @@
     - Three.js
   say:
     build: "Let the camera follow a little late and catch up softly."
+  heard:
+    - "the view should trail a little behind my runner, then catch up"
+    - "the view feels glued to the player's back, turning looks stiff"
+    - "when the car swerves, I want to see its side before the view follows"
+    - "like a cameraman jogging behind the hero, always slightly late"
+    - "the hero dashes ahead on screen and the view drifts after him"
+    - "every tiny step jerks the whole screen, let the view follow softly"
+    - "player mude toh view thoda ruk ke uske peeche aaye"
+    - "view player se chipka hua hai, thoda dheere follow karna chahiye"
+    - "as if the view is tied to the player with a rubber band"
   relations:
     related_to:
       - gaming.game-feel.camera-framing
@@ -498,6 +555,20 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    means: "How strong and responsive attacks feel to the player, created by timing, animation, hit pauses, camera shake, effects and sound."
+    picture: "A game fighter's sword hits an enemy with a bright flash, a few sparks and a small camera shake, and the enemy is pushed backward."
+    build: "On each hit, add a short freeze, a flash, sparks, a small camera shake, a push back and a sound. Give each one its own on and off switch so you can compare them at the same damage."
+  heard:
+    - "hitting enemies feels like slapping air with a pool noodle"
+    - "my sword does damage but the swing has no weight or crunch"
+    - "add shake, sound and sparks one at a time to see what helps"
+    - "I want each punch to feel meaty like in arcade beat em ups"
+    - "same damage number, but one hit feels strong and the other feels weak"
+    - "enemy health drops but I can't feel that I struck anything"
+    - "make the axe bite with a tiny pause, thud and flash"
+    - "maarne mein mazaa nahi aa raha, hit ekdum halka lagta hai"
+    - "talwar lage toh dum feel ho, sound aur shake ke saath"
   relations:
     related_to:
       - gaming.game-feel.anticipation
@@ -515,11 +586,12 @@
 
 - id: gaming.game-feel.controller-feedback
   type: technique
-  name: Controller feedback
+  name: "Haptic feedback"
   summary: Use short vibration patterns that match what happens on screen.
   category: gaming
   subcategory: game-feel
   aliases:
+    - controller feedback
     - rumble
     - haptics
     - vibration
@@ -555,6 +627,18 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    build: "Give each event its own short vibration, such as a light tap for landing and a stronger one for a hit. Start it on the same frame as the picture, and add a setting to turn it off."
+  heard:
+    - "the gamepad should shake in my hands when a bomb goes off"
+    - "I get hit in the game but my hands feel nothing"
+    - "it buzzes all the time so the shaking means nothing now"
+    - "small tick in the hands when the gun fires, big thump for crashes"
+    - "like the PlayStation pad where you feel raindrops and footsteps"
+    - "the buzz comes late, after the punch has already landed"
+    - "make the phone or joypad tremble along with the car engine"
+    - "goli chalte hi haath mein remote hilna chahiye, halka sa jhatka"
+    - "gamepad har waqt vibrate karta hai, sirf hit lagne par karo"
   relations:
     related_to:
       - gaming.game-feel.layered-sound
@@ -611,6 +695,18 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    build: "Start a timer of about 0.1 seconds when the character walks off a ledge. Allow a normal jump until it runs out, and end it at once when the player jumps."
+  heard:
+    - "let me still jump just after I run off the platform edge"
+    - "I pressed jump at the cliff edge but he just fell"
+    - "like the cartoon character who hangs in the air before noticing the drop"
+    - "tiny forgiveness when your foot has already left the ledge"
+    - "jump button gets ignored if I'm a hair late off the edge"
+    - "Celeste lets you hop even when you've barely stepped into empty air"
+    - "give players a split second after the ground ends to still leap"
+    - "platform se pair nikal gaya phir bhi thodi der jump lagna chahiye"
+    - "kinare par jump dabaya par player seedha gir gaya, thoda chance do"
   relations:
     related_to:
       - gaming.game-feel.input-buffering
@@ -666,6 +762,16 @@
   say:
     picture: "The view widens with speed."
     build: "Widen the field of view slightly at high speed, and let people turn it off."
+  heard:
+    - "screen stretches wider when the car hits nitro"
+    - "sprinting feels slow because the view stays exactly the same"
+    - "edges of the screen pull outward when I run fast"
+    - "view squeezes in when I aim, then opens up when I sprint"
+    - "like boosting in racing games, the road seems to stretch away"
+    - "I want to see more on the sides as the speed goes up"
+    - "going 200 feels like 40, the camera view needs to open up"
+    - "nitro dabate hi screen thodi wide ho jaye, speed feel ho"
+    - "bhaagte time view khule aur nishana lagate time view tight ho jaye"
   relations:
     related_to:
       - gaming.game-feel.camera-lag
@@ -714,6 +820,19 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "A game character runs through tall grass that bends away from the legs, with dust rising at each step and footprints left in the dirt."
+    build: "Bend the grass near the player, add a puff of dust on each step and landing, and leave marks that fade. Let small props move when the player bumps into them."
+  heard:
+    - "grass should bend when my character walks through it"
+    - "I run through the snow and leave no footprints behind"
+    - "bullets hit the wall but leave no holes or dust"
+    - "the game world feels like a painted cardboard set around me"
+    - "chairs and bottles should tip over when I bump into them"
+    - "birds fly off and leaves scatter when the player runs past"
+    - "landing from a high jump should kick up dust from the ground"
+    - "player ghaas mein chalta hai par ghaas hilti hi nahi"
+    - "deewar par goli maaro toh nishaan aur dhool dikhni chahiye"
   relations:
     related_to:
       - gaming.game-feel.impact-particles
@@ -766,6 +885,19 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "The last sword strike of a fight in slow motion, with sparks and dust hanging in the air as the enemy starts to fall, then normal speed again."
+    build: "When a hit defeats the last enemy, slow the game to about 20 percent speed for half a second of real time. Then bring it smoothly back to normal speed."
+  heard:
+    - "time slows down when I land the last hit on the boss"
+    - "the killing blow goes by too fast, I want to enjoy it"
+    - "like the last enemy falling in Batman Arkham fights"
+    - "everything drags for a second as the final punch knocks him out"
+    - "boss dies and the game just carries on, no big moment"
+    - "last bullet flies slowly and then the enemy drops"
+    - "stretch out the moment the winning sword swing connects"
+    - "last enemy ko maarte hi sab kuch slow ho jaye"
+    - "boss ka aakhri hit dheere dheere dikhe, Matrix jaisa"
   relations:
     related_to:
       - gaming.game-feel.hit-stop
@@ -825,6 +957,19 @@
     - Unity
     - Unreal Engine
     - Three.js
+  say:
+    picture: "A character walks across the ground, seen from the side, and each foot stays fixed in one spot until it lifts for the next step."
+    build: "Lock each foot to its ground position while it touches the floor, using inverse kinematics, and release it when it lifts. Match the walk animation speed to the real movement speed."
+  heard:
+    - "my character's shoes slide on the floor like he is on ice"
+    - "when he steps, the shoe should stick to the ground until he lifts it"
+    - "she looks like she is skating when she should be walking"
+    - "legs move but the soles drift across the ground"
+    - "it looks like walking the wrong way on an airport moving walkway"
+    - "his steps don't grip the ground, they slip backwards on every stride"
+    - "make each step land and stay put while the body moves over it"
+    - "chalte waqt pair zameen pe phisalte hain, jaise baraf pe ho"
+    - "kadam rakhe toh pair wahin tika rahe, sarakna nahi chahiye"
   relations:
     related_to:
       - gaming.game-feel.inverse-kinematics
@@ -892,6 +1037,16 @@
   say:
     picture: "A frozen instant on impact."
     build: "Freeze attacker and target for about 50 to 100 ms on a strong hit."
+  heard:
+    - "game freezes for a tiny moment when the sword lands"
+    - "punches feel like they pass through air, no thud on contact"
+    - "everything holds still for a blink when my hammer strikes the monster"
+    - "that little freeze on a heavy blow in Street Fighter or Monster Hunter"
+    - "make the big punch feel strong by pausing both fighters briefly"
+    - "enemy gets struck but the action just carries on, feels weak"
+    - "tiny pause at the moment the axe bites into the enemy"
+    - "mukka lagte hi game ek pal ke liye ruk jaye, tab power feel ho"
+    - "talwar lagti hai par impact nahi lagta, chhota sa freeze chahiye"
   relations:
     related_to:
       - gaming.game-feel.anticipation
@@ -913,8 +1068,6 @@
   category: gaming
   subcategory: game-feel
   aliases:
-    - damage numbers
-    - damage indicators
     - health bar feedback
     - player does not notice damage
     - health bar delayed loss overlay
@@ -951,6 +1104,19 @@
     - Unity
     - Unreal Engine
     - Three.js
+  say:
+    picture: "A game health bar where the red part has just dropped, and a pale yellow part behind it slowly shrinks to the same point."
+    build: "Put a second, paler bar behind the health bar. On damage, drop the front bar at once, wait about 0.4 seconds, then shrink the pale bar smoothly to the same value."
+  heard:
+    - "white part of the life bar that shrinks a moment after the hit"
+    - "health drops at once but a red ghost bar slowly catches up"
+    - "like fighting games where lost life stays yellow for a second, then drains"
+    - "I cannot tell how much life that one hit just took"
+    - "boss life bar shows a pale chunk that melts away after my combo"
+    - "health jumps down instantly, I want the lost piece to linger briefly"
+    - "second colour behind the life bar that follows it down late"
+    - "hit lagne par health bar ka kata hua hissa dheere dheere ghate"
+    - "life kam hote hi peeche safed patti thodi der baad neeche aaye"
   relations:
     related_to:
       - gaming.game-feel.layered-sound
@@ -1008,6 +1174,16 @@
   say:
     picture: "A burst of sparks and dust at the point of contact."
     build: "Spawn a short burst of particles exactly at the point of contact."
+  heard:
+    - "sparks fly out exactly where the sword hits the shield"
+    - "little bits burst out when the bullet hits the wall"
+    - "I hit the enemy but cannot see where my punch landed"
+    - "puff of dust under the feet when the hero lands hard"
+    - "bright star shapes popping at the fist like in Street Fighter"
+    - "wood chips should jump off the tree each time the axe strikes"
+    - "hits feel empty, nothing sprays out when the hammer meets the rock"
+    - "talwar lagte hi wahin se chingari nikalni chahiye"
+    - "goli deewar par lage to wahan se dhool aur tukde udein"
   relations:
     related_to:
       - gaming.game-feel.hit-stop
@@ -1061,6 +1237,18 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    build: "Save a jump or attack press for about 0.1 seconds. If the action becomes possible in that time, do it at once and clear the saved press so it does not happen twice."
+  heard:
+    - "I pressed jump just before landing and the game ignored it"
+    - "the game should remember my button if I press it slightly early"
+    - "my second punch doesn't come out unless I press at the perfect moment"
+    - "like Street Fighter, where pressing the next move early still works"
+    - "I tap attack during the roll and it should hit right after rolling"
+    - "the controls feel like they eat my button presses"
+    - "save my early tap and do it the moment the character is free"
+    - "landing se thoda pehle jump dabaya to jump hua hi nahi"
+    - "button jaldi dab jaye to bhi game yaad rakhe aur move kare"
   relations:
     related_to:
       - gaming.game-feel.coyote-time
@@ -1112,6 +1300,19 @@
     - Unity
     - Unreal Engine
     - Three.js
+  say:
+    picture: "A game character stands on uneven stone steps with each foot flat on its own step and the knees bent to match."
+    build: "Cast a ray down from each foot to find the ground. Set that point as the foot target, let two-bone inverse kinematics bend the leg, and lower the hips so both feet can reach."
+  heard:
+    - "feet float above the stairs, each foot should land on its own step"
+    - "the hand should reach the door handle and the elbow bend by itself"
+    - "one leg sinks into the slope while the other hangs in the air"
+    - "like pulling a puppet's hand and the whole arm follows"
+    - "I move the foot and want the knee to bend correctly without me"
+    - "climbing hero's hands miss the ledge, make them actually grab the rock"
+    - "seedhi pe character ke pair hawa mein hain, step pe tikne chahiye"
+    - "haath gun ko pakde aur kohni apne aap sahi mud jaye"
+    - "robot arm that works out its own bends to touch a given spot"
   relations:
     related_to:
       - gaming.game-feel.foot-planting
@@ -1171,6 +1372,19 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "A game character is hit and slides backward away from the blow, body bent, feet dragging and dust rising from the ground."
+    build: "On a hit, push the target away from the attacker with a quick burst of speed that slows down in about 0.2 seconds. Use a stronger push for heavier attacks and stop at walls."
+  heard:
+    - "the enemy should fly backwards when I hit him with the hammer"
+    - "monsters stand like walls when I punch them, they never get pushed"
+    - "shotgun blast should shove the zombie a few steps away"
+    - "like platform fighters where a big smash launches you off the stage"
+    - "hit the slime and it slides away from me"
+    - "touching a spike should bounce my hero back a little"
+    - "enemies keep hugging me because my hits don't push them off"
+    - "dushman ko maaru toh woh peeche jaake gire"
+    - "hit lagne par enemy apni jagah se hilta hi nahi, dhakka lagna chahiye"
   relations:
     related_to:
       - gaming.game-feel.hit-stop
@@ -1277,6 +1491,19 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "A heavy character starts running slowly, builds up speed, leans into a turn, then slides a little before coming to a stop."
+    build: "Move the current speed toward the wanted speed a little each frame instead of setting it at once. Use separate values for speeding up, slowing down and turning."
+  heard:
+    - "my character goes from standing to full speed in a blink"
+    - "he should skid a bit when I let go of the run button"
+    - "running should build up slowly, like Sonic going down a hill"
+    - "the player stops dead like he hit an invisible wall"
+    - "heavy truck turns as sharply as a fly, it feels weightless"
+    - "make it hard to turn sharply when sprinting at top speed"
+    - "moving feels like sliding a chess piece, there is no body weight"
+    - "player ekdum se full speed pakad leta hai, dheere dheere tez hona chahiye"
+    - "bhaagte hue rukne par thoda phisalna chahiye, turant brake nahi"
   relations:
     related_to:
       - gaming.game-feel.squash-and-stretch
@@ -1330,6 +1557,19 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "A warrior swings a sword, and a thin glowing blue ribbon follows the path of the blade and quickly fades away."
+    build: "Attach a trail to the base and tip of the weapon. Turn it on only during the fast part of the swing, and fade it out within about 0.2 seconds."
+  heard:
+    - "glowing streak follows the sword when you swing it"
+    - "a curved smear of light hangs behind the blade then fades"
+    - "I can't see where my axe swing went, it needs a swoosh"
+    - "like waving a sparkler and seeing the arc behind it"
+    - "slashes in Devil May Cry leave coloured arcs in the air"
+    - "ribbon that comes off the tip of the weapon during an attack"
+    - "sword attack looks weak because no streak shows its path"
+    - "talwar ghumane par peeche chamakti hui lakeer bane aur gayab ho jaye"
+    - "sword swing ka raasta dikhe, hawa mein light ki patti jaisi"
   relations:
     related_to:
       - gaming.game-feel.anticipation
@@ -1381,6 +1621,19 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "A character runs, jumps and grabs a ledge, with both hands landing exactly on the edge and no sliding or sudden jump."
+    build: "During a chosen part of the clip, stretch or turn the root movement so the character ends exactly at the target point. Spread the change over many frames and set a limit on it."
+  heard:
+    - "his hand misses the ledge when he climbs, make it land exactly"
+    - "the vault move stops short of the wall depending on where I start"
+    - "stretch the jump move so the feet finish right on the box"
+    - "takedown move plays but the two characters are a metre apart"
+    - "same climbing move should fit both a low wall and a high wall"
+    - "like Assassin's Creed, hands always reach the exact grab spot"
+    - "sword finisher should slide him the right distance to reach the enemy"
+    - "deewar chadhte waqt haath kinare pe nahi, hawa mein ruk jaata hai"
+    - "jump kahin se bhi shuru ho, landing theek usi jagah honi chahiye"
   relations:
     related_to:
       - gaming.game-feel.animation-blending
@@ -1431,6 +1684,19 @@
     - Unreal Engine
     - Bevy
     - Three.js
+  say:
+    picture: "First-person game view of a blaster firing: the blaster and arms kick back and up, then settle smoothly into their first position."
+    build: "On each shot, quickly push the weapon model back and turn the view slightly up. Then move both smoothly back to rest, and add a small random sideways turn."
+  heard:
+    - "the gun should kick back when I fire it"
+    - "my rifle stays frozen like a toy while bullets come out"
+    - "aim climbs upward when I hold the trigger down"
+    - "after each shot the hands jump back then settle again"
+    - "like in Counter-Strike where spraying makes the gun drift up"
+    - "shotgun should shove the player's shoulder and view with each blast"
+    - "the pistol has no punch, it feels like clicking a mouse"
+    - "goli chalate hi bandook peeche jhatka maare, phir wapas seedhi ho"
+    - "PUBG jaisa, spray karo toh gun upar bhaagti hai"
   relations:
     related_to:
       - gaming.game-feel.screen-shake
@@ -1489,6 +1755,16 @@
   say:
     picture: "A short camera shake on impact."
     build: "Add a short, small camera shake on strong hits, with a slider to turn it off."
+  heard:
+    - "whole picture jolts when a bomb goes off"
+    - "the view rattles for a moment when I hit something hard"
+    - "explosions feel weak because the picture stays perfectly still"
+    - "like someone bumped the camera when the giant stomps"
+    - "everything on the display trembles when the big gun fires"
+    - "the game view wobbles so much it makes me dizzy, tone it down"
+    - "like a small earthquake each time my hammer hits the ground"
+    - "blast hote hi poora view hil jana chahiye"
+    - "hammer maarne pe game ka camera thoda kaanpe, tab power feel hogi"
   relations:
     related_to:
       - gaming.game-feel.camera-lag
@@ -1544,6 +1820,16 @@
   say:
     picture: "Hair, cloth and gear swing after the body."
     build: "Let hair, cloth and gear follow with a small spring."
+  heard:
+    - "her ponytail should keep swinging a little after she stops running"
+    - "the hair and backpack are stiff like they are glued to the body"
+    - "the fox's tail should trail behind and catch up when it turns"
+    - "like a dog's floppy ears bouncing a moment after it jumps"
+    - "belt, scarf and earrings should jiggle late when the hero lands"
+    - "character moves fine but everything hanging off him looks like solid plastic"
+    - "add small follow-along wobble to the braid and the sword strap"
+    - "hero ruk jaye toh bhi choti aur dupatta thoda baad tak hile"
+    - "bag aur baal body se chipke hue lagte hain, thoda late hilne chahiye"
   relations:
     related_to:
       - gaming.game-feel.squash-and-stretch
@@ -1600,6 +1886,16 @@
   say:
     picture: "Squash and stretch: shapes flatten on landing and lengthen in flight."
     build: "Flatten on impact and stretch in fast flight, and keep the volume the same."
+  heard:
+    - "ball goes flat like a pancake when it lands, then springs back"
+    - "character gets tall and thin while jumping, short and fat on landing"
+    - "my bouncing slime looks like a hard stone, not like jelly"
+    - "rubbery body like old Tom and Jerry cartoons"
+    - "make the blob look heavy by flattening it when it drops"
+    - "jumping looks stiff, the body never changes shape at all"
+    - "like pressing a water balloon and letting it go again"
+    - "ball zameen pe gire toh chapti ho jaye, phir wapas gol"
+    - "jump karte waqt character rubber jaisa lamba ho, landing pe pichak jaye"
   relations:
     related_to:
       - gaming.game-feel.secondary-motion
@@ -1635,6 +1931,19 @@
   evaluate: Ask someone to find the exit without help and record the time and wrong turns.
   checks:
     - Every gap and height matches the movement values.
+  say:
+    picture: "A game level made only of plain grey blocks, ramps and walls, with a simple human figure for size and no textures or decoration."
+    build: "Build the level from plain grey boxes at real size, with working collision and no art. Walk through it to check distances, jumps and what the player can see, then fix the layout."
+  heard:
+    - "build the level from plain cubes first and see if it's fun"
+    - "rough map with no art, just blocks to walk around in"
+    - "we made pretty buildings and then found the corridors were too narrow"
+    - "like a cardboard model of the level before the real thing"
+    - "test how far the jumps are using simple boxes before adding textures"
+    - "blank walls and ramps so we can check where players get lost"
+    - "a level that looks like empty untextured Lego, only for trying out sizes"
+    - "pehle simple dabbon se level banao, sundar art baad mein lagana"
+    - "bina texture ka map chahiye, bas chal ke size check karna hai"
   relations:
     works_with:
       - project.ldtk
@@ -1903,6 +2212,19 @@
     Preserve outline and material boundaries.
   checks:
     - Record frame time, memory and visible popping during a camera sweep.
+  say:
+    picture: "A forest where the near trees show single leaves and rough bark, while the far trees are simple shapes that still look right."
+    build: "Make two or three simpler versions of each large model. Switch to them as the object gets smaller on screen, and use a short fade so the change is hard to see."
+  heard:
+    - "far away trees become simpler so the game runs faster"
+    - "mountain rocks suddenly change shape when I walk closer to them"
+    - "use a rough model for distant buildings and a fine one up close"
+    - "game lags because every tiny faraway house is drawn fully"
+    - "open world game where distant cars look like simple blocks"
+    - "bushes pop from blobby to leafy as I drive towards them"
+    - "why waste power drawing buttons on a soldier one kilometre away"
+    - "door ke ped simple dikhao, paas aane par poore patte dikhao"
+    - "paas jaate hi building ka model achanak badal jata hai"
   relations:
     works_with:
       - project.meshoptimizer
@@ -2144,8 +2466,6 @@
     - slides on moving platform
     - falls through moving platform
     - platform velocity inheritance
-    - floor snapping
-    - characterbody floor snap
     - stick to platform
   problem: A character slides, shakes or falls through while standing on a platform.
   how:
@@ -2160,6 +2480,19 @@
   checks:
     - The character stands still on the platform for a minute in all directions, also at a low frame rate.
     - Jumping from a falling platform still works.
+  say:
+    picture: "A game character stands steady on a floating stone platform that glides sideways over a gap, moving along with it and not sliding."
+    build: "Move the platform in the physics step, not in the drawing step. While the character stands on it, add the platform's movement to the character's own movement."
+  heard:
+    - "player slides off the lift when it moves sideways"
+    - "standing on a floating block that carries me across the gap"
+    - "my character stays in place while the floor moves away under him"
+    - "Mario style floating ledge that goes back and forth over a pit"
+    - "character shakes and jitters while riding the elevator up"
+    - "jumping off a travelling block should keep the speed it gave me"
+    - "hero falls through the lift when it goes down fast"
+    - "chalte hue block par khada player bhi uske saath chalna chahiye"
+    - "lift upar jaati hai to character kaanpta hai ya neeche gir jaata hai"
   verification_status: unverified
 
 - id: gaming.multiplayer.asynchronous-turns
@@ -2258,4 +2591,17 @@
   checks:
     - Every river runs downhill and ends in a lake or the sea.
     - People point to places for a town and mostly agree with the map.
+  say:
+    picture: "A wide view of mountains with small streams joining into one river, which cuts a valley and winds across flat land to the sea."
+    build: "Run a water erosion step on the height map first, so water flows downhill and cuts valleys. Place rivers along those paths, then add plants, roads and houses."
+  heard:
+    - "my game map's streams run uphill, water should come down from the mountains"
+    - "the mountains look like smooth lumps, no gullies cut by rain"
+    - "valleys should look carved by water over thousands of years"
+    - "like the Grand Canyon, where the water clearly cut the land"
+    - "make rain run down the terrain first, then put villages along the banks"
+    - "the stream looks painted on top of the ground, not dug into it"
+    - "pahad se paani behke ghaati banaye, phir map pe gaon rakho"
+    - "game ki nadi nakli lagti hai, zameen paani se kati hui dikhe"
+    - "small streams should join into a bigger one and reach the sea"
   verification_status: unverified

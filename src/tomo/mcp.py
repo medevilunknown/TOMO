@@ -201,6 +201,7 @@ def _get(s, a):
     r = dict(s.record(a["id"]), url=link(s.record(a["id"])), notes=limitations(s.record(a["id"])))
     room = s.limit_tokens(dict(a, budget=a.get("budget") or "deep"))
     # Drop the least important fields until the record fits, and say so.
+    r.pop("heard", None)  # Only the translator needs these.
     dropped = []
     for key in ("tags", "aliases", "example", "follow_ups", "failure_cases", "engines", "relations", "accessibility", "performance", "evaluate", "config"):
         if estimate_tokens(json.dumps(r, ensure_ascii=False)) <= room:
@@ -242,7 +243,7 @@ def _translate(s, a):
     out["words"] = [w for w in out["words"] if s.index.resources[w["id"]]["category"] not in s.hide["exclude_categories"] and s.index.resources[w["id"]]["type"] not in s.hide["exclude_types"]]
     if not out["words"]:
         raise Refused("The entries for this are switched off in the settings.")
-    return dict(out, prompt=say_it(out["wish"], out["for"], out["words"]), next="Show the user the words with their meaning, then the prompt. Use only those that fit what they want.")
+    return dict(out, prompt=say_it(out["wish"], out["for"], out["words"]), next="Show the user the words with their meaning, then the prompt. Use only those that fit what they want." + ("" if out["sure"] else " TOMO is not sure here, so check each word against the wish first."))
 
 
 @tool("tomo_recommend_workflow", "Plan a broad goal", "Break a broad goal into workflows, techniques, projects, skills, prompts and setups. Use for big goals, not single questions.",

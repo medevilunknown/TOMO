@@ -35,7 +35,7 @@ PROMPTS
     prompt.gaming.combat-feel-pass
 ```
 
-There are <!--total-->1595<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-28<!--/-->. Every entry shows how far it has been checked.
+There are <!--total-->1718<!--/--> entries today. The most recent source check was on <!--checked-->2026-12-28<!--/-->. Every entry shows how far it has been checked.
 
 ## Quick start
 
@@ -106,7 +106,7 @@ TOMO picks one method and a few helpers, lists what needs your permission and sa
 |---|---:|
 | [Projects](directory/projects/README.md): tools, libraries, frameworks | <!--n-projects-->787<!--/--> |
 | [Techniques](directory/techniques/README.md): creative and development | <!--n-techniques-->284<!--/--> |
-| [Terminology](directory/terminology/README.md): plain words to proper names | <!--n-terminology-->212<!--/--> |
+| [Terminology](directory/terminology/README.md): plain words to proper names | <!--n-terminology-->335<!--/--> |
 | [Models](directory/models/README.md) from Hugging Face | <!--n-models-->52<!--/--> |
 | [Datasets](directory/datasets/README.md) | <!--n-datasets-->31<!--/--> |
 | [Prompts](directory/prompts/README.md) with variables and checks | <!--n-prompts-->36<!--/--> |
@@ -120,9 +120,9 @@ TOMO picks one method and a few helpers, lists what needs your permission and sa
 |---|---:|---|
 | Development | <!--c-development-->351<!--/--> | [Projects](directory/projects/development.md), [techniques](directory/techniques/development.md) |
 | AI and agents | <!--c-ai-agents-->333<!--/--> | [Projects](directory/projects/ai-agents.md), [techniques](directory/techniques/ai-agents.md) |
-| Gaming | <!--c-gaming-->185<!--/--> | [Projects](directory/projects/gaming.md), [techniques](directory/techniques/gaming.md) |
-| Creative | <!--c-creative-->248<!--/--> | [Projects](directory/projects/creative.md), [techniques](directory/techniques/creative.md) |
-| Design | <!--c-design-->123<!--/--> | [Projects](directory/projects/design.md), [techniques](directory/techniques/design.md) |
+| Gaming | <!--c-gaming-->220<!--/--> | [Projects](directory/projects/gaming.md), [techniques](directory/techniques/gaming.md) |
+| Creative | <!--c-creative-->301<!--/--> | [Projects](directory/projects/creative.md), [techniques](directory/techniques/creative.md) |
+| Design | <!--c-design-->158<!--/--> | [Projects](directory/projects/design.md), [techniques](directory/techniques/design.md) |
 | Data and research | <!--c-data-research-->179<!--/--> | [Projects](directory/projects/data-research.md), [techniques](directory/techniques/data-research.md) |
 | Security | <!--c-security-->46<!--/--> | [Projects](directory/projects/security.md), [techniques](directory/techniques/security.md) |
 | Business | <!--c-business-->46<!--/--> | [Projects](directory/projects/business.md), [prompts](directory/prompts/business.md) |

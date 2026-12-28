@@ -6,6 +6,19 @@
   subcategory: 3d
   aliases:
     - 3d scan from video
+  say:
+    picture: "A real garden shown as a 3D scene made of many soft, colored blobs that blend into a lifelike view, with fuzzy blobs at the edges."
+    build: "Take many overlapping photos around a still scene and train a Gaussian splat from them. Load the result in a splat viewer and let the user move the camera around it."
+  heard:
+    - "walk around my real room in 3D made from phone video"
+    - "scene made of millions of fuzzy coloured dots that looks like a photo"
+    - "up close it turns into smudgy paint blobs, from far it's real"
+    - "turned photos of a statue into 3D, but there's no solid surface"
+    - "3D scan where even hair and leaves look real, but soft and cloudy"
+    - "stray fuzzy specks float in the air around my scanned garden"
+    - "like a pointillist painting that you can fly through"
+    - "phone se video banao aur woh jagah 3D mein ghoom ke dekho"
+    - "paas jao toh rang ke dhundhle dhabbe, door se bilkul asli kamra"
   verification_status: unverified
 
 - id: term.photogrammetry
@@ -26,6 +39,19 @@
   subcategory: 3d
   aliases:
     - clean up 3d scan
+  say:
+    picture: "A 3D head shown twice: on the left with a very dense, messy mesh, on the right with clean, even four-sided faces that follow the eyes and mouth."
+    build: "Build a new, lighter mesh on top of the dense model, using mostly four-sided faces. Add loops around the eyes, mouth and joints, then bake the fine detail into a normal map."
+  heard:
+    - "my sculpted monster has millions of faces, rebuild it light and tidy"
+    - "draw a new clean net of squares over my messy 3D sculpt"
+    - "the 3D scan is a mess of triangles, too heavy to animate"
+    - "face creases badly when it smiles because the mesh lines run randomly"
+    - "like tracing a rough clay statue with neat, evenly spaced wires"
+    - "keep the same shape but remake its surface with far fewer pieces"
+    - "3D model bahut bhaari hai, same shape kam polygons mein dobara banao"
+    - "sculpt ke upar saaf jaali banani hai taaki animation theek chale"
+    - "need tidy loops around the eyes and mouth before I rig the head"
   verification_status: unverified
   relations:
     related_to:
@@ -39,6 +65,19 @@
   subcategory: 3d
   aliases:
     - texture stretched on model
+  say:
+    picture: "A 3D wooden box next to its flat, unfolded surface, with the same checker pattern on both and all squares equal in size."
+    build: "Mark seams where they are hard to see, then unfold the model into flat pieces. Test it with a checker texture, and fix places where the squares look stretched or differ in size."
+  heard:
+    - "cut open the 3D model and lay its skin flat"
+    - "like peeling an orange and pressing the peel onto paper"
+    - "my picture looks stretched and twisted when I put it on the model"
+    - "like opening a cardboard box into one flat sheet"
+    - "where do I mark the cuts so the 3D shirt lies flat"
+    - "checker squares on my 3D character are big here and tiny there"
+    - "the label wraps wrongly around my 3D bottle, the seam shows"
+    - "3D model ko kholkar kagaz jaisa flat karna hai taaki photo lage"
+    - "model par design khinch jata hai, santre ke chhilke jaisa kholna padega"
   verification_status: unverified
 
 - id: term.animating-on-twos
@@ -53,6 +92,16 @@
   say:
     picture: "Animated on twos: each pose is held for two frames, crisp and slightly choppy."
     build: "Hold each character pose for two frames at 24 per second, while the camera moves smoothly."
+  heard:
+    - "each drawing stays for two frames so the cartoon feels a bit snappy"
+    - "only twelve new drawings a second instead of twenty-four"
+    - "Miles moves choppier than the others in the first Spider-Verse film"
+    - "my 3D character is too smooth, I want it to feel hand drawn"
+    - "show every pose twice before going to the next one"
+    - "like old anime where the movement is slightly steppy on purpose"
+    - "do I really need a new drawing for every single frame"
+    - "ek drawing do frame tak ruke, phir agli aaye, cartoon jaisa"
+    - "animation zyada smooth hai, haath se bane anime jaisa thoda ruk ruk ke"
   verification_status: unverified
   relations:
     related_to:
@@ -66,6 +115,19 @@
   subcategory: animation
   aliases:
     - slow in slow out
+  say:
+    picture: "A ball slides across the screen, starting slowly, moving faster in the middle and slowing down gently before it stops."
+    build: "Replace constant speed with an easing curve. Use ease-out for things that enter the screen, ease-in for things that leave, and ease-in-out for moves from one place to another."
+  heard:
+    - "the box starts and stops suddenly, it moves like a robot"
+    - "menu should slide out fast and then gently settle into place"
+    - "like a car pulling away slowly and braking softly at the light"
+    - "the movement has the same speed all the way, looks lifeless"
+    - "make the button glide to a stop instead of halting dead"
+    - "the ball should begin slowly, speed up, then slow before stopping"
+    - "like a lift that starts gently and arrives without a jolt"
+    - "animation jhatke se rukta hai, dheere se aaram se rukna chahiye"
+    - "shuru mein slow, beech mein tez, end mein phir slow chale"
   verification_status: unverified
   relations:
     related_to:
@@ -79,6 +141,19 @@
   subcategory: animation
   aliases:
     - see previous frame
+  say:
+    picture: "An animation drawing of a jumping figure in dark lines, with the frame before in faint red and the frame after in faint green."
+    build: "Show the frames just before and after the current one as faint see-through drawings, each side in its own colour. Add a button to turn this off, and leave them out of the export."
+  heard:
+    - "see a faint ghost of my last drawing while I draw the next"
+    - "like tracing paper stacked up when making a flipbook"
+    - "my cartoon walk jitters because I can't see the previous drawing"
+    - "show the drawings before and after in pale red and green"
+    - "see-through older sketches under the page I'm drawing now"
+    - "I need to know where the arm was one drawing ago"
+    - "like animators holding paper over a lit desk to compare poses"
+    - "pichli drawing halki si dikhe taaki agli uske hisaab se banau"
+    - "flipbook banate waqt pehle wala page neeche se jhalakna chahiye"
   verification_status: unverified
 
 - id: term.smear-frame
@@ -88,10 +163,20 @@
   category: creative
   subcategory: animation
   aliases:
-    - blurred cartoon motion
+    - "stretched cartoon motion"
   say:
     picture: "Stretched smear frames during the fastest movement."
     build: "Add one stretched frame in the fastest part of a move."
+  heard:
+    - "pause the cartoon and the character's face is stretched like chewing gum"
+    - "one weird drawing with a long arm in the middle of a punch"
+    - "like old Looney Tunes where a fast character becomes a stretched shape"
+    - "for one instant the head has many eyes as it turns"
+    - "draw the sword as one long bent shape between two poses"
+    - "my cartoon punch pops from start to end, needs a stretchy in-between"
+    - "pull the body like toffee for one drawing when he dashes"
+    - "cartoon pause karo toh haath rubber jaisa lamba khincha hua dikhta hai"
+    - "mukka itna tez ho ki beech ki ek drawing khinchi hui bane"
   verification_status: unverified
   relations:
     related_to:
@@ -159,10 +244,18 @@
   subcategory: cinematography
   aliases:
     - dramatic shadows
-    - half face dark
   say:
     picture: "Chiaroscuro: strong contrast of light and dark, half of the face in shadow."
     build: "Light from one side only and leave the other side dark."
+  heard:
+    - "like a Caravaggio painting, figures coming out of deep darkness"
+    - "one strong side light carving the face, everything else nearly black"
+    - "portrait looks flat, I want heavy shadow to give the face form"
+    - "like the dim office at the start of The Godfather"
+    - "old oil painting look with candle glow and inky shadows"
+    - "deep blacks right next to glowing skin so the body looks solid"
+    - "aadha chehra roshni mein, aadha gehre andhere mein, purani painting jaisa"
+    - "photo flat hai, ek side se tez light aur baaki kaala chahiye"
   verification_status: unverified
   relations:
     related_to:
@@ -192,6 +285,16 @@
   say:
     picture: "Dutch angle, the camera is tilted about 15 degrees."
     build: "Tilt the camera slightly for uneasy moments, then return to level."
+  heard:
+    - "the camera leans sideways so the whole room looks crooked"
+    - "the horizon is slanted on purpose to make it creepy"
+    - "like the villain hideouts in the old sixties Batman show"
+    - "make the hallway look like a sinking ship, everything slanting"
+    - "the scene feels too calm, tip the camera to one side"
+    - "walls and doors look diagonal, like the world is sliding"
+    - "shot as if the cameraman cocked his head to one shoulder"
+    - "camera tedha karke shoot karo taaki scene ajeeb aur darawna lage"
+    - "frame ek taraf jhuka hua ho, jaise sab kuch gir raha hai"
   verification_status: unverified
   relations:
     related_to:
@@ -208,6 +311,16 @@
   say:
     picture: "Wide establishing shot that shows the whole place first."
     build: "Open with a wide view of the place before play starts."
+  heard:
+    - "show the whole city first, then go inside the office"
+    - "the big wide view at the start that tells you where we are"
+    - "I'm lost, the scene starts on faces and I don't know the place"
+    - "outside of the building before the people inside start talking"
+    - "like seeing Hogwarts castle from far away before the classroom"
+    - "sitcoms show the apartment block from the street, then the living room"
+    - "open on the entire village and hills so people know the location"
+    - "scene shuru hone se pehle poori jagah door se dikhao"
+    - "pehle hospital ki building dikhe, phir andar doctor wala scene"
   verification_status: unverified
   relations:
     related_to:
@@ -225,6 +338,16 @@
   say:
     picture: "Golden hour: low, warm sun from the side, long soft shadows."
     build: "Set the sun low and warm, with long shadows and a slightly cool sky."
+  heard:
+    - "soft orange sunlight just before the sun goes down"
+    - "long shadows and glowing hair, like evening wedding photos in a field"
+    - "my noon photos look harsh, I want that gentle late evening sun"
+    - "when the low sun makes every wall look like honey"
+    - "best time after sunrise when faces look warm and soft"
+    - "romantic film scene in wheat fields with the sun near the horizon"
+    - "sunlight coming from the side, low and yellow, right before dusk"
+    - "shaam ko suraj doobne se pehle wali sunehri roshni chahiye"
+    - "subah subah ki naram peeli dhoop jisme chehra chamakta hai"
   verification_status: unverified
   relations:
     related_to:
@@ -267,6 +390,16 @@
   say:
     picture: "Leading lines such as a road or rails draw the eye to the subject."
     build: "Use paths, cables and light to lead the eye to the goal."
+  heard:
+    - "a road in the photo that pulls your eye to the person"
+    - "railway tracks that point straight at the girl standing far away"
+    - "use the fence to make people look at the house"
+    - "my photo has a subject but nothing takes your eye towards it"
+    - "the corridor walls all seem to point to the man at the end"
+    - "like a pier running out to a tiny boat in the distance"
+    - "place the river so that it walks the viewer up to the mountain"
+    - "photo mein sadak aisi ho ki nazar seedha bande pe jaye"
+    - "railing aur seedhiyan aankh ko mandir tak le jaayein, aisa frame"
   verification_status: unverified
   relations:
     related_to:
@@ -281,6 +414,19 @@
   aliases:
     - shape transition
     - clever transition
+  say:
+    picture: "A round full moon in the center of the frame cuts to a round white plate in the same place and at the same size."
+    build: "End the first shot and start the second with a similar shape at the same place and size on screen. Cut straight between them with no fade."
+  heard:
+    - "bone thrown in the air becomes a spaceship, like in 2001"
+    - "round plate turns into the full moon in the next shot"
+    - "she closes a door and in the next scene another door opens"
+    - "jump to a new place, but the shape on screen stays the same"
+    - "spinning wheel changes to a spinning fan at the same spot on screen"
+    - "two scenes feel unrelated, join them using things that look alike"
+    - "eye fills the frame, then a drain of the same shape replaces it"
+    - "gol roti se seedha gol chaand pe scene badle, same jagah same shape"
+    - "ek scene mein ball uchhle aur agle scene mein wahi movement suraj kare"
   verification_status: unverified
   relations:
     related_to:
@@ -297,6 +443,16 @@
   say:
     picture: "A lot of empty space around a small subject."
     build: "Leave a large quiet area around the one thing that matters."
+  heard:
+    - "tiny person in a huge empty field of plain colour"
+    - "leave lots of blank room around the bottle so it stands out"
+    - "poster is crammed to the edges, nothing has room to breathe"
+    - "big clear sky with one small bird in the corner"
+    - "simple like an Apple advert, one product and nothing around it"
+    - "keep one side of the photo bare so the eye goes to her"
+    - "hidden arrow in the FedEx logo made by the gap between letters"
+    - "product ke aas paas khaali jagah chhodo, sab kuch bhara hua lagta hai"
+    - "photo mein ek chhota aadmi aur baaki sab khaali, sukoon wala look"
   verification_status: unverified
   relations:
     related_to:
@@ -314,6 +470,16 @@
   say:
     picture: "Sets, props and clothes that belong to one time, place and colour world."
     build: "Choose props and materials from one time and place, and remove what does not belong."
+  heard:
+    - "the rooms, furniture and clothes all look like they're from the same world"
+    - "like Wes Anderson films, every wall, suitcase and uniform matches"
+    - "set looks like a rented flat, not a 1970s police station"
+    - "who decides how the houses, objects and outfits look in a film"
+    - "her room should tell us she's poor before she speaks"
+    - "a modern plug socket in a king's palace ruins it"
+    - "plan the look of every place and object before filming starts"
+    - "Bhansali ki film jaisa, mahal, kapde, diye sab ek saath soche hue"
+    - "set, saamaan aur kapde alag alag film ke lag rahe hain"
   verification_status: unverified
   relations:
     related_to:
@@ -331,6 +497,16 @@
   say:
     picture: "A thin rim light separates the subject from the background."
     build: "Add a rim light from behind, so that characters stand out from dark backgrounds."
+  heard:
+    - "thin glowing line around her hair and shoulders"
+    - "his black hair vanishes into the dark background, separate them"
+    - "put a lamp behind the person so their edges shine"
+    - "like the sun behind someone's head making a halo"
+    - "bright edge around the character like on superhero posters"
+    - "the dark bottle needs a shining outline against the black backdrop"
+    - "dog at sunset with its fur glowing all around the edges"
+    - "peeche se light maaro taaki baalon ke kinaare chamkein"
+    - "banda background mein mil raha hai, uske around roshni ki line chahiye"
   verification_status: unverified
   relations:
     related_to:
@@ -348,6 +524,14 @@
   say:
     picture: "Three-point lighting: key light at 45 degrees, soft fill, light from behind."
     build: "Light characters in menus and dialogue with key, fill and back light."
+  heard:
+    - "one strong lamp, one gentle lamp and one behind the person"
+    - "how do interview videos light the face and also the hair edge"
+    - "where do I place three lamps for my YouTube talking video"
+    - "the basic studio setup taught for filming a person sitting down"
+    - "put a lamp at the back so the shoulders get a bright rim"
+    - "ek badi light saamne, ek halki side mein, ek peeche se"
+    - "interview mein banda background se alag dikhe, teen light kaise lagayein"
   verification_status: unverified
   relations:
     related_to:
@@ -364,6 +548,16 @@
   say:
     picture: "A very fast whip pan that blurs into the next scene."
     build: "Hide the cut between two scenes in a fast, blurred pan."
+  heard:
+    - "camera swings sideways so fast that everything becomes streaks"
+    - "jerk the camera to the right and land in a new place"
+    - "like comedy films where the camera snaps over to someone's reaction"
+    - "hide the join between two clips inside a quick sideways smear"
+    - "turn the camera like your head when someone shouts your name"
+    - "my camera turn is too slow and dull, make it a sudden flick"
+    - "swoosh from one friend to the other in a blurry instant"
+    - "camera jhatke se ghumao, sab dhundhla ho aur nayi jagah aa jaye"
+    - "ek bande se doosre par camera ekdum tezi se ghoome, swoosh jaisa"
   verification_status: unverified
   relations:
     related_to:
@@ -377,6 +571,19 @@
   subcategory: graphic-design
   aliases:
     - letters spacing looks wrong
+  say:
+    picture: "The word WAVE in large black letters on white, with the gaps between all letters looking equal to the eye."
+    build: "Turn on the kerning built into the font. In large titles, adjust the space between pairs such as AV, To and Wa by hand until all gaps look equal."
+  heard:
+    - "the A and V in my logo look too far apart"
+    - "r and n are so tight they look like an m"
+    - "one pair of letters has an odd hole between them"
+    - "my shop sign reads like two words because of one gap"
+    - "nudge just the T and o nearer to each other"
+    - "like badly stuck letter stickers on a van, uneven gaps"
+    - "the letters in the name look unevenly placed, fix each pair by eye"
+    - "logo mein do letters ke beech ka gap ajeeb lag raha hai"
+    - "sirf A aur V ko thoda paas lao, baaki letters theek hain"
   verification_status: unverified
   relations:
     related_to:
@@ -391,6 +598,19 @@
   aliases:
     - logo blurry when bigger
     - svg
+  say:
+    picture: "A simple flat drawing of a fox made of clean shapes with sharp edges and a few solid colours, on a plain white background."
+    build: "Make this as an SVG from simple paths and solid colours, with a viewBox so it can scale. Do not put a pixel image inside it, and check it at very small and very large sizes."
+  heard:
+    - "logo that stays crisp on a pen and on a billboard"
+    - "my logo goes blurry when I make it bigger"
+    - "printer wants a file that doesn't turn into little squares when enlarged"
+    - "picture made from curves and shapes, not from dots"
+    - "I zoom in forever and the edge is still razor sharp"
+    - "the kind of file you get from Illustrator, not from a camera"
+    - "banner shop says my JPG is no good, needs a drawing that stretches"
+    - "logo ko kitna bhi bada karo, phatna nahi chahiye"
+    - "poster pe logo dhundhla aa raha hai, aisi file do jo sharp rahe"
   verification_status: unverified
 
 - id: term.ambient-occlusion
@@ -400,11 +620,20 @@
   category: creative
   subcategory: image-generation
   aliases:
-    - contact shadow
     - object looks floating
   say:
     picture: "Soft contact shadows where things touch and in corners."
     build: "Add subtle ambient occlusion for corners and contact points, baked where things never move."
+  heard:
+    - "soft dark smudge in the corners where the wall meets the floor"
+    - "the 3D chair looks like it floats, no darkness under its legs"
+    - "creases and cracks should be a little darker than the open parts"
+    - "like the dim, dirty-looking line where a cupboard touches the wall"
+    - "game setting that makes corners and gaps between objects look deeper"
+    - "my 3D room looks flat, the nooks are as bright as everything else"
+    - "deewar aur farsh ke kone mein halka andhera aana chahiye"
+    - "3D table zameen pe rakha nahi lagta, neeche halki kaali chhaya do"
+    - "gentle grime-like shade between stacked boxes, even without any direct lamp"
   verification_status: unverified
   relations:
     related_to:
@@ -433,6 +662,19 @@
   aliases:
     - fix hand in ai image
     - change part of photo
+  say:
+    picture: "Change only the selected area: put a green plant in place of the lamp, match the light and shadows, and keep everything else the same."
+    build: "Let the user paint a mask over part of the image. Send the image, mask and text to an inpainting model, then change only the masked pixels and soften the mask edge."
+  heard:
+    - "rub over the bad hand and let AI redraw just that bit"
+    - "remove the stranger behind me and fill the hole with beach"
+    - "the AI picture is perfect except one eye, change only that"
+    - "I brush over the shirt and ask for a red one instead"
+    - "whole picture changes each time, I only want the cup replaced"
+    - "paint a mask on the wall crack and have it filled in"
+    - "sirf haath wala hissa dobara banao, baaki photo waisi hi rahe"
+    - "photo se peeche wala aadmi hatao aur khaali jagah AI bhar de"
+    - "like patching a hole in a painting so nobody notices the repair"
   verification_status: unverified
   relations:
     related_to:
@@ -474,6 +716,19 @@
   aliases:
     - expand image
     - make image wider
+  say:
+    picture: "The same picture made wider, with the background continuing past the old edges in the same light, colours and style, and no visible seam."
+    build: "Place the image on a larger canvas and mask only the new empty area. Let the image model fill that area with a small overlap at the old edges, and keep the original part unchanged."
+  heard:
+    - "make the photo wider and fill in what's outside the frame"
+    - "her head is cut off at the top, add the missing part"
+    - "turn my tall picture into a wide one without cropping or stretching"
+    - "show what would be to the left of this picture"
+    - "AI should continue the beach past the border of the photo"
+    - "zoom out of a painting and see the rest of the room"
+    - "need more sky above the building so I can put a title"
+    - "photo ke bahar ka hissa bhi bana do, jaise camera peeche gaya ho"
+    - "pair kat gaye hain photo mein, neeche ka part AI se jod do"
   verification_status: unverified
   relations:
     related_to:
@@ -505,6 +760,16 @@
   say:
     picture: "Subsurface scattering: light glows softly through skin, ears, leaves or wax."
     build: "Use a subsurface scattering shader for skin, leaves and wax, only on what is seen close."
+  heard:
+    - "ears go red when the sun is behind them"
+    - "skin on my 3D face looks like hard plastic"
+    - "torch behind your fingers and they turn red"
+    - "candle wax that looks soft and lit a little way inside"
+    - "leaf with sun behind it turns bright green, mine stays dark"
+    - "marble statue looks like chalk, it should look slightly milky"
+    - "3D grapes look like painted balls, light should pass into them a bit"
+    - "3D chehra plastic ka gudda lagta hai, asli chamdi jaisa naram chahiye"
+    - "kaan ke peeche se dhoop aaye toh kaan laal dikhna chahiye"
   verification_status: unverified
   relations:
     related_to:
@@ -523,6 +788,16 @@
   say:
     picture: Large, soft window light from one side, gentle shadows that wrap around the face.
     build: Use a large area light close to the subject, with soft shadows.
+  heard:
+    - "shadows on her face are gentle with no hard edge"
+    - "like standing beside a big window on a cloudy day"
+    - "my flash makes ugly black shadows behind the nose"
+    - "glow that wraps around the cheeks, like a beauty advert"
+    - "hang a white bedsheet in front of the lamp so it's kinder"
+    - "the shadow should fade slowly instead of a sharp line on the wall"
+    - "harsh noon sun makes everyone squint, I want an overcast look"
+    - "chehre pe halki roshni ho, kaali tez parchhai nahi"
+    - "badi khidki ke paas wali roshni jaisa look, shadow ekdum halka"
   verification_status: unverified
 
 - id: term.hard-light
@@ -538,6 +813,16 @@
   say:
     picture: Hard light from a small source, with sharp-edged shadows.
     build: Use one small, strong light with crisp shadows and little fill.
+  heard:
+    - "shadows with crisp edges like at noon on a sunny day"
+    - "a bare bulb making a sharp black shadow on the wall"
+    - "the nose throws a clean dark shape across her cheek"
+    - "like old detective films with sharp blind stripes on the wall"
+    - "my shadows are mushy and faint, I want them cut like paper"
+    - "harsh sun look where every wrinkle and bump shows"
+    - "like pointing a small torch at someone in a dark room"
+    - "tez dhoop jaisi roshni jisme parchhai ekdum saaf kati hui dikhe"
+    - "deewar par shadow ka kinara sharp chahiye, dhundhla nahi"
   verification_status: unverified
 
 - id: term.low-key-lighting
@@ -555,6 +840,16 @@
     picture: 'Low-key lighting: most of the frame in deep shadow, one small motivated light on what matters.'
     build: Keep the scene dark with few, small lights and almost no ambient light. Make sure that the way forward
       and all dangers stay readable.
+  heard:
+    - "only half the face is lit and everything else is black"
+    - "like The Godfather office scene, dark room with one lamp"
+    - "scary mood where most of the picture stays in shadow"
+    - "my crime scene is lit bright like a comedy show, darken it"
+    - "one small light on the hands, the rest disappears into darkness"
+    - "like an old detective film with deep shadows on the wall"
+    - "like a candle lit painting where faces come out of the dark"
+    - "zyada tar andhera ho, bas chehre par thodi si light pade"
+    - "scene bahut roshan hai, horror film jaisa andhera mood chahiye"
   verification_status: unverified
 
 - id: term.high-key-lighting
@@ -570,6 +865,16 @@
   say:
     picture: 'High-key lighting: bright, even and almost without shadows, on a pale background.'
     build: Use strong fill and ambient light and a pale background, but keep a faint contact shadow.
+  heard:
+    - "bright white photo with almost no shadows, like a baby product ad"
+    - "like a toothpaste advert where everything is clean and glowing"
+    - "light the whole set evenly like a TV sitcom"
+    - "my product photo is gloomy, I want it airy on white"
+    - "soft light from everywhere so the face has no dark side"
+    - "the cheerful, bright look of a skincare or beauty shoot"
+    - "dark corners ruin the happy mood, fill everything with light"
+    - "sab kuch ujla ujla ho, chehre par parchhai na dikhe"
+    - "baby soap ke ad jaisi safed aur khili hui roshni chahiye"
   verification_status: unverified
 
 - id: term.backlight
@@ -580,12 +885,21 @@
   subcategory: cinematography
   aliases:
     - person dark against the sun
-    - silhouette
     - light behind the subject
     - hair glowing
   say:
     picture: Strong backlight, glowing edges on hair and shoulders, the front in soft shade.
     build: Place the strongest light behind the subject and a weak fill in front.
+  heard:
+    - "sun behind the person makes their hair edges glow"
+    - "person looks like a black shape in front of a bright window"
+    - "bright line of light around the shoulders, face stays dark"
+    - "standing in front of the sunset so only the outline shows"
+    - "singer on stage with a big lamp behind, only the shape visible"
+    - "my face came out black because the window was behind me"
+    - "put the lamp at the back so the body gets a shining border"
+    - "peeche se light aaye aur baalon ke kinare chamkein"
+    - "suraj peeche tha to photo mein sirf kaali parchhai jaisa shape aaya"
   verification_status: unverified
 
 - id: term.practical-lights
@@ -601,6 +915,16 @@
   say:
     picture: Lit by visible lamps, candles and fairy lights, small warm pools of light.
     build: Put visible lamps and candles in the scene and match each with a small warm light.
+  heard:
+    - "table lamp in the shot that is really lighting her face"
+    - "room lit by the candles and TV you can see in the scene"
+    - "light comes from nowhere, I want to see the lamp making it"
+    - "neon sign in the frame throwing pink on the actor"
+    - "like Barry Lyndon's card tables lit by the candles on them"
+    - "put fairy lights and a bedside lamp in the picture to light it"
+    - "phone screen glowing on his face in the dark bedroom"
+    - "scene mein jo lamp dikh raha hai, roshni usi se aani chahiye"
+    - "diye aur mombatti frame mein dikhein aur chehre par unki hi light pade"
   verification_status: unverified
 
 - id: term.color-temperature
@@ -616,12 +940,20 @@
   say:
     picture: Warm light around 2700 K inside against cool blue light outside.
     build: Make the main light warm and the shade cooler, and keep the difference the same in every scene.
+  heard:
+    - "one bulb looks orange and the other looks bluish white"
+    - "make the room feel cosy like a fireplace, not like a hospital"
+    - "choosing between yellowish and white tube light at the bulb shop"
+    - "faces look icy and sick under the office lights in my video"
+    - "shift the light from chilly morning shade towards orange lamp glow"
+    - "kamre ki roshni bahut peeli hai, thodi thandi safed roshni chahiye"
+    - "kamre ki light hospital jaisi neeli hai, diye jaisi garam chahiye"
   verification_status: unverified
 
 - id: term.blue-hour
   type: terminology
   name: Blue hour
-  summary: The time after sunset with even, deep blue light.
+  summary: "The short time before sunrise or after sunset with even, deep blue light."
   category: creative
   subcategory: cinematography
   aliases:
@@ -631,6 +963,16 @@
   say:
     picture: 'Blue hour: deep blue sky after sunset, warm windows and street lamps already on.'
     build: Set the sky to deep blue with weak, even light, and turn on warm windows and lamps.
+  heard:
+    - "sky just after the sun is gone, deep blue but not black yet"
+    - "when street lamps are on but the sky still has colour"
+    - "city photos at dusk where windows glow against a navy sky"
+    - "that short time in the evening when everything turns bluish"
+    - "I shot too late and the sky went black, wanted it rich blue"
+    - "no orange left, no shadows, just a calm cool evening glow"
+    - "like the Paris postcards with a lit tower and dark blue sky"
+    - "suraj doobne ke baad wala neela aasmaan, raat se thoda pehle"
+    - "shaam ki photo jisme sky gehra neela ho aur lights jal rahi ho"
   verification_status: unverified
 
 - id: term.depth-of-field
@@ -643,11 +985,20 @@
     - blurry background
     - background out of focus
     - portrait mode look
-    - bokeh
     - like in movies
   say:
     picture: Shallow depth of field at f/1.8, sharp eyes, creamy blurred background with round bokeh.
     build: Add depth of field for menus, dialogue and cutscenes. Keep it off while the player needs to see far.
+  heard:
+    - "face is sharp and everything behind it is creamy blur"
+    - "portrait mode look where the background melts away"
+    - "only the eyes are crisp, even the ears go soft"
+    - "street lights behind her turn into big soft round blobs"
+    - "everything in my photo is equally sharp, so the person does not stand out"
+    - "one flower clear, all the garden before and behind it fuzzy"
+    - "phone photo should look like it came from an expensive wedding camera"
+    - "sirf chehra clear ho, peeche ka sab blur ho jaye DSLR jaisa"
+    - "background bhi utna hi saaf dikh raha hai, use dhundhla karna hai"
   verification_status: unverified
 
 - id: term.film-grain
@@ -663,6 +1014,16 @@
   say:
     picture: Fine, natural film grain, stronger in the shadows.
     build: Add faint grain that changes each frame. It also hides colour bands in skies.
+  heard:
+    - "tiny moving specks over the picture like in old movies"
+    - "my video looks too clean and digital, add that fine old camera speckle"
+    - "like photos from my dad's old roll camera, slightly sandy all over"
+    - "a light dusting of tiny dots, like a 1970s movie in the cinema"
+    - "smooth areas like the sky look plastic, give them a fine rough texture"
+    - "looks like fine sand sprinkled evenly over the whole photo"
+    - "I want the speckled feel of old black and white photographs"
+    - "purani reel wali picture jaise barik daane dikhne chahiye"
+    - "video bahut saaf hai, purane camera jaisa halka khurdura look do"
   verification_status: unverified
 
 - id: term.analog-video-look
@@ -680,6 +1041,16 @@
     picture: 'Shot on a 1990s camcorder: VHS softness, colour bleeding, scan lines and slight tracking errors, 4:3.'
     build: Add scan lines, slight colour offset and small tracking errors as a light overlay, and offer a switch
       to turn it off.
+  heard:
+    - "make it look like an old VHS tape from the eighties"
+    - "fuzzy picture with wobbly lines rolling across the bottom"
+    - "red smears out past the edges like on a worn cassette"
+    - "like my parents' wedding video played on a video recorder"
+    - "my clip is too sharp and clean for a nineties home movie"
+    - "scratchy tape effect like a found footage horror film"
+    - "picture jumps and tears sideways like a badly rewound rental tape"
+    - "purani VCR cassette jaisa video chahiye, dhundhla aur lines wala"
+    - "shaadi ki purani cassette jaisa effect, jisme rang phailte hain"
   verification_status: unverified
 
 - id: term.limited-palette
@@ -696,6 +1067,16 @@
   say:
     picture: 'A limited palette of three colours: one main, one quiet and one small accent.'
     build: Choose one main colour, neutral tones and one accent for what matters. Use nothing else.
+  heard:
+    - "whole poster in just three colours, used again and again"
+    - "too many colours, it looks like a sweet shop exploded"
+    - "like old Game Boy games, only a few greens"
+    - "only red, black and cream across every page"
+    - "pick four colours and don't let anything else in"
+    - "each picture has different colours, they don't look like one set"
+    - "like a cheap two-ink print, but it looks stylish"
+    - "bas teen chaar rang rakho, har jagah wahi repeat karo"
+    - "itne saare rang mat daalo, Holi jaisa lag raha hai"
   verification_status: unverified
 
 - id: term.teal-and-orange
@@ -712,6 +1093,16 @@
   say:
     picture: 'Complementary colour grade: warm skin tones against cool, teal shadows, not too strong.'
     build: Grade shadows slightly cool and highlights slightly warm, and check that skin still looks natural.
+  heard:
+    - "warm orange faces against a blue green background"
+    - "action film poster colours, fire on one side and blue on the other"
+    - "skin looks golden while shadows and sky look bluish"
+    - "like Mad Max, burning sand against a strong blue sky"
+    - "two colours from opposite sides of the colour wheel that make each other pop"
+    - "the actor blends into the brown wall, I want the colours to separate them"
+    - "red berries on green leaves, each making the other look stronger"
+    - "chehra garam orange aur peeche thanda neela, Hollywood film jaisa"
+    - "do ulte rang saath rakho taaki hero background se alag chamke"
   verification_status: unverified
 
 - id: term.low-angle-shot
@@ -727,6 +1118,16 @@
   say:
     picture: Low-angle shot from near the ground, looking up at the subject.
     build: Place the camera low and look up for the entrance of a boss or a building.
+  heard:
+    - "camera near the ground looking up at the hero"
+    - "make him look like a giant towering over us"
+    - "like superhero posters shot from down by the boots"
+    - "the boss looks weak, film him from below his chin"
+    - "see the building shoot up into the sky from the pavement"
+    - "a child's view of a scary grown up standing over them"
+    - "put the phone on the floor and point it up at the dancer"
+    - "camera neeche rakho aur upar dekho, taaki banda powerful lage"
+    - "villain ko zameen se shoot karo, woh pahaad jaisa bada dikhe"
   verification_status: unverified
 
 - id: term.birds-eye-view
@@ -743,6 +1144,16 @@
   say:
     picture: Bird's-eye view, camera looking straight down.
     build: Place the camera straight above, with little perspective.
+  heard:
+    - "camera on the ceiling pointing straight down at the table"
+    - "like a drone hovering directly over the street, looking at rooftops"
+    - "I only want to see the tops of people's heads"
+    - "looks like a map, with cars crawling like toys below"
+    - "cooking video where you see only the pan and hands from overhead"
+    - "the drone shot shows the horizon, I want only the ground below"
+    - "like old crime games where you see the city from the sky"
+    - "camera bilkul upar se seedha neeche dekhe, jaise chhat ka pankha"
+    - "drone se seedha neeche ka shot, sirf zameen aur chhatein dikhein"
   verification_status: unverified
 
 - id: term.aerial-shot
@@ -759,6 +1170,16 @@
   say:
     picture: Smooth aerial drone shot, gliding forward over the landscape, slowly revealing what lies behind.
     build: Fly the camera along a smooth curve high above the scene, with slow starts and stops.
+  heard:
+    - "camera flying over the city looking down at the roofs"
+    - "what a bird sees while gliding over the fields"
+    - "video from a drone passing over a beach and tiny people"
+    - "opening of a big film where we fly over forests and mountains"
+    - "I only have ground views, I want to show the whole village from the sky"
+    - "like looking out of a helicopter as it crosses the river"
+    - "cars look like ants while the camera moves far above the highway"
+    - "drone se upar se poora gaon dikhe, camera udta hua jaye"
+    - "aasmaan se neeche sheher ki chhatein dikhane wala video"
   verification_status: unverified
 
 - id: term.close-up
@@ -770,10 +1191,18 @@
   aliases:
     - show the emotion on the face
     - zoomed in on face
-    - only eyes visible
   say:
     picture: Close-up, the face fills the frame, eyes in the upper third.
     build: Cut to a close-up for the key moment, and let small face movement carry it.
+  heard:
+    - "only the face fills the whole picture"
+    - "camera so near that I can see tears in her eyes"
+    - "actor is too tiny in the frame, I can't read the expression"
+    - "show just the hand turning the key, nothing around it"
+    - "get right up to the ring so it fills the picture"
+    - "head to chin on the whole screen when she hears the news"
+    - "sirf chehra dikhe poori screen pe, aas paas kuch nahi"
+    - "camera ekdum paas ho taaki aankhon ke aansu dikhe"
   verification_status: unverified
 
 - id: term.macro-shot
@@ -788,7 +1217,17 @@
     - insect close photo
   say:
     picture: Macro shot of tiny details, extremely thin focus.
-    build: Move the camera very close with a narrow view and strong depth of field.
+    build: "Move the camera very close with a narrow field of view and a very shallow depth of field, so that only a thin slice is sharp."
+  heard:
+    - "ant's face filling the whole screen"
+    - "so close you can see the tiny hairs on a bee"
+    - "water drop on a leaf as big as a football"
+    - "my phone goes blurry when I get this near to a coin"
+    - "nature documentary look where a bug seems like a monster"
+    - "show the threads of the cloth and the grains of salt"
+    - "just the eye, so near you see the lines in the iris"
+    - "cheenti itni badi dikhe ki uske pair ke baal bhi dikhein"
+    - "ring ke heere ka itna paas se photo ki har kharoch dikhe"
   verification_status: unverified
 
 - id: term.point-of-view-shot
@@ -805,6 +1244,16 @@
   say:
     picture: First-person point-of-view shot, hands visible at the edge of the frame.
     build: Place the camera at eye height, with small head movement and visible hands.
+  heard:
+    - "we see the room through the character's own eyes"
+    - "like shooter games where you only see your hands and gun"
+    - "camera becomes the killer peeking through the bushes"
+    - "show what the dog sees as it runs through the grass"
+    - "film it as if the camera is strapped to my forehead"
+    - "she looks down, then we see the letter just as she sees it"
+    - "viewer should feel they are the one riding the bike"
+    - "camera hero ki aankh ban jaye, jo woh dekhe wahi hum dekhein"
+    - "aisa video jisme lage ki main khud chal raha hoon, sirf haath dikhein"
   verification_status: unverified
 
 - id: term.handheld-camera
@@ -820,6 +1269,16 @@
   say:
     picture: Handheld camera with small natural movement, documentary feel.
     build: Add slow, small, random camera movement and rotation, never a fast shake, with a switch to turn it off.
+  heard:
+    - "slightly shaky video, as if a friend is filming while walking"
+    - "the shot is too smooth and robotic, make it wobble like a person"
+    - "like war films where the picture jolts as soldiers run"
+    - "feels like a documentary crew following someone through the house"
+    - "no tripod look, the frame breathes and moves a little"
+    - "found footage horror style, someone carrying the video recorder through the woods"
+    - "video thoda hilta hua ho, jaise koi haath mein pakad ke shoot kare"
+    - "shot bahut stable hai, halka sa hilao taaki asli lage"
+    - "like The Office, the picture sways and hunts for people's faces"
   verification_status: unverified
 
 - id: term.push-in
@@ -831,10 +1290,19 @@
   aliases:
     - camera slowly goes closer
     - tension building camera
-    - slow zoom to face
   say:
     picture: Slow push-in towards the face over the whole shot.
     build: Move the camera slowly forward during the key line, with soft start and stop.
+  heard:
+    - "camera creeps nearer to his face as he realises the truth"
+    - "slowly glide toward her while she reads the letter"
+    - "like the slow move to Michael's face in The Godfather restaurant"
+    - "scene feels flat, camera should inch forward as the fear grows"
+    - "start at the doorway and drift up to the man at the table"
+    - "not zooming, the camera itself rolls toward the actor"
+    - "it feels like we are quietly walking up to him"
+    - "camera dheere dheere hero ke paas jaye jab tension badhe"
+    - "wo sach sunti hai aur camera aahista uske chehre ki taraf badhta hai"
   verification_status: unverified
 
 - id: term.orbit-shot
@@ -845,11 +1313,21 @@
   subcategory: cinematography
   aliases:
     - camera goes around the person
-    - 360 camera
+    - "360 degree shot around the subject"
     - rotate around the product
   say:
     picture: The camera orbits the subject at constant distance in a smooth half circle.
     build: Turn the camera around the subject at constant distance and speed, slowly.
+  heard:
+    - "camera goes all the way round the hero while he stands still"
+    - "like the Avengers standing in a ring while the camera goes round them"
+    - "drone flying in a ring around the lighthouse, always facing it"
+    - "walk around the couple in a circle while filming them"
+    - "show the shoe from every side by moving the camera round it"
+    - "the background sweeps past behind her while she stays in the middle"
+    - "like the moon going round the earth, but with a camera"
+    - "camera hero ke chaaron taraf gol ghoomna chahiye"
+    - "drone se mandir ke around poora chakkar lagate hue video chahiye"
   verification_status: unverified
 
 - id: term.slow-motion
@@ -861,16 +1339,24 @@
   aliases:
     - slowed down moment
     - epic slowmo
-    - bullet time
   say:
     picture: Slow motion, filmed at 120 frames per second and played at 24.
     build: Slow time for a short key moment, then return with a quick ease. Keep menus and input at normal speed.
+  heard:
+    - "bullet crawls through the air so you can see it"
+    - "water balloon bursting, but stretched out over ten seconds"
+    - "the kick is over too fast, I want to see every bit"
+    - "cricket replay where you see the ball just touch the bat"
+    - "everything drags like moving under water when the last enemy falls"
+    - "my video gets choppy when I play it at quarter speed"
+    - "hero ki entry pe sab dheere dheere chale, baal hawa mein udein"
+    - "catch wala moment itna dheere dikhao ki ungliyan bhi dikhein"
   verification_status: unverified
 
 - id: term.long-take
   type: terminology
   name: Long take
-  summary: One shot without a cut.
+  summary: "One shot that runs much longer than usual without a cut."
   category: creative
   subcategory: cinematography
   aliases:
@@ -880,6 +1366,16 @@
   say:
     picture: One continuous take without cuts, the camera follows the action.
     build: Move one camera through the scene without a cut.
+  heard:
+    - "camera follows the actor through the whole house without stopping once"
+    - "the scene goes on for ten minutes and never jumps to another view"
+    - "like the film 1917, which feels like one continuous recording"
+    - "whole fight in the corridor filmed in one go"
+    - "too many quick jumps between views, I want one unbroken recording"
+    - "actors must do the entire scene in one go, no stopping the camera"
+    - "camera walks from the street into the kitchen to the table without a break"
+    - "poora scene ek hi baar mein shoot ho, beech mein camera ruke nahi"
+    - "camera hero ke peeche peeche chalta rahe, scene kahin se toote nahi"
   verification_status: unverified
 
 - id: term.anamorphic-look
@@ -890,17 +1386,26 @@
   subcategory: cinematography
   aliases:
     - cinema wide screen look
-    - black bars movie
     - blue line flares
   say:
     picture: Anamorphic widescreen 2.39:1, oval bokeh, thin horizontal lens flares.
     build: Use a 2.39:1 frame in cutscenes and thin horizontal flares on strong lights only.
+  heard:
+    - "blue streaks of light stretching sideways across the whole screen"
+    - "night lights in the background turn into tall egg shapes"
+    - "super wide cinema picture with black bars at top and bottom"
+    - "car headlights throw a long horizontal line, like in Star Trek films"
+    - "my video looks like TV, I want that stretched big cinema feel"
+    - "blurry dots behind the actor should be ovals, not round circles"
+    - "like old widescreen sci-fi with thin blue lines from every lamp"
+    - "light se lambi neeli line nikalti hai side mein, hollywood film jaisi"
+    - "peeche ki blur lights ande jaisi dikhein aur picture bahut chaudi ho"
   verification_status: unverified
 
 - id: term.sense-of-scale
   type: terminology
   name: Scale reference
-  summary: A small known thing beside a large one shows its size.
+  summary: "A thing of known size placed beside another shows how big or small the other one is."
   category: creative
   subcategory: cinematography
   aliases:
@@ -912,6 +1417,16 @@
     picture: A tiny human figure in the frame shows how enormous the rest is.
     build: Place things of known size, such as people, doors and birds, near the large one, and move the large one
       slowly.
+  heard:
+    - "put a person next to the statue so we see how huge it is"
+    - "coin beside the tiny insect so people know how small it is"
+    - "my mountain photo looks like a small hill, nothing shows its size"
+    - "tiny astronaut standing before a giant ship, like space films"
+    - "nobody can tell whether this vase is thumb-sized or taller than me"
+    - "add a car or a door near the monster to show its height"
+    - "little boat under the cliff makes the cliff feel enormous"
+    - "pahaad ke saamne chhota sa aadmi khada karo, tab bada lagega"
+    - "photo mein pata nahi chalta cheez kitni badi hai, paas mein sikka rakho"
   verification_status: unverified
 
 - id: term.motion-arcs
@@ -927,6 +1442,16 @@
   say:
     picture: Movement follows natural curved arcs, nothing moves in a straight line.
     build: Bend the paths of hands, heads and thrown things into arcs, and show the path while you adjust it.
+  heard:
+    - "arm moves in a straight line like a robot, should swing round"
+    - "hand should travel in a curve when he waves"
+    - "head turns flat side to side, it should dip in the middle"
+    - "like a pendulum, the path should be rounded"
+    - "my character's wrist goes from A to B like a sliding drawer"
+    - "draw the path of the fist, it should look like a rainbow"
+    - "movement looks mechanical because nothing swings around its joints"
+    - "haath seedhi line mein ja raha hai, gol ghoom ke jaana chahiye"
+    - "sir ghumate waqt thoda neeche jhuk ke ghume, robot jaisa seedha nahi"
   verification_status: unverified
 
 - id: term.overlapping-action
@@ -942,6 +1467,16 @@
   say:
     picture: Hair, cloth and arms follow a moment later and settle after the body stops.
     build: Let hips lead, then chest, arms and hands, each a few frames later, and let loose parts settle last.
+  heard:
+    - "she stops running but her hair and skirt keep going a bit"
+    - "my character stops all at once like a frozen robot"
+    - "dog's ears flop down a moment after its head stops"
+    - "hips turn first, then the chest, then the arm swings after"
+    - "like the floppy coat and long hair in old Disney cartoons"
+    - "every body part moves at the same time, looks stiff like a toy"
+    - "the tail should still be swinging when the cat has already sat down"
+    - "character ruk gaya par uske baal aur dupatta thoda baad mein ruke"
+    - "poora body ek saath hilta hai, robot lagta hai, haath thoda late aaye"
   verification_status: unverified
 
 - id: term.timing-and-weight
@@ -959,6 +1494,16 @@
     picture: Heavy, slow start and stop, the ground and body react to the weight.
     build: Give heavy things longer starts and stops, a bend after landing and a short pause, and let dust and sound
       answer.
+  heard:
+    - "my cartoon elephant moves as lightly as a balloon"
+    - "boulder should take effort to get rolling and be hard to stop"
+    - "feather and hammer fall the same way in my animation, looks wrong"
+    - "giant robot should swing its arm slowly, like in monster films"
+    - "the character lifts a heavy box as if it were empty"
+    - "small bird darts quickly, big bear takes ages to turn around"
+    - "make the falling safe land with a thud, not float down"
+    - "haathi ki chaal bhaari lage, abhi gubbare jaisa halka chal raha hai"
+    - "bhaari patthar dheere se hile aur der se ruke, patta jhat se ude"
   verification_status: unverified
 
 - id: term.idle-animation
@@ -975,6 +1520,16 @@
     picture: Subtle breathing, blinking and small shifts of weight.
     build: Add a slow idle loop with breathing, blinking and shifting weight, and a rare second one, so that it
       does not look like a loop.
+  heard:
+    - "character breathes and shifts weight when I am not pressing anything"
+    - "my hero freezes like a statue when I let go of the controls"
+    - "Sonic taps his foot when you leave him standing too long"
+    - "small chest movement and blinking while the character just waits"
+    - "he looks around and scratches his head if the player does nothing"
+    - "shopkeeper in the game stands dead still, looks like a dummy"
+    - "little loop of swaying while standing so the character feels alive"
+    - "player kuch na kare tab bhi character saans leta hua dikhe"
+    - "khada hua character putla lagta hai, thoda hilna chahiye"
   verification_status: unverified
 
 - id: term.morph-transition
@@ -991,4 +1546,1431 @@
     picture: The first shape melts smoothly into the second, in one movement.
     build: Turn one shape into the other over about 300 ms, with matching points, and offer an instant change for
       reduced motion.
+  heard:
+    - "the circle melts into a star without any cut"
+    - "one face slowly becomes another like in Michael Jackson's Black or White video"
+    - "play icon bends itself into the pause icon"
+    - "logo just fades out and in, I want it to reshape itself"
+    - "like the liquid metal man in Terminator 2 changing into someone"
+    - "like clay being squeezed from a ball into a cube"
+    - "ek shape pighal kar dusri shape ban jaye, beech mein cut na ho"
+    - "menu ki teen lines mudkar cross ban jayein smoothly"
+  verification_status: unverified
+
+- id: term.seamless-texture
+  type: terminology
+  name: Seamless texture
+  summary: An image whose edges match, so it can repeat across a surface without visible lines.
+  category: creative
+  subcategory: textures
+  aliases:
+    - tileable texture
+    - visible texture seams
+    - lines between tiles
+  say:
+    picture: A flat, evenly lit stone surface seen straight from above, with left and right edges that match and
+      top and bottom edges that match.
+    build: Offset the texture by half its width and height, then paint over the lines in the middle. Set its wrap
+      mode to repeat and test it on a large plane.
+  heard:
+    - "grass picture shows a grid of lines when I repeat it over the ground"
+    - "left edge should join the right edge perfectly, like good wallpaper"
+    - "I can see where each square of the brick image starts and ends"
+    - "pattern for fabric that repeats forever with no visible joins"
+    - "one small wood picture that can cover a whole floor"
+    - "like bathroom tiles where the pattern carries on across every edge"
+    - "make this marble image repeat without a border showing up"
+    - "zameen pe ghaas ki photo repeat karne pe jod ki lines dikhti hain"
+    - "aisa pattern jo chaaron taraf se jud jaye, wallpaper jaisa, line na dikhe"
+  verification_status: unverified
+
+- id: term.fireflies
+  type: terminology
+  name: Fireflies
+  summary: Stray, very bright dots in a 3D render, caused by a few light samples that are far too strong.
+  category: creative
+  subcategory: rendering
+  aliases:
+    - white dots in render
+    - bright speckles
+    - sparkly render noise
+  say:
+    picture: A clean 3D render of a glass on a table in a softly lit room, with smooth shadows and no stray bright
+      dots.
+    build: Clamp indirect light samples to a sensible maximum, make small bright lights larger, and turn off caustics
+      if they are not needed. Then raise the sample count and use a denoiser.
+  heard:
+    - "random white dots all over my finished 3D picture"
+    - "tiny glowing specks in the dark corners of my Blender image"
+    - "looks like someone sprinkled salt on my 3D room picture"
+    - "single pixels burning super bright near the glass and shiny metal"
+    - "bright specks jump around in every frame of my 3D animation"
+    - "3D kitchen looks fine except for scattered sparkling pixels on the wall"
+    - "remove the stray hot pixels that stay even after a long render"
+    - "3D render mein jagah jagah safed chamakte dane aa rahe hain"
+    - "Blender ki image mein kaanch ke paas ajeeb bright bindu dikhte hain"
+  verification_status: unverified
+
+- id: term.caustics
+  type: terminology
+  name: Caustics
+  summary: "Bright light patterns made when water, glass or shiny metal bends or reflects light onto a surface. They move when the water moves."
+  category: creative
+  subcategory: water
+  aliases:
+    - light ripples on pool floor
+    - dancing underwater light
+    - light through glass
+  say:
+    picture: The floor of a shallow swimming pool covered in a bright, wavy net of sunlight that shifts with the
+      water above.
+    build: Project two scrolling caustic textures onto surfaces below the water, moving at different speeds, and
+      keep the darker value of the two. Fade the effect with depth and hide it in shadow.
+  heard:
+    - "wobbly bright lines on the bottom of a swimming pool"
+    - "the bright squiggles a glass of water throws on the table"
+    - "my underwater scene looks dead without dancing light on the sand"
+    - "sunlight through a wine glass making a glowing curved spot"
+    - "ripples of light moving on the ceiling above an indoor pool"
+    - "my 3D glass only casts a dull grey shadow, no bright patch inside"
+    - "like aquarium floors where a net of light keeps shifting"
+    - "swimming pool ke floor par jo roshni ki lehrein naachti hain"
+    - "kaanch ke glass se table par jo chamakta pattern banta hai"
+  verification_status: unverified
+
+- id: term.rembrandt-lighting
+  type: terminology
+  name: Rembrandt lighting
+  summary: Portrait light from high on one side that leaves a small triangle of light on the darker cheek.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - triangle of light on the cheek
+    - Rembrandt triangle
+    - old painting portrait light
+  say:
+    picture: Close portrait lit by one lamp high on the left, the far side of the face in shadow with a small triangle
+      of light under the eye.
+    build: Place one key light about 45 degrees to the side of the face and 45 degrees above it. Move it until the
+      nose shadow joins the cheek shadow and leaves a lit triangle.
+  heard:
+    - "portrait with a small bright triangle on the dark side of the face"
+    - "half the face in shadow but a patch of light under one eye"
+    - "like an old Dutch oil painting of a serious man"
+    - "put the lamp high and to one side so one cheek goes dark"
+    - "the face is lit flat from the front, I want a moody painted look"
+    - "nose shadow joins the cheek shadow and leaves a little lit patch"
+    - "like the moody faces in The Godfather, but with one lit spot on the cheek"
+    - "chehre ka ek side dark, par aankh ke neeche chhota sa light ka tikona"
+    - "purani painting jaisa portrait, light upar se ek side se aaye"
+  verification_status: unverified
+
+- id: term.butterfly-lighting
+  type: terminology
+  name: Butterfly lighting
+  summary: Portrait light from high in front of the face that makes a small butterfly-shaped shadow under the nose.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - Paramount lighting
+    - old Hollywood glamour light
+    - shadow right under the nose
+  say:
+    picture: Glamour portrait lit from high in front, bright forehead and cheekbones, a small butterfly-shaped shadow
+      right under the nose.
+    build: Place the key light directly in front of the face, above the camera, and tilt it down. Raise it until
+      a short shadow sits under the nose without reaching the lips.
+  heard:
+    - "small shadow right under the nose, light coming from above the camera"
+    - "old Hollywood actress portrait with glowing cheekbones and a tiny nose shadow"
+    - "lamp high up straight in front of her face for beauty photos"
+    - "both sides of the face equally bright, with shadow below nose and chin"
+    - "glamour headshot like Marlene Dietrich, lit from high in front"
+    - "nose shadow falls sideways across her cheek, I want it straight down"
+    - "makeup advert light that makes cheekbones pop and skin look smooth"
+    - "light saamne upar se aaye aur naak ke theek neeche chhoti parchhai bane"
+    - "purani heroine wale portrait jaisa, gaal chamke aur naak ke neeche shadow"
+  verification_status: unverified
+
+- id: term.split-lighting
+  type: terminology
+  name: Split lighting
+  summary: Light from one side that leaves half of the face bright and the other half dark.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - half the face in shadow
+    - half lit face
+    - side light portrait
+  say:
+    picture: Front view portrait with the left half of the face brightly lit and the right half in deep shadow,
+      divided along the nose.
+    build: Place one key light at 90 degrees to the side of the face, at eye height. Turn off the fill light and
+      lower the ambient light so the other half stays dark.
+  heard:
+    - "half the face is lit and the other half is black"
+    - "lamp straight from the side, shadow line running down the nose"
+    - "like a villain portrait where only one eye is visible"
+    - "two-faced look, one cheek bright and one cheek lost in darkness"
+    - "my portrait is lit evenly, I want one side completely dark"
+    - "face divided down the middle by light, like a moody album cover"
+    - "sitting beside a window at night with only one ear side glowing"
+    - "aadha chehra roshni mein aur aadha andhere mein chahiye"
+    - "side se light maaro taaki naak ke doosri taraf poora kaala ho"
+  verification_status: unverified
+
+- id: term.loop-lighting
+  type: terminology
+  name: Loop lighting
+  summary: A common portrait light, slightly to one side, that makes a small slanted nose shadow on the cheek.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - small nose shadow on the cheek
+    - everyday portrait light
+    - loop shadow
+  say:
+    picture: Friendly portrait lit from slightly above and to one side, most of the face bright, with a small slanted
+      nose shadow on the cheek.
+    build: Place the key light 30 to 45 degrees to the side of the face and a little above eye height. Keep the
+      nose shadow short so it does not touch the cheek shadow.
+  heard:
+    - "portrait with a little slanted nose shadow falling on one cheek"
+    - "lamp a bit to the side and above, so the face isn't flat"
+    - "the small shadow beside the nose that doesn't touch the cheek's dark side"
+    - "ordinary flattering headshot light, not dramatic, just a bit of shape"
+    - "nose shadow points down toward the corner of the mouth"
+    - "face looks flat with light straight ahead, move the lamp slightly sideways"
+    - "naak ki chhoti tirchhi parchhai gaal pe aaye, aisi portrait light"
+    - "light thodi side mein rakho, naak ka shadow chhota sa dikhe"
+    - "like a school or office portrait with a tiny curved shadow near the nostril"
+  verification_status: unverified
+
+- id: term.gobo
+  type: terminology
+  name: Gobo
+  summary: A cut-out shape placed in front of a light so that it throws a pattern of shadows.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - window blind shadows on the wall
+    - patterned shadow
+    - light cookie
+    - cucoloris
+  say:
+    picture: A plain wall and a person's face crossed by sharp stripes of light and shadow, as if light came through
+      window blinds.
+    build: Add a black and white pattern texture as a light cookie on a spotlight. White areas let light through
+      and black areas block it, so blinds or leaves appear as shadows.
+  heard:
+    - "throw window blind stripes on the wall using a lamp"
+    - "light that looks like it is falling through tree leaves, but indoors"
+    - "metal plate with holes put in front of a stage light"
+    - "plain wall behind the actor is boring, put a shadow pattern on it"
+    - "fake window frame shadow on the studio backdrop"
+    - "spotlight that puts our logo shape on the dance floor"
+    - "cardboard with shapes cut out, held before the lamp to make patterns"
+    - "lamp ke aage jaali rakh ke deewar pe pattern wali parchhai banani hai"
+    - "studio mein patton ki chhaya chahiye, jaise light ped se chhan ke aaye"
+  verification_status: unverified
+
+- id: term.haze
+  type: terminology
+  name: Haze
+  summary: A thin, even mist in the air of a scene that softens the background and makes light beams visible.
+  category: creative
+  subcategory: atmosphere
+  aliases:
+    - thin smoke in the room
+    - misty air on a film set
+    - atmospheric haze
+  say:
+    picture: An old workshop filled with thin, even mist, the far wall pale and soft, and light from the window
+      visible in the air.
+    build: Add volumetric fog with a low, even density across the whole room. Keep nearby objects clear and let
+      only the distance and the light beams look milky.
+  heard:
+    - "sunbeams you can see coming through the church window"
+    - "a little smoke in the air so the stage lights show as beams"
+    - "the far end of the room should look slightly milky and soft"
+    - "air looks too clean, the torch light has no visible beam"
+    - "like a dusty old warehouse with light rays through the roof"
+    - "Blade Runner style rooms where the air itself seems to glow"
+    - "very light even smoke, not thick clouds rolling on the floor"
+    - "khidki se aati light ki kirne hawa mein dikhni chahiye"
+    - "kamre mein halka sa dhuaan ho jisse peeche ka scene soft lage"
+  verification_status: unverified
+
+- id: term.colour-gel
+  type: terminology
+  name: Colour gel
+  summary: A clear coloured sheet put over a lamp to turn its light red, blue or any other colour.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - coloured light on the face
+    - red and blue portrait light
+    - lighting gel
+  say:
+    picture: Portrait in a dark studio with strong red light on one side of the face and strong blue light on the
+      other side.
+    build: Use two lights with strong, different colours, such as red from the left and blue from the right. Keep
+      the ambient light very low so the colours stay clear.
+  heard:
+    - "clear red plastic sheet over the lamp to make the room red"
+    - "thin see-through sheet clipped on a studio light to turn it blue"
+    - "like putting a sweet wrapper over a torch to change its light"
+    - "my studio lamp is plain white, I want purple light on the wall"
+    - "theatre lights with coloured film in front so the stage turns green"
+    - "coloured see-through paper taped on the light for a pink portrait"
+    - "what do photographers stick on lamps to get one blue side and one red"
+    - "light ke aage rangeen plastic lagao taaki roshni laal ho jaye"
+    - "torch par neeli panni lagane jaisa, par photo studio ki light ke liye"
+  verification_status: unverified
+
+- id: term.white-balance
+  type: terminology
+  name: White balance
+  summary: A setting that removes a colour tint so that white things look white in the picture.
+  category: creative
+  subcategory: colour
+  aliases:
+    - photo looks too yellow
+    - photo looks too blue
+    - remove colour cast
+  say:
+    picture: Indoor photo with neutral colours, where the white shirt and white wall look truly white with no yellow
+      or blue tint.
+    build: Add temperature and tint sliders to the image editor. Add a picker that lets the user click something
+      grey or white, then scale red, green and blue until that spot is neutral.
+  heard:
+    - "my indoor photos come out all orange under the bulb"
+    - "the snow looks blue in my pictures, it should look like snow"
+    - "wedding dress looks yellow in every photo from the hall"
+    - "the paper on the desk looks green under the office tube lights"
+    - "tell the camera what a plain sheet of paper should look like"
+    - "everyone's skin looks like they have jaundice in this room"
+    - "like wearing tinted sunglasses, I want the tint taken off the photo"
+    - "safed shirt photo mein peeli aa rahi hai, asli rang chahiye"
+    - "bulb ki light mein sab kuch narangi dikhta hai, camera mein theek karo"
+  verification_status: unverified
+
+- id: term.blown-highlights
+  type: terminology
+  name: Blown highlights
+  summary: A fault where bright areas turn pure white and lose all detail because of too much light.
+  category: creative
+  subcategory: exposure
+  aliases:
+    - sky is just white
+    - overexposed photo
+    - burnt out bright areas
+    - clipped highlights
+  say:
+    picture: Landscape photo with balanced exposure, where the bright sky still shows soft cloud detail and no area
+      is pure white.
+    build: Lower the exposure or light strength until bright surfaces show texture again. Use a tone mapping curve
+      that rolls off bright values gently instead of cutting them at white.
+  heard:
+    - "the sky in my photo is just plain white, no clouds"
+    - "her wedding dress turned into a white blob with no folds"
+    - "the window behind him is a glowing white hole"
+    - "forehead has a pure white patch from the flash"
+    - "I darken the photo but the white part just turns flat grey"
+    - "sun was too strong and the bright bits have nothing in them"
+    - "bring back the clouds that got burned out of my picture"
+    - "photo mein aasman ekdum safed ho gaya, baadal dikh hi nahi rahe"
+    - "zyada roshni se safed shirt ki saari detail ud gayi"
+  verification_status: unverified
+
+- id: term.crushed-blacks
+  type: terminology
+  name: Crushed blacks
+  summary: Dark areas that turn solid black, so you can no longer see any detail in the shadows.
+  category: creative
+  subcategory: exposure
+  aliases:
+    - shadows are just black
+    - too dark to see anything
+    - lost shadow detail
+  say:
+    picture: Night room scene with deep shadows that still show the shape of the chair, the folds of the curtain
+      and the wood grain.
+    build: Raise the darkest tones a little with a lift or shadows control, and add weak ambient light. Check that
+      objects in the darkest corner can still be told apart.
+  heard:
+    - "his dark jacket is just one black blob, no folds visible"
+    - "shadows look like someone poured ink over them"
+    - "I raised the contrast and now the dark corners show nothing"
+    - "black hair has lost every strand and looks like a helmet"
+    - "night scene where you can't make out anything in the dark parts"
+    - "like a badly copied photocopy where dark bits turn solid"
+    - "bring back the detail hiding in the darkest parts of the video"
+    - "kaale kapde ki detail gayab hai, bas kaala dhabba dikh raha hai"
+    - "andhere wale hisse mein kuch nahi dikhta, sab pura kaala ho gaya"
+  verification_status: unverified
+
+- id: term.lens-flare
+  type: terminology
+  name: Lens flare
+  summary: Streaks, circles or a pale glow in the picture, made by a bright light shining into the lens.
+  category: creative
+  subcategory: optics
+  aliases:
+    - sun circles in the photo
+    - light spots across the picture
+    - sun streak in the camera
+  say:
+    picture: Low sun shining straight into the camera behind a cyclist, with a row of soft coloured circles and
+      a pale streak across the frame.
+    build: Add a lens flare effect to the sun or main lamp, with faint circles in a line through the screen centre.
+      Fade it out when an object blocks the light.
+  heard:
+    - "rainbow circles in a line across the photo when the sun is in front"
+    - "long blue streaks from headlights, like in the new Star Trek films"
+    - "the sun leaves pale glowing blobs on my picture"
+    - "add those light spots you get when filming straight at the sun"
+    - "my photo is washed out and hazy because the lamp points at me"
+    - "row of see-through coloured rings coming from a bright bulb"
+    - "suraj ki taraf photo li toh gol gol rangeen dhabbe aa gaye"
+    - "gaadi ki headlight se screen pe lambi chamakti lakeer chahiye"
+    - "space game where the sun throws shiny circles over the screen"
+  verification_status: unverified
+
+- id: term.mixed-lighting
+  type: terminology
+  name: Mixed lighting
+  summary: Lights of different colours in one scene, such as warm lamps inside and cool daylight outside.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - warm lamp and blue window
+    - orange and blue light together
+    - different light colours in one room
+  say:
+    picture: A living room at dusk with a warm orange table lamp on one side and cool blue daylight from the window
+      on the other side.
+    build: Set indoor lamps to about 3000 K and window light to about 7000 K. Set the white balance between them
+      so that one side looks warm and the other looks cool.
+  heard:
+    - "one half of her face is orange, the other half blue"
+    - "room lamps look yellow while the window side looks blue"
+    - "I fix the skin colour and then the window turns bright blue"
+    - "cosy yellow bulbs inside, cold evening outside, both in one shot"
+    - "office photo where tube lights look green and the desk lamp orange"
+    - "wedding hall photos have three different colours of light on people"
+    - "kamre ka bulb peela aur khidki ki roshni neeli, photo ajeeb lagti hai"
+    - "ek hi photo mein aadha chehra peela, aadha neela aa raha hai"
+    - "like a cafe at dusk, golden inside and bluish on the street"
+  verification_status: unverified
+
+- id: term.day-for-night
+  type: terminology
+  name: Day for night
+  summary: Filming a scene in daylight and then making it dark and blue so that it looks like night.
+  category: creative
+  subcategory: film
+  aliases:
+    - fake night scene
+    - make a day photo look like night
+    - American night
+  say:
+    picture: A field with a lone rider under a dark blue sky, dim and low in colour, with soft shadows on the ground
+      as if lit by the moon.
+    build: Take the daytime scene, lower the exposure strongly, reduce saturation and shift the colours to blue.
+      Darken the sky, then add warm light in windows and lamps.
+  heard:
+    - "we shot at noon but the scene should look like midnight"
+    - "turn my sunny footage dark and blue like moonlight"
+    - "old westerns where it's night but everyone has sharp sun shadows"
+    - "can't afford lamps in the desert, so film in sun and darken it"
+    - "my fake night scene still has a bright sky, gives it away"
+    - "make the afternoon clip look like the moon is lighting it"
+    - "like the desert night chases in Mad Max Fury Road"
+    - "dhoop mein shoot kiya hai, par video mein raat lagni chahiye"
+    - "din ki footage ko neela aur dark karke raat bana do"
+  verification_status: unverified
+
+- id: term.film-noir
+  type: terminology
+  name: Film noir
+  summary: A style of dark crime film with black and white pictures, hard shadows and wet night streets.
+  category: creative
+  subcategory: film
+  aliases:
+    - old detective movie look
+    - black and white crime film
+    - man in a hat in the shadows
+  say:
+    picture: Black and white film still of a detective in a hat and coat under a street lamp, wet pavement, hard
+      long shadows, dark alley.
+    build: Render in black and white with high contrast. Use one hard spotlight per scene, almost no fill light,
+      long shadows on walls and wet, reflective ground.
+  heard:
+    - "old black and white detective movie with rain and dark alleys"
+    - "man in a hat smoking under a street lamp, wet road shining"
+    - "1940s crime story look with harsh shadows across faces"
+    - "private eye in his office at night, dangerous woman at the door"
+    - "like The Maltese Falcon or Double Indemnity"
+    - "my crime scene looks too bright and cheerful, make it shadowy and grim"
+    - "moody city at night, no colour, everyone looks guilty"
+    - "purani black and white jasoosi film jaisa, baarish aur andheri gali"
+    - "hat wala detective, geeli sadak, aadha chehra andhere mein, CID se zyada dark"
+  verification_status: unverified
+
+- id: term.neon-noir
+  type: terminology
+  name: Neon noir
+  summary: A modern dark crime style lit by glowing signs in strong colours such as pink, blue and red.
+  category: creative
+  subcategory: film
+  aliases:
+    - pink and blue night city
+    - neon city in the rain
+    - cyberpunk street light
+  say:
+    picture: A person alone on a rainy city street at night, lit by pink and blue neon signs that reflect in the
+      wet road, deep shadows around.
+    build: Light a dark street mainly with glowing pink, blue and red signs. Give each sign a matching coloured
+      light, make the ground wet and reflective, and keep fill light very low.
+  heard:
+    - "detective in a rainy city at night lit by pink and blue signs"
+    - "crime film look with glowing shop signs and wet black streets"
+    - "like Blade Runner or Drive, lonely man under pink and blue lights"
+    - "old detective film mood, but with bright glowing colours instead of grey"
+    - "gangster in a dark bar with a red sign shining on his face"
+    - "my night crime scene looks dull, needs glowing signs and puddles"
+    - "motel sign glowing pink outside while a killer waits in the car"
+    - "raat, baarish, chamakte pink blue board aur ek akela jasoos"
+    - "John Wick ke club jaisa look, andhera crime scene aur laal neeli lights"
+  verification_status: unverified
+
+- id: term.light-trails
+  type: terminology
+  name: Light trails
+  summary: Long glowing lines made by moving lights while the camera takes one slow picture.
+  category: creative
+  subcategory: exposure
+  aliases:
+    - car lights as long lines
+    - long exposure lights
+    - streaks of traffic at night
+  say:
+    picture: Long exposure night photo of a city road, where car lights form smooth red and white lines and the
+      buildings stay sharp.
+    build: Attach a trail to each moving light with a bright emissive material. Let the trail last a few seconds,
+      keep its width thin and fade the old end to transparent.
+  heard:
+    - "red and white car lines streaking along the highway at night"
+    - "cars vanish and only their headlights are left as long glowing lines"
+    - "night road photo where traffic looks like rivers of light"
+    - "my night traffic picture shows frozen cars, I want long streaks"
+    - "keep the shutter open so the bus lamps draw lines"
+    - "like a postcard of a city flyover with glowing ribbons of traffic"
+    - "raat ko gaadiyon ki lights lambi lakeer ban jayein photo mein"
+    - "flyover ki photo jisme headlight ki laal safed lines dikhti hain"
+  verification_status: unverified
+
+- id: term.catchlight
+  type: terminology
+  name: Catchlight
+  summary: A small bright reflection of a light in the eyes that makes a face look alive.
+  category: creative
+  subcategory: portrait
+  aliases:
+    - sparkle in the eyes
+    - white dot in the eye
+    - eye light
+    - eyes look dead
+  say:
+    picture: Close portrait with a clear, small window reflection in the upper part of both eyes, making the eyes
+      look bright and alive.
+    build: Give the eyes a smooth, wet-looking surface layer. Place a small light near the camera and above eye
+      height so that each eye shows one bright reflection near the top.
+  heard:
+    - "the tiny white dot in the eyes that makes a person look alive"
+    - "her eyes look dead and black in my portrait, no sparkle"
+    - "I can see the window's little shine in his eyeball"
+    - "eyes like a doll or a shark, add a small bright spot"
+    - "cartoon eyes always have that white dot, my drawing needs it"
+    - "the ring shape shining in a beauty blogger's pupils"
+    - "aankhon mein chhoti si chamak chahiye, abhi bejaan lagti hain"
+    - "photo mein aankhein kaali aur mari hui hain, safed bindu daalo"
+    - "turn her face to the window so her eyes twinkle"
+  verification_status: unverified
+
+- id: term.underlighting
+  type: terminology
+  name: Underlighting
+  summary: Light that shines up from below a face and makes it look strange or scary.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - torch under the chin
+    - campfire story face
+    - scary light from below
+  say:
+    picture: A face in a dark room lit only from below by a torch under the chin, with shadows going upward over
+      the cheeks and brow.
+    build: Place one light below the chin and point it up at the face. Turn off lights from above and keep the ambient
+      light low so the shadows clearly fall upward.
+  heard:
+    - "torch under the chin like telling ghost stories"
+    - "face lit from below so the eyes look evil"
+    - "shadows go up the face instead of down, looks creepy"
+    - "campfire light from the ground making his face scary"
+    - "like old Frankenstein films, light coming up from the floor"
+    - "villain looks too normal, put the lamp down by his knees"
+    - "her nose shadow points up to her forehead and it's weird"
+    - "thodi ke neeche torch rakh ke bhoot wala chehra"
+    - "light neeche se maaro taaki villain ka chehra darawna lage"
+  verification_status: unverified
+
+- id: term.dappled-light
+  type: terminology
+  name: Dappled light
+  summary: Small, soft spots of sunlight mixed with shade, as seen under the leaves of a tree.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - sun through the leaves
+    - spots of light under a tree
+    - leaf shadows
+  say:
+    picture: A forest path under green trees, with many small, soft spots of sunlight and leaf shadows on the ground
+      and on a bench.
+    build: Put a leaf-shaped light cookie on the sun light, with soft edges and spots of different sizes. Move it
+      slowly and slightly so the light shifts like leaves in wind.
+  heard:
+    - "little patches of sun on the ground under a tree"
+    - "sun coming through leaves and making spots on her face"
+    - "forest floor looks evenly lit, it needs broken bits of sunshine"
+    - "like sitting under a mango tree at noon with spots on your shirt"
+    - "soft round sun spots scattered over the picnic blanket"
+    - "leafy shade with small gaps where the sun gets through"
+    - "speckled sunshine on a garden path that shifts with the breeze"
+    - "ped ke patton se chhan kar aati dhoop ke chhote dhabbe"
+    - "zameen par dhoop chhaon ke tukde chahiye, jaise neem ke neeche"
+  verification_status: unverified
+
+- id: term.direct-flash
+  type: terminology
+  name: Direct flash
+  summary: Hard light from a flash on the camera, with a bright subject, sharp shadows and a dark background.
+  category: creative
+  subcategory: photography
+  aliases:
+    - party photo flash
+    - disposable camera look
+    - on-camera flash
+    - paparazzi look
+  say:
+    picture: Night party snapshot taken with flash on the camera, bright faces, shiny skin, a sharp shadow on the
+      wall and a dark background.
+    build: Place a small, hard, white light right beside the camera and point it forward. Make it fade quickly with
+      distance so near things are bright and the background is dark.
+  heard:
+    - "party photo with bright white faces and a black background"
+    - "looks like a cheap 2000s pocket camera picture taken at night"
+    - "hard shadow right behind the person on the wall, skin shiny"
+    - "camera light fired straight in the face, like paparazzi pictures"
+    - "friends lit up very bright while the club behind goes black"
+    - "my night photo is too soft, I want that harsh disposable camera look"
+    - "red eyes, shiny forehead and sharp shadow from the light on the camera"
+    - "raat ki party wali photo, chehra ekdum safed aur peeche andhera"
+    - "purane digital camera jaisi photo, jisme light seedha muh par padti hai"
+  verification_status: unverified
+
+- id: term.dark-field-lighting
+  type: terminology
+  name: Dark-field lighting
+  summary: A way to light glass on a black background so that only its edges glow.
+  category: creative
+  subcategory: product
+  aliases:
+    - glowing edges on glass
+    - glass on black background
+    - bottle outline light
+  say:
+    picture: A wine glass on a black background, its body almost invisible, with thin, clean bright lines along
+      both edges and the rim.
+    build: Put a black card behind the glass and a larger bright panel behind the card, so light shows only around
+      its sides. Use no front light, so just the glass edges glow.
+  heard:
+    - "wine glass on black where only the outline shines"
+    - "bottle disappears into the black background, I want its rim lit"
+    - "glass drawn with thin white lines on black, but it's a photo"
+    - "whisky ad look, black all around and bright glass edges"
+    - "light comes from behind the black card and catches the sides of the glass"
+    - "my photo of a glass shows ugly reflections, I only want the edges bright"
+    - "clear perfume bottle in blackness with just its shape traced in light"
+    - "kaale background pe glass ka sirf kinara chamke, beech ka hissa kaala"
+    - "kaanch ki bottle ki sirf outline dikhe, peeche poora andhera"
+  verification_status: unverified
+
+- id: term.jump-cut
+  type: terminology
+  name: Jump cut
+  summary: A cut inside one shot that skips time, so the person seems to jump on screen.
+  category: creative
+  subcategory: editing
+  aliases:
+    - skipping ahead in the same shot
+    - cutting out the pauses
+    - jumpy vlog cut
+  say:
+    picture: One person talks to a fixed camera in a bedroom, and with each sudden cut they appear in a new pose
+      in the same frame.
+    build: Cut the pauses out of one continuous clip and join the parts with hard cuts. Keep the framing the same
+      and add no transition effect.
+  heard:
+    - "YouTuber talking and his head suddenly pops to another spot"
+    - "same camera, same person, but a bit of time is missing"
+    - "cut out the pauses so the talking skips ahead quickly"
+    - "like a vlog where she hops around the room between sentences"
+    - "my interview has a hiccup where I removed the umm"
+    - "he is on the chair, then instantly at the door, same angle"
+    - "the video looks like it skipped, like a scratched DVD"
+    - "vlog mein banda bolte bolte achanak thoda khisak jata hai"
+    - "beech ka hissa kaat diya toh aadmi jhatke se dusri jagah dikhta hai"
+  verification_status: unverified
+
+- id: term.time-lapse
+  type: terminology
+  name: Time-lapse
+  summary: Photos taken with gaps between them and played fast, so hours pass in seconds.
+  category: creative
+  subcategory: time
+  aliases:
+    - sped-up clouds
+    - hours in seconds
+    - fast forward video
+  say:
+    picture: Fixed camera over a city as clouds race past, shadows sweep across buildings and day turns to night
+      in a few seconds.
+    build: "Take photos from a fixed camera, about every 5 seconds for clouds and every few minutes for plants or building work, then join them at 24 frames per second. Lock the exposure only if the daylight does not change."
+  heard:
+    - "clouds racing over the city and day becoming night in ten seconds"
+    - "flower opening from bud to full bloom in a few seconds"
+    - "show a building going up over months in one short clip"
+    - "camera on a stand takes a picture every minute, then plays them quickly"
+    - "stars sweeping across the sky all night in a short video"
+    - "car lights streaming through the city as the sun goes down quickly"
+    - "my sunset video is an hour long, squeeze it into fifteen seconds"
+    - "poore din ka aasmaan kuch second mein dikhana hai, baadal bhaagte hue"
+    - "beej se paudha banne tak ka video, hafton ka kaam das second mein"
+  verification_status: unverified
+
+- id: term.long-exposure
+  type: terminology
+  name: Long exposure
+  summary: A photo that gathers light for a long time, so moving things blur and still things stay sharp.
+  category: creative
+  subcategory: exposure
+  aliases:
+    - light trails
+    - silky water photo
+    - slow shutter photo
+  say:
+    picture: Long exposure photo of a city road at night, car lights drawn as smooth red and white lines, buildings
+      perfectly sharp.
+  heard:
+    - "car lights become long red and white streaks on the night road"
+    - "waterfall looks like silky milk while the rocks stay sharp"
+    - "stars drawn as circles across the night sky in one photo"
+    - "writing my name in the air with a torch in a photo"
+    - "keep the shutter open for many seconds so the crowd turns into ghosts"
+    - "sea looks like fog around the pier, but the pier is crisp"
+    - "my night traffic photo shows frozen cars, I want light ribbons"
+    - "raat ki photo mein gaadiyon ki light lambi lakeerein ban jaye"
+    - "jharne ka paani doodh jaisa smooth dikhe, patthar bilkul saaf rahein"
+  verification_status: unverified
+
+- id: term.fisheye-lens
+  type: terminology
+  name: Fisheye lens
+  summary: A very wide lens that bends straight lines into curves, like looking through a door peephole.
+  category: creative
+  subcategory: lens
+  aliases:
+    - round bulging picture
+    - peephole look
+    - skate video lens
+  say:
+    picture: Fisheye view of a skateboarder very close to the lens, with the ground and buildings curving strongly
+      around the edges.
+    build: Add a full-screen shader that bends the image outward from the centre with barrel distortion. Give it
+      a strength slider and hide any empty corners.
+  heard:
+    - "picture looks round and bulging like through a door peephole"
+    - "straight walls bend into curves around the edge of the photo"
+    - "skateboard video look where the ground curves and the board looks huge"
+    - "whole room squeezed into one circle shaped picture"
+    - "a dog's nose huge in the middle and everything around it curving away"
+    - "like seeing the room in the back of a shiny spoon"
+    - "buildings bend like bananas at the sides of my very wide photo"
+    - "darwaze ke chhed se dekhne jaisa gol aur muda hua photo"
+    - "90s hip hop video jaisa look, kamra gol aur chehra bahar nikla hua"
+  verification_status: unverified
+
+- id: term.over-the-shoulder-shot
+  type: terminology
+  name: Over-the-shoulder shot
+  summary: A view from behind one person's shoulder, looking at the person or thing they face.
+  category: creative
+  subcategory: shots
+  aliases:
+    - OTS shot
+    - camera behind the shoulder
+    - view past someone's back
+  say:
+    picture: View from behind a man's blurred shoulder at the edge of the frame, looking at a woman in sharp focus
+      who faces him across a table.
+    build: In a dialogue scene, place the camera behind and to one side of the listener. Keep their shoulder at
+      the frame edge and aim at the speaker's face.
+  heard:
+    - "camera stands behind one person while we see the other one talk"
+    - "part of his back and ear in front, her face beyond"
+    - "like peeking from behind someone at who they are speaking to"
+    - "show the girl's phone screen from just behind her neck"
+    - "my dialogue scene feels lonely, I want both people in the picture"
+    - "like Resident Evil 4, camera sits close behind the hero's upper back"
+    - "camera ek bande ke kandhe ke peeche ho aur saamne wale ka chehra dikhe"
+    - "baatcheet ke scene mein aage wale ki peeth thodi si dikhni chahiye"
+  verification_status: unverified
+
+- id: term.full-shot
+  type: terminology
+  name: Full shot
+  summary: A shot that shows a person's whole body, from head to feet, filling most of the frame.
+  category: creative
+  subcategory: shots
+  aliases:
+    - full body shot
+    - head to toe
+    - whole person in frame
+  say:
+    picture: Full shot of a dancer standing in a studio, whole body visible from head to shoes, with a little space
+      above and below.
+  heard:
+    - "show the whole person from head to shoes in the picture"
+    - "her feet keep getting cut off, I need the entire body"
+    - "like an outfit photo where you see the hat and the shoes"
+    - "dancer visible top to toe, filling the height of the frame"
+    - "standing man fits exactly, small gap above hair and below shoes"
+    - "picture stops at the waist but I want legs and feet too"
+    - "like a fashion catalogue picture of a model standing"
+    - "sar se pair tak poora banda frame mein dikhna chahiye"
+    - "photo mein joote kat gaye, poori body dikhao"
+  verification_status: unverified
+
+- id: term.high-angle-shot
+  type: terminology
+  name: High-angle shot
+  summary: The camera looks down at the subject from above, which can make them seem small or weak.
+  category: creative
+  subcategory: angles
+  aliases:
+    - looking down at someone
+    - camera from above
+    - makes a person look small
+  say:
+    picture: High-angle shot looking down at a child alone in a large empty hall, face turned up to the camera,
+      looking small.
+  heard:
+    - "camera up near the ceiling looking down at the scared kid"
+    - "make him look small and weak by filming from above"
+    - "shot from the top of the stairs down at her"
+    - "he looks too powerful, put the camera above his head"
+    - "like a security camera in the corner looking down at someone"
+    - "view a tall adult has when looking down at a child"
+    - "she's alone on the floor and we see her from up high"
+    - "camera upar se neeche dekhe taaki banda chhota aur bechara lage"
+    - "chhat ke paas se neeche khade aadmi ka shot chahiye"
+  verification_status: unverified
+
+- id: term.rolling-shutter
+  type: terminology
+  name: Rolling shutter
+  summary: A camera fault where fast things lean or wobble because the picture is read line by line.
+  category: creative
+  subcategory: faults
+  aliases:
+    - jello effect
+    - leaning buildings in fast video
+    - bent propeller
+  say:
+    picture: Side view from a fast train where every pole and building stands perfectly upright, with no lean, bend
+      or wobble.
+    build: Apply a rolling shutter repair effect to the clip before stabilising it. Raise the strength until upright
+      lines stop leaning, then check the edges for warping.
+  heard:
+    - "poles lean sideways when I film from a train window"
+    - "plane propeller looks bent like bananas in my phone video"
+    - "building wobbles like jelly when I pan the camera quickly"
+    - "straight guitar strings look like wavy snakes on my phone"
+    - "fast car comes out slanted, as if pushed over by wind"
+    - "footage from my drone ripples like it was shot through water"
+    - "top of the picture is captured before the bottom so things skew"
+    - "train se video banaya toh khambe tedhe dikh rahe hain"
+    - "phone ghumate hi video jelly ki tarah hilta hai, building jhuk jati hai"
+  verification_status: unverified
+
+- id: term.video-stabilization
+  type: terminology
+  name: Video stabilization
+  summary: Removing unwanted shake from a video so that the camera seems to move smoothly.
+  category: creative
+  subcategory: stabilising
+  aliases:
+    - fix shaky video
+    - smooth camera
+    - steady footage
+  say:
+    picture: Smooth, steady camera glides forward along a forest path at walking height, with a level horizon and
+      no shake.
+    build: Track the camera motion between frames, smooth that path, and shift each frame to match it. Crop in slightly
+      to hide the moving edges.
+  heard:
+    - "my walking video is so jerky that it makes people sick"
+    - "remove the hand wobble from my phone clip"
+    - "make it look as if the camera was gliding on rails"
+    - "footage from my bike bounces with every bump on the road"
+    - "I ran while filming and now the picture jumps everywhere"
+    - "fix my trembling zoomed-in clip so the stage stays steady"
+    - "like action camera clips that stay smooth even while skiing"
+    - "chalte chalte banaya video bahut hil raha hai, smooth kar do"
+    - "haath kaanpne se video jhatke maar raha hai, camera tika hua lage"
+  verification_status: unverified
+
+- id: term.freeze-frame
+  type: terminology
+  name: Freeze frame
+  summary: The video stops on one still picture for a moment while sound or a voice may go on.
+  category: creative
+  subcategory: time
+  aliases:
+    - paused moment
+    - record scratch moment
+    - video stops on a face
+  say:
+    picture: A boy jumps over a puddle and the whole picture suddenly stops in mid-air, with every water drop hanging
+      still.
+    build: Hold one chosen video frame for about 2 seconds while the audio track keeps playing, then carry on from
+      the same frame.
+  heard:
+    - "the video pauses on his face while he explains who he is"
+    - "stop the picture mid jump but keep the music playing"
+    - "everything halts like a photo, then the clip carries on"
+    - "like heist films that pause on each crook and show their name"
+    - "hold that one moment still while the voice keeps talking"
+    - "end the film stuck on the last smile, not moving"
+    - "I want the clip to stand still for two seconds at the goal"
+    - "video ek jagah ruk jaye aur peeche awaaz chalti rahe"
+    - "hero ki entry par picture thehar jaye aur naam likha aaye"
+  verification_status: unverified
+
+- id: term.speed-ramp
+  type: terminology
+  name: Speed ramp
+  summary: A change of speed inside one shot, from fast to slow or back, without a cut.
+  category: creative
+  subcategory: time
+  aliases:
+    - fast then slow
+    - speed change in a clip
+    - velocity edit
+  say:
+    picture: A runner sprints at fast speed, slows smoothly into slow motion while leaping a wall, then speeds up
+      again on landing.
+    build: 'Add speed keyframes to one clip: 200 percent before the action, 30 percent at its peak, 200 percent
+      after. Join them with smooth curves, not sudden steps.'
+  heard:
+    - "runner goes fast then suddenly slows down mid jump, all in one shot"
+    - "fights in 300 where the swing rushes and then crawls"
+    - "bike video zooms along, then goes slow at the trick, then fast again"
+    - "slow down only the moment the ball meets the bat, then normal"
+    - "whole clip is slow motion and boring, only the jump should be slow"
+    - "change from quick to slow looks sudden, it should ease in"
+    - "travel reels where walking rushes and then floats on the beat"
+    - "video pehle fast chale, jump pe slow ho, phir wapas fast"
+    - "ek hi shot mein speed badalni hai, six lagte waqt slow motion"
+  verification_status: unverified
+
+- id: term.vignette
+  type: terminology
+  name: Vignette
+  summary: Edges and corners that are darker than the middle, which pulls the eye to the centre.
+  category: creative
+  subcategory: lens
+  aliases:
+    - dark corners
+    - darker edges
+  say:
+    picture: Portrait with a bright centre and corners that fade gently into darkness, drawing the eye to the face.
+    build: Add a full-screen effect that darkens the image softly from the centre to the corners. Give it strength
+      and softness sliders, and draw it below the HUD.
+  heard:
+    - "corners of the photo are darker than the middle"
+    - "dark soft ring around the picture so you look at the centre"
+    - "like an old photograph with shadowy corners"
+    - "edges of the game go dark when my health is low"
+    - "my eye wanders to the bright corners instead of the face"
+    - "looks like peering through a tunnel, bright middle and dim borders"
+    - "darken the outside of the picture a little, keep the middle bright"
+    - "photo ke kone kaale karo taaki nazar beech wale chehre par jaye"
+    - "Instagram ke purane filter jaisa, kinare dark aur beech mein roshni"
+  verification_status: unverified
+
+- id: term.chromatic-aberration
+  type: terminology
+  name: Chromatic aberration
+  summary: Thin red, blue or purple edges around things, because a lens bends colours differently.
+  category: creative
+  subcategory: lens
+  aliases:
+    - colour fringing
+    - purple edges
+    - red and blue outlines
+  say:
+    picture: Bare tree branches against a bright white sky with clean, neutral edges and no purple, red or blue
+      outlines.
+    build: In photo editing, turn on lens correction and remove colour fringes. In a game, lower or switch off the
+      chromatic aberration effect in post-processing.
+  heard:
+    - "red and blue edges on everything, like 3D glasses without the glasses"
+    - "purple line around tree branches against the white sky in my photo"
+    - "colours look split apart at the corners of the screen"
+    - "cheap camera look where outlines have a coloured ghost"
+    - "when he gets hit, the picture splits into red and blue for a second"
+    - "game corners give me a headache, edges are doubled in different colours"
+    - "text has a thin red side and a thin blue side"
+    - "photo mein patton ke kinare pe purple line aa rahi hai"
+    - "screen ke kone mein laal aur neela alag alag dikh raha hai"
+  verification_status: unverified
+
+- id: term.cross-dissolve
+  type: terminology
+  name: Cross dissolve
+  summary: One picture slowly fades out while the next fades in over it, often to show time passing.
+  category: creative
+  subcategory: transitions
+  aliases:
+    - crossfade
+    - one scene melts into another
+    - fade between clips
+  say:
+    picture: A snowy field slowly fades into the same field full of summer flowers, with both pictures visible at
+      once halfway through.
+    build: Overlap two clips or images by about 1 second. Fade the first from full to zero opacity while the second
+      goes from zero to full.
+  heard:
+    - "one picture melts slowly into the next one"
+    - "for a second you see both clips on top of each other"
+    - "young face slowly turns into the old face to show years passing"
+    - "the change between my wedding photos is too sudden, blend them softly"
+    - "like photo slideshows where each picture melts into another"
+    - "first clip gets fainter while the second one appears through it"
+    - "overlap the end of the sunset with the start of the morning"
+    - "ek photo dheere dheere gayab ho aur doosri uske upar aa jaye"
+    - "do clips aapas mein ghul jayein, seedha cut nahi chahiye"
+  verification_status: unverified
+
+- id: term.split-screen
+  type: terminology
+  name: Split screen
+  summary: Two or more pictures shown side by side in one frame at the same time.
+  category: creative
+  subcategory: framing
+  aliases:
+    - two videos side by side
+    - screen cut in half
+    - two-player screen
+  say:
+    picture: 'Frame split down the middle by a thin line: a woman on the phone in a bright kitchen on the left,
+      a man on the phone in a dark street on the right.'
+    build: Give each player their own camera and draw each one to its own half of the screen. Set each camera's
+      aspect ratio to match its half and give each a separate HUD.
+  heard:
+    - "two people on a phone call, each shown in half the picture"
+    - "two players on one TV, each with their own half"
+    - "show before and after videos next to each other at the same time"
+    - "Mario Kart with friends, where the TV is divided into four parts"
+    - "a line down the middle with a different scene on each side"
+    - "I want both places visible together, not jumping from one to the other"
+    - "like the series 24, several boxes of action running at once"
+    - "phone par baat karte dono log ek saath aadhe aadhe frame mein dikhein"
+    - "ek hi TV par do player khelein, dono ka apna hissa ho"
+  verification_status: unverified
+
+- id: term.aspect-ratio
+  type: terminology
+  name: Aspect ratio
+  summary: The shape of a picture, written as width to height, such as 16:9 for wide or 9:16 for tall.
+  category: creative
+  subcategory: format
+  aliases:
+    - video shape
+    - wide or tall format
+    - black bars on the sides
+  say:
+    picture: Tall vertical 9:16 frame of a woman walking down a narrow street, whole body visible, with space above
+      her head.
+    build: Set the frame to a fixed ratio such as 16:9 or 9:16. Crop or add bars to fit it, and never stretch the
+      picture.
+  heard:
+    - "how wide the picture is compared with how tall it is"
+    - "my video has black bars on the sides when I play it on TV"
+    - "make it tall like a reel, not wide like YouTube"
+    - "Instagram cuts off the heads because my photo is the wrong shape"
+    - "I need the picture square, not a long rectangle"
+    - "that extra wide cinema shape with black strips above and below"
+    - "the photo looks squashed when I force it into the wide banner box"
+    - "video ko phone jaisa lamba chahiye, TV jaisa chauda nahi"
+    - "photo ka shape badlo, chaukor se lambi reel wali"
+  verification_status: unverified
+
+- id: term.perspective-distortion
+  type: terminology
+  name: Perspective distortion
+  summary: Near things look too big and far things too small when the camera is very close.
+  category: creative
+  subcategory: lens
+  aliases:
+    - big nose in selfies
+    - face looks wrong up close
+    - stretched face
+  say:
+    picture: Natural head and shoulders portrait taken from about two metres away with an 85mm lens, nose and ears
+      in normal proportion.
+    build: For character close-ups, move the camera further back and lower the field of view to about 25 to 35 degrees
+      so the face keeps natural proportions.
+  heard:
+    - "my nose looks huge in selfies taken too close"
+    - "hand reaching to the camera looks bigger than the head"
+    - "face looks thin with tiny ears because the phone was too near"
+    - "shoe in front looks giant and the body behind looks tiny"
+    - "why does my face look different in a selfie than in the mirror"
+    - "step back and zoom in so the nose looks normal again"
+    - "superhero comic pose where the fist is enormous and the legs are tiny"
+    - "paas se selfie lene par naak badi aur kaan chhote dikhte hain"
+    - "camera ke paas wala haath bahut bada, peeche ka sharir chhota lagta hai"
+  verification_status: unverified
+
+- id: term.light-flicker
+  type: terminology
+  name: Light flicker
+  summary: Lamps or screens pulse or show dark bands in a video because the shutter does not match them.
+  category: creative
+  subcategory: faults
+  aliases:
+    - flickering lights in video
+    - dark bands on screen
+    - banding from lamps
+  say:
+    picture: Steady video of an office under ceiling lamps, with even brightness in every frame and no pulsing or
+      dark bands.
+    build: "Under mains lamps, set the shutter to 1/50 second where power is 50 Hz, or 1/60 where it is 60 Hz. For a screen, match the shutter to its refresh rate. For slow motion, use flicker-free lights."
+  heard:
+    - "dark stripes roll across my video when filming under tube lights"
+    - "the lamp looks steady to me but blinks in the recording"
+    - "black bars crawl over the computer screen when I film it"
+    - "my slow motion clip pulses bright and dark indoors"
+    - "LED sign behind me keeps strobing on camera, but not in real life"
+    - "room brightness keeps throbbing in the footage, how do I stop it"
+    - "like filming an old television and seeing bands move down it"
+    - "tubelight ke neeche video banao toh kaali pattiyan chalti hain"
+    - "video mein bulb jhapakta hai jabki asli mein theek jal raha hai"
+  verification_status: unverified
+
+- id: term.tilt-shift
+  type: terminology
+  name: Tilt-shift effect
+  summary: A narrow sharp strip with blur above and below, so a real place looks like a tiny model.
+  category: creative
+  subcategory: focus
+  aliases:
+    - miniature effect
+    - toy town look
+    - real city looks like a model
+  say:
+    picture: High view of a busy town square with only a thin strip in focus, strong blur above and below, and bright
+      colours, so it looks like a toy model.
+    build: Blur the top and bottom of the screen and leave a sharp band across the middle. Use a high camera and
+      raise the colour saturation a little.
+  heard:
+    - "make the real city look like a tiny toy town"
+    - "only a thin band is sharp, the top and bottom are blurry"
+    - "cars and people look like little models on a train set"
+    - "photo from a rooftop where the street looks like a miniature village"
+    - "blur the sky and the front so the stadium looks like a tabletop toy"
+    - "like those sped-up videos where harbour boats look like bath toys"
+    - "my drone photo looks ordinary, I want it to look like a dollhouse world"
+    - "asli sheher khilone jaisa chota dikhe, upar neeche blur"
+    - "bas beech ki patti saaf ho, gaadiyan khilona lage"
+  verification_status: unverified
+
+- id: term.walk-cycle
+  type: terminology
+  name: Walk cycle
+  summary: A short set of steps that repeats so a character can keep walking for as long as needed.
+  category: creative
+  subcategory: animation
+  aliases:
+    - walking loop
+    - repeating steps
+  say:
+    picture: Side view of a character walking in place with steady steps, arms swinging opposite to the legs, hips
+      rising and falling a little.
+    build: Make a walk clip where the first and last poses match, leave out the duplicate last frame, and loop it.
+      Match the playback speed to how fast the character moves.
+  heard:
+    - "a few drawings of steps that repeat so he keeps strolling forever"
+    - "my cartoon man slides along like he is on ice, legs not moving"
+    - "legs jump at the end of the steps, the repeat isn't smooth"
+    - "left foot, right foot, then back to the first drawing again"
+    - "like a person on a treadmill, stepping on the spot endlessly"
+    - "side view of a game hero stepping, eight pictures played round and round"
+    - "character ke chalne ke kuch drawings jo baar baar repeat hon"
+    - "cartoon chalta hai toh pair phisalte hain, kadam sahi lagne chahiye"
+    - "make her stroll with bouncing hips and swinging arms, repeating without a jump"
+  verification_status: unverified
+
+- id: term.lip-sync
+  type: terminology
+  name: Lip sync
+  summary: Matching the shapes of a character's mouth to the sounds in the spoken words.
+  category: creative
+  subcategory: face
+  aliases:
+    - mouth matches the voice
+    - talking animation
+    - mouth movement
+  say:
+    picture: Close view of an animated character speaking, the mouth closing on M and B sounds and opening wide
+      on A sounds, in time with the voice.
+    build: Get timed speech sounds from the audio, map each sound to a mouth shape, and blend between the shapes.
+      Make sure the lips fully close on M, B and P.
+  heard:
+    - "character's mouth does not move with the words he is saying"
+    - "looks like a badly dubbed kung fu movie"
+    - "mouth should close on M and B and open wide on A"
+    - "cartoon just flaps its jaw while the voice is talking"
+    - "make my avatar's mouth follow my recorded voice"
+    - "voice comes first and the mouth moves half a second later"
+    - "talking photo where the mouth really seems to say the sentence"
+    - "awaaz kuch aur bol rahi hai aur munh kuch aur, dubbing jaisa"
+    - "character ka munh dialogue ke saath hilna chahiye, har shabd pe sahi"
+  verification_status: unverified
+
+- id: term.clear-silhouette
+  type: terminology
+  name: Clear silhouette
+  summary: A pose that is easy to understand even when the character is filled in with black.
+  category: creative
+  subcategory: posing
+  aliases:
+    - readable pose
+    - strong outline
+    - pose reads clearly
+  say:
+    picture: A character in a clear throwing pose against a plain light background, with arms and legs apart from
+      the body and an easy to read outline.
+    build: Fill the character with flat black and view each main pose from the game camera. Move hands, props and
+      legs away from the body until the action is clear.
+  heard:
+    - "I should know what he is doing just from his shadow"
+    - "fill the character in black and the pose becomes a lump"
+    - "like shadow puppets on a wall, you instantly get the action"
+    - "his arm is hidden in front of his body so nobody reads it"
+    - "move the sword away from the chest so its outline shows"
+    - "you can tell Mickey Mouse from only his black shape"
+    - "the outer shape of the pose should tell the whole story"
+    - "character ko poora kaala kar do, tab bhi samajh aaye kya kar raha hai"
+    - "haath body ke aage chhup gaya, sirf parchhai se pose samajh nahi aata"
+  verification_status: unverified
+
+- id: term.stop-motion
+  type: terminology
+  name: Stop motion
+  summary: Real objects are moved a little between photos so they seem to move by themselves.
+  category: creative
+  subcategory: style
+  aliases:
+    - clay animation
+    - moving puppets
+    - photo by photo animation
+  say:
+    picture: A small clay fox walks across a handmade paper forest, with slightly jerky steps and fingerprints visible
+      in the clay.
+  heard:
+    - "clay figures that move by themselves, like Wallace and Gromit"
+    - "take a photo, shift the toy a little, take another photo"
+    - "Lego men walking across my desk, made from hundreds of photos"
+    - "slightly jerky puppet movement like in Coraline"
+    - "make my shoes walk out of the cupboard on their own"
+    - "fruit peeling itself on the table with no hands visible"
+    - "my toy film flickers because the lamp changed between pictures"
+    - "mitti ke putle ko thoda thoda hilake photo kheench ke film banani hai"
+    - "khilone khud chalte dikhein, ek ek photo jod kar video banao"
+  verification_status: unverified
+
+- id: term.moving-hold
+  type: terminology
+  name: Moving hold
+  summary: A paused pose with tiny movement left in it, so the character does not look frozen.
+  category: creative
+  subcategory: posing
+  aliases:
+    - pose that stays alive
+    - drifting pose
+    - not frozen still
+  say:
+    picture: A character holds a proud pose with hands on hips, still drifting very slightly as the chest rises
+      and the head tilts a little.
+    build: Do not hold two identical keys. Make the second key push the pose a little further, ease slowly between
+      them, and shift the head, chest and arms at slightly different times.
+  heard:
+    - "when my cartoon character stops, he looks like a frozen photo"
+    - "she stays in the pose but still drifts and breathes a tiny bit"
+    - "the character dies for a second whenever he pauses between actions"
+    - "like a person trying to stand still, never fully like a statue"
+    - "keep the dramatic pose but let it creep slightly so it feels alive"
+    - "it looks like the video paused every time he strikes a pose"
+    - "let the pose settle a little further instead of stopping dead"
+    - "pose mein ruke toh bhi thoda sa hilta rahe, putla na lage"
+    - "character rukte hi video atak gayi jaisa lagta hai, halki si jaan rakho"
+  verification_status: unverified
+
+- id: term.silhouette
+  type: terminology
+  name: Silhouette
+  summary: A person or object shown as a dark shape with no detail against a bright background.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - black shape against the light
+    - dark figure in front of a sunset
+    - only the outline is visible
+  say:
+    picture: A person standing on a hill as a fully black shape with a clear outline, in front of a bright orange
+      sunset sky.
+    build: Put a bright sky or lit wall behind the character and remove all front and fill light. Set the exposure
+      for the background so the character turns almost black.
+  heard:
+    - person is fully black against a bright sunset
+    - you only see the shape, no face or details
+    - like a shadow figure standing in front of a glowing window
+    - I can still see their face, make them completely dark
+    - just the outline of a couple with bright sky behind
+    - looks like a black paper cutout on a light background
+    - banda poora kaala dikhe, peeche suraj chamak raha ho
+    - sirf body ka outline dikhe, chehra bilkul nahi
+    - dark mystery figure in a doorway with light behind them
+  verification_status: unverified
+
+- id: term.bokeh
+  type: terminology
+  name: Bokeh
+  summary: The look of the blurred parts of a picture, often seen as soft, round balls of light.
+  category: creative
+  subcategory: optics
+  aliases:
+    - blurry light balls
+    - round lights in the background
+    - soft light circles
+  say:
+    picture: A person at night in sharp focus, with the city lights far behind turned into large, soft, round circles
+      of colour.
+    build: Turn on depth of field with a wide aperture and a round blur shape. Focus on the subject and place small,
+      bright lights far behind it so they blur into circles.
+  heard:
+    - soft round glowing circles in the blurry background
+    - city lights behind her turn into big blurry balls
+    - background blur looks harsh and jittery, I want it creamy
+    - fairy lights behind the person become soft floating discs
+    - like expensive camera portraits with dreamy light circles behind
+    - how smooth and pretty the blurred part of the photo looks
+    - peeche ki lights gol gol dhundhli dikhni chahiye
+    - background mein blur wale chamakte gole chahiye
+    - my phone blurs the back but lights don't become nice circles
+  verification_status: unverified
+
+- id: term.bullet-time
+  type: terminology
+  name: Bullet time
+  summary: Action almost stops while the camera still moves around it at normal speed.
+  category: creative
+  subcategory: time
+  aliases:
+    - frozen action with moving camera
+    - dodging bullets effect
+    - time stops and camera circles
+  say:
+    picture: A fighter hangs almost still in mid-air with water drops frozen around them while the camera sweeps
+      smoothly around the scene.
+    build: Slow the game time scale to about 0.1 and move the camera around the player using unscaled time. Ease
+      the time scale back to 1 at the end.
+  heard:
+    - everything nearly freezes while the camera circles around the person
+    - like Neo leaning back and dodging shots in The Matrix
+    - he hangs in midair and the view spins around him
+    - normal slow motion feels flat, I want the camera moving around too
+    - time stops mid jump but we keep flying around it
+    - water splash frozen in air while the view swings around
+    - hero hawa mein ruk jaye aur camera uske around ghoome
+    - Matrix jaisa scene, sab slow aur camera gol ghoomta hai
+    - see one frozen kick from every side in one shot
+  verification_status: unverified
+
+- id: term.halftone
+  type: terminology
+  name: Halftone
+  summary: Tones made of small printed dots, larger where the picture is darker.
+  category: creative
+  subcategory: illustration
+  aliases:
+    - comic book dots
+    - newspaper print dots
+  say:
+    picture: 'Halftone print look: shading made of small regular dots, larger in the dark areas, with slightly misaligned
+      colours.'
+    build: 'Draw shading with a dot grid: compare the brightness of each cell with a round dot shape, so that dark
+      areas get larger dots. Keep the dots fixed to the screen or the object, so that they do not swim.'
+  heard:
+    - shading made of tiny dots like old comic books
+    - looks like a newspaper photo when you zoom in close
+    - big dots for dark areas, small dots for light areas
+    - my shadows are too smooth, I want printed dots instead
+    - that retro pop art poster look with dots on the face
+    - make my photo look like cheap old magazine printing
+    - purani comics jaisa dot dot wala shading chahiye
+    - akhbar ki photo jaise chhote dots se bani image
+    - gray parts are really just black dots spaced on paper
+  verification_status: unverified
+
+- id: term.available-light
+  type: terminology
+  name: Available light
+  summary: Filming or photographing with the light that is already there, without adding lamps.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - natural light
+    - no lamps, just window light
+  say:
+    picture: 'Only the light that is really there: soft window light or the lamps in the room, uneven and natural,
+      with no studio lighting.'
+    build: Light the scene only from the windows, the sky and the lamps that people can see. Leave some corners
+      dark and do not add hidden fill lights.
+  heard:
+    - shoot using just the window and lamps already in the room
+    - no extra lights brought in, just what the place has
+    - it looks too lit up, like a studio, not real
+    - filmed in a real cafe with only its own lights
+    - I want the room to look how it does in person
+    - like a documentary where nobody set up any lamps
+    - bina extra light lagaye, jo roshni hai usi mein shoot
+    - kamre ki apni light mein hi video banana hai
+    - dim, honest look using only sun or street lamps
   verification_status: unverified

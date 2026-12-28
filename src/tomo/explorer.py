@@ -3,13 +3,13 @@ import base64
 import json
 from pathlib import Path
 
-from .engine import FIELDS, KIND_WORDS, STOP_STEMS
+from .engine import BUILD, CLEAR, FIELDS, GUESS, KIND_WORDS, PICTURE, STOP_STEMS
 
 WEB = Path(__file__).resolve().parent / "web"
 
 
 def constants():
-    return {"fields": FIELDS, "stop": sorted(STOP_STEMS), "kinds": KIND_WORDS}
+    return {"fields": FIELDS, "stop": sorted(STOP_STEMS), "kinds": KIND_WORDS, "clear": CLEAR, "guess": GUESS, "picture": PICTURE.pattern, "build": BUILD.pattern}
 
 
 def page(rows, synonyms):

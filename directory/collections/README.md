@@ -93,7 +93,7 @@ Direct generated video with the language of cinema.
 
 - [Storyboarding](../techniques/creative.md#creative-cinematography-storyboarding): Draw or generate one frame per shot before producing anything.
 - [Camera movement language](../techniques/creative.md#creative-video-generation-camera-movement-language): Name one camera move, its speed and its reason.
-- [Image to video](../techniques/creative.md#creative-video-generation-image-to-video): Approve a still image first, then animate it with one described movement.
+- [Image to video](../techniques/creative.md#creative-video-generation-image-to-video): Making a video clip from a still image, which is used as the first frame or visual reference, usually with a text description of the movement.
 - [Temporal consistency](../techniques/creative.md#creative-video-generation-temporal-consistency): Objects retain identity, shape and position over time.
 - [Screen direction](../techniques/creative.md#creative-cinematography-screen-direction): Keep movement and eye lines on a consistent side of the frame.
 - [Color grading](../techniques/creative.md#creative-cinematography-color-grading): Correct shots to match first, then add one overall look.
@@ -172,7 +172,7 @@ Write, test and check smart contracts and connect wallets.
 
 Tools and skills that make 3D scenes, motion graphics and video from code instead of a video model.
 
-- [Animation made with code](../techniques/creative.md#creative-animation-code-made-animation): Let an agent write a scene as code, so that a change edits one line instead of generating a new video.
+- [Programmatic animation](../techniques/creative.md#creative-animation-code-made-animation): Let an agent write a scene as code, so that a change edits one line instead of generating a new video.
 - [3D Animator Lite](../projects/creative.md#project-3d-animator-lite): Agent skill that writes short looping 3D scenes in three.js and draws them on your computer.
 - [HyperFrames](../projects/creative.md#project-hyperframes): Writes videos as web pages that people and agents can edit down to a frame.
 - [Remotion](../projects/creative.md#project-remotion): Makes videos with React code. Check its company licence terms.
@@ -346,7 +346,7 @@ Twenty-five techniques that make actions feel responsive and heavy.
 - [Camera framing](../techniques/gaming.md#gaming-game-feel-camera-framing): Place the camera so the player sees what matters next, not only the character.
 - [Camera lag](../techniques/gaming.md#gaming-game-feel-camera-lag): Let the camera follow a moment behind the character so changes of direction are visible.
 - [Combat game feel](../techniques/gaming.md#gaming-game-feel-combat-game-feel): Compare the same 10-damage strike with feedback layers switched on individually.
-- [Controller feedback](../techniques/gaming.md#gaming-game-feel-controller-feedback): Use short vibration patterns that match what happens on screen.
+- [Haptic feedback](../techniques/gaming.md#gaming-game-feel-controller-feedback): Use short vibration patterns that match what happens on screen.
 - [Coyote time](../techniques/gaming.md#gaming-game-feel-coyote-time): A short grace period allows a jump after leaving a ledge.
 - [Dynamic field of view](../techniques/gaming.md#gaming-game-feel-dynamic-field-of-view): Widen the view slightly at high speed and narrow it for focus.
 - [Environmental feedback](../techniques/gaming.md#gaming-game-feel-environmental-feedback): Make the world react to the player with dust, bending grass, marks and moving props.
@@ -782,7 +782,7 @@ Crisp, drawn, graphic movement.
 - [Smear frame](../terminology/creative.md#term-smear-frame): A stretched drawing that stands in for very fast movement.
 - [Cel shading](../terminology/gaming.md#term-cel-shading): Light falls in flat steps with hard edges, like a drawn cartoon.
 - [Limited colour palette](../terminology/creative.md#term-limited-palette): Few chosen colours, repeated everywhere.
-- [Dithering](../terminology/gaming.md#term-dithering): Dots of few colours that look like more colours from a distance.
+- [Halftone](../terminology/creative.md#term-halftone): Tones made of small printed dots, larger where the picture is darker.
 
 <sub>`look.comic-animation` · Unverified</sub>
 
@@ -808,8 +808,8 @@ Small friendly worlds from simple shapes.
 Looks filmed on the spot, not staged.
 
 - [Handheld camera](../terminology/creative.md#term-handheld-camera): Small natural shakes that feel close and real.
-- [Motivated lighting](../techniques/creative.md#creative-image-generation-motivated-lighting): Give every light a visible or believable source.
-- [Long take](../terminology/creative.md#term-long-take): One shot without a cut.
+- [Available light](../terminology/creative.md#term-available-light): Filming or photographing with the light that is already there, without adding lamps.
+- [Long take](../terminology/creative.md#term-long-take): One shot that runs much longer than usual without a cut.
 - [Surface imperfections](../terminology/gaming.md#term-surface-imperfections): Dust, scratches, fingerprints and worn edges that make a surface look used.
 - [Point-of-view shot](../terminology/creative.md#term-point-of-view-shot): The camera sees what a character sees.
 
@@ -853,7 +853,7 @@ Large, heroic pictures.
 
 - [Aerial shot](../terminology/creative.md#term-aerial-shot): A moving view from high above, as from a drone.
 - [Low-angle shot](../terminology/creative.md#term-low-angle-shot): The camera looks up, so the subject seems powerful.
-- [Scale reference](../terminology/creative.md#term-sense-of-scale): A small known thing beside a large one shows its size.
+- [Scale reference](../terminology/creative.md#term-sense-of-scale): A thing of known size placed beside another shows how big or small the other one is.
 - [Backlight](../terminology/creative.md#term-backlight): The main light comes from behind and shapes a glowing edge or a silhouette.
 - [Slow motion](../terminology/creative.md#term-slow-motion): Time runs slower, so that a short moment can be seen.
 - [Anamorphic look](../terminology/creative.md#term-anamorphic-look): Very wide picture with oval blur and long lens flares.
@@ -913,7 +913,7 @@ Dark places that frighten.
 Places that feel vast.
 
 - [Atmospheric perspective](../terminology/gaming.md#term-atmospheric-perspective): Far things look paler, bluer and less sharp because of the air.
-- [Scale reference](../terminology/creative.md#term-sense-of-scale): A small known thing beside a large one shows its size.
+- [Scale reference](../terminology/creative.md#term-sense-of-scale): A thing of known size placed beside another shows how big or small the other one is.
 - [Leading lines](../terminology/creative.md#term-leading-lines): Lines in the picture that guide the eye to the subject.
 - [Golden hour](../terminology/creative.md#term-golden-hour): The time near sunrise and sunset with low, warm light.
 - [Volumetric lighting](../techniques/creative.md#creative-vfx-volumetric-lighting): Light scattering makes beams visible in a medium.
@@ -1124,7 +1124,7 @@ Movement that feels fast.
 
 Scrolling unfolds the content.
 
-- [Scroll storytelling](../terminology/design.md#term-scroll-storytelling): The story moves on as people scroll.
+- [Scrollytelling](../terminology/design.md#term-scroll-storytelling): The story moves on as people scroll.
 - [Full-bleed image](../terminology/design.md#term-full-bleed-image): A picture that runs to all edges of the screen or page.
 - [Parallax](../techniques/design.md#design-motion-parallax): Layers move at distinct rates to suggest depth.
 - [Scroll-driven animation](../techniques/design.md#design-motion-scroll-driven-animation): Link animation progress to scroll position.

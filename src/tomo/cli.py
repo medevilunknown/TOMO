@@ -171,7 +171,7 @@ def cmd_translate(a, c):
         raise Stop("TOMO knows no words for this yet. Say what you see, for example: tomo translate \"shiny wet street at night\"")
     other = "build" if out["for"] == "picture" else "picture"
     text = "%s\n%s\n\nPASTE THIS INTO YOUR AI\n\n%s\n\nWritten for %s. For %s, add: --for %s" % (
-        "THE WORDS FOR IT" + (" (%s)" % out["look"]["name"] if out["look"] else ""), "\n".join("  %s: %s" % (w["name"], w["means"]) for w in out["words"]), out["prompt"],
+        ("THE WORDS FOR IT" if out["sure"] else "NOT SURE. THE CLOSEST WORDS ARE") + (" (%s)" % out["look"]["name"] if out["look"] else ""), "\n".join("  %s: %s" % (w["name"], w["means"]) for w in out["words"]), out["prompt"],
         *(("image and video tools", "a game, app or website") if other == "build" else ("a game, app or website", "image and video tools")), other)
     return out, text, 0
 

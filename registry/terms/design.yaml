@@ -21,6 +21,18 @@
   aliases:
     - animation makes me sick
     - motion sickness
+  say:
+    build: "Check the prefers-reduced-motion setting. When it is on, replace slides, zooms and parallax with a short fade or no movement, and stop animations that play by themselves."
+  heard:
+    - "phone setting that stops things from sliding and zooming around"
+    - "app's flying screens make me dizzy, let me switch them off"
+    - "people who get motion sick should see a calm, still version"
+    - "site keeps bouncing although I turned animations off on my computer"
+    - "swap the big swooping page change for a simple fade if asked"
+    - "respect the user's choice to have fewer moving things on screen"
+    - "scrolling backgrounds give my mother a headache, she needs a quieter option"
+    - "screen par itni hil-dul se chakkar aate hain, band karne ka option do"
+    - "phone ki setting mein animation kam kiya, phir bhi website naach rahi hai"
   verification_status: unverified
   relations:
     related_to:
@@ -29,11 +41,24 @@
 - id: term.affordance
   type: terminology
   name: Affordance
-  summary: A visible hint about what can be done with something.
+  summary: "What an object lets a person do, such as press, pull or drag. The visible hints that show it are called signifiers."
   category: design
   subcategory: interaction
   aliases:
     - does not look clickable
+  say:
+    picture: "An app button that looks raised, with a clear edge, a small shadow and a short label, next to plain flat text that is not a button."
+    build: "Make things that can be clicked look different from plain text, with a filled shape, a border or an underline. Change their look on hover and press, and show handles on things that can be dragged."
+  heard:
+    - "people don't realise that this thing can be clicked"
+    - "make the button look like something you can press"
+    - "a door handle that tells you to pull without any sign"
+    - "players walk past the ledge because it doesn't look climbable"
+    - "like yellow paint on ledges in games that shows where to climb"
+    - "the grip lines on a slider that make you want to drag it"
+    - "it looks like plain text, so nobody knows it can be tapped"
+    - "dekhte hi samajh aaye ki isko dabana hai ya kheenchna hai"
+    - "user ko pata hi nahi chalta ki ye card tap hota hai"
   verification_status: unverified
   relations:
     related_to:
@@ -75,6 +100,19 @@
   subcategory: interaction
   aliases:
     - too long tutorial
+  say:
+    picture: "An app screen with one small tip bubble pointing at a single button, while the rest of the screen stays clear and usable."
+    build: "Do not show a long tour at the start. Show one short tip next to a feature when the user first needs it, let them close it, and do not show it again."
+  heard:
+    - "show me the tip only when I reach that button"
+    - "don't make new users swipe through ten help pages at the start"
+    - "like Mario, where the first level teaches you as you play"
+    - "app dumps every feature on me the minute I sign up"
+    - "explain the export tool the first time someone tries to export"
+    - "small hints that turn up one by one as I use the app"
+    - "I skipped the long tour and now I remember nothing"
+    - "app khulte hi sab mat sikhao, jab zaroorat ho tab batao"
+    - "pehli baar feature use karun tabhi chhota sa tip aaye"
   verification_status: unverified
   relations:
     related_to:
@@ -91,6 +129,16 @@
   say:
     picture: "Bento grid: rounded boxes of different sizes, one message in each."
     build: "Arrange the features in boxes of different sizes, with the most important one largest."
+  heard:
+    - "page made of big and small rounded boxes fitted together neatly"
+    - "like a Japanese lunch box, each compartment holding a different thing"
+    - "Apple slide showing all the new features in different sized tiles"
+    - "all my feature cards are the same size, make some wide, some tall"
+    - "one large tile for the main feature, little tiles packed around it"
+    - "homepage that looks like a tidy tray with separate sections"
+    - "alag alag size ke dabbe jo ek saath fit ho jayein"
+    - "tiffin ya thali jaisa page, har khaane mein ek feature"
+    - "boxes of mixed sizes filling a rectangle with equal gaps between them"
   verification_status: unverified
   relations:
     related_to:
@@ -104,6 +152,19 @@
   subcategory: layout
   aliases:
     - content behind notch
+  say:
+    picture: "A phone app screen where all text and buttons stay clear of the camera notch, the round corners and the bar at the bottom."
+    build: "Let the background fill the whole screen, but keep text and buttons inside the safe area. On the web, add viewport-fit=cover to the viewport meta tag and use the CSS env(safe-area-inset-*) values as padding."
+  heard:
+    - "the iPhone camera cutout is covering my app's title"
+    - "my button sits under the swipe bar at the bottom of the phone"
+    - "Reels caption and like buttons hide the text in my video"
+    - "keep important stuff away from the rounded corners and the notch"
+    - "where can I put text so nothing on the phone covers it"
+    - "the game's health bar is cut off by the hole in the screen"
+    - "like leaving a margin so the picture frame doesn't hide the painting"
+    - "phone ke notch ke peeche mera heading chhup raha hai"
+    - "Reel mein text wahan rakho jahan like button use na dhake"
   verification_status: unverified
   relations:
     related_to:
@@ -117,6 +178,19 @@
   subcategory: layout
   aliases:
     - grey loading boxes
+  say:
+    picture: "An app page while loading, with light grey rounded blocks in the places where the picture, title and lines of text will appear."
+    build: "While content loads, show grey shapes with the same size and place as the real content. Swap them for the content when it arrives, without anything on the page moving."
+  heard:
+    - "grey bars and circles show up before the real posts arrive"
+    - "like Facebook or YouTube opening with empty grey boxes first"
+    - "page is blank white while waiting, show the outline of what's coming"
+    - "instead of a spinning circle, show faint blocks where text will be"
+    - "shimmering grey lines where the names and photos will appear"
+    - "content pops in and pushes everything down, reserve its place with dull blocks"
+    - "app khulte hi pehle grey dabbe dikhe, phir asli photo aaye"
+    - "loading mein gol chakkar nahi, khaali grey lines wala dhaancha chahiye"
+    - "ghost version of the page that fills in once the internet catches up"
   verification_status: unverified
   relations:
     related_to:
@@ -133,6 +207,16 @@
   say:
     picture: "One dominant element, then a second, then the rest."
     build: "Make the main message clearly largest, the action second and all else quiet."
+  heard:
+    - "everything on the page is shouting and I don't know where to look"
+    - "make the price the first thing people notice, then the button"
+    - "all the text is the same size, so nothing stands out"
+    - "like a newspaper front page, big headline first and small story after"
+    - "my poster's date is lost among the other details"
+    - "the eye should go to the title, then the photo, then the fine print"
+    - "less important stuff should be smaller and paler than the main message"
+    - "sabse zaroori cheez sabse badi dikhe, baaki chhoti aur halki"
+    - "poster mein sab kuch barabar lag raha hai, pehle kya padhein samajh nahi aata"
   verification_status: unverified
   relations:
     related_to:
@@ -163,6 +247,16 @@
   say:
     picture: "Frosted glass panels with blur over a colourful background."
     build: "Use translucent panels with background blur, a thin light edge and enough contrast for text."
+  heard:
+    - "see-through frosty boxes with colours blurred behind them"
+    - "like a bathroom window laid over a bright wallpaper"
+    - "cards look like foggy ice with a thin light border"
+    - "iPhone control centre style, where the background shows through all smudged"
+    - "my panel is just flat grey, I want colours glowing through it"
+    - "milky transparent menu floating over a purple and pink background"
+    - "text on the see-through card is hard to read, blur what's behind"
+    - "dhundhle sheeshe jaisa card jiske peeche ke colours halke dikhe"
+    - "box transparent ho par peeche ka sab blur, jaise bhaap wala kaanch"
   verification_status: unverified
   relations:
     related_to:
@@ -179,6 +273,16 @@
   say:
     picture: "Interface made of real materials such as leather, metal and wood."
     build: "Imitate a real material and light for the main controls, and keep the rest simple."
+  heard:
+    - "notes app that looks like yellow paper with torn edges"
+    - "like early iPhone apps with leather stitching and wooden shelves"
+    - "make the volume control look like a real metal knob"
+    - "the calculator on screen should look like the plastic one on my desk"
+    - "everything is so flat now, I miss buttons that looked touchable"
+    - "book app with a wooden bookcase and pages that curl"
+    - "music player drawn like a cassette deck with turning reels"
+    - "app ke button asli cheez jaise dikhein, jaise lakdi ya chamda"
+    - "purane iPhone wala look, jisme diary app asli diary lagti thi"
   verification_status: unverified
   relations:
     related_to:
@@ -197,6 +301,16 @@
   say:
     picture: Elements appear one after the other in a quick wave.
     build: Let items enter 30 to 60 ms after each other, only once, for a total below half a second.
+  heard:
+    - "list items slide in one after another, not all together"
+    - "all my cards pop up at once, let them come in turn"
+    - "like dominoes, each card starts moving just after the one before"
+    - "menu links drop down first, second, third with a tiny gap between"
+    - "like a stadium wave, but with the photos in my gallery"
+    - "each tile should wait a split second longer than its neighbour"
+    - "cards ek ke baad ek aayein, sab ek saath nahi"
+    - "menu ki lines baari baari se slide hon, thode thode gap pe"
+    - "the boxes arrive like people walking through a door in a queue"
   verification_status: unverified
 
 - id: term.hover-state
@@ -213,6 +327,16 @@
     picture: Buttons shown in normal, hovered and pressed state.
     build: Give each control clear hover, focus and pressed states, within about 150 ms. Do not hide anything that
       only a mouse can reach.
+  heard:
+    - "button should change colour when my mouse goes over it"
+    - "nothing happens when I click, I cannot tell if the button worked"
+    - "card lifts a little when the cursor is on top of it"
+    - "button should sink in like a real doorbell when pushed"
+    - "links look dead, no sign that you can click them"
+    - "make the icon light up when someone points at it"
+    - "button goes darker while my finger is holding it down"
+    - "mouse button ke upar le jao toh rang badalna chahiye"
+    - "button dabane pe kuch feel nahi hota, thoda dabta hua dikhe"
   verification_status: unverified
 
 - id: term.page-transition
@@ -228,6 +352,16 @@
   say:
     picture: One page glides into the next in a single calm movement.
     build: Join pages with a short fade or a shared element, below 300 ms, and never delay the loading of the page.
+  heard:
+    - "when I click a link, the next screen just pops in suddenly"
+    - "one screen should slide or fade into the next one"
+    - "tap the photo and it grows into the details screen"
+    - "like turning a leaf in a book when going to the next screen"
+    - "there's a white flash between Home and About, make it flow smoothly"
+    - "like slides in PowerPoint that push each other out, but for my website"
+    - "a quick smooth change so people know they went to a new place"
+    - "link dabane pe agla page jhatke se aata hai, smooth aana chahiye"
+    - "ek page dheere se jaye aur dusra slide hoke aaye"
   verification_status: unverified
 
 - id: term.whitespace
@@ -244,6 +378,16 @@
   say:
     picture: Wide empty margins, one thing in focus.
     build: Remove what does not help, double the space between sections, and keep related things close.
+  heard:
+    - "leave lots of empty room around the text so it can breathe"
+    - "everything on my page is crammed together edge to edge"
+    - "like Google's homepage, almost nothing around the search box"
+    - "one small product in the middle of a big blank area"
+    - "flyer feels like a crowded market stall, clear some space"
+    - "like an art gallery wall with a single painting on it"
+    - "bigger gaps between the sections so each one feels important"
+    - "page par sab thusa hua hai, thodi khali jagah chhodo"
+    - "text ke aas paas khula space ho taaki premium aur shaant lage"
   verification_status: unverified
 
 - id: term.layout-grid
@@ -259,6 +403,16 @@
   say:
     picture: Everything aligned to a clear column grid.
     build: Set one column grid with fixed gaps, and line up every edge with it. Break it once, on purpose.
+  heard:
+    - "hidden vertical strips that keep all boxes on the page lined up"
+    - "my page looks messy because pictures and text start at different places"
+    - "like newspaper pages where every story sits in neat columns"
+    - "split the page into twelve equal strips and place things on them"
+    - "cards, headings and photos should share the same left and right edges"
+    - "invisible ruled lines, like a school notebook, for arranging a web page"
+    - "every section has random widths, nothing lines up down the page"
+    - "page par sab cheezein ek seedh mein columns ke hisaab se lagao"
+    - "akhbaar jaisa columns wala dhancha, taaki boxes idhar udhar na lagein"
   verification_status: unverified
 
 - id: term.editorial-layout
@@ -275,6 +429,16 @@
     picture: Magazine-like layout, large photo, large quiet headline, uneven columns.
     build: Use large type, strong photos, uneven columns and captions, as in a magazine, with one reading order
       on a phone.
+  heard:
+    - "make the web page look like a spread in Vogue"
+    - "big headline, text columns and a large photo like a glossy magazine"
+    - "my article looks like a plain blog, I want a printed feature feel"
+    - "pull a quote out large beside the story columns"
+    - "like opening National Geographic, pictures and text placed with care"
+    - "big first letter, thin columns, captions tucked beside photos"
+    - "everything is in identical boxes, I want it arranged like a magazine story"
+    - "page kisi mehngi magazine ke article jaisa dikhna chahiye"
+    - "bada headline, columns mein text aur side mein photo, magazine ki tarah"
   verification_status: unverified
 
 - id: term.full-bleed-image
@@ -285,20 +449,29 @@
   subcategory: layout
   aliases:
     - photo fills whole screen
-    - big picture on top
-    - immersive start page
   say:
     picture: A single picture that fills the frame edge to edge.
     build: Let one strong picture fill the first screen. Keep text readable over it, and load a small version first.
+  heard:
+    - "photo should cover the whole page with no white border"
+    - "there is a thin white strip around my printed picture"
+    - "make the picture touch all four sides of the screen"
+    - "like a magazine page that is only one giant photo"
+    - "the banner photo has gaps left and right, stretch it to the sides"
+    - "no margins, the picture should go right off the paper"
+    - "like a poster printed to the very edge without any frame"
+    - "photo poore page par kinaare tak honi chahiye, koi white border nahi"
+    - "website par photo ke side mein khaali jagah hai, usko poora bharo"
   verification_status: unverified
 
 - id: term.scroll-storytelling
   type: terminology
-  name: Scroll storytelling
+  name: "Scrollytelling"
   summary: The story moves on as people scroll.
   category: design
   subcategory: layout
   aliases:
+    - scroll storytelling
     - apple website scroll effect
     - things happen when I scroll
     - story while scrolling
@@ -306,6 +479,16 @@
     picture: A sequence of frames that tells the story step by step.
     build: Pin one scene and change it in three to five steps as people scroll. Never take over scrolling itself,
       and show a still version for reduced motion.
+  heard:
+    - "as I move down the page, pictures change and tell what happened next"
+    - "like those newspaper web articles where maps and photos change as you go down"
+    - "the phone on the Apple site opens up piece by piece as I swipe"
+    - "my long page is just a wall of text, let it unfold while swiping"
+    - "the reader's finger should play the tale forward, and swiping back rewinds it"
+    - "picture stays put while the words pass by and change what it shows"
+    - "take visitors through our company history step by step as they go down"
+    - "jaise jaise neeche jao, kahani aage badhe aur photo badle"
+    - "ungli se page upar karo toh agla scene khulta jaye"
   verification_status: unverified
 
 - id: term.display-typeface
@@ -322,6 +505,16 @@
     picture: Large, characterful headline type.
     build: Choose one display typeface with character for headings and a quiet, readable one for text. Check the
       license and load only the needed weights.
+  heard:
+    - "fancy letters for the big title, not for the paragraphs"
+    - "a font with personality that people notice on a poster"
+    - "I used the fancy title font for small text and nobody can read it"
+    - "like the lettering on a movie poster or circus sign"
+    - "big bold letters that look good huge but messy when tiny"
+    - "the heading looks boring, give it letters with some attitude"
+    - "the kind of lettering you see on a chocolate wrapper or album cover"
+    - "sirf bade title ke liye stylish font chahiye, chhote text ke liye nahi"
+    - "film ke poster jaisa heading font, dekhte hi yaad reh jaye"
   verification_status: unverified
 
 - id: term.monochrome-palette
@@ -338,6 +531,16 @@
     picture: 'Monochrome: one colour in several shades, nothing else.'
     build: Build the page from one colour in five to seven steps, plus one accent for the main action, with enough
       contrast for text.
+  heard:
+    - "use only blue, from very pale blue to nearly navy"
+    - "the whole website in different strengths of the same green"
+    - "too many colours fighting, choose one and make it lighter or darker"
+    - "like a paint shop card showing one paint from light to dark"
+    - "everything in the room is pink, just deeper or softer pink"
+    - "poster made with a single ink, some parts strong, some faint"
+    - "buttons, background and text should all come from one colour family"
+    - "sirf ek hi rang use karo, kahin halka kahin gehra"
+    - "poora design neele ke alag alag shade mein ho, doosra colour nahi"
   verification_status: unverified
 
 - id: term.dark-theme
@@ -353,6 +556,16 @@
   say:
     picture: Dark interface with several shades of near-black and one bright accent.
     build: Use dark grey steps instead of pure black for depth, softer text than pure white, and check the contrast.
+  heard:
+    - "make the app black with white writing for night time"
+    - "the white screen burns my eyes when I read in bed"
+    - "like WhatsApp or YouTube when you switch the background to black"
+    - "dark grey cards sitting on an even darker background"
+    - "I turned it black but now all the boxes melt together"
+    - "a night version of my website with pale text"
+    - "switch with a moon icon that turns the whole page black"
+    - "raat ko app ki safed screen aankhon mein chubhti hai, kaali kar do"
+    - "background kaala aur likhai safed, par cards alag dikhne chahiye"
   verification_status: unverified
 
 - id: term.layered-elevation
@@ -369,6 +582,16 @@
   say:
     picture: Panels float at clear heights with soft layered shadows.
     build: Define three heights with soft, layered shadows, and use a higher one only for what truly lies above.
+  heard:
+    - "I can't tell the popup is above the page, everything looks flat"
+    - "cards should look like they float a little over the background"
+    - "like sheets of paper stacked on a desk, the top one casts more shade"
+    - "in dark mode the menu melts into the page behind it"
+    - "the higher box should be lighter or have a bigger shadow under it"
+    - "make the button look lifted off the page"
+    - "show which panel sits on top and which one is behind"
+    - "popup aur page ek hi level pe lagte hain, popup upar utha hua dikhe"
+    - "card ke neeche halki parchhai do taaki woh page se upar lage"
   verification_status: unverified
 
 - id: term.neo-brutalism
@@ -385,6 +608,16 @@
     picture: 'Neo-brutalist: thick black outlines, flat loud colours, hard offset shadows, big plain type.'
     build: Use thick borders, flat strong colours, hard offset shadows and large plain type. Keep spacing and contrast
       disciplined.
+  heard:
+    - "thick black borders, loud yellow boxes and solid black shadows"
+    - "website that looks blocky and rude on purpose, but fun"
+    - "buttons like cardboard stickers with a hard shadow and no blur"
+    - "my site is too soft and polite, make it bold and blocky"
+    - "bright pink and yellow cards with fat outlines, like a punk flyer"
+    - "no gradients, no rounded softness, just heavy lines and flat loud colour"
+    - "looks half unfinished and shouty, like trendy startup pages with chunky boxes"
+    - "mote kaale border, tez rang aur kadak shadow wali website"
+    - "design seedha saadha par zor se chillata hua, moti lines wale dabbe"
   verification_status: unverified
 
 - id: term.tactile-texture
@@ -402,4 +635,939 @@
     picture: Visible paper grain, slightly uneven ink and hand-cut edges.
     build: Add faint paper or grain behind the content, slightly uneven shapes and one hand-drawn detail. Keep text
       on calm areas.
+  heard:
+    - "poster should feel like rough paper you could run your fingers over"
+    - "my design is too smooth and digital, add some paper grain"
+    - "background like linen cloth or handmade card, not plain flat colour"
+    - "looks printed on a crumpled brown bag, with fibres showing"
+    - "like a scrapbook with torn paper, thread and cardboard"
+    - "I want to almost feel the wool and canvas through the screen"
+    - "everything looks like plastic, make it seem crafted by hand"
+    - "design mein khadi kapde ya khurdure kaagaz wali feel chahiye"
+    - "dekh kar lage ki haath se chhoo sakte hain, kaagaz ke reshe dikhein"
+  verification_status: unverified
+
+- id: term.typewriter-effect
+  type: terminology
+  name: Typewriter effect
+  summary: Text that appears one letter at a time, as if someone is typing it.
+  category: design
+  subcategory: text
+  aliases:
+    - letters appear one by one
+    - typing text
+    - text reveal by letter
+  say:
+    picture: White words appear one letter at a time on a plain dark screen, with a thin blinking cursor after the
+      newest letter.
+    build: Show the text one letter at a time, about 30 to 40 letters per second, with a short pause after full
+      stops. Reserve the full space first and let a tap show it all.
+  heard:
+    - "letters show up one by one as if someone is typing"
+    - "like the green words appearing on Neo's computer in The Matrix"
+    - "dialogue spells itself out letter by letter like in Pokemon"
+    - "whole sentence pops in at once, I want it typed out"
+    - "headline writes itself with a blinking cursor at the end"
+    - "location and date tapping onto the screen like in spy films"
+    - "text comes out character by character with little key clicks"
+    - "text ek ek akshar karke aaye jaise koi type kar raha ho"
+    - "poori line ek saath mat dikhao, letter by letter likhti jaye"
+  verification_status: unverified
+
+- id: term.masked-text-reveal
+  type: terminology
+  name: Masked text reveal
+  summary: Words slide into view from behind a hidden edge, as if rising out of a slot.
+  category: design
+  subcategory: text
+  aliases:
+    - text slides up from nowhere
+    - line reveal
+    - clipped text animation
+  say:
+    picture: Large black words rise into view line by line from behind an unseen straight edge on a plain white
+      background, then stop.
+    build: Wrap each line in a box with overflow hidden. Move the text from 100 percent below to 0 over about 600
+      ms with ease-out, and start each line 80 ms after the last.
+  heard:
+    - "headline rises up from an invisible line, row by row"
+    - "words come up like toast out of a toaster"
+    - "letters slide up out of nowhere, cut off at the bottom until they're out"
+    - "title just fades in, I want it to climb out of a slit"
+    - "like a ticket coming out of a machine, but it's the heading"
+    - "fancy agency sites where each heading row slides up from below"
+    - "the words should stay hidden below an edge, then glide into place"
+    - "heading neeche se nikal kar aaye, jaise kisi slot ke andar se"
+    - "title ke words chhupi hui line ke peeche se upar aaye"
+  verification_status: unverified
+
+- id: term.count-up-animation
+  type: terminology
+  name: Count-up animation
+  summary: A number runs quickly up to its final value instead of just appearing.
+  category: design
+  subcategory: numbers
+  aliases:
+    - number ticker
+    - rolling numbers
+    - animated counter
+  say:
+    picture: A large number on a plain screen climbs quickly from 0 to 250, slows near the end, and stops.
+    build: Animate the number from its old value to the new one over about 800 ms with ease-out. Use digits of equal
+      width so the text does not shake, and end on the exact value.
+  heard:
+    - "the number races from zero to 10,000 when I scroll to it"
+    - "like a petrol pump meter running fast and stopping at the total"
+    - "our 500 happy customers figure just sits there, make it climb"
+    - "score at the end of the level ticks upward quickly until it stops"
+    - "the digits spin through 1, 2, 3 up to the final amount"
+    - "I want the donation total to run up in front of visitors"
+    - "number zero se bhaagta hua 5000 tak jaye aur ruk jaye"
+    - "website pe customers ki ginti tezi se badhti hui dikhni chahiye"
+    - "stats on the company page that roll higher until they reach the figure"
+  verification_status: unverified
+
+- id: term.icon-morphing
+  type: terminology
+  name: Icon morphing
+  summary: One icon smoothly changes its shape into another, such as a menu icon into a cross.
+  category: design
+  subcategory: icons
+  aliases:
+    - icon turns into another
+    - menu to close icon
+    - play to pause change
+  say:
+    picture: Three short stacked lines on a plain background change smoothly into a cross, the middle line fading
+      as the other two rotate.
+    build: Draw the menu icon as three lines. On open, fade the middle line and rotate the outer two by 45 and -45
+      degrees to form a cross over 200 ms. Reverse it on close.
+  heard:
+    - "three menu lines turn into an X when I tap them"
+    - "play triangle smoothly becomes two pause bars"
+    - "the little symbol just swaps suddenly, I want it to transform"
+    - "plus sign bends itself into a tick after adding to the cart"
+    - "like a shape-shifting robot toy, but for tiny app buttons"
+    - "heart outline melts into a different symbol when pressed"
+    - "download arrow should reshape itself into a check mark when finished"
+    - "menu ki teen lines tap karte hi ghoom kar cross ban jayein"
+    - "play ka nishaan dheere se pause ke nishaan mein badal jaye"
+  verification_status: unverified
+
+- id: term.line-drawing-animation
+  type: terminology
+  name: Line drawing animation
+  summary: A line picture that seems to draw itself, stroke by stroke.
+  category: design
+  subcategory: illustration
+  aliases:
+    - self-drawing line
+    - SVG path animation
+    - stroke animation
+  say:
+    picture: A thin black line draws itself across white paper and slowly forms the simple outline of a house, with
+      no hand or pen in view.
+    build: Set the SVG path's stroke-dasharray and stroke-dashoffset to the path length, then animate stroke-dashoffset
+      to 0 with ease-in-out so the line draws itself.
+  heard:
+    - "the logo outline draws itself like an invisible pen is working"
+    - "a signature that writes itself on the web page"
+    - "route on the map traces itself from one city to the next"
+    - "icon appears bit by bit as if someone is sketching it"
+    - "I want the outline to grow along its path, not fade in"
+    - "like a whiteboard explainer video but without the hand"
+    - "as I scroll, a thin stroke keeps drawing down the page"
+    - "logo aise bane jaise koi pen se dheere dheere bana raha ho"
+    - "signature apne aap likhta hua dikhna chahiye website par"
+  verification_status: unverified
+
+- id: term.marquee
+  type: terminology
+  name: Marquee
+  summary: A row of text or pictures that keeps sliding sideways across the screen.
+  category: design
+  subcategory: text
+  aliases:
+    - scrolling text strip
+    - news ticker
+    - moving logo row
+  say:
+    picture: A wide strip of large words slides steadily from right to left across the screen, with new words entering
+      as others leave.
+    build: Place two copies of the row side by side and move them left by exactly one copy's width, at constant
+      speed, on repeat. Add a pause button and stop for reduced motion.
+  heard:
+    - "news ticker text running along the bottom of the screen"
+    - "row of client logos that keeps sliding sideways forever"
+    - "like the scrolling LED sign on a bus or train"
+    - "text goes off the left edge and comes back from the right"
+    - "the sliding logo strip has a gap and jerks when it restarts"
+    - "stock prices crawling across the top of the page"
+    - "an endless moving band of words between two website sections"
+    - "TV news ki patti jaisi line jo lagataar chalti rahe"
+    - "company ke logos ek line mein side mein chalte rahein, ruke nahi"
+  verification_status: unverified
+
+- id: term.swipe-to-dismiss
+  type: terminology
+  name: Swipe to dismiss
+  summary: Pushing a card or message off the screen with a finger to close it.
+  category: design
+  subcategory: gestures
+  aliases:
+    - flick away
+    - swipe to close
+    - drag to dismiss
+  say:
+    picture: A finger drags a message card to the right on a phone screen, the card follows, fades and leaves, and
+      the cards below move up.
+    build: Make the card follow the finger. On release, close it if it moved past 40 percent of its width or was
+      flicked fast, otherwise spring it back. Also add a close button.
+  heard:
+    - "flick the notification sideways and it's gone"
+    - "throw the card off the edge with my finger to close it"
+    - "I have to hit a tiny X, let me just fling it away"
+    - "like clearing old apps on my phone by tossing them up"
+    - "pull the photo down and it closes back to the gallery"
+    - "like brushing crumbs off a table, but with messages"
+    - "the pop-up won't go when I drag it aside, it springs back"
+    - "notification ko ungli se side mein dhakelo aur wo hat jaye"
+    - "cross button dhoondhna na pade, card ko sarka ke band kar du"
+  verification_status: unverified
+
+- id: term.determinate-progress-bar
+  type: terminology
+  name: Determinate progress bar
+  summary: A bar that fills up to show how much of a task is done and how much is left.
+  category: design
+  subcategory: loading
+  aliases:
+    - loading bar
+    - percent bar
+    - filling bar
+  say:
+    picture: A thin rounded bar on a plain screen fills smoothly from left to right, with a percent number above
+      it rising to 100.
+    build: Fill the bar from real progress, such as bytes sent out of the total. Ease between updates, never move
+      backwards, and show a percent and a clear finished state.
+  heard:
+    - "line that fills from left to right and says 60 percent done"
+    - "show how much of the upload is finished and how much remains"
+    - "spinning circle tells me nothing, I want to see how far it is"
+    - "like the strip that fills while a game installs on a console"
+    - "download strip showing 30 of 100 megabytes done"
+    - "empty tube that fills up until the file is completely copied"
+    - "people quit because they cannot see how much waiting is left"
+    - "kitna upload hua aur kitna baaki hai, bharti hui patti mein dikhao"
+    - "sirf ghoomta gola nahi, percent ke saath bharne wali line chahiye"
+  verification_status: unverified
+
+- id: term.layout-animation
+  type: terminology
+  name: Layout animation
+  summary: Items glide to their new places when a list or grid changes, instead of jumping.
+  category: design
+  subcategory: layout
+  aliases:
+    - FLIP animation
+    - items slide into place
+    - smooth reordering
+  say:
+    picture: A grid of colored cards changes order, each card gliding smoothly to its new place while the gaps close.
+    build: Measure each item before and after the change, use a transform to put it back at its old place, then
+      animate that transform to zero over about 250 ms.
+  heard:
+    - "when I delete one card the others should slide over to fill the gap"
+    - "photos jump to new spots when I sort them, I lose track"
+    - "tiles should glide to their new places when I filter the products"
+    - "like app icons on an iPhone shuffling aside when you drag one"
+    - "list items swap places smoothly when the order changes"
+    - "grid suddenly rearranges in a blink and it feels broken"
+    - "to-do items should float up when a finished one is removed"
+    - "ek card hatao toh baaki cards sarak ke jagah lein, kood ke nahi"
+    - "sort karne pe list jhatke se badalti hai, items slide hone chahiye"
+  verification_status: unverified
+
+- id: term.jank
+  type: terminology
+  name: Jank
+  summary: A fault where movement stutters or skips because some frames arrive too late.
+  category: design
+  subcategory: fault
+  aliases:
+    - choppy animation
+    - stuttering
+    - dropped frames
+  say:
+    build: Record a performance trace and find the frames that take too long. Animate only transform and opacity,
+      move heavy work off the main thread, and avoid repeated layout reads.
+  heard:
+    - "scrolling the list hitches and jumps instead of gliding"
+    - "the menu slides open in little jerks on my phone"
+    - "animation freezes for a blink then skips ahead"
+    - "page catches when I flick it, like a drawer that sticks"
+    - "it runs smooth, then hiccups every time a new picture appears"
+    - "like a video call where movement keeps skipping"
+    - "I want the swipe to follow my finger without stuttering"
+    - "scroll karte waqt page atak atak ke chalta hai"
+    - "animation beech mein jhatke marta hai, makkhan jaisa smooth chahiye"
+  verification_status: unverified
+
+- id: term.sticky-header
+  type: terminology
+  name: Sticky header
+  summary: A top bar that stays in view while the rest of the page scrolls under it.
+  category: design
+  subcategory: navigation
+  aliases:
+    - fixed header
+    - menu that stays at the top
+    - pinned top bar
+  say:
+    picture: A website screen scrolled halfway down, with a slim menu bar still fixed at the top and the page content
+      passing under it.
+    build: 'Give the header position: sticky, top: 0 and a solid background, with a z-index above the content. Add
+      scroll-padding-top equal to its height so linked headings are not hidden.'
+  heard:
+    - "the menu at the top should stay put when I scroll down"
+    - "I have to scroll all the way back up to reach the menu"
+    - "logo and search box follow me down the page"
+    - "keep the top strip glued there while the article slides beneath"
+    - "column names vanish when I scroll the long table, keep them showing"
+    - "like the frozen first row in a spreadsheet, but on my website"
+    - "the bar on top disappears as soon as I move down the page"
+    - "scroll karne par upar wala menu gayab na ho, wahin tika rahe"
+    - "page neeche jaye par logo wali patti upar hi chipki rahe"
+  verification_status: unverified
+
+- id: term.layout-shift
+  type: terminology
+  name: Layout shift
+  summary: A fault where content jumps while the page loads, so you lose your place or tap the wrong thing.
+  category: design
+  subcategory: loading
+  aliases:
+    - content jumping
+    - page jumps while loading
+    - cumulative layout shift
+  say:
+    build: Set width and height or aspect-ratio on every image, video and embed, and reserve space for ads and banners.
+      Never insert new content above what the user is already reading.
+  heard:
+    - "page jumps down just as I am about to tap the link"
+    - "an ad loads late and pushes the text I was reading away"
+    - "I pressed the wrong button because everything moved at the last second"
+    - "words hop around while the pictures are still loading"
+    - "I lose my line in the article when a banner pops in above"
+    - "like someone pulling the newspaper while you are reading it"
+    - "keep an empty space for the photo so the text does not move"
+    - "page load hote hue sab neeche khisak jaata hai, galat button dab jaata hai"
+    - "padhte padhte upar ad aa gaya aur text kahin aur chala gaya"
+  verification_status: unverified
+
+- id: term.hero-section
+  type: terminology
+  name: Hero section
+  summary: The large first area of a page, with a main message, often a picture and one main button.
+  category: design
+  subcategory: layout
+  aliases:
+    - big top section
+    - hero banner
+    - first screen of a website
+  say:
+    picture: A website home page with a large top area showing a short bold headline, one line of text, one button
+      and a wide photo.
+    build: Build a top section with one h1, one short sentence, one main button and one image. Keep the headline
+      and button visible without scrolling on a common phone screen.
+  heard:
+    - "the big top part of a website with a headline and one button"
+    - "first thing you see on the homepage before scrolling"
+    - "large photo across the top with our slogan and Sign Up"
+    - "visitors land and can't tell what we do from the top of the page"
+    - "like Apple's homepage, giant product picture and a short line up top"
+    - "the opening banner that fills the screen when the site opens"
+    - "top of my site is just a menu, it needs a big welcome message"
+    - "website khulte hi upar badi photo, ek line aur ek button"
+    - "homepage ka sabse upar wala bada hissa jo pehle dikhta hai"
+  verification_status: unverified
+
+- id: term.card-layout
+  type: terminology
+  name: Card layout
+  summary: Content split into separate boxes, each holding one item such as a product or a story.
+  category: design
+  subcategory: layout
+  aliases:
+    - content in boxes
+    - card grid
+    - tiles with picture and text
+  say:
+    picture: An app screen with a neat grid of equal boxes with rounded corners, each with a photo on top, a short
+      title and one line of text.
+    build: Use CSS grid with repeat(auto-fill, minmax(min(100%, 260px), 1fr)) and an even gap. Give every card the
+      same order of image, title and text, and the same padding.
+  heard:
+    - "each product sits in its own little box with picture and price"
+    - "page made of neat boxes like Pinterest, one item in each"
+    - "news site where every story has its own rectangle with photo and title"
+    - "all my items run together, I cannot tell where one ends"
+    - "rows of tiles, each showing one recipe with a photo and name"
+    - "like a table of playing pieces, each rectangle about one thing"
+    - "put every hotel in a separate box with rounded corners and a button"
+    - "har product alag dabbe mein ho, photo, naam aur price ke saath"
+    - "Flipkart jaisa page jisme har cheez apne box mein dikhti hai"
+  verification_status: unverified
+
+- id: term.masonry-layout
+  type: terminology
+  name: Masonry layout
+  summary: Columns of items with different heights that fit closely together, like a wall of stones.
+  category: design
+  subcategory: layout
+  aliases:
+    - photo wall
+    - uneven grid
+    - staggered grid
+  say:
+    picture: A web gallery with four columns of photos in different heights, packed closely with small even gaps
+      and no straight rows.
+    build: 'Use CSS columns with a fixed gap and break-inside: avoid on each item. If items must read from left
+      to right, place each one in the shortest column with a script instead.'
+  heard:
+    - "like Pinterest, tall and short pictures packed together in columns"
+    - "photos of different heights fitted together with no big gaps"
+    - "my gallery leaves ugly holes under the short pictures"
+    - "don't crop my photos to the same height, just stack them snugly"
+    - "like a wall of uneven stones, but made of pictures"
+    - "each picture tucks up right under the one above it in its column"
+    - "a wall of notes, some long, some short, all sitting close together"
+    - "Pinterest jaisa, choti badi photo ek dusre ke neeche fit ho jaye"
+    - "photo ke neeche khaali jagah bach rahi hai, sab chipak ke baithe"
+  verification_status: unverified
+
+- id: term.hamburger-menu
+  type: terminology
+  name: Hamburger menu
+  summary: A button with three short lines that opens a hidden menu.
+  category: design
+  subcategory: navigation
+  aliases:
+    - three line menu
+    - hidden menu button
+    - menu icon
+  say:
+    picture: A phone app screen with a small icon of three stacked lines in the top corner and a menu panel open
+      beside it.
+    build: Use a real button with the label Menu and aria-expanded that opens the link list. Close it with Escape,
+      and show the links in full on wide screens.
+  heard:
+    - "the three little lines in the corner that you tap for more pages"
+    - "button with three stacked bars that opens a side list"
+    - "on mobile, hide the links behind that three-line icon"
+    - "visitors can't find the pages because they're hidden behind three dashes"
+    - "icon that looks like three sticks lying on top of each other"
+    - "the thing at the top left of phone apps that slides out options"
+    - "links don't fit on the phone, tuck them behind one small striped button"
+    - "upar kone mein teen line wala button, dabao to list khule"
+    - "mobile pe saare page links teen lakeer wale icon mein chhupa do"
+  verification_status: unverified
+
+- id: term.tab-bar
+  type: terminology
+  name: Tab bar
+  summary: A row of icons at the bottom of an app for moving between its main parts.
+  category: design
+  subcategory: navigation
+  aliases:
+    - bottom navigation
+    - icons at the bottom of the app
+    - bottom menu bar
+  say:
+    picture: A phone app screen with a bar along the bottom holding four simple icons with short labels, one of
+      them highlighted.
+    build: Fix a bar to the bottom with three to five items, each with an icon and a text label. Mark the current
+      item clearly and add padding with env(safe-area-inset-bottom).
+  heard:
+    - "row of icons at the bottom like Instagram has"
+    - "home, search and profile buttons always sitting under my thumb"
+    - "bottom strip in the app that takes you to the main screens"
+    - "I have to open a menu every time to get back to home"
+    - "little icons along the bottom edge, the current one is coloured in"
+    - "bottom buttons vanish when I open my profile, I get lost"
+    - "like WhatsApp on iPhone with chats, calls and settings at the bottom"
+    - "app ke neeche icons ki patti chahiye, home, search, profile wali"
+    - "neeche wale buttons se seedha dusre section mein jaana hai, Instagram jaisa"
+  verification_status: unverified
+
+- id: term.thumb-zone
+  type: terminology
+  name: Thumb zone
+  summary: The part of a phone screen that a thumb can reach easily when you hold it in one hand.
+  category: design
+  subcategory: mobile
+  aliases:
+    - easy to reach with one hand
+    - one-handed use
+    - mobile reach
+  say:
+    picture: A hand holding a phone with the thumb resting on a large button near the bottom, and a soft coloured
+      arc showing its easy reach.
+    build: On phones, put the main action and most used controls in the lower part of the screen. Keep rare or risky
+      actions, such as delete, away from the easiest spot.
+  heard:
+    - "I can't reach the top button while holding my phone in one hand"
+    - "put the main buttons at the bottom where my finger naturally sits"
+    - "have to stretch and nearly drop the phone to tap the menu"
+    - "the part of the screen I can touch while hanging on in a bus"
+    - "back button is in the far top corner, too far on big phones"
+    - "I'm holding a coffee, so everything should be tappable with one hand"
+    - "like car controls placed near the steering wheel, but on a phone"
+    - "ek haath se phone pakda ho toh button tak angutha pahunche"
+    - "upar wala button door hai, angutha nahi jaata, neeche laga do"
+  verification_status: unverified
+
+- id: term.touch-target
+  type: terminology
+  name: Touch target
+  summary: The area around a button or link that reacts to a finger, which can be larger than what you see.
+  category: design
+  subcategory: mobile
+  aliases:
+    - tap area
+    - buttons too small to tap
+    - hit area
+  say:
+    build: Make every tappable item at least 44 by 44 CSS pixels, using padding if the icon is smaller. Leave about
+      8 pixels between neighbouring items to prevent wrong taps.
+  heard:
+    - "the close cross is so tiny my thumb keeps missing it"
+    - "I press one link and the one beside it opens"
+    - "make the button easier to hit without making it look bigger"
+    - "tapping just beside the small arrow should still count"
+    - "like trying to press tiny calculator keys with fat fingers"
+    - "my father has to tap the checkbox four times before it works"
+    - "button itna chhota hai ki ungli se dabta hi nahi"
+    - "cross ke aas paas dabane se bhi band hona chahiye"
+    - "leave enough finger room around each symbol on the phone screen"
+  verification_status: unverified
+
+- id: term.infinite-scroll
+  type: terminology
+  name: Infinite scroll
+  summary: A list that keeps loading more items as you get near the end, with no page numbers.
+  category: design
+  subcategory: scrolling
+  aliases:
+    - endless feed
+    - never ending page
+    - loads more as you scroll
+  say:
+    build: Use IntersectionObserver on an element near the list end to load the next items. Show a loading sign,
+      keep the scroll position on return, and offer a Load more button.
+  heard:
+    - "the feed never ends, new posts keep coming as I go down"
+    - "like Instagram, where you never reach the bottom"
+    - "load more products by itself when I get near the end"
+    - "I can't reach the footer because more stuff keeps appearing"
+    - "no page 1, 2, 3 buttons, just keep showing more"
+    - "I went back and lost my place in the never-ending list"
+    - "keep adding the next photos without making me press anything"
+    - "neeche jaate raho aur naye post apne aap aate rahein"
+    - "Facebook feed jaisa, list kabhi khatam hi na ho"
+  verification_status: unverified
+
+- id: term.line-length
+  type: terminology
+  name: Line length
+  summary: How wide a line of text runs. Very long lines make it hard to find the start of the next one.
+  category: design
+  subcategory: typography
+  aliases:
+    - measure
+    - text too wide to read
+    - characters per line
+  say:
+    picture: A web article on a wide screen with its text in one narrow centred column and wide empty margins on
+      both sides.
+    build: 'Set max-width: 65ch on blocks of body text so lines hold roughly 45 to 75 characters. Leave the space
+      beside the text empty instead of stretching the lines.'
+  heard:
+    - "sentences run across the entire monitor and I lose my place"
+    - "my eyes can't find where the next row of words begins"
+    - "keep the paragraph narrow like a newspaper column or a paperback page"
+    - "on a big screen the article stretches from edge to edge"
+    - "only three words fit in each row, it reads all choppy"
+    - "about ten or twelve words across, then go to the next row"
+    - "I keep reading the same row twice because the paragraph is too wide"
+    - "paragraph poori screen pe faila hai, padhte padhte line kho jaati hai"
+    - "ek line mein itne zyada shabd hain ki aankhein thak jaati hain"
+  verification_status: unverified
+
+- id: term.line-height
+  type: terminology
+  name: Line height
+  summary: The space from one line of text to the next. Too little makes a paragraph look cramped.
+  category: design
+  subcategory: typography
+  aliases:
+    - leading
+    - space between lines
+    - text looks squashed
+  say:
+    picture: A page of clear dark text on a light background, with roomy, even space between the lines of each paragraph.
+    build: Set line-height to about 1.5 for body text and about 1.1 to 1.2 for large headings. Use a number without
+      a unit so it scales with the font size.
+  heard:
+    - "rows of text are squashed on top of each other"
+    - "add more room between one row of writing and the next"
+    - "paragraph is so tight that my eyes jump to the wrong row"
+    - "tails of the g and y touch the words below"
+    - "like double spacing in a school essay, but a little less"
+    - "rows are so far apart it doesn't look like one paragraph"
+    - "like a ruled notebook with rows too narrow for the writing"
+    - "paragraph ki lines ek dusre se chipki hui hain, thodi jagah do"
+    - "upar wali line aur neeche wali line ke beech gap badhao"
+  verification_status: unverified
+
+- id: term.carousel
+  type: terminology
+  name: Carousel
+  summary: A row of pictures or cards shown a few at a time, which you swipe or click through.
+  category: design
+  subcategory: component
+  aliases:
+    - image slider
+    - slideshow
+    - swipe through pictures
+  say:
+    picture: A website section with one large photo card in the middle, parts of the next cards at both sides, arrow
+      buttons and small dots below.
+    build: 'Build a row with overflow-x: auto and scroll-snap-type: x mandatory, and add labelled previous and next
+      buttons. Let part of the next card show, and do not autoplay.'
+  heard:
+    - "row of photos I can swipe sideways on the home page"
+    - "those banners on shopping sites that slide to the next offer"
+    - "little arrows left and right to see more product cards"
+    - "Instagram post with many pictures you swipe through"
+    - "dots under the picture showing which one of five I'm on"
+    - "like the Netflix rows where posters slide sideways"
+    - "show three reviews at a time and let people click for the next ones"
+    - "photo ko side mein swipe karo to agli photo aaye"
+    - "Flipkart ke upar jo offer wale banner khisakte hain, waisa chahiye"
+  verification_status: unverified
+
+- id: term.accordion
+  type: terminology
+  name: Accordion
+  summary: A list of headings that open to show more text and close again when you click them.
+  category: design
+  subcategory: component
+  aliases:
+    - click to expand
+    - fold-out sections
+    - collapsible list
+  say:
+    picture: A web page with a stacked list of questions, one opened to show its answer and the others closed with
+      small arrows at the right.
+    build: Use details and summary elements for each section, with an arrow that turns when open. Make the whole
+      heading row clickable and let several sections stay open.
+  heard:
+    - "click a question and the answer drops open underneath it"
+    - "help page where each question unfolds and folds back up"
+    - "list of titles with little plus signs that open more text"
+    - "page is too long, hide the details under headings people can click"
+    - "small arrow beside the heading turns and the paragraph slides out"
+    - "like drawers in a cupboard, pull one open to see inside"
+    - "I click the heading again but the text will not fold away"
+    - "question pe click karo toh neeche jawab khule, phir click pe band"
+    - "FAQ mein saare jawab khule pade hain, sirf heading dikhni chahiye"
+  verification_status: unverified
+
+- id: term.modal-dialog
+  type: terminology
+  name: Modal dialog
+  summary: A box that opens on top of the page and must be answered or closed before you go on.
+  category: design
+  subcategory: component
+  aliases:
+    - popup window
+    - box over a dimmed page
+  say:
+    picture: An app screen dimmed to dark grey with a white box in the centre holding a short question and two buttons.
+    build: Use the dialog element opened with showModal(), with a clear title and a close button. Close it on Escape
+      and return focus to the button that opened it.
+  heard:
+    - "a box pops up and I can't click anything behind it"
+    - "the page goes dark and asks are you sure you want to delete"
+    - "a little window in the middle that wants yes or no first"
+    - "I'm stuck until I press OK or the cross in the corner"
+    - "ask people to confirm before the file is gone for good"
+    - "like a guard stopping you at the door until you answer"
+    - "the box opened but people can still press buttons on the page underneath"
+    - "screen ke beech mein dabba khulta hai, jawab diye bina aage nahi jaate"
+    - "delete dabane par pehle poochhe pakka karna hai, peeche ka page ruk jaye"
+  verification_status: unverified
+
+- id: term.toast-notification
+  type: terminology
+  name: Toast notification
+  summary: A small message that appears for a short time to say what just happened, then goes away.
+  category: design
+  subcategory: feedback
+  aliases:
+    - snackbar
+    - small popup message
+    - brief saved message
+  say:
+    picture: An app screen with a small dark rounded message box near the bottom edge that says Saved, with an Undo
+      link beside it.
+    build: Show a short message in a corner for about five seconds inside an element with role=status. Pause the
+      timer on hover or focus, and do not use it for serious errors.
+  heard:
+    - "small message saying saved pops up at the bottom then disappears"
+    - "little black bar that says message sent and goes away by itself"
+    - "I clicked save and nothing told me whether it worked"
+    - "tiny box slides in at the corner, stays three seconds, then leaves"
+    - "Gmail shows a short strip with undo after I delete a mail"
+    - "tell the user it was copied without making them press OK"
+    - "the message vanished before I could finish reading it"
+    - "neeche chhota sa message aaye ki save ho gaya, phir khud gayab ho jaye"
+    - "item cart mein daalne par do second ka chhota message dikhna chahiye"
+  verification_status: unverified
+
+- id: term.bottom-sheet
+  type: terminology
+  name: Bottom sheet
+  summary: A panel that slides up from the bottom of a phone screen with more choices or details.
+  category: design
+  subcategory: mobile
+  aliases:
+    - slide-up panel
+    - panel from the bottom
+  say:
+    picture: A phone map app with a white panel with rounded top corners covering the lower half, and a small grey
+      handle at its top edge.
+    build: Slide a panel up from the bottom edge with rounded top corners and a drag handle. Let users close it
+      by dragging down, tapping outside or using a close button.
+  heard:
+    - "the panel that comes up from below when I tap share on my phone"
+    - "tap a place in the maps app and a card slides up from below"
+    - "options should rise from the lower edge so my thumb can reach them"
+    - "a drawer that I pull up with my thumb and swipe down to close"
+    - "popup in the middle is hard to reach, bring it up from below"
+    - "like the food app where choosing extra toppings slides up over the menu"
+    - "half the screen gets covered from below with a list of choices"
+    - "neeche se ek panel upar aaye jisme saare option ho"
+    - "share dabane pe phone mein neeche se jo box khulta hai"
+  verification_status: unverified
+
+- id: term.text-scrim
+  type: terminology
+  name: Scrim
+  summary: A see-through dark or light layer between a photo and text, so the words stay easy to read.
+  category: design
+  subcategory: readability
+  aliases:
+    - dark overlay on a photo
+    - text over image is hard to read
+    - gradient behind text
+  say:
+    picture: A wide landscape photo that fades smoothly to dark at the bottom, with a clear white headline placed
+      on the dark part.
+    build: Place a linear-gradient layer from transparent to about 70 percent black between the photo and the text.
+      Check the contrast at the brightest spot behind the words.
+  heard:
+    - "white words on a bright photo, nobody can read them"
+    - "put a see-through dark sheet over the picture behind the title"
+    - "photo fades to black at the bottom so the caption shows"
+    - "like Netflix, where the picture darkens behind the film name"
+    - "the headline gets lost in the clouds of the background photo"
+    - "like tinted glass between the picture and the writing"
+    - "dim just the part of the photo where the words sit"
+    - "photo ke upar likha hua padha nahi ja raha, peeche halka kaala karo"
+    - "text aur photo ke beech ek transparent kaali parat daal do"
+  verification_status: unverified
+
+- id: term.horizontal-overflow
+  type: terminology
+  name: Horizontal overflow
+  summary: A fault where something is wider than the screen, so the page slides sideways on a phone.
+  category: design
+  subcategory: mobile
+  aliases:
+    - page scrolls sideways
+    - website too wide on phone
+    - content cut off at the side
+  say:
+    build: 'At 320 pixels wide, find the element that is wider than the page and fix it. Use max-width: 100% on
+      media, min-width: 0 on flex children, and let wide tables scroll in their own box.'
+  heard:
+    - "my website wiggles left and right on the phone, it should only go up and down"
+    - "there is an empty white strip on the right side on mobile"
+    - "a big table sticks out past the phone screen and drags the page sideways"
+    - "I have to push the page sideways to read the end of the sentence"
+    - "something is too wide and the whole page slides under my thumb"
+    - "looks fine on my laptop but on mobile the right side is cut off"
+    - "like a drawer too wide for its cupboard, it pokes out the side"
+    - "phone pe website daayein baayein khisakti hai, isko roko"
+    - "mobile mein page screen se bahar nikal raha hai, side mein safed jagah"
+  verification_status: unverified
+
+- id: term.scroll-snap
+  type: terminology
+  name: Scroll snapping
+  summary: Scrolling that settles neatly on the next section or card and does not stop halfway.
+  category: design
+  subcategory: scrolling
+  aliases:
+    - snaps to each section
+    - page by page scrolling
+    - scroll locks into place
+  say:
+    build: 'Set scroll-snap-type: y proximity on the scrolling container and scroll-snap-align: start on each section.
+      Avoid mandatory snapping if a section can be taller than the screen.'
+  heard:
+    - "page locks onto the next section when I let go"
+    - "it stops halfway between two cards, should land on one"
+    - "like Reels or TikTok, one flick and the next video sits perfectly"
+    - "photo row should click into place like a dial"
+    - "I flick and end up with half of one slide and half of another"
+    - "each full page pulls itself into position like a magnet"
+    - "product cards should always stop lined up, never cut in the middle"
+    - "scroll chhodte hi agla section apne aap sahi jagah ruk jaye"
+    - "do cards ke beech mein atak jata hai, ek card pe rukna chahiye"
+  verification_status: unverified
+
+- id: term.flash-of-unstyled-text
+  type: terminology
+  name: Flash of unstyled text
+  summary: A fault where text first shows in a plain font, then suddenly changes to the right one.
+  category: design
+  subcategory: loading
+  aliases:
+    - FOUT
+    - font changes after loading
+    - text flickers on load
+  say:
+    build: 'Preload the main font as a WOFF2 file from your own site and set font-display: swap. Match the fallback
+      font with size-adjust and ascent-override so the change is hard to see.'
+  heard:
+    - "the page opens in Times New Roman, then jumps to our font"
+    - "letters change shape a second after the website loads"
+    - "for a blink the site shows a plain ugly font"
+    - "the words jump and lines shift when the proper font arrives"
+    - "on slow internet the heading looks wrong first, then fixes itself"
+    - "stop the text from switching fonts in front of the visitor"
+    - "looks like the website is changing clothes while I'm watching"
+    - "site khulte hi pehle simple font dikhta hai, phir achanak badal jata hai"
+    - "refresh karne pe text ka font ek second ke liye ajeeb dikhta hai"
+  verification_status: unverified
+
+- id: term.swiss-style
+  type: terminology
+  name: Swiss style
+  summary: A clean look with a strict grid, plain sans-serif letters, left-aligned text and few colours.
+  category: design
+  subcategory: style
+  aliases:
+    - International Typographic Style
+    - clean grid and big plain letters
+    - Swiss design
+  say:
+    picture: A web page in Swiss style with a strict grid, large black sans-serif letters aligned left, a white
+      background and one red block.
+    build: Use a 12 column grid, one sans-serif font in two weights, and left-aligned text. Limit colours to black,
+      white and one accent, with no shadows, gradients or rounded corners.
+  heard:
+    - "clean poster with big plain letters lined up on the left, lots of white"
+    - "like old European train station signs, simple letters and perfect order"
+    - "everything lined up in neat columns, just black, white and one red"
+    - "my poster is too decorated, I want only plain letters and strict alignment"
+    - "those 1960s concert posters with Helvetica and a lot of empty space"
+    - "no ornaments, no fancy letters, everything sits on invisible ruled lines"
+    - "looks like a museum leaflet, tidy, left lined and very few colours"
+    - "seedhe saade akshar, sab left se line mein, bas laal aur kaala"
+    - "poster ekdum saaf ho, koi sajawat nahi, sab khaano mein set"
+  verification_status: unverified
+
+- id: term.neumorphism
+  type: terminology
+  name: Neumorphism
+  summary: A soft look where buttons seem pressed out of the background, with one light and one dark shadow.
+  category: design
+  subcategory: style
+  aliases:
+    - soft UI
+    - buttons that look moulded from the page
+    - soft raised buttons
+  say:
+    picture: An app screen in one pale grey colour with soft rounded buttons that seem to rise from the surface,
+      light at top left, shadow at bottom right.
+    build: Give the element the same colour as the page and two box shadows, a light one at top left and a dark
+      one at bottom right. Add clear text and a visible border, as edges are faint.
+  heard:
+    - "buttons that look pushed out of the same colour background"
+    - "soft puffy buttons, light on one corner and dark on the other"
+    - "looks like the controls are moulded from one sheet of plastic"
+    - "pale grey app where everything looks gently pressed into or raised from the same surface"
+    - "the button is the same colour as the page, only its shadows show it"
+    - "pressed buttons look dented into the screen, like a soft rubber remote"
+    - "that 2020 style calculator design with smooth raised keys on light grey"
+    - "button background se ubhra hua lage, ek side light ek side dark"
+    - "same colour ka phoola hua button, jaise plastic ko andar se dabaya ho"
+  verification_status: unverified
+
+- id: term.flat-design
+  type: terminology
+  name: Flat design
+  summary: A simple look with plain colours and basic shapes, and no shadows, shine or fake depth.
+  category: design
+  subcategory: style
+  aliases:
+    - no shadows look
+    - simple flat colours
+    - flat UI
+  say:
+    picture: An app screen with solid blocks of bright colour, simple shapes and plain icons, with no shadows, gradients
+      or textures.
+    build: Remove shadows, gradients and textures, and use solid colours and simple icons. Keep buttons easy to
+      spot with a filled colour, clear labels and visible hover and focus states.
+  heard:
+    - "plain coloured shapes, no shine, no shadows, like cut paper"
+    - "buttons that are just a coloured rectangle, not puffy or glossy"
+    - "like when iPhone dropped the leather and glass look for simple colours"
+    - "my app looks old with its shiny 3D buttons, make everything plain"
+    - "simple drawings of people in solid colours with no shading at all"
+    - "like road signs, basic shapes and one solid colour each"
+    - "button pe chamak aur shadow hatao, bas seedha saada rang rakho"
+    - "sab kuch simple shapes mein ho, 3D wala ubhaar nahi chahiye"
+    - "Windows 8 tiles style, solid blocks of colour with simple white symbols"
+  verification_status: unverified
+
+- id: term.mesh-gradient
+  type: terminology
+  name: Mesh gradient
+  summary: A background where several soft colours melt into each other in uneven, cloudy shapes.
+  category: design
+  subcategory: colour
+  aliases:
+    - blurry colour background
+    - soft colour blobs
+    - aurora background
+  say:
+    picture: An abstract background of soft peach, pink, violet and blue patches melting smoothly into each other
+      with no hard edges.
+    build: Layer four or five radial-gradient backgrounds in different colours and positions, each fading to transparent,
+      over a base colour. Check text contrast on the lightest and darkest parts.
+  heard:
+    - "soft blobs of pink, blue and orange melting into each other"
+    - "background like coloured smoke or clouds with no hard edges"
+    - "blurry colour patches like the Stripe website or new iPhone wallpaper"
+    - "my two colour fade looks like a plain stripe, I want uneven patches"
+    - "like watercolours running together on wet paper, but very smooth"
+    - "many colours blending in random spots, not in a straight line"
+    - "dreamy backdrop for an app, like a blurred photo of sunset clouds"
+    - "background mein kai rang badal ki tarah ek doosre mein ghul jayein"
+    - "seedha do rang ka fade nahi, idhar udhar phaile hue soft rang chahiye"
   verification_status: unverified
