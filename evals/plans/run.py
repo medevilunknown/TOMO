@@ -97,7 +97,7 @@ def plans():
     part = lambda rows, n: [rows[i:i + n] for i in range(0, len(rows), n)]
 
     def short(x):
-        return {k: x[k] for k in ("id", "name", "summary", "problem", "how", "stages", "text", "template", "checks", "limitations", "url", "repo") if x.get(k)}
+        return {k: x[k] for k in ("id", "name", "summary", "problem", "use_when", "avoid_when", "why", "how", "stages", "objective", "prompt", "constraints", "output", "failure_cases", "checks", "done_when", "limitations", "url", "repo") if x.get(k)}
     for name, model in WORKERS.items():
         host.claude = lambda prompt, model=model: claude(model, prompt)
         with cf.ThreadPoolExecutor(4) as pool:
