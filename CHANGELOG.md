@@ -21,6 +21,7 @@
 - 79 projects for specialist areas: electronics and smart home, robots and drones, 3D parts and printing, forecasting, maps and satellites, biology and chemistry, medical images and blockchain, with a collection for each
 - 15 workflows for common goals, such as a booking site, online store, photo recognition app, dashboard, chat, mobile app and smart device
 - A [blind test](docs/usefulness.md) of advice with and without TOMO. TOMO lost 11 to 6, with 3 ties
+- A [test of finished work](docs/usefulness.md) with and without TOMO plans. It found no clear difference
 - Test sets for everyday goals, including one written by a separate AI agent, and for questions outside TOMO
 - A guide to [fewer tokens](docs/tokens.md) and a check for [bought stars](docs/stars.md)
 

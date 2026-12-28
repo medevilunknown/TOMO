@@ -184,7 +184,7 @@ Everything comes from one registry, so the pages, the command and the assistants
 
 **How good is search?** On 30 everyday questions written before tuning and kept out of it, a useful entry came first 60% of the time and appeared in the first five 77% of the time. The [misses are listed](docs/search.md), and new phrases from you are the best way to fix them.
 
-**What TOMO does not do.** It does not retrain or change your AI model. It gives the model short, sourced entries to work with. In [our first test](docs/usefulness.md), a strong model gave better advice without TOMO than with it, so do not expect better answers from it yet. A listing is not an endorsement, and TOMO never installs a listed project for you. Read [the safety model](SECURITY.md).
+**What TOMO does not do.** It does not retrain or change your AI model. It gives the model short, sourced entries to work with. In [our two tests](docs/usefulness.md), a strong model gave better advice without TOMO, and its plans made no measurable difference to finished work. So do not expect better answers from it yet. A listing is not an endorsement, and TOMO never installs a listed project for you. Read [the safety model](SECURITY.md).
 
 ## Contribute
 

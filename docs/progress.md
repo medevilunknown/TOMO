@@ -42,7 +42,7 @@ Last updated on 2026-12-27. This page lists only what exists and what was actual
 
 - Codex, Cursor, VS Code and Claude Code connecting to the server. Only the printed settings were compared with their documentation
 - Scrapling and OpenBB inside a real assistant, and on Windows or Linux
-- Whether harness plans lead to better work
+- Whether harness plans help with work that is hard for the model. On 24 written tasks they made [no measurable difference](usefulness.md)
 - The [coding benchmark](../evals/coding/protocol.md) is incomplete. 25 of 48 runs finished before a usage limit, and they show no clear difference with TOMO
 - PDF files and screenshots in Scout
 - The weekly report and website workflows on GitHub
