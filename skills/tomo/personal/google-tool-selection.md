@@ -12,7 +12,7 @@ Use this guide when someone asks which Google-related tools to connect to Claude
 |---|---|---|---|
 | Review a proposed change before coding | [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model) | Plugin | Write a design note and identify one failure case. |
 | Give my agent a repeatable engineering process | [Agent Skills by Addy Osmani](https://github.com/addyosmani/agent-skills) | Community skills | Pick one practice and compare the resulting test plan. |
-| Keep a feature spec across Gemini CLI sessions | [Conductor](https://github.com/gemini-cli-extensions/conductor) | Gemini CLI extension | Check host support and inspect the proposed task sequence. |
+| Keep a feature spec and plan across sessions | [Conductor](https://github.com/gemini-cli-extensions/conductor) | Agent plugin | Its README covers Antigravity and Claude Code. Inspect the proposed task sequence. |
 | Get a terminal-based second opinion | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI agent | Use a public sample. See `project.gemini-cli`. |
 | Build an agent with tools in Python | [Agent Development Kit](https://github.com/google/adk-python) | Python framework | Test a deterministic stub tool. See `project.adk-python`. |
 | Find guidance for a Google service | [Google Skills](https://github.com/google/skills) | Skill collection | Select the specific service and check its prerequisites. |
@@ -27,14 +27,14 @@ Use this guide when someone asks which Google-related tools to connect to Claude
 | Find why a web screen feels slow | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Browser MCP | Trace one interaction in a clean test profile. See `project.chrome-devtools-mcp`. |
 | Follow native Android practices | [Android Skills](https://github.com/android/skills) | Skills | Check the recommendation against the project SDK and build files. |
 | Diagnose a Flutter widget failure | [Dart and Flutter MCP](https://dart.dev/ai) | Development MCP | Use a minimal widget test and record the first diagnostic. |
-| Find the right map integration | [Google Maps Code Assist](https://developers.google.com/maps/ai/code-assist) | Documentation assistance | Confirm platform, API name and relevant official example. |
+| Find the right map integration | [Google Maps Code Assist](https://developers.google.com/maps/ai/code-assist) | Experimental MCP server for documentation | Confirm platform, API name and relevant official example. |
 | Explore generative image or video tooling | [GenMedia MCP](https://github.com/GoogleCloudPlatform/genmedia-creative-studio/tree/main/experiments/mcp-genmedia) | Experimental MCP | Plan a single shot and estimate service costs before rendering. |
 
 ## Data, deployment and operations
 
 | User goal | Upstream source | Type | First check |
 |---|---|---|---|
-| Organize Workspace documents | [Google Workspace CLI](https://github.com/googleworkspace/cli) | CLI | Preview a metadata-only query in a test folder. |
+| Organize Workspace documents | [Google Workspace CLI, `gwscli`](https://developers.google.com/workspace/guides/workspace-cli) | Official CLI. The older [`gws`](https://github.com/googleworkspace/cli) is a community project | Preview a metadata-only query in a test folder. |
 | Answer a question from a database | [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) | Database toolkit | Expose one bounded read-only query over synthetic records. |
 | Inspect a Firebase development project | [Firebase MCP](https://firebase.google.com/docs/ai-assistance/mcp-server) | Backend MCP | Confirm the selected test project before listing resources. |
 | Plan a container deployment | [Cloud Run MCP](https://github.com/GoogleCloudPlatform/cloud-run-mcp) | Cloud MCP | Review project, region, access, billing and rollback before deployment. |
@@ -45,7 +45,7 @@ Use this guide when someone asks which Google-related tools to connect to Claude
 
 - “My Flutter app looks different on every screen.” Start by comparing the shared theme with DESIGN.md. Bring in Dart tooling only if a widget implementation needs diagnosis.
 - “Show me why signups dropped.” Start with the aggregate funnel and matched time windows. Avoid granting database access if analytics already answers the question.
-- “Can Claude use Conductor?” Check the extension's supported host first. If it is unavailable, use TOMO's existing plan-and-implement harness for a written spec and staged checks.
+- “Can Claude use Conductor?” Yes, its README has install steps for Claude Code. Check that your version is supported and ask before installing. Without it, use TOMO's existing plan-and-implement harness for a written spec and staged checks.
 
 Return the selected source, fit, permissions, first check and observed result. Mark anything you could not run as untested. No automatic installs or service connections.
 
