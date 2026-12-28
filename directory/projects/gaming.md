@@ -95,6 +95,7 @@
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
 | <a id="project-agones"></a>[agones](https://github.com/agones-dev/agones) | Runs dedicated game servers on Kubernetes. | Tool | Apache-2.0 | 2026-12 |
+| <a id="project-boardgame-io"></a>[boardgame.io](https://github.com/boardgameio/boardgame.io) | Engine for turn-based games with rules, turns and secret state. Online play needs its server running somewhere | Framework | MIT | 2026-10 |
 | <a id="project-colyseus"></a>[Colyseus](https://github.com/colyseus/colyseus) | Server framework for real-time multiplayer games in Node.js. | Framework | MIT | 2026-12 |
 | <a id="project-com-unity-netcode-gameobjects"></a>[com.unity.netcode.gameobjects](https://github.com/Unity-Technologies/com.unity.netcode.gameobjects) | Unity's networking library for GameObjects. | Library | other | 2026-12 |
 | <a id="project-gamenetworkingsockets"></a>[GameNetworkingSockets](https://github.com/ValveSoftware/GameNetworkingSockets) | Reliable and unreliable messages over UDP for games. | Library | BSD-3-Clause | 2026-12 |
@@ -133,8 +134,10 @@
 
 | Project | What it is for | Type | License | Last push |
 |---|---|---|---|---|
+| <a id="project-fantasy-map-generator"></a>[Fantasy Map Generator](https://github.com/Azgaar/Fantasy-Map-Generator) | Makes maps in the browser with rivers, states, towns and cultures. Good for study and drawing. It is not a library for a game | Tool | other | 2026-12 |
 | <a id="project-fastnoiselite"></a>[FastNoiseLite](https://github.com/Auburn/FastNoiseLite) | Portable noise functions for terrain and textures. | Library | MIT | 2026-10 |
 | <a id="project-wavefunctioncollapse"></a>[WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse) | Generates tile maps and images that resemble an example. | Repository | other | 2026-10 |
+| <a id="project-worldengine"></a>[WorldEngine](https://github.com/Mindwerks/worldengine) | Creates worlds from moving plates, erosion, rain and biomes. Written in Python. For another language, read it for the method | Tool | MIT | 2026-12 |
 
 <a id="rendering"></a>
 

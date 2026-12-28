@@ -4,7 +4,7 @@
 
 [Projects](README.md) · [All sections](../README.md)
 
-[Biology](#biology) · [Causality](#causality) · [Chemistry](#chemistry) · [Dashboards](#dashboards) · [Data cleaning](#data-cleaning) · [Data management](#data-management) · [Data science](#data-science) · [Datasets](#datasets) · [Document extraction](#document-extraction) · [Document processing](#document-processing) · [Finance](#finance) · [Forecasting](#forecasting) · [Geospatial](#geospatial) · [Knowledge graphs](#knowledge-graphs) · [Machine learning](#machine-learning) · [Medical imaging](#medical-imaging) · [Research discovery](#research-discovery) · [Scientific computing](#scientific-computing) · [Statistics](#statistics) · [Visualization](#visualization) · [Web extraction](#web-extraction)
+[Biology](#biology) · [Causality](#causality) · [Chemistry](#chemistry) · [Dashboards](#dashboards) · [Data cleaning](#data-cleaning) · [Data management](#data-management) · [Data science](#data-science) · [Datasets](#datasets) · [Document extraction](#document-extraction) · [Document processing](#document-processing) · [Finance](#finance) · [Forecasting](#forecasting) · [Geospatial](#geospatial) · [Knowledge graphs](#knowledge-graphs) · [Machine learning](#machine-learning) · [Medical imaging](#medical-imaging) · [Reproducibility](#reproducibility) · [Research discovery](#research-discovery) · [Scientific computing](#scientific-computing) · [Statistics](#statistics) · [Visualization](#visualization) · [Web extraction](#web-extraction)
 
 <a id="biology"></a>
 
@@ -202,6 +202,17 @@
 | <a id="project-pydicom"></a>[pydicom](https://github.com/pydicom/pydicom) | Reads and changes DICOM scan files in Python. Names can also be hidden in private fields or in the picture itself | Library | other | 2026-12 |
 | <a id="project-simpleitk"></a>[SimpleITK](https://github.com/SimpleITK/SimpleITK) | Filters, aligns and measures medical images in Python and other languages. | Library | Apache-2.0 | 2026-12 |
 | <a id="project-totalsegmentator"></a>[TotalSegmentator](https://github.com/wasserth/TotalSegmentator) | Marks more than 100 body structures in CT and MR scans without training. Not a medical device and not for clinical use Some extra parts need a license | Tool | Apache-2.0 | 2026-12 |
+
+<a id="reproducibility"></a>
+
+## Reproducibility
+
+| Project | What it is for | Type | License | Last push |
+|---|---|---|---|---|
+| <a id="project-haven"></a>[haven](https://github.com/tidyverse/haven) | Reads and writes SPSS, Stata and SAS files in R with their labels. It moves data, not SPSS syntax | Library | other | 2026-12 |
+| <a id="project-pyreadstat"></a>[pyreadstat](https://github.com/Roche/pyreadstat) | Reads and writes SPSS, Stata and SAS files in Python with their labels. It moves data, not SPSS syntax | Library | other | 2026-12 |
+| <a id="project-quarto"></a>[Quarto](https://github.com/quarto-dev/quarto-cli) | Papers and reports that run their R or Python code when they are built. | Tool | other | 2026-12 |
+| <a id="project-renv"></a>[renv](https://github.com/rstudio/renv) | Records the exact R packages of a project and restores them elsewhere. It does not fix the version of R or system libraries | Library | MIT | 2026-12 |
 
 <a id="research-discovery"></a>
 

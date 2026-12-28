@@ -57,6 +57,7 @@ project.codegraph | CodeGraph | Local index of functions and calls that returns 
 project.codewhale | Codewhale | Coding agent for desktop and terminal that works with any model and can undo to a snapshot. | open source coding agent desktop
 project.codex | Codex CLI | OpenAI's coding agent for the terminal. | codex cli
 project.colabfold | ColabFold | Predicts protein shapes in a notebook without your own large computer. | protein structure, protein folding, alphafold in browser
+project.collabora-online | Collabora Online | LibreOffice in the browser for several writers at once, on your own server. | collaborative authoring, edit office files together, self hosted office
 project.comfyui | ComfyUI | Node-based interface for image, video and audio generation models. | node based stable diffusion, local image generation
 project.context-mode | context-mode | Plugin that keeps large tool output outside the context and lets the agent search it. | keep tool output out of context
 project.continue | continue | Open source coding assistant for editors and CI with configurable models. | copilot alternative, local copilot
@@ -85,11 +86,12 @@ project.dvc | dvc | Versions data and models alongside Git. | version datasets
 project.e2b | E2B | Isolated cloud sandboxes for running code written by agents. | run ai code safely, sandbox
 project.effekseer | Effekseer | Particle effect editor with game engine runtimes. | particle effects editor
 project.emdash | Emdash | Desktop app for running coding agents side by side and reviewing their changes. | parallel agents desktop app
-project.erpnext | ERPNext | Complete open source system for orders, stock and accounting. | open source erp, manage orders and stock
+project.erpnext | ERPNext | Complete open source system for orders, stock and accounting. | multi-entity accounting, open source erp, manage orders and stock
 project.esphome | ESPHome | Turns ESP boards into smart home devices from a short settings file. | diy smart home sensor, make my own smart sensor
 project.espocrm | EspoCRM | Keeps customers, calls and offers in one place. | simple crm, customer list for a small business
-project.excalidraw | excalidraw | Whiteboard with a hand-drawn look. | sketch diagram, whiteboard
+project.excalidraw | excalidraw | Whiteboard with a hand-drawn look. | wireframing tool, sketch app screens, sketch diagram, whiteboard
 project.exo | exo | Runs models across several everyday devices. | cluster macs, split model over devices
+project.fantasy-map-generator | Fantasy Map Generator | Makes maps in the browser with rivers, states, towns and cultures. | fantasy world map, procedural world generation, generate countries and towns
 project.fastlane | fastlane | Automates building, signing and sending iOS and Android apps to the stores. | publish app to app store, upload to testflight, release app to google play, app store screenshots
 project.fastsh | fastsh | Windows program that makes the many small commands of coding agents start faster. | coding agent slow on windows
 project.ffmpeg | FFmpeg | Mirror of the standard tool for converting and processing media. | convert video, trim video
@@ -129,6 +131,7 @@ project.helicone | helicone | Observability and gateway for model requests. | ll
 project.hermes-agent | Hermes Agent | Personal agent that remembers preferences and turns solved tasks into skills. | self improving agent, agent with long memory
 project.home-assistant | Home Assistant | Controls smart home devices from one place that runs at home. | smart home, home automation, automate my house, control lights and heating
 project.hyperfine | hyperfine | Command line benchmarking with statistics and warm-up runs. | compare command speed, time command
+project.import-linter | Import Linter | Checks rules about which Python modules may import each other. | circular imports in python, enforce app boundaries, django apps import each other
 project.inventree | InvenTree | Tracks parts, stock and suppliers. | parts inventory, stock control for workshop
 project.invoice-ninja | Invoice Ninja | Invoices, quotes and repeated bills for small firms. | make invoices, recurring invoices, quote and invoice app
 project.invokeai | InvokeAI | Creative studio for image models with canvas and workflows. | image generation canvas
@@ -220,6 +223,7 @@ project.nocodb | NocoDB | Spreadsheet view with forms and mobile use on top of a
 project.node-red | Node-RED | Connects devices and services by drawing lines between blocks. | connect devices without code, iot automation, visual automation
 project.novu | Novu | One system for in-app, push, email, SMS and chat notifications. | notification center, in app notifications, notification inbox
 project.ntfy | ntfy | Sends a notification to your phone from any script with one web request. | notify my phone from a script, phone alert when job finishes
+project.nx | Nx | Runs builds and tests only for the packages a change affects. | monorepo tool, affected-only builds, test only what changed
 project.obs-studio | obs-studio | Records and streams video. | record screen, stream
 project.obsidian-importer | Obsidian Importer | Converts notes from Evernote, Notion, Apple Notes and others to Markdown files. | evernote to markdown, notion to markdown, convert my notes
 project.ocrmypdf | OCRmyPDF | Adds searchable text to scanned PDF files. | make a scanned pdf searchable, ocr a pdf
@@ -232,6 +236,7 @@ project.ohif-viewer | OHIF Viewer | Medical image viewer that runs in the browse
 project.oklch-picker | oklch-picker | Color picker and converter for OKLCH. | oklch, color palette
 project.ollama | Ollama | Downloads and runs open models locally with a simple command and API. | run llm locally, offline ai, local model on laptop
 project.omnigent | Omnigent | One layer above Claude Code, Codex and others, so that you can combine or swap them. | meta harness, combine claude code and codex
+project.onlyoffice-docs | ONLYOFFICE Docs | Several people edit Word, Excel and PowerPoint files together in the browser. | collaborative authoring, edit word files together, google docs self hosted
 project.open-interpreter | Open Interpreter | Coding agent tuned for low-cost open models. | coding agent for open models, cheap coding agent
 project.open-webui | open-webui | Self-hosted chat interface for Ollama and OpenAI-compatible servers. | local chatgpt interface
 project.openclaw | OpenClaw | Personal assistant that runs on your computer and answers in your chat apps. | clawdbot, ai assistant in whatsapp, personal ai agent
@@ -256,7 +261,8 @@ project.pa11y | pa11y | Command line accessibility tester. | check website acces
 project.paddleocr | PaddleOCR | Multilingual OCR and document parsing. | ocr multilingual
 project.pandoc | pandoc | Converts between markup and document formats. | convert documents
 project.paperless-ngx | Paperless-ngx | Scans, reads and files paper documents so that you can search them. | organize paper documents, scan letters and find them, digital archive at home
-project.penpot | penpot | Open source design and prototyping platform. | figma alternative
+project.penpot | penpot | Open source design and prototyping platform. | browser-based prototyping, developer handoff, design app screens, figma alternative
+project.pgbadger | pgBadger | Turns PostgreSQL logs into a report of slow queries, locks and waits by hour. | postgres slow at night, postgres log analysis, lock waits report
 project.phoenix | phoenix | Tracing and evaluation for language model apps, built on OpenTelemetry. | llm tracing
 project.pi | Pi | Small coding agent that you extend with your own tools, skills and prompts. | pi coding agent, minimal agent harness
 project.pi-mcp-adapter | Pi MCP adapter | Lets the Pi agent use MCP servers without loading every tool description. | mcp tools fill context
@@ -281,6 +287,8 @@ project.pyupgrade | pyupgrade | Rewrites Python code to newer syntax. | moderniz
 project.qdrant | qdrant | Vector database with filtering, written in Rust. | vector database
 project.qgis | QGIS | Complete desktop program for maps and geographic analysis. | gis software, arcgis alternative, analyze map data
 project.qm | QM | Agent for teams in Slack and the web, with separate memory and files for each channel. | team agent in slack, shared agent for company
+project.quant-ux | Quant-UX | Draw app screens in the browser, link them and test them with people. | free prototyping tool, browser-based prototyping, wireframing tool, test a prototype with users
+project.quarto | Quarto | Papers and reports that run their R or Python code when they are built. | reproducible paper, report with code and results, r markdown successor
 project.qwen-code | qwen-code | Terminal coding agent tuned for Qwen models. | qwen cli
 project.rabbitmq | RabbitMQ | Message broker that passes work between services. | message queue, message broker, services send messages to each other
 project.radare2 | radare2 | Command line toolkit for studying compiled programs. | reverse engineering in terminal, disassembler
@@ -342,6 +350,7 @@ project.trigger-dev | Trigger.dev | Runs long TypeScript jobs and agent work wit
 project.trivy | trivy | Scans containers, files and repositories for known vulnerabilities. | docker image scan
 project.trufflehog | trufflehog | Finds and verifies leaked credentials. | credential leak
 project.tscircuit | tscircuit | Designs circuit boards with TypeScript and React code. | circuit board from code, pcb as code
+project.turborepo | Turborepo | Runs tasks in a JavaScript monorepo once and reuses earlier results. | monorepo build cache, affected-only builds, remote build caching
 project.twenty | Twenty | Modern customer database that you can shape yourself. | salesforce alternative, modern crm
 project.typesense | Typesense | Search server for instant results that forgives typing errors. | algolia alternative, instant search, product search
 project.typst | Typst | Writes well-set documents and PDF files from plain text, and is easier than LaTeX. | latex alternative, typeset a report, make a pdf from data
@@ -356,6 +365,7 @@ project.vllm | vLLM | High-throughput model serving engine for GPUs. | serve llm
 project.weblate | Weblate | Website where a team translates an app, connected to its Git repository. | manage translations with a team, crowdin alternative
 project.whisper-cpp | whisper.cpp | Runs Whisper speech recognition locally in C++. | speech recognition, offline transcription
 project.whisperx | whisperX | Transcription with word timestamps and speaker labels. | caption timing, word level captions
+project.worldengine | WorldEngine | Creates worlds from moving plates, erosion, rain and biomes. | plate tectonics simulation, hydraulic erosion, realistic world generator
 project.zap | ZAP | Scans a website for common security problems. | website security scanner, scan my own site, penetration test tool
 project.zed | zed | Fast collaborative code editor written in Rust with agent support. | fast editor
 project.zeroshot | zeroshot | Fixed workflow around coding agents with separate writers, reviewers and tests. | agent checks its own work, independent reviewer agent

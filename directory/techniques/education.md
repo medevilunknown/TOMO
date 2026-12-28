@@ -4,7 +4,63 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Assessment](#assessment) · [Learning](#learning) · [Planning](#planning) · [Teaching](#teaching) · [Tools](#tools)
+[Accessibility](#accessibility) · [AI literacy](#ai-literacy) · [Assessment](#assessment) · [Learning](#learning) · [Planning](#planning) · [Teaching](#teaching) · [Tools](#tools)
+
+<a id="accessibility"></a>
+
+## Accessibility
+
+<a id="education-accessibility-dyslexia-friendly-practice"></a>
+
+### Dyslexia-friendly practice
+
+Short, calm practice that shows the right form and never counts mistakes aloud.
+
+**Problem:** Practice with marks, clocks and long lists upsets a child who finds spelling hard.
+
+**How**
+
+1. First ask a specialist teacher which patterns to start with.
+2. Teach one sound pattern at a time with few words, and let the child hear, say, build and write them.
+3. After a miss, show the right word calmly, mark the hard part and let the child build it once.
+4. Let missed words return after a few others, then at the end and the next day.
+5. Use clear large letters, much space and no clock. Let the child choose colours.
+6. Stop after five to ten minutes on a word that goes well. This is extra practice and does not replace structured teaching by a trained person.
+
+**Quality checks**
+
+- The child starts it without being asked and ends calm.
+- Missed words are right on a later day.
+
+<sub>`education.accessibility.dyslexia-friendly-practice` · Unverified</sub>
+
+<a id="ai-literacy"></a>
+
+## AI literacy
+
+<a id="education-ai-literacy-language-models-by-hand"></a>
+
+### Language models by hand
+
+Count, multiply and choose the next word on paper before reading about large models.
+
+**Problem:** Someone wants to understand chat AI without becoming a programmer.
+
+**How**
+
+1. Count which word follows which in a short text, and write a sentence with dice.
+2. Turn words into two numbers each and draw them on squared paper.
+3. Work out one small attention step with three words: compare, turn into shares, mix.
+4. Correct one weight by hand after a wrong guess, to see what training is.
+5. Then look at a visual model in the browser and name the same steps.
+6. Take one step a week, and explain it aloud before going on.
+
+**Quality checks**
+
+- The learner explains why the next word is a guess with chances.
+- They work out the three-word example again without notes.
+
+<sub>`education.ai-literacy.language-models-by-hand` · Unverified</sub>
 
 <a id="assessment"></a>
 
@@ -90,6 +146,51 @@ Turn {{project}} into one worked example, two independent attempts and a delayed
 Sources: [apps.ankiweb.net](https://apps.ankiweb.net/)
 
 <sub>`education.learning.retrieval-practice` · Unverified</sub>
+
+<a id="education-learning-returning-to-maths"></a>
+
+### Returning to maths
+
+Repair only what the next step needs, a little each day.
+
+**Problem:** An adult was good at maths once and does not know where to restart.
+
+**How**
+
+1. Write the goal and the few topics it needs.
+2. Try five short questions for each topic, and start at the first one that fails.
+3. Do ten minutes of old questions and twenty of new ones by hand.
+4. Say in plain words what each symbol does.
+5. Move on after four of five are right on another day.
+
+**Quality checks**
+
+- Questions from two weeks ago are still solved.
+- The learner reads a formula of the goal aloud in words.
+
+<sub>`education.learning.returning-to-maths` · Unverified</sub>
+
+<a id="education-learning-spaced-retry"></a>
+
+### Spaced retry
+
+A missed item returns after a few others, then after days, not at once.
+
+**Problem:** Repeating a mistake at once tests only short memory.
+
+**How**
+
+1. Keep a queue. Put a missed item back three to five places later.
+2. After a right answer move it further, and to the next day at the end.
+3. Use boxes for one, three, seven and fourteen days, and move one box back after a miss.
+4. Limit new items, so that repeats fit in the time.
+
+**Quality checks**
+
+- An item missed today appears again today after others, and tomorrow.
+- Most items in the last box are still known.
+
+<sub>`education.learning.spaced-retry` · Unverified</sub>
 
 <a id="education-learning-study-plan"></a>
 

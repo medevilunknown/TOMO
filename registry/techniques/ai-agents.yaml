@@ -896,3 +896,82 @@
   difficulty: intermediate
   verification_status: source-verified
   last_verified: '2026-12-27'
+
+- id: ai-agents.memory.structured-conversation-state
+  type: technique
+  name: Structured conversation state
+  summary: Keep important facts in fields outside the chat history and show them on every turn.
+  category: ai-agents
+  subcategory: memory
+  aliases:
+    - bot forgets earlier details
+    - chatbot asks again
+    - forgets the order number
+    - conversation state management
+    - slot filling
+    - langgraph state
+    - bot makes up a number
+  problem: In longer chats the assistant loses a fact or invents one.
+  how:
+    - List the few facts the task needs, such as order number and wish.
+    - Save each one in a typed field when the user says it, with the exact words it came from.
+    - Check in the real system that it exists and belongs to this signed-in user before showing or changing anything.
+    - Put the fields near the end of each prompt, and shorten old messages separately.
+    - When a field is empty, ask. Never let the model guess it.
+  checks:
+    - In a test chat of 40 messages, the fact from message two is still used correctly.
+    - With the fact missing, the assistant asks instead of inventing.
+  verification_status: unverified
+
+- id: ai-agents.memory.history-summary
+  type: technique
+  name: Conversation summary memory
+  summary: Keep the latest messages word for word and turn older ones into a short record.
+  category: ai-agents
+  subcategory: memory
+  aliases:
+    - chat history too long
+    - conversation summarization
+    - long chat gets worse
+    - sliding window memory
+    - context window full
+  problem: The full history is sent each time, so answers become slower, dearer and worse.
+  how:
+    - Keep the last few turns complete.
+    - Summarize older ones into decisions, open points and facts, at a fixed size.
+    - Keep numbers, names and promises in separate fields, because summaries change them.
+    - Store the complete chat for looking things up, tell users, limit who can read it and delete it after a set
+      time.
+    - Test with long real chats before and after.
+  checks:
+    - Questions about early messages are answered as well as before, with fewer tokens.
+  verification_status: unverified
+
+- id: ai-agents.documents.private-document-extraction
+  type: technique
+  name: Private document extraction
+  summary: Read documents on your own computers, show the source of every value and let a person confirm.
+  category: ai-agents
+  subcategory: documents
+  aliases:
+    - documents must not leave the office
+    - local document processing
+    - extract dates from pdf
+    - on-premise ai
+    - confidential pdf summary
+    - local llm for documents
+  problem: Confidential papers must be read and summarized without any outside service.
+  how:
+    - Before any real paper is opened, install everything, block the outgoing network of that computer and test
+      the block with a made-up paper.
+    - Turn files into text locally, and mark scanned pages that were hard to read.
+    - Find dates and names with rules first, and use a local model for the rest.
+    - Store page and exact sentence with each value.
+    - Show value and page side by side, and save only after approval.
+    - Compare with 50 papers done by hand, and count missed dates separately.
+  checks:
+    - With cable, WiFi and mobile network off a paper goes through, and with the network on the firewall log shows
+      that nothing left the computer.
+    - The number of missed dates is known, and a person still checks every legal deadline, also those that must
+      be calculated.
+  verification_status: unverified

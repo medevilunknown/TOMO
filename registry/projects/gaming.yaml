@@ -539,6 +539,8 @@
   category: gaming
   subcategory: procedural
   aliases:
+    - procedural world generation
+    - c# noise library
     - terrain noise
     - perlin noise
   repo: Auburn/FastNoiseLite
@@ -550,6 +552,7 @@
   category: gaming
   subcategory: procedural
   aliases:
+    - procedural world generation
     - procedural level
     - wfc
   repo: mxgmn/WaveFunctionCollapse
@@ -697,3 +700,45 @@
   limitations:
     - 'New: created in December 2026'
     - Asset generation uses your own paid keys
+
+- id: project.boardgame-io
+  type: framework
+  name: boardgame.io
+  summary: Engine for turn-based games with rules, turns and secret state.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - turn-based game in javascript
+    - online card game
+    - board game engine
+  repo: boardgameio/boardgame.io
+  limitations:
+    - Online play needs its server running somewhere
+
+- id: project.fantasy-map-generator
+  type: tool
+  name: Fantasy Map Generator
+  summary: Makes maps in the browser with rivers, states, towns and cultures.
+  category: gaming
+  subcategory: procedural
+  aliases:
+    - fantasy world map
+    - procedural world generation
+    - generate countries and towns
+  repo: Azgaar/Fantasy-Map-Generator
+  limitations:
+    - Good for study and drawing. It is not a library for a game
+
+- id: project.worldengine
+  type: tool
+  name: WorldEngine
+  summary: Creates worlds from moving plates, erosion, rain and biomes.
+  category: gaming
+  subcategory: procedural
+  aliases:
+    - plate tectonics simulation
+    - hydraulic erosion
+    - realistic world generator
+  repo: Mindwerks/worldengine
+  limitations:
+    - Written in Python. For another language, read it for the method

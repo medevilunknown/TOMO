@@ -6,15 +6,15 @@ Everything in TOMO, readable without installing anything.
 
 | Section | Entries |
 |---|---|
-| [Projects](projects/README.md) | 770 |
-| [Techniques](techniques/README.md) | 251 |
+| [Projects](projects/README.md) | 787 |
+| [Techniques](techniques/README.md) | 284 |
 | [Prompts](prompts/README.md) | 36 |
 | [Skills](skills/README.md) | 26 |
 | [Harnesses](harnesses/README.md) | 23 |
 | [AI setups](setups/README.md) | 21 |
 | [Workflows](workflows/README.md) | 23 |
 | [Terminology](terminology/README.md) | 149 |
-| [Models](models/README.md) | 51 |
+| [Models](models/README.md) | 52 |
 | [Datasets](datasets/README.md) | 31 |
 | [Research papers](papers/README.md) | 13 |
 | [Migration guides](guides/README.md) | 25 |

@@ -108,6 +108,30 @@ Sources: [blender.org](https://www.blender.org/)
 
 ## Audio
 
+<a id="creative-audio-audiobook-production"></a>
+
+### Audiobook production
+
+Record in short sessions with one fixed setup, then check every chapter against the text.
+
+**Problem:** A long recording changes its sound from day to day and tires the voice.
+
+**How**
+
+1. Read the rules of the shop for loudness, silence and file type first.
+2. Record one test chapter and approve sound, speed and pronunciation.
+3. Keep a list of names and how they are said.
+4. Record at most two hours a day at the same place and distance, and begin with yesterday's last lines.
+5. Mark mistakes while reading and repeat the sentence.
+6. Edit, then listen once with the text.
+
+**Quality checks**
+
+- The first and the last chapter sound alike.
+- The files pass the check of the shop.
+
+<sub>`creative.audio.audiobook-production` · Unverified</sub>
+
 <a id="creative-audio-dialogue-ducking"></a>
 
 ### Dialogue ducking
@@ -160,6 +184,30 @@ Set a healthy level at every step, from microphone to export, so nothing hisses 
 - No meter reaches 0 dBFS.
 
 <sub>`creative.audio.gain-staging` · Unverified</sub>
+
+<a id="creative-audio-own-voice-clone"></a>
+
+### Cloning your own voice
+
+Test one minute with real listeners before you trust it with hours.
+
+**Problem:** Someone wants to save recording time, but the voice may sound foreign, flat or wrong.
+
+**How**
+
+1. Before you start, read whether your shop accepts synthetic voices, because some refuse them. Always tell listeners.
+2. Use only your own voice, or one with written consent. Keep the samples and the voice model private, because others could use them to imitate you.
+3. Check that the model was trained on your language, and read the license of the model as well as the code.
+4. Record clean samples in that language, in the tone you need.
+5. Create one hard minute with names, numbers and feelings, and let native speakers judge it against a real recording.
+6. Generate short parts, listen to all and record wrong ones yourself.
+
+**Quality checks**
+
+- Native speakers accept the hard minute without hearing an accent.
+- Someone compared every chapter with the text.
+
+<sub>`creative.audio.own-voice-clone` · Unverified</sub>
 
 <a id="creative-audio-recording-cleanup"></a>
 

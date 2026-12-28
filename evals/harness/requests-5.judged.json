@@ -1,0 +1,735 @@
+{
+ "note": "Claude Opus judged all helpers in one mixed list, in four parts, without knowing which version picked them. In both versions the assistant chooses. The support bot request nearly repeats one from requests-4 that was used to add entries.",
+ "judged": [
+  {
+   "request": "our checkout page works fine all day and then around 9pm when orders pile up some customers get charged twice. logs show nothing weird. node + postgres, 2 instances behind a load balancer",
+   "before": [
+    "development.reliability.idempotency",
+    "development.debugging.race-condition"
+   ],
+   "after": [
+    "development.reliability.idempotency",
+    "development.debugging.race-condition"
+   ],
+   "verdicts": {
+    "development.debugging.race-condition": [
+     "useful",
+     "Load-dependent double charges across two instances strongly suggest a race."
+    ],
+    "development.reliability.idempotency": [
+     "useful",
+     "Idempotency keys stop retries or double submits from charging twice."
+    ]
+   }
+  },
+  {
+   "request": "Django admin list page for our 14M row shipments table takes 40 seconds to open. I've already added select_related and indexes on the filter columns. What else can I do without moving off MySQL?",
+   "before": [
+    "development.data.query-plan-review"
+   ],
+   "after": [
+    "development.data.query-plan-review"
+   ],
+   "verdicts": {
+    "development.data.query-plan-review": [
+     "useful",
+     "EXPLAIN on MySQL shows whether count, sort or unused indexes cause the delay."
+    ]
+   }
+  },
+  {
+   "request": "Inherited a VB6 app that runs the weighbridge at a cement plant. It talks to a serial port and writes to an Access file. Only one old PC can still run it. We can't stop operations for more than a few hours, so I don't want a big bang rewrite. How would you move this to something current, piece by piece?",
+   "before": [
+    "development.reliability.safe-database-change"
+   ],
+   "after": [
+    "development.reliability.safe-database-change"
+   ],
+   "verdicts": {
+    "development.reliability.safe-database-change": [
+     "useful",
+     "Supports moving Access data gradually, with old and new running in parallel."
+    ]
+   }
+  },
+  {
+   "request": "I'm about to merge a 3,000 line PR from a contractor that rewrites how our Go service handles retries and timeouts. Tests pass but I have a bad feeling. How should I go through it so I catch the stuff tests won't?",
+   "before": [
+    "development.reliability.retry-with-backoff",
+    "development.reliability.idempotency"
+   ],
+   "after": [
+    "development.reliability.retry-with-backoff",
+    "development.reliability.idempotency"
+   ],
+   "verdicts": {
+    "development.reliability.retry-with-backoff": [
+     "useful",
+     "Gives concrete review criteria: backoff, jitter, retry limits and stopping."
+    ],
+    "development.reliability.idempotency": [
+     "useful",
+     "Checks whether retried operations are safe to repeat, which tests often miss."
+    ]
+   }
+  },
+  {
+   "request": "Want to make a set of 40 tiny icons for a hospital wayfinding system, must be readable by elderly patients from 6 metres and still look like one family. I work in Figma. No AI generated icons, the client has forbidden it.",
+   "before": [
+    "design.graphic.icon-family",
+    "design.graphic.symbol-comprehension-test"
+   ],
+   "after": [
+    "design.graphic.icon-family",
+    "design.graphic.symbol-comprehension-test"
+   ],
+   "verdicts": {
+    "design.graphic.symbol-comprehension-test": [
+     "useful",
+     "Verifies elderly patients actually understand the wayfinding symbols."
+    ],
+    "design.graphic.icon-family": [
+     "useful",
+     "Shared grid and stroke rules make 40 icons one family."
+    ]
+   }
+  },
+  {
+   "request": "Our internal claims software looks like it's from 2006: grey boxes, 30 fields per screen, everything in tabs. The users are fast with it and will revolt if we slow them down. How do we bring the interface up to date without killing their keyboard speed or adding loads of white space?",
+   "before": [
+    "design.accessibility.keyboard-and-focus"
+   ],
+   "after": [
+    "design.accessibility.keyboard-and-focus"
+   ],
+   "verdicts": {
+    "design.accessibility.keyboard-and-focus": [
+     "useful",
+     "Focus order and full keyboard access protect the users' existing speed."
+    ]
+   }
+  },
+  {
+   "request": "i can code but everything i make looks ugly and i cant tell why. friends say 'something is off'. how do i train my eye?? dont want a 6 month course, maybe 20 min a day",
+   "before": [
+    "prompt.design.screen-critique",
+    "design.systems.spacing-scale",
+    "design.systems.type-scale"
+   ],
+   "after": [
+    "design.systems.spacing-scale",
+    "design.systems.type-scale",
+    "prompt.design.screen-critique"
+   ],
+   "verdicts": {
+    "design.systems.spacing-scale": [
+     "useful",
+     "Inconsistent spacing is a common cause of 'off'; quick to practise."
+    ],
+    "design.systems.type-scale": [
+     "useful",
+     "Too many text sizes often look off; easy short exercise."
+    ],
+    "prompt.design.screen-critique": [
+     "useful",
+     "Specific ranked feedback names what is off and fits short daily practice."
+    ]
+   }
+  },
+  {
+   "request": "Recorded a 50 min interview in a cafe and the coffee machine screams over the best answer. Also my guest's voice sounds like it's inside a bucket. Can't re-record, they've flown home. I have Audacity and zero money",
+   "before": [
+    "creative.audio.recording-cleanup",
+    "project.deepfilternet"
+   ],
+   "after": [
+    "creative.audio.recording-cleanup",
+    "project.deepfilternet"
+   ],
+   "verdicts": {
+    "creative.audio.recording-cleanup": [
+     "useful",
+     "Covers both noise and boxy echo, and is doable in Audacity."
+    ],
+    "project.deepfilternet": [
+     "useful",
+     "Free, local speech denoising suited to loud cafe noise."
+    ]
+   }
+  },
+  {
+   "request": "Mujhe apni dadi ki kahaniyon pe ek 3 minute ki animated short film banani hai, paper cutout jaisa look. Drawing thodi aati hai, animation bilkul nahi. Laptop me 8gb ram hai aur graphics card nahi hai. Kaise shuru karu?",
+   "before": [
+    "creative.cinematography.storyboarding",
+    "creative.animation.limited-animation"
+   ],
+   "after": [
+    "creative.animation.limited-animation",
+    "creative.cinematography.storyboarding",
+    "project.opentoonz"
+   ],
+   "verdicts": {
+    "creative.animation.limited-animation": [
+     "useful",
+     "Suits cutout style and keeps the workload manageable for a beginner."
+    ],
+    "project.opentoonz": [
+     "useful",
+     "Free 2D software supporting cutout animation without a dedicated graphics card."
+    ],
+    "creative.cinematography.storyboarding": [
+     "useful",
+     "Good first step: plans three minutes using their basic drawing skills."
+    ]
+   }
+  },
+  {
+   "request": "Second act of my feature script sags. Readers all say they 'put it down around page 55' but nobody can say what's wrong. It's a slow-burn thriller set in a lighthouse with two characters. I don't want beat-sheet formulas, I'd like ways to diagnose and tighten it.",
+   "before": [
+    "creative.writing.scene-goal-and-conflict"
+   ],
+   "after": [
+    "creative.writing.scene-goal-and-conflict"
+   ],
+   "verdicts": {
+    "creative.writing.scene-goal-and-conflict": [
+     "useful",
+     "Scene-by-scene diagnostic for sag, without imposing a beat-sheet formula."
+    ]
+   }
+  },
+  {
+   "request": "Trying to get image generation running on my own machine, M2 MacBook Air 16GB. The photos are of clients' unreleased jewellery so nothing can be uploaded anywhere. I need consistent product backgrounds, not fantasy art. Walk me through what to install.",
+   "before": [
+    "setup.local-image-studio"
+   ],
+   "after": [
+    "setup.local-image-studio"
+   ],
+   "verdicts": {
+    "setup.local-image-studio": [
+     "useful",
+     "Runs locally with repeatable settings, so client photos stay private."
+    ]
+   }
+  },
+  {
+   "request": "I shoot weddings on two Sony bodies and a drone, and matching the colours between them eats my whole week. Premiere or Resolve or something else? Editing on a 2019 Intel iMac, and I'm not paying another monthly subscription.",
+   "before": [
+    "creative.cinematography.color-grading"
+   ],
+   "after": [
+    "creative.cinematography.color-grading"
+   ],
+   "verdicts": {
+    "creative.cinematography.color-grading": [
+     "useful",
+     "Matching shots before applying a look directly addresses the multi-camera problem."
+    ]
+   }
+  },
+  {
+   "request": "in my unity game the guy goes through thin walls but only when he's dashing, and only on my friends slower laptop. on mine its ok. pls help im 14",
+   "before": [
+    "gaming.physics.fast-object-collision",
+    "gaming.physics.fixed-timestep"
+   ],
+   "after": [
+    "gaming.physics.fast-object-collision",
+    "gaming.physics.fixed-timestep"
+   ],
+   "verdicts": {
+    "gaming.physics.fixed-timestep": [
+     "useful",
+     "Explains why the bug appears only on the slower laptop."
+    ],
+    "gaming.physics.fast-object-collision": [
+     "useful",
+     "Names the exact problem: dashing through thin walls between steps."
+    ]
+   }
+  },
+  {
+   "request": "Building a 4 player couch co-op cooking-in-zero-gravity thing in Godot and now everyone's asking to play over the internet. Physics objects everywhere. How do I do the online part so that a player in Brazil and one in Poland both feel ok? Can't afford dedicated servers.",
+   "before": [
+    "prompt.gaming.netcode-plan",
+    "gaming.multiplayer.client-side-prediction"
+   ],
+   "after": [
+    "gaming.multiplayer.client-side-prediction",
+    "prompt.gaming.netcode-plan"
+   ],
+   "verdicts": {
+    "prompt.gaming.netcode-plan": [
+     "useful",
+     "Helps choose an approach fitting physics, distance and no server budget."
+    ],
+    "gaming.multiplayer.client-side-prediction": [
+     "useful",
+     "Hides Brazil-Poland latency for own movement; works with a player host."
+    ]
+   }
+  },
+  {
+   "request": "Playtesters quit my deckbuilder at the third boss. The win rate there is 22%, but making the boss weaker makes the good players bored. No difficulty menu please, I want something subtler.",
+   "before": [
+    "gaming.balance.telemetry-questions",
+    "gaming.design.playtesting"
+   ],
+   "after": [
+    "gaming.balance.telemetry-questions"
+   ],
+   "verdicts": {
+    "gaming.balance.telemetry-questions": [
+     "useful",
+     "Comparing choices at equal skill shows why weaker players lose to this boss."
+    ],
+    "gaming.design.playtesting": [
+     "neutral",
+     "They already playtest and know where players quit."
+    ]
+   }
+  },
+  {
+   "request": "How do people make those worlds in games where every cave is different but it always makes sense and you never get stuck? I know some Python and want to understand the ideas behind it, not just download a plugin",
+   "before": [
+    "gaming.world.seeded-generation"
+   ],
+   "after": [
+    "gaming.world.seeded-generation"
+   ],
+   "verdicts": {
+    "gaming.world.seeded-generation": [
+     "neutral",
+     "Explains repeatability, not coherence or guaranteed solvable caves."
+    ]
+   }
+  },
+  {
+   "request": "Our support bot is great for the first 10 or so messages, then it forgets the customer already gave their order number and starts asking again. Sometimes it calls the refund lookup five times in a row. LangGraph, about 2k chats a day.",
+   "before": [
+    "project.langfuse"
+   ],
+   "after": [
+    "ai-agents.memory.structured-conversation-state",
+    "project.langfuse"
+   ],
+   "verdicts": {
+    "ai-agents.memory.structured-conversation-state": [
+     "useful",
+     "Keeps the order number and lookup results visible every turn."
+    ],
+    "project.langfuse": [
+     "useful",
+     "Traces show where facts drop out and why the lookup repeats."
+    ]
+   }
+  },
+  {
+   "request": "want something that reads tender notices from 30 govt websites every morning, decides which ones suit our small electrical contracting firm, and drafts a summary on whatsapp. should ask me before it submits or sends anything outside. i know basic python",
+   "before": [
+    "ai-agents.agents.human-approval-gate",
+    "data-research.extraction.permitted-web-extraction"
+   ],
+   "after": [
+    "ai-agents.agents.human-approval-gate",
+    "data-research.extraction.permitted-web-extraction"
+   ],
+   "verdicts": {
+    "data-research.extraction.permitted-web-extraction": [
+     "useful",
+     "Collecting notices from 30 government sites is the core first step."
+    ],
+    "ai-agents.agents.human-approval-gate": [
+     "useful",
+     "Directly implements asking before anything is submitted or sent."
+    ]
+   }
+  },
+  {
+   "request": "Law office, 6 people. We'd like to ask questions of our own case files (approx 90k PDFs, many scanned crooked) and get answers that show the page they came from. Nothing may leave the building. We have one server with an RTX 4090. What's the setup?",
+   "before": [
+    "ai-agents.retrieval.retrieval-augmented-generation",
+    "project.tesseract",
+    "setup.nvidia-workstation"
+   ],
+   "after": [
+    "ai-agents.retrieval.retrieval-augmented-generation",
+    "project.tesseract",
+    "project.vllm"
+   ],
+   "verdicts": {
+    "ai-agents.retrieval.retrieval-augmented-generation": [
+     "useful",
+     "Core method for answering from case files with page citations."
+    ],
+    "setup.nvidia-workstation": [
+     "useful",
+     "Matches their single GPU server serving six people on-site."
+    ],
+    "project.vllm": [
+     "useful",
+     "Serves a local model to several users on the RTX 4090."
+    ],
+    "project.tesseract": [
+     "useful",
+     "Local OCR makes scans searchable, though crooked pages need deskewing first."
+    ]
+   }
+  },
+  {
+   "request": "Which model for pulling line items out of handwritten Hindi and Marathi kirana bills? Around 5000 a day, budget is about ₹10k per month, and wrong amounts are far worse than missing ones",
+   "before": [
+    "project.instructor"
+   ],
+   "after": [],
+   "verdicts": {
+    "project.instructor": [
+     "neutral",
+     "Validates output structure; doesn't choose a model or read handwriting."
+    ]
+   }
+  },
+  {
+   "request": "We changed the prompt on our insurance triage assistant and the team 'feels' it's better. I have to sign off on it Friday. How do I check that properly when there's no single right answer and I've got 200 old transcripts and two nurses who can spare an hour each?",
+   "before": [
+    "education.assessment.clear-rubric",
+    "project.promptfoo"
+   ],
+   "after": [
+    "education.assessment.clear-rubric",
+    "project.promptfoo"
+   ],
+   "verdicts": {
+    "project.promptfoo": [
+     "useful",
+     "Runs old and new prompts side by side on the transcripts."
+    ],
+    "education.assessment.clear-rubric": [
+     "useful",
+     "Gives nurses consistent criteria when no single answer is right."
+    ]
+   }
+  },
+  {
+   "request": "Monthly report = 17 Excel files linked to each other, one macro written by a guy who left in 2015, and if anyone renames a sheet everything goes #REF. Finance refuses to leave Excel as the final output. How do I replace the guts of this?",
+   "before": [
+    "project.xlsxwriter"
+   ],
+   "after": [
+    "project.xlsxwriter"
+   ],
+   "verdicts": {
+    "project.xlsxwriter": [
+     "useful",
+     "Python can replace the internals while still delivering formatted Excel output."
+    ]
+   }
+  },
+  {
+   "request": "Shops that got our new fridge sold more, but we gave the fridges to the shops that were already doing well. My boss wants to know if the fridge worked. We can't run an experiment now. What do I need to study to answer this honestly? My stats stopped at regression.",
+   "before": [
+    "data-research.causality.difference-in-differences"
+   ],
+   "after": [
+    "data-research.causality.difference-in-differences"
+   ],
+   "verdicts": {
+    "data-research.causality.difference-in-differences": [
+     "useful",
+     "Handles pre-existing differences between shops, if prior trends were parallel."
+    ]
+   }
+  },
+  {
+   "request": "small dental clinic, 9 computers, everybody uses the same password and its on a sticky note. the insurance company now says we need to 'do something'. no IT person. what do i put in place first and in what order",
+   "before": [
+    "project.bitwarden",
+    "security.practice.backup-and-restore"
+   ],
+   "after": [
+    "project.bitwarden",
+    "security.practice.backup-and-restore"
+   ],
+   "verdicts": {
+    "security.practice.backup-and-restore": [
+     "useful",
+     "Tested backups are an early priority against ransomware and data loss."
+    ],
+    "project.bitwarden": [
+     "useful",
+     "Replaces the sticky note with individual logins and controlled sharing."
+    ]
+   }
+  },
+  {
+   "request": "I'm a backend dev who keeps getting stuck on the easy-medium boxes in CTFs. I find the open ports and then stare at the screen. How do I get better at the bit after that? Free resources only, and I don't want to just read writeups.",
+   "before": [
+    "project.wstg"
+   ],
+   "after": [
+    "project.wstg"
+   ],
+   "verdicts": {
+    "project.wstg": [
+     "useful",
+     "Free, step-by-step checks to try once a web port is found."
+    ]
+   }
+  },
+  {
+   "request": "Can you help me go through our own Terraform before the auditors do? About 300 files, AWS, four accounts. I'm mostly worried about who can become whom, and storage nobody remembers. The code can't be sent to a SaaS scanner.",
+   "before": [
+    "security.practice.least-privilege"
+   ],
+   "after": [
+    "security.practice.least-privilege"
+   ],
+   "verdicts": {
+    "security.practice.least-privilege": [
+     "neutral",
+     "Sound principle, but doesn't trace role assumption or find forgotten storage."
+    ]
+   }
+  },
+  {
+   "request": "every week i copy the same numbers from supplier emails into a google sheet, then make a doc, then email 8 ppl. takes me all of monday morning. i cant code. can this just happen by itself?",
+   "before": [
+    "project.activepieces"
+   ],
+   "after": [
+    "project.activepieces",
+    "productivity.automation.automation-worth-it"
+   ],
+   "verdicts": {
+    "project.activepieces": [
+     "useful",
+     "No-code flows can link email, Sheets, Docs and sending."
+    ],
+    "productivity.automation.automation-worth-it": [
+     "neutral",
+     "Weekly lost morning already justifies it; doesn't build the automation."
+    ]
+   }
+  },
+  {
+   "request": "Set me up with a way to keep notes from about 600 papers and link ideas between them. Plain files on my own disk, has to work on a ship with no internet for 3 months, Linux. I tried Notion and hated it.",
+   "before": [
+    "project.jabref"
+   ],
+   "after": [
+    "project.zotero"
+   ],
+   "verdicts": {
+    "project.jabref": [
+     "neutral",
+     "Offline plain-file references, but not a tool for linking ideas."
+    ],
+    "project.zotero": [
+     "neutral",
+     "Manages papers offline, but notes live in a database, not plain files."
+    ]
+   }
+  },
+  {
+   "request": "Our charity still tracks volunteers with a paper diary, a whiteboard and one lady named Joan who remembers everything. Joan retires in April. 70 volunteers, half don't have smartphones. We've got no money for software.",
+   "before": [],
+   "after": [
+    "business.operations.key-person-risk"
+   ],
+   "verdicts": {
+    "business.operations.key-person-risk": [
+     "useful",
+     "Gets Joan's knowledge written down and handed over before April, at no cost."
+    ]
+   }
+  },
+  {
+   "request": "I have ADHD and 4 kinds of todo apps, all abandoned after 2 weeks. The tasks aren't the problem, it's that I never look at the list again. How can I make what I already have in Apple Reminders actually stick? Not another app please.",
+   "before": [
+    "productivity.planning.forgiving-task-system"
+   ],
+   "after": [
+    "productivity.planning.forgiving-task-system"
+   ],
+   "verdicts": {
+    "productivity.planning.forgiving-task-system": [
+     "useful",
+     "One list with easy re-entry suits abandonment; works inside Apple Reminders."
+    ]
+   }
+  },
+  {
+   "request": "bhai meri tiffin service hai, 85 customers, sab WhatsApp pe order karte hai aur mahine ke end me hisaab gadbad ho jata hai. Koi simple system banana hai jisme pata chale kisne kitne din khaya aur kitna baki hai. Customers koi app download nahi karenge",
+   "before": [
+    "business.operations.simple-customer-ledger"
+   ],
+   "after": [
+    "business.operations.simple-customer-ledger"
+   ],
+   "verdicts": {
+    "business.operations.simple-customer-ledger": [
+     "useful",
+     "Tracks days eaten and balance due per customer; customers install nothing."
+    ]
+   }
+  },
+  {
+   "request": "How should I price a bookkeeping service for restaurants? Hourly punishes me for being fast, flat fee got me burned by one client with 3 locations. I'm a one-person shop and hate haggling.",
+   "before": [
+    "prompt.business.pricing-scenarios"
+   ],
+   "after": [],
+   "verdicts": {
+    "prompt.business.pricing-scenarios": [
+     "useful",
+     "Compares hourly, flat and per-location pricing using their real costs."
+    ]
+   }
+  },
+  {
+   "request": "Please poke holes in my plan: buy a second-hand ice cream van, £18k, seaside town, break even in the second summer. I've got a spreadsheet, but I made up the number of cones per day. I'd rather hear it's bad now than in August.",
+   "before": [
+    "business.finance.break-even"
+   ],
+   "after": [
+    "business.finance.break-even"
+   ],
+   "verdicts": {
+    "business.finance.break-even": [
+     "useful",
+     "Shows cones per day needed, directly testing the made-up number."
+    ]
+   }
+  },
+  {
+   "request": "launching a hot sauce made by my mum, no budget, i dont want to show my face or do dances. need like a months worth of posts that dont look like every other sauce brand. only have a cracked iphone 11",
+   "before": [
+    "marketing.content.content-pillars",
+    "creative.photography.phone-photo-series",
+    "creative.product.food-photography"
+   ],
+   "after": [
+    "marketing.content.content-pillars",
+    "creative.photography.phone-photo-series",
+    "creative.product.food-photography"
+   ],
+   "verdicts": {
+    "marketing.content.content-pillars": [
+     "useful",
+     "Lasting themes structure a month of posts without showing a face."
+    ],
+    "creative.photography.phone-photo-series": [
+     "useful",
+     "Produces many consistent faceless images with just the old iPhone."
+    ],
+    "creative.product.food-photography": [
+     "neutral",
+     "Improves single shots, but standard food styling won't plan or differentiate posts."
+    ]
+   }
+  },
+  {
+   "request": "People open our newsletter (48%) but almost nobody clicks, and the few who do never buy. 6,200 subscribers, handmade furniture, average order €900. I don't want to run discounts.",
+   "before": [
+    "marketing.email.clicks-in-a-newsletter"
+   ],
+   "after": [
+    "marketing.email.clicks-in-a-newsletter"
+   ],
+   "verdicts": {
+    "marketing.email.clicks-in-a-newsletter": [
+     "useful",
+     "One reason and one clear link targets the low clicks without discounts."
+    ]
+   }
+  },
+  {
+   "request": "Half our leads say they 'heard about us from a friend' while Google claims credit for everything. We spend $60k a month across podcasts, search and events. With no cookies and only 3 years of weekly numbers, what approach should we pick to decide where the money goes?",
+   "before": [
+    "marketing.analytics.ad-incrementality",
+    "project.meridian"
+   ],
+   "after": [
+    "project.meridian",
+    "marketing.analytics.ad-incrementality"
+   ],
+   "verdicts": {
+    "marketing.analytics.ad-incrementality": [
+     "useful",
+     "Tests what ads truly add, countering Google's inflated credit without cookies."
+    ],
+    "project.meridian": [
+     "useful",
+     "Marketing mix modelling works on weekly aggregate data without cookies."
+    ]
+   }
+  },
+  {
+   "request": "Class 8 students, 52 in one room. They can do fractions in the worksheet, but ask 'which is bigger, 3/7 or 4/9' and it's a blank. I've explained it three times the same way. What do I change?",
+   "before": [
+    "education.planning.hands-on-before-symbols"
+   ],
+   "after": [
+    "education.planning.hands-on-before-symbols"
+   ],
+   "verdicts": {
+    "education.planning.hands-on-before-symbols": [
+     "useful",
+     "Replaces repeated explanation with paper strips and drawings that build fraction size sense."
+    ]
+   }
+  },
+  {
+   "request": "Have to turn a 90-page forklift safety manual into training for warehouse staff who speak Polish, Tigrinya and English. Some read poorly in any language. 15 minute chunks, on a shared tablet, and I need proof that they understood, not just that they clicked next.",
+   "before": [
+    "education.teaching.misconception-check"
+   ],
+   "after": [
+    "education.teaching.misconception-check"
+   ],
+   "verdicts": {
+    "education.teaching.misconception-check": [
+     "useful",
+     "Wrong answers reveal real understanding, beyond clicking next; can be picture-based."
+    ]
+   }
+  },
+  {
+   "request": "I'm 58, passed B1 German years ago, and now I understand the news but freeze the moment someone speaks to me. How do I practise the speaking part alone at home? No streak or cartoon owl apps.",
+   "before": [
+    "education.learning.retrieval-practice"
+   ],
+   "after": [
+    "education.learning.retrieval-practice"
+   ],
+   "verdicts": {
+    "education.learning.retrieval-practice": [
+     "useful",
+     "Recalling phrases aloud before checking trains production, alone and without apps."
+    ]
+   }
+  },
+  {
+   "request": "gaon ke school me 12 purane laptop mile hai (4GB RAM, windows 7), internet nahi hai. bachho ke liye padhai ka content aur quiz chalana hai, teacher ko bhi zyada computer nahi aata. sab free hona chahiye. kaise setup kare",
+   "before": [
+    "project.kolibri",
+    "education.tools.offline-learning-server"
+   ],
+   "after": [
+    "project.kolibri",
+    "education.tools.offline-learning-server"
+   ],
+   "verdicts": {
+    "education.tools.offline-learning-server": [
+     "useful",
+     "One machine serves content to all laptops locally, without internet."
+    ],
+    "project.kolibri": [
+     "useful",
+     "Free offline lessons and quizzes, built for low-resource schools."
+    ]
+   }
+  }
+ ]
+}

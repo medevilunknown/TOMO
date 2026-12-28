@@ -34,7 +34,7 @@ Last updated on 2026-12-27. This page lists only what exists and what was actual
 | Revim, commit 1863762 | Suggestions applied to a real map, which stayed valid |
 | Explorer in a headless browser | Desktop and phone width, light and dark, no errors |
 | Workflow files | No findings from actionlint |
-| Harness, 60 unseen requests | When the assistant chooses: 48 of 56 helpers useful, 2 wrong. 31 of 48 requests got a useful one. See [the harness](harness.md) |
+| Harness, 60 unseen requests | When the assistant chooses: 54 of 59 helpers useful, none wrong. 35 of 48 requests got a useful one. See [the harness](harness.md) |
 | Scrapling 0.5.4 and OpenBB MCP 2.0.1, macOS | Each answered an MCP client and listed its tools. No website was opened and no data was requested |
 | Search benchmark | Held-out questions: 60% useful first, 77% in the first five. See [search quality](search.md) |
 
@@ -52,7 +52,7 @@ Last updated on 2026-12-27. This page lists only what exists and what was actual
 
 - Many techniques, terms and prompts are "unverified". They are written from general knowledge and nobody has recorded a test.
 - No entry is marked "tested" yet.
-- Marketing, education, productivity and business have fewer entries than the other fields, and most of their techniques are unverified. An AI fact check of the 94 newest techniques found problems in 17, which were corrected. No expert has read them.
+- Marketing, education, productivity and business have fewer entries than the other fields, and most of their techniques are unverified. An AI fact check of the 127 newest techniques found problems in 42, which were corrected. No expert has read them.
 - Search compares words. It misses some everyday descriptions.
 - `inspect` finds outdated patterns by their text, so a person must confirm each one.
 - Hardware advice comes from published requirements, not from measurements.

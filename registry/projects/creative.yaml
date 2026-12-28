@@ -309,6 +309,9 @@
   category: creative
   subcategory: graphic-design
   aliases:
+    - browser-based prototyping
+    - developer handoff
+    - design app screens
     - figma alternative
   repo: penpot/penpot
 

@@ -1,6 +1,6 @@
 {
  "BAAI/bge-m3": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-07-03",
   "license": "mit",
@@ -9,7 +9,7 @@
   "task": "sentence-similarity"
  },
  "HuggingFaceFW/fineweb": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-07-11",
   "license": "odc-by",
@@ -18,7 +18,7 @@
   "task": null
  },
  "HuggingFaceFW/fineweb-edu": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-07-11",
   "license": "odc-by",
@@ -27,7 +27,7 @@
   "task": null
  },
  "HuggingFaceH4/ultrachat_200k": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-10-16",
   "license": "mit",
@@ -36,7 +36,7 @@
   "task": null
  },
  "ILSVRC/imagenet-1k": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2025-09-17",
   "license": "other",
@@ -45,7 +45,7 @@
   "task": null
  },
  "Idavidrein/gpqa": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2026-09-21",
   "license": "cc-by-4.0",
@@ -54,7 +54,7 @@
   "task": null
  },
  "Lightricks/LTX-2.5": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2026-11-26",
   "license": "ltx-2.x-community-license-agreement",
@@ -63,7 +63,7 @@
   "task": "image-to-video"
  },
  "OpenAssistant/oasst2": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-01-11",
   "license": "apache-2.0",
@@ -72,7 +72,7 @@
   "task": null
  },
  "Qwen/Qwen-Image-2.1": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-09-30",
   "license": "qwen-research",
@@ -81,7 +81,7 @@
   "task": "text-to-image"
  },
  "Qwen/Qwen2.5-Coder-1.5B-Instruct": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-01-12",
   "license": "apache-2.0",
@@ -90,7 +90,7 @@
   "task": "text-generation"
  },
  "Qwen/Qwen2.5-Coder-7B-Instruct": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-01-12",
   "license": "apache-2.0",
@@ -99,7 +99,7 @@
   "task": "text-generation"
  },
  "Qwen/Qwen3-0.6B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-07-26",
   "license": "apache-2.0",
@@ -108,7 +108,7 @@
   "task": "text-generation"
  },
  "Qwen/Qwen3-14B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-07-26",
   "license": "apache-2.0",
@@ -117,7 +117,7 @@
   "task": "text-generation"
  },
  "Qwen/Qwen3-4B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-07-26",
   "license": "apache-2.0",
@@ -126,7 +126,7 @@
   "task": "text-generation"
  },
  "Qwen/Qwen3-8B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-07-26",
   "license": "apache-2.0",
@@ -135,7 +135,7 @@
   "task": "text-generation"
  },
  "Qwen/Qwen3-ASR-1.7B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-01-30",
   "license": "apache-2.0",
@@ -144,7 +144,7 @@
   "task": "automatic-speech-recognition"
  },
  "Qwen/Qwen3-Coder-30B-A3B-Instruct": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-12-03",
   "license": "apache-2.0",
@@ -153,7 +153,7 @@
   "task": "text-generation"
  },
  "Qwen/Qwen3-Embedding-0.6B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-04-20",
   "license": "apache-2.0",
@@ -162,7 +162,7 @@
   "task": "feature-extraction"
  },
  "Qwen/Qwen3-Omni-30B-A3B-Instruct": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-09-22",
   "license": "apache-2.0",
@@ -171,7 +171,7 @@
   "task": "any-to-any"
  },
  "Qwen/Qwen3-Reranker-0.6B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-04-16",
   "license": "apache-2.0",
@@ -180,7 +180,7 @@
   "task": "text-ranking"
  },
  "Qwen/Qwen3-VL-8B-Instruct": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-10-15",
   "license": "apache-2.0",
@@ -189,7 +189,7 @@
   "task": "image-text-to-text"
  },
  "Qwen/Qwen4-35B-A3B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-12-08",
   "license": "apache-2.0",
@@ -198,7 +198,7 @@
   "task": "image-text-to-text"
  },
  "Salesforce/GiftEvalPretrain": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-01-21",
   "license": "apache-2.0",
@@ -207,7 +207,7 @@
   "task": null
  },
  "Salesforce/wikitext": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-01-04",
   "license": "cc-by-sa-3.0, gfdl",
@@ -216,7 +216,7 @@
   "task": null
  },
  "Tongyi-MAI/Z-Image-Turbo": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-01-30",
   "license": "apache-2.0",
@@ -225,7 +225,7 @@
   "task": "text-to-image"
  },
  "Wan-AI/Wan2.2-I2V-A14B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-08-07",
   "license": "apache-2.0",
@@ -234,7 +234,7 @@
   "task": "image-to-video"
  },
  "Wan-AI/Wan2.2-TI2V-5B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-08-07",
   "license": "apache-2.0",
@@ -243,7 +243,7 @@
   "task": "text-to-video"
  },
  "ZhengPeng7/BiRefNet": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-12-19",
   "license": "mit",
@@ -251,8 +251,15 @@
   "revision": "ee8863f3d5a45cee9a24359528309b5b8b8ced06",
   "task": "image-segmentation"
  },
+ "ai4bharat/IndicF5": {
+  "checked": "2026-12-28",
+  "gated": "auto",
+  "last_modified": "2026-10-06",
+  "license": "mit",
+  "revision": "fb652a96e508091045890dae5bb99fe511facbcf"
+ },
  "ai4bharat/IndicVoices": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2026-06-15",
   "license": "cc-by-4.0",
@@ -261,7 +268,7 @@
   "task": null
  },
  "ai4bharat/indic-parler-tts": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2026-10-06",
   "license": "apache-2.0",
@@ -270,7 +277,7 @@
   "task": "text-to-speech"
  },
  "ai4bharat/indictrans2-en-indic-dist-200M": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2026-10-08",
   "license": "mit",
@@ -279,7 +286,7 @@
   "task": "translation"
  },
  "allenai/c4": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-01-09",
   "license": "odc-by",
@@ -288,7 +295,7 @@
   "task": null
  },
  "allenai/objaverse": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-12-09",
   "license": "odc-by",
@@ -297,7 +304,7 @@
   "task": null
  },
  "bigcode/the-stack-v2": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2026-12-21",
   "license": "other",
@@ -306,7 +313,7 @@
   "task": null
  },
  "black-forest-labs/FLUX.1-dev": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2026-11-19",
   "license": "flux-1-dev-non-commercial-license",
@@ -315,7 +322,7 @@
   "task": "text-to-image"
  },
  "black-forest-labs/FLUX.1-schnell": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2026-11-19",
   "license": "apache-2.0",
@@ -324,7 +331,7 @@
   "task": "text-to-image"
  },
  "black-forest-labs/FLUX.2-klein-9B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2026-11-19",
   "license": "flux-non-commercial-license",
@@ -333,7 +340,7 @@
   "task": "image-to-image"
  },
  "cais/hle": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2026-01-20",
   "license": "mit",
@@ -342,7 +349,7 @@
   "task": null
  },
  "cais/mmlu": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-03-08",
   "license": "mit",
@@ -351,7 +358,7 @@
   "task": null
  },
  "deepseek-ai/DeepSeek-R1": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-03-27",
   "license": "mit",
@@ -360,7 +367,7 @@
   "task": "text-generation"
  },
  "deepseek-ai/DeepSeek-V3.2": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-12-01",
   "license": "mit",
@@ -369,7 +376,7 @@
   "task": "text-generation"
  },
  "depth-anything/Depth-Anything-V2-Small": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-07-08",
   "license": "apache-2.0",
@@ -378,7 +385,7 @@
   "task": "depth-estimation"
  },
  "detection-datasets/coco": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2023-03-15",
   "license": "unknown",
@@ -387,7 +394,7 @@
   "task": null
  },
  "docling-project/SmolDocling-256M-preview": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-12-01",
   "license": "cdla-permissive-2.0",
@@ -396,7 +403,7 @@
   "task": "image-text-to-text"
  },
  "facebook/nllb-200-distilled-600M": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-02-14",
   "license": "cc-by-nc-4.0",
@@ -405,7 +412,7 @@
   "task": "translation"
  },
  "facebook/sam2.1-hiera-large": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-08-15",
   "license": "apache-2.0",
@@ -414,7 +421,7 @@
   "task": "mask-generation"
  },
  "fancyzhx/ag_news": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-03-07",
   "license": "unknown",
@@ -423,7 +430,7 @@
   "task": null
  },
  "google-research-datasets/mbpp": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-01-04",
   "license": "cc-by-4.0",
@@ -432,7 +439,7 @@
   "task": null
  },
  "google/MusicCaps": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2023-03-08",
   "license": "cc-by-sa-4.0",
@@ -441,7 +448,7 @@
   "task": null
  },
  "google/embeddinggemma-300m": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "manual",
   "last_modified": "2025-09-25",
   "license": "gemma",
@@ -450,7 +457,7 @@
   "task": "sentence-similarity"
  },
  "google/fleurs": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-05-15",
   "license": "cc-by-4.0",
@@ -459,7 +466,7 @@
   "task": null
  },
  "google/gemma-4-12B-it": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-10-30",
   "license": "apache-2.0",
@@ -468,7 +475,7 @@
   "task": "any-to-any"
  },
  "google/gemma-4-E2B-it": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-11-03",
   "license": "apache-2.0",
@@ -477,7 +484,7 @@
   "task": "any-to-any"
  },
  "google/gemma-4-E4B-it": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-11-03",
   "license": "apache-2.0",
@@ -486,7 +493,7 @@
   "task": "any-to-any"
  },
  "hexgrad/Kokoro-82M": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-04-10",
   "license": "apache-2.0",
@@ -495,7 +502,7 @@
   "task": "text-to-speech"
  },
  "microsoft/Florence-2-large": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-08-04",
   "license": "mit",
@@ -504,7 +511,7 @@
   "task": "image-text-to-text"
  },
  "microsoft/TRELLIS.2-4B": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-12-27",
   "license": "mit",
@@ -513,7 +520,7 @@
   "task": "image-to-3d"
  },
  "mistralai/Devstral-Small-2-24B-Instruct-2512": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-11-24",
   "license": "apache-2.0",
@@ -522,7 +529,7 @@
   "task": null
  },
  "mozilla-foundation/common_voice_17_0": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-10-24",
   "license": "unknown",
@@ -531,7 +538,7 @@
   "task": null
  },
  "nvidia/HelpSteer3": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-11-16",
   "license": "cc-by-4.0",
@@ -540,7 +547,7 @@
   "task": null
  },
  "nvidia/parakeet-tdt-0.6b-v3": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-08-05",
   "license": "cc-by-4.0",
@@ -549,7 +556,7 @@
   "task": "automatic-speech-recognition"
  },
  "openai/gpt-oss-120b": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-08-26",
   "license": "apache-2.0",
@@ -558,7 +565,7 @@
   "task": "text-generation"
  },
  "openai/gpt-oss-20b": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-08-26",
   "license": "apache-2.0",
@@ -567,7 +574,7 @@
   "task": "text-generation"
  },
  "openai/gsm8k": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-03-23",
   "license": "mit",
@@ -576,7 +583,7 @@
   "task": null
  },
  "openai/openai_humaneval": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-01-04",
   "license": "mit",
@@ -585,7 +592,7 @@
   "task": null
  },
  "openai/whisper-large-v3-turbo": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-10-04",
   "license": "mit",
@@ -594,7 +601,7 @@
   "task": "automatic-speech-recognition"
  },
  "openai/whisper-small": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-02-29",
   "license": "apache-2.0",
@@ -603,7 +610,7 @@
   "task": "automatic-speech-recognition"
  },
  "openslr/librispeech_asr": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-07-25",
   "license": "cc-by-4.0",
@@ -612,7 +619,7 @@
   "task": null
  },
  "poloclub/diffusiondb": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-01-22",
   "license": "cc0-1.0",
@@ -621,7 +628,7 @@
   "task": null
  },
  "princeton-nlp/SWE-bench_Verified": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-02-18",
   "license": "unknown",
@@ -630,7 +637,7 @@
   "task": null
  },
  "pyannote/speaker-diarization-community-1": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2025-09-29",
   "license": "cc-by-4.0",
@@ -639,7 +646,7 @@
   "task": "automatic-speech-recognition"
  },
  "rajpurkar/squad": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-03-04",
   "license": "cc-by-sa-4.0",
@@ -648,7 +655,7 @@
   "task": null
  },
  "sentence-transformers/all-MiniLM-L6-v2": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-06-01",
   "license": "apache-2.0",
@@ -657,7 +664,7 @@
   "task": "sentence-similarity"
  },
  "stabilityai/stable-audio-open-1.0": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": "auto",
   "last_modified": "2025-06-19",
   "license": "stable-audio-community",
@@ -666,7 +673,7 @@
   "task": "text-to-audio"
  },
  "stabilityai/stable-diffusion-xl-base-1.0": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2023-10-30",
   "license": "openrail++",
@@ -675,7 +682,7 @@
   "task": "text-to-image"
  },
  "stanfordnlp/imdb": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-01-04",
   "license": "other",
@@ -684,7 +691,7 @@
   "task": null
  },
  "tencent/Hunyuan3D-2.1": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-10-17",
   "license": "tencent-hunyuan-community",
@@ -693,7 +700,7 @@
   "task": "image-to-3d"
  },
  "tencent/HunyuanVideo-1.5": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2025-12-25",
   "license": "tencent-hunyuan-community",
@@ -702,7 +709,7 @@
   "task": "text-to-video"
  },
  "uoft-cs/cifar10": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-01-04",
   "license": "unknown",
@@ -711,7 +718,7 @@
   "task": null
  },
  "wikimedia/wikipedia": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-01-09",
   "license": "cc-by-sa-3.0, gfdl",
@@ -720,7 +727,7 @@
   "task": null
  },
  "ylecun/mnist": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2024-08-08",
   "license": "mit",
@@ -729,7 +736,7 @@
   "task": null
  },
  "zai-org/GLM-5.4": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "gated": false,
   "last_modified": "2026-12-23",
   "license": "other",

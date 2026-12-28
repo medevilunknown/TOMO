@@ -188,6 +188,7 @@
   category: business
   subcategory: operations
   aliases:
+    - multi-entity accounting
     - open source erp
     - manage orders and stock
   repo: frappe/erpnext

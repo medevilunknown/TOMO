@@ -585,3 +585,21 @@
     - cut out subject
   creator: facebook
   hub_id: facebook/sam2.1-hiera-large
+
+- id: model.indicf5
+  type: model
+  name: IndicF5
+  summary: Text to speech for eleven Indian languages that follows a sample voice.
+  category: creative
+  subcategory: speech-synthesis
+  aliases:
+    - marathi voice
+    - indian language voice cloning
+    - voice cloning
+    - narration in indian languages
+  creator: ai4bharat
+  hub_id: ai4bharat/IndicF5
+  limitations:
+    - You must accept its conditions on Hugging Face first
+    - Runs code from the model page. Read it before use
+    - Use only your own voice or one with written consent

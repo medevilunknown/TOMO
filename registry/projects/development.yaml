@@ -550,6 +550,8 @@
   category: development
   subcategory: documentation
   aliases:
+    - wireframing tool
+    - sketch app screens
     - sketch diagram
     - whiteboard
   repo: excalidraw/excalidraw
@@ -2612,3 +2614,59 @@
   repo: lima-vm/lima
   limitations:
     - Emulating another processor type is slow
+
+- id: project.turborepo
+  type: tool
+  name: Turborepo
+  summary: Runs tasks in a JavaScript monorepo once and reuses earlier results.
+  category: development
+  subcategory: testing
+  aliases:
+    - monorepo build cache
+    - affected-only builds
+    - remote build caching
+  repo: vercel/turborepo
+  limitations:
+    - Wrong input settings can reuse an old result
+
+- id: project.nx
+  type: tool
+  name: Nx
+  summary: Runs builds and tests only for the packages a change affects.
+  category: development
+  subcategory: testing
+  aliases:
+    - monorepo tool
+    - affected-only builds
+    - test only what changed
+  repo: nrwl/nx
+  limitations:
+    - Brings its own settings and plugins to learn
+
+- id: project.import-linter
+  type: tool
+  name: Import Linter
+  summary: Checks rules about which Python modules may import each other.
+  category: development
+  subcategory: testing
+  aliases:
+    - circular imports in python
+    - enforce app boundaries
+    - django apps import each other
+  repo: import-linter/import-linter
+  limitations:
+    - It finds forbidden imports. You decide the structure
+
+- id: project.pgbadger
+  type: tool
+  name: pgBadger
+  summary: Turns PostgreSQL logs into a report of slow queries, locks and waits by hour.
+  category: development
+  subcategory: databases
+  aliases:
+    - postgres slow at night
+    - postgres log analysis
+    - lock waits report
+  repo: darold/pgbadger
+  limitations:
+    - The database must log the needed events first

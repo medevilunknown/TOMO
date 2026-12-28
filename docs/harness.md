@@ -116,10 +116,24 @@ A fourth set from a new AI then compared the version before and after, in the sa
 | Wrong helpers | 1 of 35 | 2 of 56 |
 | Silent outside TOMO's fields | 12 of 12 | 12 of 12 |
 
+In 17 of those 48 requests, nothing useful was offered. So 51 more entries were added for them, and one fault was fixed: an entry that promised what a person wanted, such as "practice without a timer", was rejected for naming the timer. All 17 now get a useful helper (32 of 34 helpers useful, 2 neutral). That shows the repair works, not how TOMO does on new requests.
+
+A fifth set from a new AI measured that. The two versions tied:
+
+| | Before | After |
+|---|---:|---:|
+| Requests that got a helper | 39 of 48 | 38 of 48 |
+| Requests with a useful helper | 35 of 48 | 35 of 48 |
+| Useful helpers | 52 of 58 | 54 of 59 |
+| Wrong helpers | 0 of 58 | 0 of 59 |
+| Silent outside TOMO's fields | 12 of 12 | 12 of 12 |
+
+So filling single gaps helps those requests and hardly any others. The unchanged version scored 31 of 48 on the fourth set and 35 on the fifth, so a few requests more or less between sets mean little. One request nearly repeats one from the fourth set. Without it, both versions reach 34 of 47.
+
 TOMO often misses less common technologies (11 of 30 recognized in the fourth set) and some of what people want to avoid (25 of 39). The score compares wording, so a rephrased wish counts as a miss. Name both clearly in the request.
 
 Limits of these tests: the writer, the assistant (Claude Sonnet) and the judge were all Claude models, there was one judge for each set, and all columns used the assistant's understanding of the request. Whether these plans lead to better work was not tested. An earlier [test of advice](usefulness.md) went against TOMO.
 
 Word rules alone, as in the terminal, understood the kind of work in 22 of 48 requests of the fourth set and offered 16 plans. With an assistant it was 44 of 48.
 
-Repeat the understanding scores with `python3 evals/harness/run.py --misses`. The requests and verdicts are in [evals/harness](../evals/harness). The first and third sets were used to improve TOMO. Do not tune on the second or fourth.
+Repeat the understanding scores with `python3 evals/harness/run.py --misses`. The requests and verdicts are in [evals/harness](../evals/harness). The first, third and fourth sets were used to improve TOMO. Do not tune on the second or fifth.

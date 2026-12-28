@@ -4,7 +4,59 @@
 
 [Techniques](README.md) · [All sections](../README.md)
 
-[Data](#data) · [Debugging](#debugging) · [Embedded](#embedded) · [Frontend](#frontend) · [Learning](#learning) · [Observability](#observability) · [Performance](#performance) · [Planning](#planning) · [Practice](#practice) · [Quality](#quality) · [Reliability](#reliability)
+[Architecture](#architecture) · [Data](#data) · [Debugging](#debugging) · [Embedded](#embedded) · [Frontend](#frontend) · [Learning](#learning) · [Mobile](#mobile) · [Observability](#observability) · [Performance](#performance) · [Planning](#planning) · [Practice](#practice) · [Quality](#quality) · [Reliability](#reliability)
+
+<a id="architecture"></a>
+
+## Architecture
+
+<a id="development-architecture-adding-payments"></a>
+
+### Adding billing to an app
+
+Keep payments in one part, let the provider hold card data and never trust what the browser says about a payment.
+
+**Problem:** Payment code spreads through the app, and access and payments disagree.
+
+**How**
+
+1. Give billing its own module with a few functions, such as may this customer use this.
+2. Use the payment page of the provider, so that card numbers never reach you.
+3. Check the signature of each message from the provider, accept it twice without harm, and ask the provider for the current state before changing access, because messages can arrive late or in the wrong order.
+4. Compare your records with the provider every day.
+5. Try failed cards, refunds, cancellations and late messages in test mode.
+
+**Quality checks**
+
+- The same message sent twice changes nothing the second time.
+- A message with a false signature is refused, and an old message after a newer one does not change access.
+- The daily comparison finds a difference made on purpose.
+
+<sub>`development.architecture.adding-payments` · Unverified</sub>
+
+<a id="development-architecture-module-boundaries"></a>
+
+### Module boundaries
+
+Each part has one job and a small public door, and dependencies point one way.
+
+**Problem:** Parts import each other in circles, and every change touches many of them.
+
+**How**
+
+1. Draw the current imports as a graph and mark the circles.
+2. Group parts that always change together. Several small parts may be one.
+3. Moving code that owns database tables can delete data, so read the generated migration, make a backup and try it on a copy first.
+4. For each circle, move the shared piece down, pass data in, or send an event upwards.
+5. Write down the allowed directions and let a tool check them on every change.
+6. Remove one circle at a time, before adding new work on top.
+
+**Quality checks**
+
+- The import check passes and fails when someone adds a forbidden import.
+- Imports hidden inside functions are gone from the repaired parts.
+
+<sub>`development.architecture.module-boundaries` · Unverified</sub>
 
 <a id="data"></a>
 
@@ -65,6 +117,29 @@ Halve the list of changes until one is left.
 
 <sub>`development.debugging.bisect-the-change` · Unverified</sub>
 
+<a id="development-debugging-connection-pool-exhaustion"></a>
+
+### Connection pool exhaustion
+
+All connections are lent out, so new requests wait although the database is idle.
+
+**Problem:** Requests wait while processor and database look idle.
+
+**How**
+
+1. Measure connections in use, idle and waited for, and how long each is held.
+2. Look for code that keeps one during a slow outside call, or never returns it after an error.
+3. Set a limit on waiting and on holding.
+4. Add up the pools of all copies, including old and new ones during an update, plus jobs and admin tools, and stay well below the limit of the database.
+5. Raise the pool size only after the holding time is short.
+
+**Quality checks**
+
+- Under test load the waiting time stays near zero.
+- After the load, connections in use return to zero.
+
+<sub>`development.debugging.connection-pool-exhaustion` · Unverified</sub>
+
 <a id="development-debugging-memory-leak-hunt"></a>
 
 ### Memory leak diagnosis
@@ -108,6 +183,29 @@ Two things happen in an order nobody planned.
 - The forced test fails before the fix and passes a thousand times after it.
 
 <sub>`development.debugging.race-condition` · Unverified</sub>
+
+<a id="development-debugging-recurring-stall"></a>
+
+### Recurring stall
+
+A hang at the same hour usually has a schedule behind it. Record what everyone waits for while it happens.
+
+**Problem:** A service stops answering at about the same time each day, then recovers, and averages show nothing.
+
+**How**
+
+1. List everything on a clock: jobs, backups, database upkeep, log rotation, partner systems and network devices.
+2. During the window, record every few seconds who waits and for what: database sessions with their blocker, busy and waiting pool connections, and a stack dump of the program. Try this on a test copy first, because dumps can slow the program.
+3. Compare the length of the hang with every timeout in the chain. A steady length often equals one.
+4. Give requests, locks and connections their own time limits, so that one wait cannot stop all.
+5. Move, split or shorten the job that holds the lock. Do not switch off backups or autovacuum in PostgreSQL. Autovacuum rarely blocks others, so look for the session that really holds the lock.
+
+**Quality checks**
+
+- The recording names the waiting step and what blocked it.
+- Running the suspected job at another time on a test copy moves the hang with it.
+
+<sub>`development.debugging.recurring-stall` · Unverified</sub>
 
 <a id="embedded"></a>
 
@@ -224,6 +322,33 @@ Rebuild a tiny version of a thing you use, then compare.
 - You build it again a week later without notes.
 
 <sub>`development.learning.learn-by-rebuilding` · Unverified</sub>
+
+<a id="mobile"></a>
+
+## Mobile
+
+<a id="development-mobile-offline-web-app"></a>
+
+### Offline web app
+
+A web page that keeps its files and data on the device after the first visit.
+
+**Problem:** A small app must work on an old device without a connection.
+
+**How**
+
+1. Check the browser version on the real device first, and use only what it supports.
+2. Store all pages, pictures and sounds on the device with a service worker over a secure address.
+3. Keep progress in the device database and offer export and import, because the browser may clear it.
+4. Record needed speech as files. The voice of the device can be missing without a network.
+5. Install it to the home screen.
+
+**Quality checks**
+
+- In flight mode, after a restart, every page and sound works.
+- Progress is still there after two weeks without use, and an exported copy can be loaded again.
+
+<sub>`development.mobile.offline-web-app` · Unverified</sub>
 
 <a id="observability"></a>
 
@@ -516,6 +641,30 @@ Sources: [context7.com](https://context7.com/)
 
 ## Quality
 
+<a id="development-quality-faster-ci"></a>
+
+### Faster CI pipeline
+
+Run only what a change can break, reuse what is already built, and split the rest.
+
+**Problem:** Checks take so long that people stop waiting for them.
+
+**How**
+
+1. Read the times of the last runs and find the longest chain of jobs. Only that chain matters.
+2. Cache dependencies and build output by the content of their inputs.
+3. Run only the packages that a change can affect, and all of them on the main branch.
+4. Start independent jobs together, and split the slowest test group by measured time.
+5. Cancel old runs of the same pull request, but never runs on the main branch or runs that release something.
+6. Compare the added minutes with the price, because parallel jobs can use more paid time.
+
+**Quality checks**
+
+- The typical time of ten normal changes fell, not only the best one.
+- A deliberate fault in a shared package still fails every package that uses it.
+
+<sub>`development.quality.faster-ci` · Unverified</sub>
+
 <a id="development-quality-first-session-checklist"></a>
 
 ### First session checklist
@@ -581,6 +730,28 @@ Works with: [Launch readiness](../skills/README.md#skill-launch-readiness), [Lau
 Sources: [sre.google](https://sre.google/sre-book/)
 
 <sub>`development.quality.launch-rehearsal` · Unverified</sub>
+
+<a id="development-quality-merge-queue"></a>
+
+### Required checks and merge queue
+
+Nobody can merge before the checks pass, and waiting costs nobody attention.
+
+**Problem:** Changes are merged early, and the main branch breaks.
+
+**How**
+
+1. Choose the few fast checks that catch most faults and make only those required.
+2. Turn on automatic merging, so that nobody has to watch.
+3. With many merges a day, use a queue that tests changes together with those before them.
+4. Run slow checks after merging, with one named person who reacts.
+
+**Quality checks**
+
+- A change with a failing, skipped or missing check cannot be merged, not even by an administrator, and the checks also run inside the queue.
+- The main branch stayed green for two weeks.
+
+<sub>`development.quality.merge-queue` · Unverified</sub>
 
 <a id="development-quality-review-mining"></a>
 

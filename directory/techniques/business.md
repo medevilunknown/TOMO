@@ -76,6 +76,53 @@ Clear terms, fast invoices and a fixed order of reminders.
 
 <sub>`business.finance.getting-paid-on-time` · Unverified</sub>
 
+<a id="business-finance-month-end-close"></a>
+
+### Faster month-end close
+
+Find the longest chain of tasks, do early what can be early and agree on what is small.
+
+**Problem:** Closing the month takes weeks, and the numbers come too late to use.
+
+**How**
+
+1. List each task with owner, start, end and what it waits for, for one real month.
+2. Move work into the month: bank matching each week, invoices and standard bookings before the last day.
+3. Agree with the accountant on an amount below which estimates are fine, add up all small differences, and always explain differences in bank and cash.
+4. Set closing times for other teams.
+5. Remove the longest wait first, and repeat each month.
+
+**Quality checks**
+
+- The next three closes have written times and get shorter.
+- All later corrections are listed, and their total stays below the agreed amount.
+
+<sub>`business.finance.month-end-close` · Unverified</sub>
+
+<a id="business-finance-multi-entity-consolidation"></a>
+
+### Multi-entity consolidation
+
+Map every company to one list of accounts, remove dealings between them and check the total.
+
+**Problem:** Several companies use different programs, and one spreadsheet joins them.
+
+**How**
+
+1. First let an accountant settle which companies belong in the report, the ownership shares, the exchange rates and differences in accounting rules or year end.
+2. Agree on one group list of accounts, and map each local account to it once.
+3. Export the same report from each program in the same form.
+4. Match dealings between the companies each month, then remove them, together with the parent's share in each company and profit on goods still inside the group.
+5. Keep exports, mapping, corrections and result on separate sheets, and give each correction a reason.
+6. Add checks: both sides equal, no account without a mapping, last month unchanged.
+
+**Quality checks**
+
+- All checks show zero, and someone has compared the mapping and the total of each company with its own report.
+- A second person builds last month's result from the notes and gets the same total.
+
+<sub>`business.finance.multi-entity-consolidation` · Unverified</sub>
+
 <a id="business-finance-unit-economics"></a>
 
 ### Unit economics
@@ -109,6 +156,28 @@ Sources: [libreoffice.org](https://www.libreoffice.org/)
 <a id="operations"></a>
 
 ## Operations
+
+<a id="business-operations-key-person-risk"></a>
+
+### Key person risk
+
+A task that only one person can do is written down and done by someone else, while that person is there.
+
+**Problem:** Work stops when one person is ill or leaves.
+
+**How**
+
+1. List the tasks that only one person can do, by damage and how often.
+2. Record the worst one with the person's consent, hide passwords and personal data, and let the learner write the steps with an own login.
+3. The learner does it next time, and the expert only watches.
+4. Ask why behind strange steps. If nobody knows the reason, keep the step until a test on a copy and the people who use the result show that it is not needed.
+5. Swap the roles every few months. Present it as relief, not as replacement.
+
+**Quality checks**
+
+- The second person did it alone once with the right result.
+
+<sub>`business.operations.key-person-risk` · Unverified</sub>
 
 <a id="business-operations-lending-and-stock-tracker"></a>
 

@@ -21,6 +21,7 @@ model.gpt-oss-20b | gpt-oss-20b | Open-weight reasoning model from OpenAI. | ope
 model.hunyuan3d-2-1 | Hunyuan3D-2.1 | Generates 3D assets from images. | image to 3d asset
 model.hunyuanvideo-1-5 | HunyuanVideo-1.5 | Video generation model from Tencent. | text to video
 model.indic-parler-tts | indic-parler-tts | Text to speech for Indian languages. | speech synthesis, hindi voice, hindi tts
+model.indicf5 | IndicF5 | Text to speech for eleven Indian languages that follows a sample voice. | marathi voice, indian language voice cloning, voice cloning, narration in indian languages
 model.indictrans2-en-indic-dist-200m | indictrans2-en-indic-dist-200M | Translates English into Indian languages. | translate to hindi
 model.kokoro-82m | Kokoro-82M | Small text-to-speech model. | speech synthesis, voiceover, local tts
 model.ltx-2-5 | LTX-2.5 | Video generation model from Lightricks. | video generation, product commercial video

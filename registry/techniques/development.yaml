@@ -740,3 +740,186 @@
   checks:
     - One page shows the costs, the risk of leaving and the reason.
   verification_status: unverified
+
+- id: development.debugging.recurring-stall
+  type: technique
+  name: Recurring stall
+  summary: A hang at the same hour usually has a schedule behind it. Record what everyone waits for while it happens.
+  category: development
+  subcategory: debugging
+  aliases:
+    - hangs at the same time every night
+    - requests hang then recover
+    - lock contention
+    - blocked database queries
+    - scheduled job blocks the database
+    - autovacuum and backup window
+  problem: A service stops answering at about the same time each day, then recovers, and averages show nothing.
+  how:
+    - 'List everything on a clock: jobs, backups, database upkeep, log rotation, partner systems and network devices.'
+    - 'During the window, record every few seconds who waits and for what: database sessions with their blocker,
+      busy and waiting pool connections, and a stack dump of the program. Try this on a test copy first, because
+      dumps can slow the program.'
+    - Compare the length of the hang with every timeout in the chain. A steady length often equals one.
+    - Give requests, locks and connections their own time limits, so that one wait cannot stop all.
+    - Move, split or shorten the job that holds the lock. Do not switch off backups or autovacuum in PostgreSQL.
+      Autovacuum rarely blocks others, so look for the session that really holds the lock.
+  checks:
+    - The recording names the waiting step and what blocked it.
+    - Running the suspected job at another time on a test copy moves the hang with it.
+  verification_status: unverified
+
+- id: development.debugging.connection-pool-exhaustion
+  type: technique
+  name: Connection pool exhaustion
+  summary: All connections are lent out, so new requests wait although the database is idle.
+  category: development
+  subcategory: debugging
+  aliases:
+    - too many connections
+    - waiting for a free connection
+    - pool timeout
+    - connection leak
+    - requests queue but cpu is low
+  problem: Requests wait while processor and database look idle.
+  how:
+    - Measure connections in use, idle and waited for, and how long each is held.
+    - Look for code that keeps one during a slow outside call, or never returns it after an error.
+    - Set a limit on waiting and on holding.
+    - Add up the pools of all copies, including old and new ones during an update, plus jobs and admin tools, and
+      stay well below the limit of the database.
+    - Raise the pool size only after the holding time is short.
+  checks:
+    - Under test load the waiting time stays near zero.
+    - After the load, connections in use return to zero.
+  verification_status: unverified
+
+- id: development.quality.faster-ci
+  type: technique
+  name: Faster CI pipeline
+  summary: Run only what a change can break, reuse what is already built, and split the rest.
+  category: development
+  subcategory: quality
+  aliases:
+    - slow ci
+    - build takes too long
+    - affected-only builds
+    - remote build caching
+    - test sharding
+    - job parallelization
+    - github actions slow
+  problem: Checks take so long that people stop waiting for them.
+  how:
+    - Read the times of the last runs and find the longest chain of jobs. Only that chain matters.
+    - Cache dependencies and build output by the content of their inputs.
+    - Run only the packages that a change can affect, and all of them on the main branch.
+    - Start independent jobs together, and split the slowest test group by measured time.
+    - Cancel old runs of the same pull request, but never runs on the main branch or runs that release something.
+    - Compare the added minutes with the price, because parallel jobs can use more paid time.
+  checks:
+    - The typical time of ten normal changes fell, not only the best one.
+    - A deliberate fault in a shared package still fails every package that uses it.
+  verification_status: unverified
+
+- id: development.quality.merge-queue
+  type: technique
+  name: Required checks and merge queue
+  summary: Nobody can merge before the checks pass, and waiting costs nobody attention.
+  category: development
+  subcategory: quality
+  aliases:
+    - people merge without waiting for ci
+    - required status checks
+    - merge queue
+    - broken main branch
+    - auto merge when green
+  problem: Changes are merged early, and the main branch breaks.
+  how:
+    - Choose the few fast checks that catch most faults and make only those required.
+    - Turn on automatic merging, so that nobody has to watch.
+    - With many merges a day, use a queue that tests changes together with those before them.
+    - Run slow checks after merging, with one named person who reacts.
+  checks:
+    - A change with a failing, skipped or missing check cannot be merged, not even by an administrator, and the
+      checks also run inside the queue.
+    - The main branch stayed green for two weeks.
+  verification_status: unverified
+
+- id: development.architecture.module-boundaries
+  type: technique
+  name: Module boundaries
+  summary: Each part has one job and a small public door, and dependencies point one way.
+  category: development
+  subcategory: architecture
+  aliases:
+    - circular imports
+    - circular dependencies
+    - import cycle
+    - app boundaries
+    - bounded contexts
+    - modular monolith
+    - too many django apps
+  problem: Parts import each other in circles, and every change touches many of them.
+  how:
+    - Draw the current imports as a graph and mark the circles.
+    - Group parts that always change together. Several small parts may be one.
+    - Moving code that owns database tables can delete data, so read the generated migration, make a backup and
+      try it on a copy first.
+    - For each circle, move the shared piece down, pass data in, or send an event upwards.
+    - Write down the allowed directions and let a tool check them on every change.
+    - Remove one circle at a time, before adding new work on top.
+  checks:
+    - The import check passes and fails when someone adds a forbidden import.
+    - Imports hidden inside functions are gone from the repaired parts.
+  verification_status: unverified
+
+- id: development.architecture.adding-payments
+  type: technique
+  name: Adding billing to an app
+  summary: Keep payments in one part, let the provider hold card data and never trust what the browser says about
+    a payment.
+  category: development
+  subcategory: architecture
+  aliases:
+    - add billing
+    - add subscriptions to my app
+    - payment integration
+    - stripe webhook
+    - charge my users
+  problem: Payment code spreads through the app, and access and payments disagree.
+  how:
+    - Give billing its own module with a few functions, such as may this customer use this.
+    - Use the payment page of the provider, so that card numbers never reach you.
+    - Check the signature of each message from the provider, accept it twice without harm, and ask the provider
+      for the current state before changing access, because messages can arrive late or in the wrong order.
+    - Compare your records with the provider every day.
+    - Try failed cards, refunds, cancellations and late messages in test mode.
+  checks:
+    - The same message sent twice changes nothing the second time.
+    - A message with a false signature is refused, and an old message after a newer one does not change access.
+    - The daily comparison finds a difference made on purpose.
+  verification_status: unverified
+
+- id: development.mobile.offline-web-app
+  type: technique
+  name: Offline web app
+  summary: A web page that keeps its files and data on the device after the first visit.
+  category: development
+  subcategory: mobile
+  aliases:
+    - app without internet on a tablet
+    - progressive web app
+    - offline first
+    - service worker
+    - runs on an old android tablet
+  problem: A small app must work on an old device without a connection.
+  how:
+    - Check the browser version on the real device first, and use only what it supports.
+    - Store all pages, pictures and sounds on the device with a service worker over a secure address.
+    - Keep progress in the device database and offer export and import, because the browser may clear it.
+    - Record needed speech as files. The voice of the device can be missing without a network.
+    - Install it to the home screen.
+  checks:
+    - In flight mode, after a restart, every page and sound works.
+    - Progress is still there after two weeks without use, and an exported copy can be loaded again.
+  verification_status: unverified

@@ -10,6 +10,7 @@ project.axum | axum | Rust web framework built on Tokio and Tower. | rust api
 project.babylon-js | Babylon.js | 3D engine for games and scenes in the browser. | web 3d engine
 project.bevy | Bevy | Data-driven game engine in Rust built around an ECS. | rust game engine
 project.bmad-method | BMAD Method | Agile way of working with agents, from idea and plan to story and code. | bmad, agile with ai agents
+project.boardgame-io | boardgame.io | Engine for turn-based games with rules, turns and secret state. | turn-based game in javascript, online card game, board game engine
 project.capacitor | capacitor | Runs web apps as native mobile apps. | web app to mobile
 project.colyseus | Colyseus | Server framework for real-time multiplayer games in Node.js. | multiplayer server, game rooms
 project.composable-architecture | The Composable Architecture | Structure for Swift apps that makes state and tests clear. | swiftui app architecture, ios app structure, native ios app

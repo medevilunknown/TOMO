@@ -2110,3 +2110,129 @@
     - The sheet matches three recorded sessions closely.
     - No player type is rich or stuck for long.
   verification_status: unverified
+
+- id: gaming.physics.moving-platforms
+  type: technique
+  name: Moving platforms
+  summary: The platform moves in the physics step, and the character takes over its movement.
+  category: gaming
+  subcategory: physics
+  aliases:
+    - slides on moving platform
+    - falls through moving platform
+    - platform velocity inheritance
+    - floor snapping
+    - characterbody floor snap
+    - stick to platform
+  problem: A character slides, shakes or falls through while standing on a platform.
+  how:
+    - Move the platform in the physics step with the type of body the engine offers for that, not by changing its
+      position while drawing.
+    - Look up whether your engine carries the character, as CharacterBody in Godot does, or needs your own code.
+      Make sure that it happens exactly once.
+    - Use the engine's snapping to the floor, long enough for the fastest way down in one step, and turn it off
+      while jumping.
+    - 'Test the order: platform first, character second.'
+    - 'Decide what happens on leaving: keep the speed or not.'
+  checks:
+    - The character stands still on the platform for a minute in all directions, also at a low frame rate.
+    - Jumping from a falling platform still works.
+  verification_status: unverified
+
+- id: gaming.multiplayer.asynchronous-turns
+  type: technique
+  name: Asynchronous turn-based play
+  summary: Store the game between moves and wake up only when someone plays.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - turn based multiplayer
+    - play by mail game
+    - days between moves
+    - multiplayer without a server
+    - online card game with a friend
+    - serverless backend for a game
+  problem: Two people play over days, so a server that is always on is wasteful.
+  how:
+    - Save the game as a list of moves plus the current state in a hosted database.
+    - 'Check every move with a small function on the server side: right player, right turn, allowed move.'
+    - Give each state a number, and check the number and save the move in one database transaction, so that a move
+      made on an old state is refused.
+    - Send a message when it is the turn of the other person.
+    - Use a secret link or a login for each player, and check the free limits of the host.
+  checks:
+    - The game continues at the same place after a break longer than the host's pause limit for free projects.
+    - The same move sent twice counts once.
+  verification_status: unverified
+
+- id: gaming.multiplayer.hidden-information
+  type: technique
+  name: Hidden information
+  summary: Send each player only what they may see.
+  category: gaming
+  subcategory: multiplayer
+  aliases:
+    - hide cards from the other player
+    - cheating in a card game
+    - secret hand
+    - hidden information security rules
+  problem: The whole game state is sent to the browser, so anyone can read the other hand.
+  how:
+    - List what is public, private to one player and secret from all.
+    - Keep the full state where players cannot read it.
+    - Create a separate view for each player, with counts instead of cards.
+    - Shuffle outside the browser and never send the order or the random seed.
+    - Check access with two accounts.
+  checks:
+    - The network messages of one player never contain a hidden card of the other player or of the draw pile.
+  verification_status: unverified
+
+- id: gaming.world.history-simulation
+  type: technique
+  name: History simulation
+  summary: Run simple peoples through centuries, then show the traces that remain.
+  category: gaming
+  subcategory: world
+  aliases:
+    - world with a past
+    - worlds like dwarf fortress
+    - agent-based civilization simulation
+    - procedural history
+    - generate lore
+    - ruined towns
+  problem: A generated map has places but no reasons.
+  how:
+    - Place peoples where water, food and roads are good.
+    - 'Step through the years with few rules: grow, trade, quarrel, split, move and fall.'
+    - Store each event with year, place, people and cause.
+    - 'Leave traces on the map: ruins, borders, old roads, names and graves.'
+    - Let players find causes from traces, and cut events that leave none.
+  checks:
+    - Choose any ruin. The stored events explain it in three steps.
+    - Two seeds give histories that people can tell apart.
+  verification_status: unverified
+
+- id: gaming.world.rivers-and-erosion
+  type: technique
+  name: Rivers and erosion
+  summary: Water shapes the land, so let it flow before you place anything.
+  category: gaming
+  subcategory: world
+  aliases:
+    - generated map looks like noise
+    - realistic terrain generation
+    - hydraulic erosion
+    - river flow accumulation
+    - generate rivers
+  problem: Height from noise has hills but no valleys, rivers or coasts that make sense.
+  how:
+    - Start with large shapes such as plates or a few ridges, then add little noise.
+    - Fill holes with a tiny slope towards the outlet, keep the large ones as lakes, then send water from each cell
+      to its lowest neighbour and add up the flow.
+    - Draw rivers where the flow is large, and cut the valleys there.
+    - Take rain, temperature and plants from height, wind and distance to water.
+    - Put towns at river mouths, crossings and passes.
+  checks:
+    - Every river runs downhill and ends in a lake or the sea.
+    - People point to places for a town and mostly agree with the map.
+  verification_status: unverified

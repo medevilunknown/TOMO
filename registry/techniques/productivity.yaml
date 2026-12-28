@@ -257,3 +257,79 @@
   checks:
     - The person decided at least one thing alone, and it was fine.
   verification_status: unverified
+
+- id: productivity.capture.voice-to-task
+  type: technique
+  name: Voice capture to tasks
+  summary: Speak once, and a short automation writes the text, finds the date and files the task.
+  category: productivity
+  subcategory: capture
+  aliases:
+    - voice notes to tasks
+    - voice memo to todo list
+    - speech to todo
+    - siri shortcuts automation
+    - hands-free capture
+    - natural language date parsing
+  problem: Voice notes pile up and nobody listens to them.
+  how:
+    - Use the voice assistant of the phone or one button, so that no app must be opened.
+    - Set it up and test it while parked. Speaking to a phone also distracts, so in traffic wait or stop first,
+      and follow the local law.
+    - Turn speech into text on the phone, and send it to the task app through its own shortcut, email address or
+      interface.
+    - Let the task app read the date, and put tasks without one into the inbox.
+    - Keep the original recording for a week, and check the inbox once a day.
+  checks:
+    - Ten spoken notes with names and dates arrive, and the wrong ones are counted.
+    - It works with the phone locked and with a poor connection.
+  verification_status: unverified
+
+- id: productivity.documents.co-writing-a-long-document
+  type: technique
+  name: Co-writing a long document
+  summary: One place, one owner for each chapter and separate rounds for content, style and form.
+  category: productivity
+  subcategory: documents
+  aliases:
+    - write a proposal together
+    - tracked changes chaos
+    - collaborative authoring
+    - several people edit one word file
+    - concurrent co-authoring
+  problem: Several people send versions around, and changes and numbers break.
+  how:
+    - Agree on one shared document that people edit at the same time, never by email.
+    - Give each chapter one owner. Others comment, and only the owner changes the text.
+    - 'Work in rounds: outline, content, one voice, then form. At the end of each round the owner reviews every
+      change, accepts or rejects it, saves a dated copy and then locks the text.'
+    - Fix structure, terms and template before writing.
+    - Try 20 real pages with all writers before moving to another program.
+  checks:
+    - There is one current version at every moment.
+    - Everyone, also the least technical writer, finished the test pages without help.
+  verification_status: unverified
+
+- id: productivity.documents.automatic-numbering
+  type: technique
+  name: Automatic numbering
+  summary: Numbers come from heading styles and references, never from typing.
+  category: productivity
+  subcategory: documents
+  aliases:
+    - numbering breaks in word
+    - word styles
+    - multilevel list
+    - cross-references wrong
+    - table of contents broken
+  problem: Chapter numbers and references are wrong after each edit.
+  how:
+    - Use the built-in heading styles, linked to one multilevel list.
+    - Insert references to headings, figures and tables as fields.
+    - Paste simple paragraphs as plain text and then set the style. For text with footnotes, tables, pictures or
+      references, use the styles of the target document and check that nothing was lost.
+    - Keep one clean template, and start each document from it.
+    - Update all fields before sending, and search for error messages.
+  checks:
+    - Move a chapter and update. All numbers and references are right.
+  verification_status: unverified

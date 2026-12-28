@@ -1355,3 +1355,57 @@
   repo: metabase/metabase
   limitations:
     - Some features need a paid plan
+
+- id: project.haven
+  type: library
+  name: haven
+  summary: Reads and writes SPSS, Stata and SAS files in R with their labels.
+  category: data-research
+  subcategory: reproducibility
+  aliases:
+    - open sav file in r
+    - read spss data
+    - spss to r
+  repo: tidyverse/haven
+  limitations:
+    - It moves data, not SPSS syntax
+
+- id: project.pyreadstat
+  type: library
+  name: pyreadstat
+  summary: Reads and writes SPSS, Stata and SAS files in Python with their labels.
+  category: data-research
+  subcategory: reproducibility
+  aliases:
+    - open sav file in python
+    - read spss data
+    - spss to python
+  repo: Roche/pyreadstat
+  limitations:
+    - It moves data, not SPSS syntax
+
+- id: project.renv
+  type: library
+  name: renv
+  summary: Records the exact R packages of a project and restores them elsewhere.
+  category: data-research
+  subcategory: reproducibility
+  aliases:
+    - r package versions
+    - reproducible r project
+    - lock file for r
+  repo: rstudio/renv
+  limitations:
+    - It does not fix the version of R or system libraries
+
+- id: project.quarto
+  type: tool
+  name: Quarto
+  summary: Papers and reports that run their R or Python code when they are built.
+  category: data-research
+  subcategory: reproducibility
+  aliases:
+    - reproducible paper
+    - report with code and results
+    - r markdown successor
+  repo: quarto-dev/quarto-cli
