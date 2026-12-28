@@ -1,0 +1,294 @@
+{
+ "note": "The 17 requests of requests-4 without a useful helper, after entries were added for them. This is a check of the repair, not a fair score.",
+ "judged": [
+  {
+   "request": "our checkout service is fine all day then around 2am every request hangs for like 40 sec and then it recovers on its own. no deploys, cpu is flat, db graphs look boring. Go 1.22 + Postgres. where do i even start looking",
+   "after": [
+    "development.debugging.recurring-stall",
+    "development.debugging.connection-pool-exhaustion"
+   ],
+   "verdicts": {
+    "development.debugging.recurring-stall": [
+     "useful",
+     "Matches the fixed 2am hang and says where to start looking."
+    ],
+    "development.debugging.connection-pool-exhaustion": [
+     "useful",
+     "Plausible cause: requests wait while CPU and database look quiet."
+    ]
+   }
+  },
+  {
+   "request": "My CI takes 47 minutes and people have started merging without waiting for it. Monorepo, 9 TypeScript packages, GitHub Actions. I don't want to pay for bigger runners and I don't want to delete tests.",
+   "after": [
+    "development.quality.faster-ci",
+    "development.quality.merge-queue",
+    "project.turborepo"
+   ],
+   "verdicts": {
+    "development.quality.faster-ci": [
+     "useful",
+     "Cuts CI time without bigger runners or deleting tests."
+    ],
+    "development.quality.merge-queue": [
+     "useful",
+     "Directly stops people merging before checks finish."
+    ],
+    "project.turborepo": [
+     "useful",
+     "Caching and affected-only runs suit a nine-package TypeScript monorepo."
+    ]
+   }
+  },
+  {
+   "request": "can you look over how i've split my django project? 31 apps, half of them import from each other in circles and i had to put imports inside functions to make it start. want an honest opinion before i add billing",
+   "after": [
+    "project.import-linter",
+    "development.architecture.module-boundaries"
+   ],
+   "verdicts": {
+    "project.import-linter": [
+     "useful",
+     "Exposes circular imports between apps and prevents new ones."
+    ],
+    "development.architecture.module-boundaries": [
+     "useful",
+     "Gives criteria for judging the app split before adding billing."
+    ]
+   }
+  },
+  {
+   "request": "which tool shud i use for making the screens of my app before giving to developer?? i have only a 4gb ram chromebook and zero money. figma hangs after 5-6 screens",
+   "after": [
+    "project.quant-ux",
+    "design.prototyping.developer-handoff"
+   ],
+   "verdicts": {
+    "project.quant-ux": [
+     "useful",
+     "Free, browser-based screen design tool; plausible on a weak Chromebook."
+    ],
+    "design.prototyping.developer-handoff": [
+     "neutral",
+     "Covers the later handoff, not the requested tool choice."
+    ]
+   }
+  },
+  {
+   "request": "I've attached the settings page of our B2B admin panel in my head, let me describe: 5 tabs, 70+ toggles, save button at the bottom that only saves the current tab. Support gets 20 tickets a week about 'lost changes'. Tear it apart please.",
+   "after": [
+    "design.interaction.settings-page",
+    "design.interaction.autosave-or-save-button"
+   ],
+   "verdicts": {
+    "design.interaction.settings-page": [
+     "useful",
+     "Addresses organising 70+ toggles across five tabs."
+    ],
+    "design.interaction.autosave-or-save-button": [
+     "useful",
+     "Targets the per-tab save causing the lost-changes tickets."
+    ]
+   }
+  },
+  {
+   "request": "Narrating my own audiobook in Marathi, 11 hours. Thinking of cloning my voice instead of reading the whole thing. Which ones handle Marathi without an English accent, and can run on my own machine? RTX 3060 12GB. I don't want my voice on someone's server.",
+   "after": [
+    "creative.audio.audiobook-production",
+    "creative.audio.own-voice-clone",
+    "model.indicf5"
+   ],
+   "verdicts": {
+    "creative.audio.audiobook-production": [
+     "neutral",
+     "Centres on recording sessions, which the person wants to avoid."
+    ],
+    "creative.audio.own-voice-clone": [
+     "useful",
+     "Tests clone quality and accent before committing to 11 hours."
+    ],
+    "model.indicf5": [
+     "useful",
+     "Supports Marathi, follows a sample voice and can run locally."
+    ]
+   }
+  },
+  {
+   "request": "my character slides a tiny bit after landing on moving platforms and sometimes falls through if the platform is going down fast. godot 4. tried making the collision box thicker, made it worse lol",
+   "after": [
+    "gaming.physics.moving-platforms"
+   ],
+   "verdicts": {
+    "gaming.physics.moving-platforms": [
+     "useful",
+     "Addresses both the sliding and falling through fast-descending platforms."
+    ]
+   }
+  },
+  {
+   "request": "I want to build a two player card game for me and my brother who lives in Canada. Turn based, we might take a day between moves. Browser is fine. I know basic JavaScript and don't want to run a server 24/7.",
+   "after": [
+    "gaming.multiplayer.hidden-information",
+    "gaming.multiplayer.asynchronous-turns"
+   ],
+   "verdicts": {
+    "gaming.multiplayer.hidden-information": [
+     "useful",
+     "Card games need each player's hand kept from the opponent."
+    ],
+    "gaming.multiplayer.asynchronous-turns": [
+     "useful",
+     "Fits day-long gaps between moves without an always-on server."
+    ]
+   }
+  },
+  {
+   "request": "how do games like dwarf fortress make worlds that feel like they have a past? rivers, old wars, ruined towns. i can code (C#) but the maps i generate just look like noise with trees on it",
+   "after": [
+    "gaming.world.rivers-and-erosion",
+    "gaming.world.history-simulation"
+   ],
+   "verdicts": {
+    "gaming.world.rivers-and-erosion": [
+     "useful",
+     "Creates believable rivers and terrain instead of plain noise."
+    ],
+    "gaming.world.history-simulation": [
+     "useful",
+     "Directly produces the old wars and ruined towns they want."
+    ]
+   }
+  },
+  {
+   "request": "My support bot answers correctly for the first 10 or so messages and then starts forgetting the customer's order number and asks again. Sometimes makes one up. Built on LangGraph, we just pass the whole chat each time.",
+   "after": [
+    "ai-agents.memory.structured-conversation-state"
+   ],
+   "verdicts": {
+    "ai-agents.memory.structured-conversation-state": [
+     "useful",
+     "Keeps the order number outside chat history, visible every turn."
+    ]
+   }
+  },
+  {
+   "request": "I run a small law office. I want something that reads incoming case PDFs, pulls out hearing dates and drafts a summary for me to approve. Nothing may leave our office network, bar council rules. We have one decent PC with 64GB RAM.",
+   "after": [
+    "ai-agents.documents.private-document-extraction"
+   ],
+   "verdicts": {
+    "ai-agents.documents.private-document-extraction": [
+     "useful",
+     "Local extraction with sources and human approval fits the confidentiality rules."
+    ]
+   }
+  },
+  {
+   "request": "Our lab's analysis is a 6,000 line SPSS syntax file started in 2009 by someone who has since retired. Reviewers now ask for reproducible code. We need to move to something open and prove the numbers still match.",
+   "after": [
+    "data-research.reproducibility.porting-an-analysis",
+    "project.haven",
+    "data-research.reproducibility.reproducible-analysis"
+   ],
+   "verdicts": {
+    "data-research.reproducibility.porting-an-analysis": [
+     "useful",
+     "Stepwise porting with comparisons proves the numbers still match."
+    ],
+    "project.haven": [
+     "useful",
+     "Brings SPSS data and labels into R, an open option."
+    ],
+    "data-research.reproducibility.reproducible-analysis": [
+     "useful",
+     "Delivers the reproducible code reviewers are asking for."
+    ]
+   }
+  },
+  {
+   "request": "I take voice notes while driving and then never listen to them. I'd like them to become tasks with dates in my Todoist by the time I park. iPhone. Don't want another app I have to open.",
+   "after": [
+    "productivity.capture.voice-to-task"
+   ],
+   "verdicts": {
+    "productivity.capture.voice-to-task": [
+     "useful",
+     "Automates exactly this: speech to dated tasks, without manual processing."
+    ]
+   }
+  },
+  {
+   "request": "Five of us write a 200 page technical proposal together every quarter. Word's tracked changes turn into soup by the third day and numbering breaks. Two of the five will never learn anything with code in it. What should we move to?",
+   "after": [
+    "productivity.documents.automatic-numbering",
+    "productivity.documents.co-writing-a-long-document"
+   ],
+   "verdicts": {
+    "productivity.documents.automatic-numbering": [
+     "useful",
+     "Fixes the breaking numbering without requiring any code."
+    ],
+    "productivity.documents.co-writing-a-long-document": [
+     "useful",
+     "Chapter owners and separate rounds reduce the tracked-changes mess."
+    ]
+   }
+  },
+  {
+   "request": "Our month end close takes 11 working days. Three entities, Tally in two, QuickBooks in one, and the consolidation is a spreadsheet only Meera understands. Want it under 5 days without buying an ERP.",
+   "after": [
+    "business.operations.key-person-risk",
+    "business.finance.month-end-close",
+    "business.finance.multi-entity-consolidation"
+   ],
+   "verdicts": {
+    "business.operations.key-person-risk": [
+     "useful",
+     "Only Meera understands the consolidation; documenting and handing over removes that bottleneck."
+    ],
+    "business.finance.month-end-close": [
+     "useful",
+     "Directly targets cutting 11 days to under 5, with no ERP needed."
+    ],
+    "business.finance.multi-entity-consolidation": [
+     "useful",
+     "Three entities across Tally and QuickBooks need one account mapping and eliminations."
+    ]
+   }
+  },
+  {
+   "request": "52 yrs old, was good in maths in school, forgot everything. want to understand how these chat AIs really work inside, slowly, with pen and paper if possible. 30 min a day. not interested in becoming a programmer",
+   "after": [
+    "education.ai-literacy.language-models-by-hand"
+   ],
+   "verdicts": {
+    "education.ai-literacy.language-models-by-hand": [
+     "useful",
+     "Pen-and-paper route to how chat AIs work, using school maths, no programming."
+    ]
+   }
+  },
+  {
+   "request": "want to make a spelling practice thing for my dyslexic son. he gets upset by red crosses and timers. should repeat the words he misses, but not straight away. runs on an old android tablet w/out internet. I can follow a tutorial but that's about it",
+   "after": [
+    "education.learning.spaced-retry",
+    "education.accessibility.dyslexia-friendly-practice",
+    "development.mobile.offline-web-app"
+   ],
+   "verdicts": {
+    "education.learning.spaced-retry": [
+     "useful",
+     "Exactly the requested behaviour: missed words return later, not straight away."
+    ],
+    "education.accessibility.dyslexia-friendly-practice": [
+     "useful",
+     "Calm practice showing correct forms avoids the red crosses that upset him."
+    ],
+    "development.mobile.offline-web-app": [
+     "useful",
+     "Runs offline on an old tablet after one connected visit; tutorial-level build."
+    ]
+   }
+  }
+ ]
+}

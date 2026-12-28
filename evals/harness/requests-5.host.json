@@ -1,0 +1,1324 @@
+{
+ "model": "claude-sonnet-5-6",
+ "meanings": {
+  "our checkout page works fine all day and then around 9pm when orders pile up some customers get charged twice. logs show nothing weird. node + postgres, 2 instances behind a load balancer": {
+   "intent": "fix",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "idempotency key",
+    "race condition",
+    "unique constraint",
+    "retry on timeout",
+    "transaction isolation",
+    "payment webhook deduplication",
+    "connection pool exhaustion"
+   ],
+   "technologies": [
+    "Node.js",
+    "PostgreSQL",
+    "load balancer"
+   ]
+  },
+  "Django admin list page for our 14M row shipments table takes 40 seconds to open. I've already added select_related and indexes on the filter columns. What else can I do without moving off MySQL?": {
+   "intent": "improve",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "COUNT(*) pagination cost",
+    "show_full_result_count",
+    "custom paginator",
+    "EXPLAIN query plan",
+    "covering index",
+    "keyset pagination",
+    "list_filter distinct queries"
+   ],
+   "avoid": [
+    "moving off MySQL",
+    "repeating select_related or filter column indexes"
+   ],
+   "technologies": [
+    "Django",
+    "Django admin",
+    "MySQL"
+   ]
+  },
+  "Inherited a VB6 app that runs the weighbridge at a cement plant. It talks to a serial port and writes to an Access file. Only one old PC can still run it. We can't stop operations for more than a few hours, so I don't want a big bang rewrite. How would you move this to something current, piece by piece?": {
+   "intent": "modernize",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "strangler fig pattern",
+    "legacy modernization",
+    "serial port protocol capture",
+    "Access database migration",
+    "parallel run",
+    "characterization tests",
+    "disk image virtualization"
+   ],
+   "avoid": [
+    "big bang rewrite",
+    "downtime longer than a few hours"
+   ],
+   "technologies": [
+    "VB6",
+    "Microsoft Access",
+    "serial port"
+   ]
+  },
+  "need to sync edits between phones of field workers who lose signal for hours, then two people change the same form. what should i use to keep the data from getting clobbered? flutter app, team of 2, no firebase pls": {
+   "intent": "choose",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "offline-first sync",
+    "conflict resolution",
+    "CRDT",
+    "field-level merge",
+    "optimistic concurrency",
+    "local database replication",
+    "outbox queue"
+   ],
+   "avoid": [
+    "Firebase"
+   ],
+   "technologies": [
+    "Flutter"
+   ]
+  },
+  "I'm about to merge a 3,000 line PR from a contractor that rewrites how our Go service handles retries and timeouts. Tests pass but I have a bad feeling. How should I go through it so I catch the stuff tests won't?": {
+   "intent": "review",
+   "areas": [
+    "development"
+   ],
+   "terms": [
+    "context deadline propagation",
+    "retry storm",
+    "exponential backoff with jitter",
+    "idempotency",
+    "goroutine leak",
+    "retry budget",
+    "fault injection"
+   ],
+   "technologies": [
+    "Go"
+   ]
+  },
+  "my poster looks amazing on my laptop but the print shop sent it back and the bright blue came out like dull purple. they want the file again by tomorrow. made it in canva free": {
+   "intent": "fix",
+   "areas": [
+    "design"
+   ],
+   "terms": [
+    "CMYK gamut",
+    "RGB to CMYK conversion",
+    "out-of-gamut colour",
+    "soft proofing",
+    "print-ready PDF",
+    "bleed and crop marks"
+   ],
+   "technologies": [
+    "Canva Free"
+   ]
+  },
+  "Want to make a set of 40 tiny icons for a hospital wayfinding system, must be readable by elderly patients from 6 metres and still look like one family. I work in Figma. No AI generated icons, the client has forbidden it.": {
+   "intent": "create",
+   "areas": [
+    "design"
+   ],
+   "terms": [
+    "wayfinding pictograms",
+    "legibility distance",
+    "icon keyline grid",
+    "consistent stroke weight",
+    "luminance contrast",
+    "low vision accessibility",
+    "comprehension testing"
+   ],
+   "avoid": [
+    "AI generated icons"
+   ],
+   "technologies": [
+    "Figma"
+   ]
+  },
+  "Our internal claims software looks like it's from 2006: grey boxes, 30 fields per screen, everything in tabs. The users are fast with it and will revolt if we slow them down. How do we bring the interface up to date without killing their keyboard speed or adding loads of white space?": {
+   "intent": "modernize",
+   "areas": [
+    "design",
+    "development"
+   ],
+   "terms": [
+    "information density",
+    "keyboard-first navigation",
+    "expert user workflows",
+    "tab order preservation",
+    "visual hierarchy",
+    "keystroke-level model",
+    "incremental redesign"
+   ],
+   "avoid": [
+    "slowing down expert users",
+    "loads of white space"
+   ]
+  },
+  "i can code but everything i make looks ugly and i cant tell why. friends say 'something is off'. how do i train my eye?? dont want a 6 month course, maybe 20 min a day": {
+   "intent": "learn",
+   "areas": [
+    "design",
+    "education"
+   ],
+   "terms": [
+    "visual hierarchy",
+    "spacing scale",
+    "alignment",
+    "typographic scale",
+    "contrast",
+    "UI copywork",
+    "design critique"
+   ],
+   "avoid": [
+    "6 month course"
+   ]
+  },
+  "Recorded a 50 min interview in a cafe and the coffee machine screams over the best answer. Also my guest's voice sounds like it's inside a bucket. Can't re-record, they've flown home. I have Audacity and zero money": {
+   "intent": "fix",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "noise reduction",
+    "spectral editing",
+    "boxy resonance EQ",
+    "de-reverb",
+    "speech restoration",
+    "noise profile"
+   ],
+   "avoid": [
+    "re-recording",
+    "paid software"
+   ],
+   "technologies": [
+    "Audacity"
+   ]
+  },
+  "Mujhe apni dadi ki kahaniyon pe ek 3 minute ki animated short film banani hai, paper cutout jaisa look. Drawing thodi aati hai, animation bilkul nahi. Laptop me 8gb ram hai aur graphics card nahi hai. Kaise shuru karu?": {
+   "intent": "create",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "cutout animation",
+    "storyboard",
+    "animatic",
+    "2D puppet rigging",
+    "limited animation",
+    "lightweight animation software"
+   ],
+   "avoid": [
+    "GPU-heavy tools"
+   ],
+   "technologies": [
+    "laptop with 8GB RAM, no graphics card"
+   ]
+  },
+  "Second act of my feature script sags. Readers all say they 'put it down around page 55' but nobody can say what's wrong. It's a slow-burn thriller set in a lighthouse with two characters. I don't want beat-sheet formulas, I'd like ways to diagnose and tighten it.": {
+   "intent": "improve",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "midpoint reversal",
+    "escalating stakes",
+    "scene-level value change",
+    "reverse outline",
+    "dramatic tension",
+    "information asymmetry",
+    "two-hander power shifts"
+   ],
+   "avoid": [
+    "beat-sheet formulas"
+   ]
+  },
+  "Trying to get image generation running on my own machine, M2 MacBook Air 16GB. The photos are of clients' unreleased jewellery so nothing can be uploaded anywhere. I need consistent product backgrounds, not fantasy art. Walk me through what to install.": {
+   "intent": "setup",
+   "areas": [
+    "creative",
+    "ai-agents"
+   ],
+   "terms": [
+    "local diffusion inference",
+    "inpainting",
+    "background replacement",
+    "subject masking",
+    "ControlNet",
+    "Apple Silicon MPS",
+    "model quantization",
+    "seed and prompt consistency"
+   ],
+   "avoid": [
+    "cloud uploads",
+    "online services",
+    "fantasy art",
+    "altering the jewellery itself"
+   ],
+   "technologies": [
+    "M2 MacBook Air 16GB",
+    "macOS"
+   ]
+  },
+  "I shoot weddings on two Sony bodies and a drone, and matching the colours between them eats my whole week. Premiere or Resolve or something else? Editing on a 2019 Intel iMac, and I'm not paying another monthly subscription.": {
+   "intent": "choose",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "multi-camera colour matching",
+    "colour management",
+    "log footage transform",
+    "shot matching",
+    "colour chart calibration",
+    "group grading",
+    "proxy workflow"
+   ],
+   "avoid": [
+    "monthly subscriptions"
+   ],
+   "technologies": [
+    "Sony cameras",
+    "drone footage",
+    "2019 Intel iMac"
+   ]
+  },
+  "in my unity game the guy goes through thin walls but only when he's dashing, and only on my friends slower laptop. on mine its ok. pls help im 14": {
+   "intent": "fix",
+   "areas": [
+    "gaming",
+    "development"
+   ],
+   "terms": [
+    "collision tunneling",
+    "continuous collision detection",
+    "fixed timestep",
+    "frame-rate independence",
+    "FixedUpdate",
+    "Rigidbody movement",
+    "raycast sweep"
+   ],
+   "technologies": [
+    "Unity",
+    "C#"
+   ]
+  },
+  "Building a 4 player couch co-op cooking-in-zero-gravity thing in Godot and now everyone's asking to play over the internet. Physics objects everywhere. How do I do the online part so that a player in Brazil and one in Poland both feel ok? Can't afford dedicated servers.": {
+   "intent": "build",
+   "areas": [
+    "gaming",
+    "development"
+   ],
+   "terms": [
+    "host-authoritative netcode",
+    "client-side prediction",
+    "snapshot interpolation",
+    "authority transfer",
+    "physics state synchronization",
+    "relay server",
+    "NAT traversal",
+    "latency compensation"
+   ],
+   "avoid": [
+    "paid dedicated servers"
+   ],
+   "technologies": [
+    "Godot"
+   ]
+  },
+  "Playtesters quit my deckbuilder at the third boss. The win rate there is 22%, but making the boss weaker makes the good players bored. No difficulty menu please, I want something subtler.": {
+   "intent": "improve",
+   "areas": [
+    "gaming",
+    "design"
+   ],
+   "terms": [
+    "dynamic difficulty adjustment",
+    "difficulty curve",
+    "game balancing",
+    "player segmentation",
+    "risk-reward choices",
+    "enemy intent telegraphing",
+    "playtest telemetry"
+   ],
+   "avoid": [
+    "difficulty menu",
+    "flat boss nerf",
+    "boring skilled players"
+   ]
+  },
+  "How do people make those worlds in games where every cave is different but it always makes sense and you never get stuck? I know some Python and want to understand the ideas behind it, not just download a plugin": {
+   "intent": "learn",
+   "areas": [
+    "gaming",
+    "development",
+    "education"
+   ],
+   "terms": [
+    "procedural content generation",
+    "cellular automata",
+    "noise functions",
+    "connectivity guarantee",
+    "flood fill",
+    "graph grammars",
+    "seeded randomness"
+   ],
+   "avoid": [
+    "just downloading a plugin"
+   ],
+   "technologies": [
+    "Python"
+   ]
+  },
+  "I run a tabletop campaign set in 1920s Calcutta and need a mystery for 5 players that doesn't fall apart if they miss a clue or accuse the wrong person in the first hour. Three sessions max.": {
+   "intent": "create",
+   "areas": [
+    "gaming",
+    "creative"
+   ],
+   "terms": [
+    "three clue rule",
+    "node-based scenario design",
+    "fail forward",
+    "non-linear mystery structure",
+    "NPC motivations",
+    "event timeline clocks",
+    "historical setting research"
+   ],
+   "avoid": [
+    "single-point clue failure",
+    "early wrong accusation ending the game",
+    "more than three sessions"
+   ]
+  },
+  "Our support bot is great for the first 10 or so messages, then it forgets the customer already gave their order number and starts asking again. Sometimes it calls the refund lookup five times in a row. LangGraph, about 2k chats a day.": {
+   "intent": "fix",
+   "areas": [
+    "ai-agents",
+    "development"
+   ],
+   "terms": [
+    "context window management",
+    "conversation state persistence",
+    "checkpointer",
+    "message trimming and summarization",
+    "slot memory",
+    "tool call loop guard",
+    "idempotency",
+    "agent tracing"
+   ],
+   "technologies": [
+    "LangGraph"
+   ]
+  },
+  "want something that reads tender notices from 30 govt websites every morning, decides which ones suit our small electrical contracting firm, and drafts a summary on whatsapp. should ask me before it submits or sends anything outside. i know basic python": {
+   "intent": "build",
+   "areas": [
+    "ai-agents",
+    "business",
+    "productivity"
+   ],
+   "terms": [
+    "web scraping",
+    "scheduled pipeline",
+    "eligibility filtering",
+    "PDF extraction",
+    "human-in-the-loop approval",
+    "deduplication",
+    "WhatsApp Business API",
+    "scraper failure monitoring"
+   ],
+   "avoid": [
+    "submitting or sending externally without approval"
+   ],
+   "technologies": [
+    "Python",
+    "WhatsApp"
+   ]
+  },
+  "Law office, 6 people. We'd like to ask questions of our own case files (approx 90k PDFs, many scanned crooked) and get answers that show the page they came from. Nothing may leave the building. We have one server with an RTX 4090. What's the setup?": {
+   "intent": "setup",
+   "areas": [
+    "ai-agents",
+    "data-research"
+   ],
+   "terms": [
+    "on-premises RAG",
+    "OCR with deskewing",
+    "page-level citations",
+    "hybrid search",
+    "reranking",
+    "local LLM serving",
+    "document access control",
+    "retrieval evaluation"
+   ],
+   "avoid": [
+    "cloud services",
+    "data leaving the building",
+    "answers without page sources"
+   ],
+   "technologies": [
+    "RTX 4090",
+    "PDF"
+   ]
+  },
+  "Which model for pulling line items out of handwritten Hindi and Marathi kirana bills? Around 5000 a day, budget is about ₹10k per month, and wrong amounts are far worse than missing ones": {
+   "intent": "choose",
+   "areas": [
+    "ai-agents",
+    "data-research"
+   ],
+   "terms": [
+    "handwritten text recognition",
+    "vision-language model",
+    "Devanagari OCR",
+    "structured data extraction",
+    "confidence-based abstention",
+    "arithmetic total validation",
+    "human review queue",
+    "cost per document"
+   ],
+   "avoid": [
+    "wrong amounts",
+    "exceeding ₹10k per month"
+   ]
+  },
+  "We changed the prompt on our insurance triage assistant and the team 'feels' it's better. I have to sign off on it Friday. How do I check that properly when there's no single right answer and I've got 200 old transcripts and two nurses who can spare an hour each?": {
+   "intent": "review",
+   "areas": [
+    "ai-agents",
+    "data-research"
+   ],
+   "terms": [
+    "LLM evaluation",
+    "blind pairwise comparison",
+    "grading rubric",
+    "regression testing",
+    "stratified sampling",
+    "inter-rater agreement",
+    "under-triage safety errors",
+    "LLM-as-judge calibration"
+   ],
+   "avoid": [
+    "sign-off based on gut feel"
+   ]
+  },
+  "I have 11 years of handwritten rainfall notebooks from my village plus the district's official numbers, and they disagree a lot. I'd like to make one trustworthy series out of the two and show where the gaps are. Comfortable in R.": {
+   "intent": "build",
+   "areas": [
+    "data-research"
+   ],
+   "terms": [
+    "data rescue and transcription",
+    "climate data homogenization",
+    "quality control of rain gauge records",
+    "observation day misalignment",
+    "missing data gap analysis",
+    "double-mass curve",
+    "data provenance flags"
+   ],
+   "technologies": [
+    "R"
+   ]
+  },
+  "Monthly report = 17 Excel files linked to each other, one macro written by a guy who left in 2015, and if anyone renames a sheet everything goes #REF. Finance refuses to leave Excel as the final output. How do I replace the guts of this?": {
+   "intent": "modernize",
+   "areas": [
+    "development",
+    "data-research",
+    "business"
+   ],
+   "terms": [
+    "ETL pipeline",
+    "Power Query",
+    "separation of data, logic and presentation",
+    "VBA macro reverse engineering",
+    "parallel run reconciliation",
+    "external link dependency mapping",
+    "templated Excel report generation"
+   ],
+   "avoid": [
+    "moving away from Excel as the final output"
+   ],
+   "technologies": [
+    "Excel",
+    "VBA"
+   ]
+  },
+  "Shops that got our new fridge sold more, but we gave the fridges to the shops that were already doing well. My boss wants to know if the fridge worked. We can't run an experiment now. What do I need to study to answer this honestly? My stats stopped at regression.": {
+   "intent": "learn",
+   "areas": [
+    "data-research",
+    "business",
+    "education"
+   ],
+   "terms": [
+    "causal inference",
+    "selection bias",
+    "difference-in-differences",
+    "parallel trends",
+    "propensity score matching",
+    "regression to the mean",
+    "synthetic control"
+   ],
+   "avoid": [
+    "running a new experiment"
+   ]
+  },
+  "Reviewer 2 says our survey analysis is 'underpowered and suffers from flexible choices'. n=143, 12 outcomes, mixed models in lme4. Before I answer, I want someone to go over the analysis plan and tell me what's actually defensible.": {
+   "intent": "review",
+   "areas": [
+    "data-research"
+   ],
+   "terms": [
+    "multiple comparisons correction",
+    "sensitivity power analysis",
+    "researcher degrees of freedom",
+    "multiverse analysis",
+    "confirmatory versus exploratory",
+    "random effects structure",
+    "partial pooling"
+   ],
+   "technologies": [
+    "R",
+    "lme4"
+   ]
+  },
+  "small dental clinic, 9 computers, everybody uses the same password and its on a sticky note. the insurance company now says we need to 'do something'. no IT person. what do i put in place first and in what order": {
+   "intent": "setup",
+   "areas": [
+    "security",
+    "business"
+   ],
+   "terms": [
+    "individual user accounts",
+    "password manager",
+    "multi-factor authentication",
+    "offline backups",
+    "patch management",
+    "cyber insurance baseline controls",
+    "patient data protection"
+   ]
+  },
+  "I'm a backend dev who keeps getting stuck on the easy-medium boxes in CTFs. I find the open ports and then stare at the screen. How do I get better at the bit after that? Free resources only, and I don't want to just read writeups.": {
+   "intent": "learn",
+   "areas": [
+    "security",
+    "education"
+   ],
+   "terms": [
+    "service enumeration",
+    "web content discovery",
+    "penetration testing methodology",
+    "initial foothold",
+    "privilege escalation",
+    "deliberate practice labs"
+   ],
+   "avoid": [
+    "paid resources",
+    "just reading writeups"
+   ]
+  },
+  "Can you help me go through our own Terraform before the auditors do? About 300 files, AWS, four accounts. I'm mostly worried about who can become whom, and storage nobody remembers. The code can't be sent to a SaaS scanner.": {
+   "intent": "review",
+   "areas": [
+    "security",
+    "development"
+   ],
+   "terms": [
+    "IAM privilege escalation paths",
+    "cross-account role trust policy",
+    "iam:PassRole",
+    "orphaned S3 buckets",
+    "local static analysis of IaC",
+    "least privilege",
+    "state drift"
+   ],
+   "avoid": [
+    "sending code to a SaaS scanner"
+   ],
+   "technologies": [
+    "Terraform",
+    "AWS"
+   ]
+  },
+  "We still ship long-lived API keys to 400 customer devices in the field, baked into the firmware. If one leaks we'd have to rotate all of them. The devices have 256KB of RAM and connect maybe once a day. What does a sane current approach look like, and how do we migrate without bricking anything?": {
+   "intent": "modernize",
+   "areas": [
+    "security",
+    "development"
+   ],
+   "terms": [
+    "per-device identity",
+    "mutual TLS client certificates",
+    "short-lived tokens",
+    "secure provisioning",
+    "signed OTA updates with A/B rollback",
+    "credential rotation and revocation",
+    "staged rollout"
+   ],
+   "avoid": [
+    "bricking devices"
+   ],
+   "technologies": [
+    "embedded firmware"
+   ]
+  },
+  "every week i copy the same numbers from supplier emails into a google sheet, then make a doc, then email 8 ppl. takes me all of monday morning. i cant code. can this just happen by itself?": {
+   "intent": "build",
+   "areas": [
+    "productivity",
+    "business"
+   ],
+   "terms": [
+    "no-code workflow automation",
+    "email data extraction",
+    "scheduled report distribution",
+    "document template merge",
+    "human review step"
+   ],
+   "avoid": [
+    "writing code"
+   ],
+   "technologies": [
+    "Google Sheets",
+    "Google Docs",
+    "email"
+   ]
+  },
+  "Set me up with a way to keep notes from about 600 papers and link ideas between them. Plain files on my own disk, has to work on a ship with no internet for 3 months, Linux. I tried Notion and hated it.": {
+   "intent": "setup",
+   "areas": [
+    "productivity",
+    "data-research"
+   ],
+   "terms": [
+    "plain-text Markdown notes",
+    "Zettelkasten",
+    "bidirectional linking",
+    "reference manager with BibTeX",
+    "offline-first",
+    "local full-text search"
+   ],
+   "avoid": [
+    "Notion",
+    "cloud or internet dependence",
+    "proprietary formats"
+   ],
+   "technologies": [
+    "Linux"
+   ]
+  },
+  "Our charity still tracks volunteers with a paper diary, a whiteboard and one lady named Joan who remembers everything. Joan retires in April. 70 volunteers, half don't have smartphones. We've got no money for software.": {
+   "intent": "improve",
+   "areas": [
+    "productivity",
+    "business"
+   ],
+   "terms": [
+    "knowledge transfer",
+    "tacit knowledge capture",
+    "volunteer rota management",
+    "single source of truth",
+    "SMS and phone communication",
+    "key person dependency",
+    "data protection"
+   ],
+   "avoid": [
+    "paid software",
+    "relying on smartphones"
+   ]
+  },
+  "I have ADHD and 4 kinds of todo apps, all abandoned after 2 weeks. The tasks aren't the problem, it's that I never look at the list again. How can I make what I already have in Apple Reminders actually stick? Not another app please.": {
+   "intent": "improve",
+   "areas": [
+    "productivity"
+   ],
+   "terms": [
+    "external cues",
+    "implementation intentions",
+    "habit stacking",
+    "location-based reminders",
+    "home screen widgets",
+    "review routine",
+    "notification fatigue"
+   ],
+   "avoid": [
+    "another app"
+   ],
+   "technologies": [
+    "Apple Reminders"
+   ]
+  },
+  "bhai meri tiffin service hai, 85 customers, sab WhatsApp pe order karte hai aur mahine ke end me hisaab gadbad ho jata hai. Koi simple system banana hai jisme pata chale kisne kitne din khaya aur kitna baki hai. Customers koi app download nahi karenge": {
+   "intent": "build",
+   "areas": [
+    "business",
+    "productivity",
+    "development"
+   ],
+   "terms": [
+    "subscription meal attendance tracking",
+    "customer ledger",
+    "accounts receivable",
+    "monthly billing reconciliation",
+    "WhatsApp order logging",
+    "payment reminders"
+   ],
+   "avoid": [
+    "customers having to download an app",
+    "complex system"
+   ],
+   "technologies": [
+    "WhatsApp"
+   ]
+  },
+  "How should I price a bookkeeping service for restaurants? Hourly punishes me for being fast, flat fee got me burned by one client with 3 locations. I'm a one-person shop and hate haggling.": {
+   "intent": "choose",
+   "areas": [
+    "business"
+   ],
+   "terms": [
+    "value-based pricing",
+    "tiered packages",
+    "per-location pricing",
+    "scope definition",
+    "scope creep",
+    "productized service"
+   ],
+   "avoid": [
+    "hourly billing",
+    "haggling",
+    "one flat fee regardless of client size"
+   ]
+  },
+  "Please poke holes in my plan: buy a second-hand ice cream van, £18k, seaside town, break even in the second summer. I've got a spreadsheet, but I made up the number of cones per day. I'd rather hear it's bad now than in August.": {
+   "intent": "review",
+   "areas": [
+    "business"
+   ],
+   "terms": [
+    "break-even analysis",
+    "demand validation",
+    "sensitivity analysis",
+    "seasonality",
+    "street trading licence",
+    "unit economics",
+    "pre-mortem"
+   ],
+   "avoid": [
+    "sugar-coated feedback"
+   ]
+  },
+  "I need to present to our board why we should shut down a product that makes money. Ten minutes, hostile room, two of them founded it. I don't want 40 slides with bullets. What's the best way to put this together?": {
+   "intent": "create",
+   "areas": [
+    "business",
+    "productivity"
+   ],
+   "terms": [
+    "product sunsetting",
+    "opportunity cost",
+    "executive narrative",
+    "stakeholder management",
+    "objection handling",
+    "decision memo"
+   ],
+   "avoid": [
+    "40 slides",
+    "bullet-point slides"
+   ]
+  },
+  "launching a hot sauce made by my mum, no budget, i dont want to show my face or do dances. need like a months worth of posts that dont look like every other sauce brand. only have a cracked iphone 11": {
+   "intent": "create",
+   "areas": [
+    "marketing",
+    "creative"
+   ],
+   "terms": [
+    "content calendar",
+    "brand differentiation",
+    "faceless content",
+    "founder story",
+    "smartphone product photography",
+    "organic social launch"
+   ],
+   "avoid": [
+    "showing face",
+    "dances",
+    "paid spend",
+    "generic sauce brand look"
+   ],
+   "technologies": [
+    "iPhone 11"
+   ]
+  },
+  "People open our newsletter (48%) but almost nobody clicks, and the few who do never buy. 6,200 subscribers, handmade furniture, average order €900. I don't want to run discounts.": {
+   "intent": "improve",
+   "areas": [
+    "marketing",
+    "business"
+   ],
+   "terms": [
+    "click-through rate",
+    "call to action",
+    "considered purchase nurture",
+    "list segmentation",
+    "landing page conversion",
+    "open rate inflation from Mail Privacy Protection"
+   ],
+   "avoid": [
+    "discounts"
+   ]
+  },
+  "Half our leads say they 'heard about us from a friend' while Google claims credit for everything. We spend $60k a month across podcasts, search and events. With no cookies and only 3 years of weekly numbers, what approach should we pick to decide where the money goes?": {
+   "intent": "choose",
+   "areas": [
+    "marketing",
+    "data-research"
+   ],
+   "terms": [
+    "marketing mix modeling",
+    "incrementality testing",
+    "geo holdout experiment",
+    "self-reported attribution",
+    "brand search cannibalization",
+    "budget allocation"
+   ],
+   "avoid": [
+    "cookie-based tracking"
+   ]
+  },
+  "Can you look at the front page of my physio clinic's website the way a stranger in pain would? 900 visits a month, 4 bookings. An agency wants £5k for a redesign and I suspect the words are the problem, not the looks": {
+   "intent": "review",
+   "areas": [
+    "marketing",
+    "design"
+   ],
+   "terms": [
+    "conversion copywriting",
+    "value proposition clarity",
+    "call to action",
+    "heuristic evaluation",
+    "trust signals",
+    "booking friction"
+   ],
+   "avoid": [
+    "expensive visual redesign"
+   ]
+  },
+  "Class 8 students, 52 in one room. They can do fractions in the worksheet, but ask 'which is bigger, 3/7 or 4/9' and it's a blank. I've explained it three times the same way. What do I change?": {
+   "intent": "fix",
+   "areas": [
+    "education"
+   ],
+   "terms": [
+    "conceptual understanding",
+    "procedural fluency",
+    "fraction magnitude",
+    "number line representation",
+    "benchmark fractions",
+    "formative assessment",
+    "peer instruction"
+   ],
+   "avoid": [
+    "repeating the same explanation"
+   ]
+  },
+  "Have to turn a 90-page forklift safety manual into training for warehouse staff who speak Polish, Tigrinya and English. Some read poorly in any language. 15 minute chunks, on a shared tablet, and I need proof that they understood, not just that they clicked next.": {
+   "intent": "create",
+   "areas": [
+    "education",
+    "design"
+   ],
+   "terms": [
+    "microlearning",
+    "low-literacy instructional design",
+    "competency-based assessment",
+    "scenario-based questions",
+    "multilingual localization",
+    "practical observation checklist"
+   ],
+   "avoid": [
+    "click-through completion as proof",
+    "text-heavy material"
+   ],
+   "technologies": [
+    "shared tablet"
+   ]
+  },
+  "I'm 58, passed B1 German years ago, and now I understand the news but freeze the moment someone speaks to me. How do I practise the speaking part alone at home? No streak or cartoon owl apps.": {
+   "intent": "learn",
+   "areas": [
+    "education"
+   ],
+   "terms": [
+    "oral fluency practice",
+    "shadowing",
+    "self-talk",
+    "speaking anxiety",
+    "formulaic chunks",
+    "active recall production"
+   ],
+   "avoid": [
+    "streak apps",
+    "cartoon owl apps"
+   ]
+  },
+  "gaon ke school me 12 purane laptop mile hai (4GB RAM, windows 7), internet nahi hai. bachho ke liye padhai ka content aur quiz chalana hai, teacher ko bhi zyada computer nahi aata. sab free hona chahiye. kaise setup kare": {
+   "intent": "setup",
+   "areas": [
+    "education",
+    "development"
+   ],
+   "terms": [
+    "offline learning server",
+    "Kolibri",
+    "local area network",
+    "lightweight Linux",
+    "end-of-life operating system",
+    "offline quiz platform"
+   ],
+   "avoid": [
+    "paid software",
+    "internet dependency",
+    "complicated administration"
+   ],
+   "technologies": [
+    "Windows 7",
+    "4GB RAM laptops"
+   ]
+  },
+  "my rice always comes out sticky at the bottom and hard on top, using a steel pot on an induction hob. what am i doing wrong": {
+   "intent": "fix",
+   "areas": [],
+   "terms": [
+    "absorption method",
+    "water-to-rice ratio",
+    "heat distribution",
+    "steam retention",
+    "induction hot spots"
+   ],
+   "technologies": [
+    "steel pot",
+    "induction hob"
+   ]
+  },
+  "Going to Lisbon with my dad who uses a walking stick. Is Alfama a bad idea, or is there a flatter neighbourhood to stay in? 4 nights in March, nothing fancy.": {
+   "intent": "choose",
+   "areas": [],
+   "terms": [
+    "accessible travel",
+    "step-free access",
+    "terrain gradient",
+    "neighbourhood selection",
+    "public transport accessibility"
+   ],
+   "avoid": [
+    "anything fancy"
+   ]
+  },
+  "neighbours dog barks from 5am every day. we've always been friendly and i dont want to make it a big fight. how do i bring it up": {
+   "intent": "fix",
+   "areas": [],
+   "terms": [
+    "non-confrontational communication",
+    "conflict de-escalation",
+    "neighbour noise complaint",
+    "collaborative problem solving"
+   ],
+   "avoid": [
+    "a big fight",
+    "damaging the friendly relationship"
+   ]
+  },
+  "Leaves on my lemon tree are going yellow but the veins stay green. It's in a pot on a north-facing balcony and I water it every other day": {
+   "intent": "fix",
+   "areas": [],
+   "terms": [
+    "interveinal chlorosis",
+    "iron deficiency",
+    "overwatering",
+    "soil pH",
+    "container drainage",
+    "light deficiency"
+   ]
+  },
+  "meri behen ki shaadi me mujhe 2 minute bolna hai, sabke saamne. thoda funny, thoda emotional, par ex-boyfriend wali baat nahi aani chahiye lol. likh do": {
+   "intent": "create",
+   "areas": [
+    "creative"
+   ],
+   "terms": [
+    "wedding toast",
+    "speechwriting",
+    "comedic timing",
+    "emotional storytelling",
+    "Hinglish"
+   ],
+   "avoid": [
+    "mentioning the ex-boyfriend"
+   ]
+  },
+  "Is it normal for a 4 month old to suddenly wake up every hour after weeks of sleeping well? We're exhausted. Don't want to do cry it out.": {
+   "intent": "learn",
+   "areas": [],
+   "terms": [
+    "four-month sleep regression",
+    "infant sleep cycles",
+    "sleep associations",
+    "responsive settling",
+    "safe sleep"
+   ],
+   "avoid": [
+    "cry it out"
+   ]
+  },
+  "Want to put up a raised bed for vegetables along a fence, 3m x 1m, on top of old paving slabs. How deep should it be and do I need to line it? No treated wood.": {
+   "intent": "build",
+   "areas": [],
+   "terms": [
+    "raised bed depth",
+    "drainage on hard standing",
+    "bed liner",
+    "untreated timber",
+    "root depth",
+    "soil volume"
+   ],
+   "avoid": [
+    "treated wood"
+   ]
+  },
+  "how do i learn to float on my back, im 34 and panic when water gets in my ears": {
+   "intent": "learn",
+   "areas": [
+    "education"
+   ],
+   "terms": [
+    "back float",
+    "water acclimatisation",
+    "aquaphobia",
+    "buoyancy and body position",
+    "progressive exposure"
+   ]
+  },
+  "Here's what I eat in a normal day: toast and tea, a samosa around 11, rice and dal, biscuits, then roti sabzi at 10pm. I'm vegetarian and always tired by 4. Anything obviously off?": {
+   "intent": "review",
+   "areas": [],
+   "terms": [
+    "protein intake",
+    "iron deficiency",
+    "vitamin B12",
+    "glycaemic load",
+    "meal timing",
+    "vegetarian nutrition"
+   ]
+  },
+  "Inherited my grandmother's dark brown 1970s sideboard. I'd love it to suit a light flat but I can't bring myself to paint it. Any ideas for freshening it up?": {
+   "intent": "improve",
+   "areas": [
+    "design"
+   ],
+   "terms": [
+    "mid-century furniture styling",
+    "wood refinishing",
+    "hardware replacement",
+    "colour contrast",
+    "interior styling"
+   ],
+   "avoid": [
+    "painting the sideboard"
+   ]
+  },
+  "first time having 8 people over for dinner, tiny kitchen, two burners and no oven. one guest is coeliac. how do i organise the day so im not cooking while they sit there": {
+   "intent": "create",
+   "areas": [
+    "productivity"
+   ],
+   "terms": [
+    "make-ahead menu",
+    "mise en place",
+    "prep timeline",
+    "gluten cross-contamination",
+    "stovetop batch cooking"
+   ],
+   "avoid": [
+    "cooking while guests wait"
+   ]
+  },
+  "My best friend and I haven't really talked since I forgot her birthday in June. I've written a message to her, can you tell me if it sounds like I'm making excuses? 'Hey, I know I messed up, work was mad and I just lost track, I miss you'": {
+   "intent": "review",
+   "areas": [],
+   "terms": [
+    "sincere apology",
+    "accountability",
+    "relationship repair",
+    "tone review"
+   ],
+   "avoid": [
+    "sounding like excuses"
+   ]
+  }
+ },
+ "helpers": {
+  "our checkout page works fine all day and then around 9pm when orders pile up some customers get charged twice. logs show nothing weird. node + postgres, 2 instances behind a load balancer": [
+   "development.reliability.idempotency",
+   "development.debugging.race-condition"
+  ],
+  "Django admin list page for our 14M row shipments table takes 40 seconds to open. I've already added select_related and indexes on the filter columns. What else can I do without moving off MySQL?": [
+   "development.data.query-plan-review"
+  ],
+  "Inherited a VB6 app that runs the weighbridge at a cement plant. It talks to a serial port and writes to an Access file. Only one old PC can still run it. We can't stop operations for more than a few hours, so I don't want a big bang rewrite. How would you move this to something current, piece by piece?": [
+   "development.reliability.safe-database-change"
+  ],
+  "need to sync edits between phones of field workers who lose signal for hours, then two people change the same form. what should i use to keep the data from getting clobbered? flutter app, team of 2, no firebase pls": [
+   "workflow.offline-app"
+  ],
+  "I'm about to merge a 3,000 line PR from a contractor that rewrites how our Go service handles retries and timeouts. Tests pass but I have a bad feeling. How should I go through it so I catch the stuff tests won't?": [
+   "development.reliability.retry-with-backoff",
+   "development.reliability.idempotency"
+  ],
+  "my poster looks amazing on my laptop but the print shop sent it back and the bright blue came out like dull purple. they want the file again by tomorrow. made it in canva free": [],
+  "Want to make a set of 40 tiny icons for a hospital wayfinding system, must be readable by elderly patients from 6 metres and still look like one family. I work in Figma. No AI generated icons, the client has forbidden it.": [
+   "design.graphic.icon-family",
+   "design.graphic.symbol-comprehension-test"
+  ],
+  "Our internal claims software looks like it's from 2006: grey boxes, 30 fields per screen, everything in tabs. The users are fast with it and will revolt if we slow them down. How do we bring the interface up to date without killing their keyboard speed or adding loads of white space?": [
+   "design.accessibility.keyboard-and-focus"
+  ],
+  "i can code but everything i make looks ugly and i cant tell why. friends say 'something is off'. how do i train my eye?? dont want a 6 month course, maybe 20 min a day": [
+   "design.systems.spacing-scale",
+   "design.systems.type-scale",
+   "prompt.design.screen-critique"
+  ],
+  "Recorded a 50 min interview in a cafe and the coffee machine screams over the best answer. Also my guest's voice sounds like it's inside a bucket. Can't re-record, they've flown home. I have Audacity and zero money": [
+   "creative.audio.recording-cleanup",
+   "project.deepfilternet"
+  ],
+  "Mujhe apni dadi ki kahaniyon pe ek 3 minute ki animated short film banani hai, paper cutout jaisa look. Drawing thodi aati hai, animation bilkul nahi. Laptop me 8gb ram hai aur graphics card nahi hai. Kaise shuru karu?": [
+   "creative.animation.limited-animation",
+   "creative.cinematography.storyboarding",
+   "project.opentoonz"
+  ],
+  "Second act of my feature script sags. Readers all say they 'put it down around page 55' but nobody can say what's wrong. It's a slow-burn thriller set in a lighthouse with two characters. I don't want beat-sheet formulas, I'd like ways to diagnose and tighten it.": [
+   "creative.writing.scene-goal-and-conflict"
+  ],
+  "Trying to get image generation running on my own machine, M2 MacBook Air 16GB. The photos are of clients' unreleased jewellery so nothing can be uploaded anywhere. I need consistent product backgrounds, not fantasy art. Walk me through what to install.": [
+   "setup.local-image-studio"
+  ],
+  "I shoot weddings on two Sony bodies and a drone, and matching the colours between them eats my whole week. Premiere or Resolve or something else? Editing on a 2019 Intel iMac, and I'm not paying another monthly subscription.": [
+   "creative.cinematography.color-grading"
+  ],
+  "in my unity game the guy goes through thin walls but only when he's dashing, and only on my friends slower laptop. on mine its ok. pls help im 14": [
+   "gaming.physics.fast-object-collision",
+   "gaming.physics.fixed-timestep"
+  ],
+  "Building a 4 player couch co-op cooking-in-zero-gravity thing in Godot and now everyone's asking to play over the internet. Physics objects everywhere. How do I do the online part so that a player in Brazil and one in Poland both feel ok? Can't afford dedicated servers.": [
+   "gaming.multiplayer.client-side-prediction",
+   "prompt.gaming.netcode-plan"
+  ],
+  "Playtesters quit my deckbuilder at the third boss. The win rate there is 22%, but making the boss weaker makes the good players bored. No difficulty menu please, I want something subtler.": [
+   "gaming.balance.telemetry-questions"
+  ],
+  "How do people make those worlds in games where every cave is different but it always makes sense and you never get stuck? I know some Python and want to understand the ideas behind it, not just download a plugin": [
+   "gaming.world.seeded-generation"
+  ],
+  "I run a tabletop campaign set in 1920s Calcutta and need a mystery for 5 players that doesn't fall apart if they miss a clue or accuse the wrong person in the first hour. Three sessions max.": [],
+  "Our support bot is great for the first 10 or so messages, then it forgets the customer already gave their order number and starts asking again. Sometimes it calls the refund lookup five times in a row. LangGraph, about 2k chats a day.": [
+   "ai-agents.memory.structured-conversation-state",
+   "project.langfuse"
+  ],
+  "want something that reads tender notices from 30 govt websites every morning, decides which ones suit our small electrical contracting firm, and drafts a summary on whatsapp. should ask me before it submits or sends anything outside. i know basic python": [
+   "ai-agents.agents.human-approval-gate",
+   "data-research.extraction.permitted-web-extraction"
+  ],
+  "Law office, 6 people. We'd like to ask questions of our own case files (approx 90k PDFs, many scanned crooked) and get answers that show the page they came from. Nothing may leave the building. We have one server with an RTX 4090. What's the setup?": [
+   "ai-agents.retrieval.retrieval-augmented-generation",
+   "project.tesseract",
+   "project.vllm"
+  ],
+  "Which model for pulling line items out of handwritten Hindi and Marathi kirana bills? Around 5000 a day, budget is about ₹10k per month, and wrong amounts are far worse than missing ones": [],
+  "We changed the prompt on our insurance triage assistant and the team 'feels' it's better. I have to sign off on it Friday. How do I check that properly when there's no single right answer and I've got 200 old transcripts and two nurses who can spare an hour each?": [
+   "education.assessment.clear-rubric",
+   "project.promptfoo"
+  ],
+  "I have 11 years of handwritten rainfall notebooks from my village plus the district's official numbers, and they disagree a lot. I'd like to make one trustworthy series out of the two and show where the gaps are. Comfortable in R.": [],
+  "Monthly report = 17 Excel files linked to each other, one macro written by a guy who left in 2015, and if anyone renames a sheet everything goes #REF. Finance refuses to leave Excel as the final output. How do I replace the guts of this?": [
+   "project.xlsxwriter"
+  ],
+  "Shops that got our new fridge sold more, but we gave the fridges to the shops that were already doing well. My boss wants to know if the fridge worked. We can't run an experiment now. What do I need to study to answer this honestly? My stats stopped at regression.": [
+   "data-research.causality.difference-in-differences"
+  ],
+  "Reviewer 2 says our survey analysis is 'underpowered and suffers from flexible choices'. n=143, 12 outcomes, mixed models in lme4. Before I answer, I want someone to go over the analysis plan and tell me what's actually defensible.": [],
+  "small dental clinic, 9 computers, everybody uses the same password and its on a sticky note. the insurance company now says we need to 'do something'. no IT person. what do i put in place first and in what order": [
+   "project.bitwarden",
+   "security.practice.backup-and-restore"
+  ],
+  "I'm a backend dev who keeps getting stuck on the easy-medium boxes in CTFs. I find the open ports and then stare at the screen. How do I get better at the bit after that? Free resources only, and I don't want to just read writeups.": [
+   "project.wstg"
+  ],
+  "Can you help me go through our own Terraform before the auditors do? About 300 files, AWS, four accounts. I'm mostly worried about who can become whom, and storage nobody remembers. The code can't be sent to a SaaS scanner.": [
+   "security.practice.least-privilege"
+  ],
+  "We still ship long-lived API keys to 400 customer devices in the field, baked into the firmware. If one leaks we'd have to rotate all of them. The devices have 256KB of RAM and connect maybe once a day. What does a sane current approach look like, and how do we migrate without bricking anything?": [],
+  "every week i copy the same numbers from supplier emails into a google sheet, then make a doc, then email 8 ppl. takes me all of monday morning. i cant code. can this just happen by itself?": [
+   "project.activepieces",
+   "productivity.automation.automation-worth-it"
+  ],
+  "Set me up with a way to keep notes from about 600 papers and link ideas between them. Plain files on my own disk, has to work on a ship with no internet for 3 months, Linux. I tried Notion and hated it.": [
+   "project.zotero"
+  ],
+  "Our charity still tracks volunteers with a paper diary, a whiteboard and one lady named Joan who remembers everything. Joan retires in April. 70 volunteers, half don't have smartphones. We've got no money for software.": [
+   "business.operations.key-person-risk"
+  ],
+  "I have ADHD and 4 kinds of todo apps, all abandoned after 2 weeks. The tasks aren't the problem, it's that I never look at the list again. How can I make what I already have in Apple Reminders actually stick? Not another app please.": [
+   "productivity.planning.forgiving-task-system"
+  ],
+  "bhai meri tiffin service hai, 85 customers, sab WhatsApp pe order karte hai aur mahine ke end me hisaab gadbad ho jata hai. Koi simple system banana hai jisme pata chale kisne kitne din khaya aur kitna baki hai. Customers koi app download nahi karenge": [
+   "business.operations.simple-customer-ledger"
+  ],
+  "How should I price a bookkeeping service for restaurants? Hourly punishes me for being fast, flat fee got me burned by one client with 3 locations. I'm a one-person shop and hate haggling.": [],
+  "Please poke holes in my plan: buy a second-hand ice cream van, £18k, seaside town, break even in the second summer. I've got a spreadsheet, but I made up the number of cones per day. I'd rather hear it's bad now than in August.": [
+   "business.finance.break-even"
+  ],
+  "I need to present to our board why we should shut down a product that makes money. Ten minutes, hostile room, two of them founded it. I don't want 40 slides with bullets. What's the best way to put this together?": [],
+  "launching a hot sauce made by my mum, no budget, i dont want to show my face or do dances. need like a months worth of posts that dont look like every other sauce brand. only have a cracked iphone 11": [
+   "marketing.content.content-pillars",
+   "creative.photography.phone-photo-series",
+   "creative.product.food-photography"
+  ],
+  "People open our newsletter (48%) but almost nobody clicks, and the few who do never buy. 6,200 subscribers, handmade furniture, average order €900. I don't want to run discounts.": [
+   "marketing.email.clicks-in-a-newsletter"
+  ],
+  "Half our leads say they 'heard about us from a friend' while Google claims credit for everything. We spend $60k a month across podcasts, search and events. With no cookies and only 3 years of weekly numbers, what approach should we pick to decide where the money goes?": [
+   "project.meridian",
+   "marketing.analytics.ad-incrementality"
+  ],
+  "Class 8 students, 52 in one room. They can do fractions in the worksheet, but ask 'which is bigger, 3/7 or 4/9' and it's a blank. I've explained it three times the same way. What do I change?": [
+   "education.planning.hands-on-before-symbols"
+  ],
+  "Have to turn a 90-page forklift safety manual into training for warehouse staff who speak Polish, Tigrinya and English. Some read poorly in any language. 15 minute chunks, on a shared tablet, and I need proof that they understood, not just that they clicked next.": [
+   "education.teaching.misconception-check"
+  ],
+  "I'm 58, passed B1 German years ago, and now I understand the news but freeze the moment someone speaks to me. How do I practise the speaking part alone at home? No streak or cartoon owl apps.": [
+   "education.learning.retrieval-practice"
+  ],
+  "gaon ke school me 12 purane laptop mile hai (4GB RAM, windows 7), internet nahi hai. bachho ke liye padhai ka content aur quiz chalana hai, teacher ko bhi zyada computer nahi aata. sab free hona chahiye. kaise setup kare": [
+   "project.kolibri",
+   "education.tools.offline-learning-server"
+  ],
+  "meri behen ki shaadi me mujhe 2 minute bolna hai, sabke saamne. thoda funny, thoda emotional, par ex-boyfriend wali baat nahi aani chahiye lol. likh do": [],
+  "Inherited my grandmother's dark brown 1970s sideboard. I'd love it to suit a light flat but I can't bring myself to paint it. Any ideas for freshening it up?": []
+ }
+}

@@ -26,12 +26,14 @@
 
 - The [harness](docs/harness.md): `tomo harness compose`, `check` and `compare`, and two server tools. It turns a request into one method, a few helpers, permissions and checks
 - 94 techniques and 55 projects for fields that had few entries: business, marketing, education, productivity, statistics, security, sound, writing and game balance
+- 33 techniques, 17 projects and one model for requests that still found nothing useful, such as a slow month-end close, moving platforms or porting an old analysis
 - `tomo connect`, which prints how to connect Scrapling and OpenBB. It installs nothing
 - A harness for improving instructions, based on the published method of Harness²
 - A page that [compares TOMO](docs/landscape.md) with other projects
 
 ### Fixed
 
+- An entry that promises what you asked for, such as "practice without a timer", is no longer rejected for naming the thing you avoid
 - An entry of type research paper, asset or integration no longer breaks `tomo build`
 - Typing the exact name of an entry now shows it first
 - Results that share only a few words with the question are now called weak, and TOMO says when it has no clear match
