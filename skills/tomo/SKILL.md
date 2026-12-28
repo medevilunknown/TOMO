@@ -60,6 +60,7 @@ Keep results under about 500 tokens for a quick answer, 1,500 for normal work an
 - **Film workshops, blocking, previs, shot sheets or cinematic shot review**: start with [the film workshop](personal/reel-continuity/workshop/README.md) and open only the worksheet needed.
 - **Cuts between video shots**: read [personal/reel-continuity/SKILL.md](personal/reel-continuity/SKILL.md).
 - **A large codebase**: if `architecture.revim` exists, use Revim to locate the relevant part first.
+- **Choosing Google tools, skills or MCP servers for an assistant**: use the [task-based selection guide](personal/google-tool-selection.md) and verify host compatibility.
 - **An AI setup** (`setup.*`): compare it with the user's hardware, privacy and budget. Hardware fit is unknown until tested.
 - **A new private skill**: `python3 tomo.py draft name`. Drafts have no authority until the user approves them.
 
