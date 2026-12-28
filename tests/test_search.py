@@ -103,6 +103,46 @@ class Search(unittest.TestCase):
             self.assertGreaterEqual(len(plan), 4, goal)
 
 
+class Translate(unittest.TestCase):
+    def names(self, *a, **k):
+        return [w["name"] for w in INDEX.translate(*a, **k)["words"]]
+
+    def test_a_look_becomes_words_and_a_prompt(self):
+        out = INDEX.translate("i want realistic graphics in my game")
+        self.assertEqual(out["for"], "build")
+        self.assertIn("Global illumination", [w["name"] for w in out["words"]])
+        self.assertLessEqual(len(out["words"]), 8)
+        self.assertTrue(out["prompt"].startswith("I want realistic graphics in my game"))
+        for w in out["words"]:
+            self.assertIn(w["say"], out["prompt"])
+
+    def test_one_effect_and_known_terms(self):
+        self.assertEqual(self.names("jagged edges on my 3d model")[0], "Anti-aliasing")
+        self.assertEqual(self.names("make it nicer", terms=["global illumination"])[0], "Global illumination")
+
+    def test_no_prompt_without_a_clear_match(self):
+        out = INDEX.translate("a messy desk of a wizard who never cleans, with potion bottles, open books and a sleeping owl")
+        self.assertTrue(out is None or (not out["sure"] and out["prompt"] is None and not out["words"] and out["maybe"]))
+
+    def test_picture_and_build_say_different_things(self):
+        self.assertEqual(INDEX.translate("a photo with a blurry background")["for"], "picture")
+        a, b = (INDEX.translate("realistic graphics", use)["prompt"] for use in ("picture", "build"))
+        self.assertNotEqual(a, b)
+        self.assertNotIn("Use these techniques", a)
+
+    def test_no_words_for_other_subjects(self):
+        for wish in ("how do i do my taxes", "", "make it", "xyz999 qqqzzz"):
+            self.assertIsNone(INDEX.translate(wish), wish)
+
+    def test_looks_are_complete_and_stay_out_of_search(self):
+        looks = [r for r in INDEX.resources.values() if r["subcategory"] == "look"]
+        self.assertGreater(len(looks), 20)
+        for r in looks:
+            for i in r["items"]:
+                self.assertTrue(INDEX.resources[i].get("say"), i)
+            self.assertNotIn(r["id"], [h["id"] for h in INDEX.search(r["name"], limit=10)])
+
+
 @unittest.skipUnless(shutil.which("node"), "needs Node.js")
 class Explorer(unittest.TestCase):
     def test_browser_search_equals_python(self):
@@ -115,6 +155,18 @@ class Explorer(unittest.TestCase):
         for q, ids in zip(queries, json.loads(r.stdout)):
             with self.subTest(q):
                 self.assertEqual(ids, [[h["id"], h["confidence"]] for h in INDEX.search(q, limit=5)])
+
+    def test_browser_translate_equals_python(self):
+        from tomo.explorer import constants
+        wishes = [q for g in ("required", "goals", "held_out") for q, _ in CASES[g]] + CASES["off_topic"] + ["i want realistic graphics in my game", "a photo with a blurry background", "trees suddenly pop in when i walk closer, very ugly", "neon lights", "", "make it", "café über nacht"]
+        code = "const f=require(process.argv[1]);let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const d=JSON.parse(s),t=f(d.rows,d.syn,d.c);console.log(JSON.stringify(d.q.map(q=>{const r=t.translate(q);return r&&[r.sure,r.use,r.words,r.maybe]})))})"
+        data = json.dumps({"rows": list(INDEX.resources.values()), "syn": INDEX.words, "c": constants(), "q": wishes})
+        r = subprocess.run(["node", "-e", code, str(ROOT / "src" / "tomo" / "web" / "search.js")], input=data, capture_output=True, text=True, encoding="utf8")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        for q, got in zip(wishes, json.loads(r.stdout)):
+            with self.subTest(q):
+                want = INDEX.translate(q)
+                self.assertEqual(got, want and [want["sure"], want["for"], [w["id"] for w in want["words"]], [w["id"] for w in want["maybe"]]])
 
     def test_page_is_self_contained_and_escaped(self):
         from tomo.explorer import page

@@ -132,7 +132,7 @@ So filling single gaps helps those requests and hardly any others. The unchanged
 
 TOMO often misses less common technologies (11 of 30 recognized in the fourth set) and some of what people want to avoid (25 of 39). The score compares wording, so a rephrased wish counts as a miss. Name both clearly in the request.
 
-Limits of these tests: the writer, the assistant (Claude Sonnet) and the judge were all Claude models, there was one judge for each set, and all columns used the assistant's understanding of the request. Whether these plans lead to better work was not tested. An earlier [test of advice](usefulness.md) went against TOMO.
+Limits of these tests: the writer, the assistant (Claude Sonnet) and the judge were all Claude models, there was one judge for each set, and all columns used the assistant's understanding of the request. A useful helper does not yet mean better work: in a [separate test](usefulness.md) the plans made no measurable difference.
 
 Word rules alone, as in the terminal, understood the kind of work in 22 of 48 requests of the fourth set and offered 16 plans. With an assistant it was 44 of 48.
 

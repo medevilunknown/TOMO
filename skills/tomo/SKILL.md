@@ -1,6 +1,6 @@
 ---
 name: tomo
-description: Search a local directory of techniques, GitHub projects, libraries, models, prompts, skills, agent harnesses, migration guides and AI setups. Use when someone describes a goal, a problem or an effect without knowing its name ("attacks feel weak", "UI looks generic", "AI image looks plastic"), asks which tool, library, model, prompt or setup to use, wants to modernize outdated code, or plans a broad project.
+description: Search a local directory of techniques, GitHub projects, libraries, models, prompts, skills, agent harnesses, migration guides and AI setups. Use when someone describes a goal, a problem or an effect without knowing its name ("attacks feel weak", "UI looks generic", "AI image looks plastic", "I want realistic graphics"), asks which tool, library, model, prompt or setup to use, wants to modernize outdated code, or plans a broad project.
 compatibility: Reading works in any assistant that can open files. The search script needs Python 3.9 or newer. No network.
 metadata:
   source: https://github.com/medevilunknown/TOMO
@@ -22,6 +22,7 @@ Run this in the folder of this file. Leave out names, keys and private details.
 ```sh
 python3 tomo.py search "my attacks feel weak"      # anything
 python3 tomo.py repos "animate a landing page"     # projects only
+python3 tomo.py translate "realistic graphics"      # everyday words to professional ones, with a prompt
 python3 tomo.py plan "multiplayer mobile game"     # broad goal, split into parts
 python3 tomo.py compose "my game hits feel weak"    # one method, helpers and checks
 python3 tomo.py get gaming.game-feel.hit-stop      # one full entry
@@ -51,6 +52,7 @@ Keep results under about 500 tokens for a quick answer, 1,500 for normal work an
 
 ## 5. Apply
 
+- **A look or feeling** ("make it look real", "feels expensive"): use `translate`. If you already know the professional word, use it and look it up. Show the words with their plain meaning. Use the prompt only when the wish says little: if the user described the look well, keep their description. `maybe` words are only questions for the user, because a wrong word makes the result worse.
 - **A prompt**: replace each `{{variable}}` with facts from the user. Ask only for those you cannot find.
 - **A technique**: implement the smallest version, then run its checks.
 - **A harness** (`harness.*`): follow its stages, permissions and stop rules. It is a plan for you, not a program.

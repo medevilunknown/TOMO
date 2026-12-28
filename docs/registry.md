@@ -56,6 +56,8 @@ All entries need `id`, `type`, `name`, `summary` and `category`. Some types need
 | migration-guide | `technology`, `previous`, `current`, `requires_version`, `risks`, `rollback`, `sources` |
 | skill | `path` |
 
+Terms and techniques can have `say`: how to ask for them, with `picture` for image and video tools and `build` for a game, app or website. `means` is a plain meaning, for entries whose summary is advice. `heard` holds sentences of people who do not know the word. Only `tomo translate` reads it. A **look** is a collection with the subcategory `look`. `tomo translate` joins the `say` lines of its items into one prompt, so every item needs `say`. Looks do not appear in ordinary search.
+
 An `id` uses lower case letters, numbers, hyphens and dots, and never changes once it is published.
 
 ## Trust

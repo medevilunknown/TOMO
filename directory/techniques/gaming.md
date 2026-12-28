@@ -344,6 +344,11 @@ Mix two or more clips over a short time so changes between them do not pop.
 2. Line up walk and run cycles so the same foot is down.
 3. Drive locomotion blends from real speed, not from the stick.
 
+**How to ask for it**
+
+- Image or video: A game character goes from walking to running in one smooth movement, with no sudden jump in the arms, legs or body.
+- Game, app or website: Crossfade between animation clips over about 0.1 to 0.25 seconds instead of switching at once. Mix walk and run by speed, and line up the foot steps of both clips.
+
 | Engine | Notes |
 |---|---|
 | Godot | Use AnimationTree with a blend space and state machine. |
@@ -393,6 +398,10 @@ Let chosen actions interrupt the end of an animation.
 2. List which actions may interrupt recovery, and from which frame.
 3. Clean up hit areas, trails and sounds when interrupted.
 
+**How to ask for it**
+
+- Game, app or website: Mark a point near the end of each attack animation. After that point, let a dodge, jump or next attack stop the animation at once and blend quickly into the new move.
+
 | Engine | Notes |
 |---|---|
 | Godot | Open a cancel flag from a method track. |
@@ -441,6 +450,11 @@ A readable pose predicts the swing.
 2. Ease into the pose and leave it fast, so most of the time is spent on the wind-up.
 3. For player attacks, overlap the wind-up with frames that already exist instead of adding delay.
 4. For enemies, scale the wind-up with danger and pair it with a sound.
+
+**How to ask for it**
+
+- Image or video: A clear wind-up before each strong movement.
+- Game, app or website: Add a short wind-up before each strong action, shorter for the player than for enemies.
 
 | Engine | Notes |
 |---|---|
@@ -497,6 +511,11 @@ Place the camera so the player sees what matters next, not only the character.
 2. Frame a weighted group of the player and nearby threats, with limits.
 3. Avoid walls by pulling in quickly and moving out slowly.
 
+**How to ask for it**
+
+- Image or video: A game view from behind a character who stands to one side of the frame, with the path and the next goal clearly visible ahead.
+- Game, app or website: Move the camera target a little ahead of the player in the direction of movement. Keep the next goal or enemy in view, and smooth the camera so it does not jerk.
+
 | Engine | Notes |
 |---|---|
 | Godot | Use drag margins and offset on Camera2D, or SpringArm3D. |
@@ -544,6 +563,10 @@ Let the camera follow a moment behind the character so changes of direction are 
 1. Move the camera a fraction of the remaining distance each frame, using a formula that does not depend on frame rate, such as 1 - exp(-speed * delta).
 2. Use separate speeds for horizontal and vertical movement.
 3. Cap the distance and snap after teleports.
+
+**How to ask for it**
+
+- Game, app or website: Let the camera follow a little late and catch up softly.
 
 | Engine | Notes |
 |---|---|
@@ -596,6 +619,11 @@ Compare the same 10-damage strike with feedback layers switched on individually.
 4. Use screen shake, particles and slow motion sparingly, for heavy hits.
 5. Remove any layer that testers do not notice.
 
+**How to ask for it**
+
+- Image or video: A game fighter's sword hits an enemy with a bright flash, a few sparks and a small camera shake, and the enemy is pushed backward.
+- Game, app or website: On each hit, add a short freeze, a flash, sparks, a small camera shake, a push back and a sound. Give each one its own on and off switch so you can compare them at the same damage.
+
 **Performance:** Low if effects are pooled. Check overdraw from particles and trails.
 
 **Accessibility:** Provide one feedback strength setting that scales shake, flashes and slow motion.
@@ -620,7 +648,7 @@ Related to: [Anticipation](gaming.md#gaming-game-feel-anticipation), [Hit stop](
 
 <a id="gaming-game-feel-controller-feedback"></a>
 
-### Controller feedback
+### Haptic feedback
 
 Use short vibration patterns that match what happens on screen.
 
@@ -641,6 +669,10 @@ Use short vibration patterns that match what happens on screen.
 1. Define a few patterns such as light, heavy and warning.
 2. Keep hits under about 150 ms and stop vibration on pause.
 3. Match strength to the event and never vibrate for everything.
+
+**How to ask for it**
+
+- Game, app or website: Give each event its own short vibration, such as a light tap for landing and a stronger one for a hit. Start it on the same frame as the picture, and add a setting to turn it off.
 
 | Engine | Notes |
 |---|---|
@@ -691,6 +723,10 @@ A short grace period allows a jump after leaving a ledge.
 1. Store the last time the character was grounded.
 2. Allow a jump while less than about 80 to 120 ms have passed, and clear the timer when used.
 3. Skip it after a jump, a deliberate drop or a knockback.
+
+**How to ask for it**
+
+- Game, app or website: Start a timer of about 0.1 seconds when the character walks off a ledge. Allow a normal jump until it runs out, and end it at once when the player jumps.
 
 | Engine | Notes |
 |---|---|
@@ -749,6 +785,11 @@ Widen the view slightly at high speed and narrow it for focus.
 2. Ease in and out over about a quarter of a second.
 3. Drive it from real speed, not from the button.
 
+**How to ask for it**
+
+- Image or video: The view widens with speed.
+- Game, app or website: Widen the field of view slightly at high speed, and let people turn it off.
+
 | Engine | Notes |
 |---|---|
 | Godot | Tween Camera3D.fov. |
@@ -795,6 +836,11 @@ Make the world react to the player with dust, bending grass, marks and moving pr
 1. List the ten things players touch most, such as floors, doors, grass and crates.
 2. Give each one a cheap reaction in sound or motion.
 3. Fade marks out and keep them in a fixed pool.
+
+**How to ask for it**
+
+- Image or video: A game character runs through tall grass that bends away from the legs, with dust rising at each step and footprints left in the dirt.
+- Game, app or website: Bend the grass near the player, add a puff of dust on each step and landing, and leave marks that fade. Let small props move when the player bumps into them.
 
 | Engine | Notes |
 |---|---|
@@ -844,6 +890,11 @@ A time stretch emphasizes the final strike.
 2. Ease down to about a quarter speed for under a second, then ease back.
 3. Drive the timer from real time so the slowdown cannot extend itself.
 4. Restore normal speed on pause, skip and scene change.
+
+**How to ask for it**
+
+- Image or video: The last sword strike of a fight in slow motion, with sparks and dust hanging in the air as the enemy starts to fall, then normal speed again.
+- Game, app or website: When a hit defeats the last enemy, slow the game to about 20 percent speed for half a second of real time. Then bring it smoothly back to normal speed.
 
 | Engine | Notes |
 |---|---|
@@ -901,6 +952,11 @@ Feet stay anchored during the contact phase.
 1. First match ground speed to the clip. Speed should equal stride length divided by step time.
 2. Use distance matching or root motion for starts, stops and turns.
 3. Lock the foot with inverse kinematics only while it is meant to be down, then blend out.
+
+**How to ask for it**
+
+- Image or video: A character walks across the ground, seen from the side, and each foot stays fixed in one spot until it lifts for the next step.
+- Game, app or website: Lock each foot to its ground position while it touches the floor, using inverse kinematics, and release it when it lifts. Match the walk animation speed to the real movement speed.
 
 | Engine | Notes |
 |---|---|
@@ -962,6 +1018,11 @@ A brief pause emphasizes contact.
 3. Keep reading input during the hold and apply it on release.
 4. Add a tiny shake to the target while it is held so the pause does not read as a dropped frame.
 
+**How to ask for it**
+
+- Image or video: A frozen instant on impact.
+- Game, app or website: Freeze attacker and target for about 50 to 100 ms on a strong hit.
+
 | Engine | Notes |
 |---|---|
 | Godot | Set AnimationPlayer.speed_scale to 0 on both actors. Engine.time_scale also slows timers and physics, so reserve it for single-player. |
@@ -1020,6 +1081,11 @@ A second fill trails the current health value.
 2. Merge rapid hits into one trail instead of restarting the wait.
 3. Add a directional marker when the attacker is off screen.
 
+**How to ask for it**
+
+- Image or video: A game health bar where the red part has just dropped, and a pale yellow part behind it slowly shrinks to the same point.
+- Game, app or website: Put a second, paler bar behind the health bar. On damage, drop the front bar at once, wait about 0.4 seconds, then shrink the pale bar smoothly to the same value.
+
 | Engine | Notes |
 |---|---|
 | Godot | Stack two TextureProgressBar nodes and tween the back one. |
@@ -1075,6 +1141,11 @@ A burst locates contact.
 1. Spawn a burst at the contact point, aimed along the surface normal.
 2. Choose the effect from the surface material, with one plain default.
 3. Reuse a pool and cap the number alive.
+
+**How to ask for it**
+
+- Image or video: A burst of sparks and dust at the point of contact.
+- Game, app or website: Spawn a short burst of particles exactly at the point of contact.
 
 | Engine | Notes |
 |---|---|
@@ -1132,6 +1203,10 @@ Remember a button press for a few frames and use it as soon as the action become
 2. When an action becomes available, use the newest press younger than about 100 to 150 ms.
 3. Consume the press once. Clear the buffer on damage, menus and scene changes.
 
+**How to ask for it**
+
+- Game, app or website: Save a jump or attack press for about 0.1 seconds. If the action becomes possible in that time, do it at once and clear the saved press so it does not happen twice.
+
 | Engine | Notes |
 |---|---|
 | Godot | Record presses in _unhandled_input and consume them in _physics_process. |
@@ -1182,6 +1257,11 @@ Work out joint angles from where a hand or foot should end up.
 2. Solve a two-bone chain for arms and legs, with a hint for the knee or elbow direction.
 3. Blend the weight in and out, and limit reach to avoid snapping.
 
+**How to ask for it**
+
+- Image or video: A game character stands on uneven stone steps with each foot flat on its own step and the knees bent to match.
+- Game, app or website: Cast a ray down from each foot to find the ground. Set that point as the foot target, let two-bone inverse kinematics bend the leg, and lower the hips so both feet can reach.
+
 | Engine | Notes |
 |---|---|
 | Godot | Use the skeleton modifier nodes available in your 4.x version. Older SkeletonIK3D is deprecated. |
@@ -1231,6 +1311,11 @@ The target visibly recoils away from the blow.
 1. Decide whether it is cosmetic (visual child moves) or real (body moves). Treat real movement as a balance change.
 2. Start fast and slow down quickly instead of moving at a constant speed.
 3. Use the attacker-to-target direction and stop at walls.
+
+**How to ask for it**
+
+- Image or video: A game character is hit and slides backward away from the blow, body bent, feet dragging and dust rising from the ground.
+- Game, app or website: On a hit, push the target away from the attacker with a quick burst of speed that slows down in about 0.2 seconds. Use a stronger push for heavier attacks and stop at walls.
 
 | Engine | Notes |
 |---|---|
@@ -1314,7 +1399,7 @@ For {{project}} — Align a sharp attack and low thump to confirmed contact. Add
 
 - Compare at matched loudness and check clipping.
 
-Related to: [Hit stop](gaming.md#gaming-game-feel-hit-stop), [Controller feedback](gaming.md#gaming-game-feel-controller-feedback)
+Related to: [Hit stop](gaming.md#gaming-game-feel-hit-stop), [Haptic feedback](gaming.md#gaming-game-feel-controller-feedback)
 
 Sources: [Godot AudioStreamRandomizer](https://docs.godotengine.org/en/stable/classes/class_audiostreamrandomizer.html)
 
@@ -1343,6 +1428,11 @@ Give movement acceleration, deceleration and turn rules instead of instant speed
 1. Set separate values for speeding up, slowing down and turning around.
 2. Make slowing down and turning stronger than speeding up for a responsive feel.
 3. Use higher gravity while falling than while rising to remove floatiness.
+
+**How to ask for it**
+
+- Image or video: A heavy character starts running slowly, builds up speed, leans into a turn, then slides a little before coming to a stop.
+- Game, app or website: Move the current speed toward the wanted speed a little each frame instead of setting it at once. Use separate values for speeding up, slowing down and turning.
 
 | Engine | Notes |
 |---|---|
@@ -1391,6 +1481,11 @@ A fading ribbon traces the weapon path.
 1. Sample the base and the tip of the weapon each frame during the active part only.
 2. Build a ribbon from the samples and fade the oldest first, over about 80 to 150 ms.
 3. Clear the samples on teleport, scene cut and animation cancel.
+
+**How to ask for it**
+
+- Image or video: A warrior swings a sword, and a thin glowing blue ribbon follows the path of the blade and quickly fades away.
+- Game, app or website: Attach a trail to the base and tip of the weapon. Turn it on only during the fast part of the swing, and fade it out within about 0.2 seconds.
 
 | Engine | Notes |
 |---|---|
@@ -1448,6 +1543,11 @@ Adjust the root movement of a clip so it ends exactly at a target.
 2. Work out the difference between the clip's end point and the target.
 3. Spread the difference over the marked frames and cap distance and turn.
 
+**How to ask for it**
+
+- Image or video: A character runs, jumps and grabs a ledge, with both hands landing exactly on the edge and no sliding or sudden jump.
+- Game, app or website: During a chosen part of the clip, stretch or turn the root movement so the character ends exactly at the target point. Spread the change over many frames and set a limit on it.
+
 | Engine | Notes |
 |---|---|
 | Godot | Read root motion from AnimationTree and add the correction before moving the body. |
@@ -1497,6 +1597,11 @@ Push the weapon, arms and view back when a shot is fired, then recover.
 2. Make the kick fast and the recovery slower.
 3. Use a repeatable pattern with small variation so players can learn it.
 
+**How to ask for it**
+
+- Image or video: First-person game view of a blaster firing: the blaster and arms kick back and up, then settle smoothly into their first position.
+- Game, app or website: On each shot, quickly push the weapon model back and turn the view slightly up. Then move both smoothly back to rest, and add a small random sideways turn.
+
 | Engine | Notes |
 |---|---|
 | Godot | Animate the weapon node and add a decaying rotation to the camera rig. |
@@ -1516,7 +1621,7 @@ Push the weapon, arms and view back when a shot is fired, then recover.
 - The view returns to the original aim when that is the design.
 - Fire rate does not depend on frame rate.
 
-Related to: [Screen shake](gaming.md#gaming-game-feel-screen-shake), [Controller feedback](gaming.md#gaming-game-feel-controller-feedback)
+Related to: [Screen shake](gaming.md#gaming-game-feel-screen-shake), [Haptic feedback](gaming.md#gaming-game-feel-controller-feedback)
 
 <sub>`gaming.game-feel.recoil` · Unverified</sub>
 
@@ -1546,6 +1651,11 @@ A short camera impulse marks contact.
 3. Prefer a kick along the direction of the hit over random movement.
 4. Leave the interface and the aim direction unaffected.
 
+**How to ask for it**
+
+- Image or video: A short camera shake on impact.
+- Game, app or website: Add a short, small camera shake on strong hits, with a slider to turn it off.
+
 | Engine | Notes |
 |---|---|
 | Godot | Change Camera2D.offset, or h_offset and v_offset on Camera3D, using FastNoiseLite. |
@@ -1572,7 +1682,7 @@ For {{project}} — Apply a damped directional offset to the view only. Cap over
 
 - HUD stays fixed and aim remains stable.
 
-Related to: [Camera lag](gaming.md#gaming-game-feel-camera-lag), [Controller feedback](gaming.md#gaming-game-feel-controller-feedback)
+Related to: [Camera lag](gaming.md#gaming-game-feel-camera-lag), [Haptic feedback](gaming.md#gaming-game-feel-controller-feedback)
 
 Sources: [Godot Camera2D](https://docs.godotengine.org/en/stable/classes/class_camera2d.html)
 
@@ -1602,6 +1712,11 @@ Let hair, cloth, tails and gear follow the body with a small delay.
 1. Attach a spring to each loose bone and let it follow its rest pose.
 2. Limit angles and add simple collision with the body.
 3. Reset the springs after teleports.
+
+**How to ask for it**
+
+- Image or video: Hair, cloth and gear swing after the body.
+- Game, app or website: Let hair, cloth and gear follow with a small spring.
 
 | Engine | Notes |
 |---|---|
@@ -1650,6 +1765,11 @@ A brief shape change conveys weight.
 1. Scale along the direction of motion and scale the other axes down so the volume looks constant.
 2. Apply it to the visual node only. Leave colliders alone.
 3. Return with a short damped spring and always reset on interruption.
+
+**How to ask for it**
+
+- Image or video: Squash and stretch: shapes flatten on landing and lengthen in flight.
+- Game, app or website: Flatten on impact and stretch in fast flight, and keep the volume the same.
 
 | Engine | Notes |
 |---|---|
@@ -1709,6 +1829,11 @@ Build a level from plain blocks to test size, flow and sight lines before art.
 2. Place the goal, landmarks and cover.
 3. Play it at once and move blocks until routes are clear.
 4. Use light and contrast to guide the eye.
+
+**How to ask for it**
+
+- Image or video: A game level made only of plain grey blocks, ramps and walls, with a simple human figure for size and no textures or decoration.
+- Game, app or website: Build the level from plain grey boxes at real size, with working collision and no art. Walk through it to check distances, jumps and what the player can see, then fix the layout.
 
 **Before and after:** Ask someone to find the exit without help and record the time and wrong turns.
 
@@ -2011,6 +2136,11 @@ Distant objects can use cheaper representations.
 2. Create two or three simpler versions, each with about half the triangles.
 3. Choose switching distances by size on screen and add some overlap to stop flicker.
 
+**How to ask for it**
+
+- Image or video: A forest where the near trees show single leaves and rough bark, while the far trees are simple shapes that still look right.
+- Game, app or website: Make two or three simpler versions of each large model. Switch to them as the object gets smaller on screen, and use a short fade so the change is hard to see.
+
 | Variable | What to put there |
 |---|---|
 | `project` | Your task, project or scene in one or two sentences |
@@ -2132,6 +2262,11 @@ The platform moves in the physics step, and the character takes over its movemen
 4. Test the order: platform first, character second.
 5. Decide what happens on leaving: keep the speed or not.
 
+**How to ask for it**
+
+- Image or video: A game character stands steady on a floating stone platform that glides sideways over a gap, moving along with it and not sliding.
+- Game, app or website: Move the platform in the physics step, not in the drawing step. While the character stands on it, add the platform's movement to the character's own movement.
+
 **Quality checks**
 
 - The character stands still on the platform for a minute in all directions, also at a low frame rate.
@@ -2222,6 +2357,11 @@ Water shapes the land, so let it flow before you place anything.
 3. Draw rivers where the flow is large, and cut the valleys there.
 4. Take rain, temperature and plants from height, wind and distance to water.
 5. Put towns at river mouths, crossings and passes.
+
+**How to ask for it**
+
+- Image or video: A wide view of mountains with small streams joining into one river, which cuts a valley and winds across flat land to the sea.
+- Game, app or website: Run a water erosion step on the height map first, so water flows downhill and cuts valleys. Place rivers along those paths, then add plants, roads and houses.
 
 **Quality checks**
 

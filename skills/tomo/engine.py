@@ -95,6 +95,9 @@ def estimate_tokens(text):
     """Rough planning figure (4 characters per token). Not a model tokenizer."""
     return (len(text) + 3) // 4
 
+PICTURE = re.compile(r"\b(?:images?|pictures?|photos?|posters?|portraits?|selfie|videos?|films?|movies?|reels?|clips?|trailers?|shots?|covers?|wallpapers?|illustrations?|midjourney|thumbnails?|adverts?|ads?|commercials?)\b", re.I)
+BUILD = re.compile(r"\b(?:games?|unity|unreal|godot|engine|websites?|sites?|webpages?|pages?|apps?|ui|interface|three\.?js|webgl|buttons?|menus?|level|code|dashboard)\b", re.I)
+CLEAR, GUESS = 16, 8  # translate() is sure from the first score on, and only asks from the second. About 4 in 100 questions about other things reach the first.
 HEARD = 0.5  # How hard a half-said search phrase is discounted. 0 is not at all.
 
 
@@ -102,6 +105,7 @@ class Index:
     def __init__(self, resources, synonyms=None):
         self.resources = {r["id"]: r for r in resources}
         self.words = synonyms or {}
+        self._told = None  # The translator's own small index, built when it is first needed.
         self.synonyms = {tuple(tokens(k)): [stem(t) for t in str(v).lower().split()] for k, v in (synonyms or {}).items()}
         self.weights, self.where, self.phrases = {}, {}, {}
         df = Counter()
@@ -190,6 +194,8 @@ class Index:
             if not matched:
                 continue
             r = self.resources[rid]
+            if r["subcategory"] == "look" and filters.get("subcategory") != "look":
+                continue  # Looks belong to translate(). Their everyday phrases would crowd out other answers.
             if not self._passes(r, filters):
                 continue
             heard = self._heard(rid, matched)
@@ -204,6 +210,8 @@ class Index:
                 score *= 1.25 + 0.2 * min(phrase[0], 3)
             if kinds:
                 score *= 1.7 if r["type"] in kinds else 0.8
+            if r["type"] == "terminology" and not phrase and not kinds:
+                score *= 0.75  # A word with its meaning helps less than something to use, unless people said its phrase.
             if r.get("status") in ("archived", "deprecated"):
                 score *= 0.35
             scored.append((score, coverage, rid, matched, phrase))
@@ -250,7 +258,10 @@ class Index:
         for key, want in f.items():
             if want in (None, "", [], (), False):
                 continue
-            if key == "types":
+            if key == "sayable":
+                if not r.get("say"):
+                    return False
+            elif key == "types":
                 if r["type"] not in want:
                     return False
             elif key == "has_repo":
@@ -377,6 +388,58 @@ class Index:
         return dict({k: r[k] for k in keep if r.get(k)}, confidence=hits[0]["confidence"], related=self.related(r["id"], limit=5),
                     also=[{"id": h["id"], "name": h["name"]} for h in hits[1:]])
 
+    def _meant(self, wish):
+        """Entries that people describe in words like these, best first: (score, id, sure). Long, rambling wishes are fine.
+
+        A usual BM25 ranking over names, search phrases, summaries and `heard`, with only the entries that translate() can use."""
+        if self._told is None:
+            docs = {}
+            for r in self.resources.values():
+                if r.get("say") or r["subcategory"] == "look":
+                    docs[r["id"]] = Counter(t for f in ("name", "aliases", "summary", "heard") for t in tokens(as_text(r.get(f))) if t not in STOP_STEMS)
+            df = Counter(t for c in docs.values() for t in c)
+            size = {i: sum(c.values()) for i, c in docs.items()}
+            mean = sum(size.values()) / max(1, len(size))
+            self._told = docs, {t: math.log(1 + (len(docs) - n + 0.5) / (n + 0.5)) for t, n in df.items()}, {i: 1.2 * (0.3 + 0.7 * n / mean) for i, n in size.items()}
+        docs, idf, size = self._told
+        said = sorted({t for t in tokens(wish) if t not in STOP_STEMS})
+        total, out = sum(idf.get(t, math.log(1 + len(docs))) for t in said), []
+        for i, c in docs.items():
+            hit = [t for t in said if t in c]
+            score = sum(idf[t] * c[t] * 2.2 / (c[t] + size[i]) for t in hit)
+            share = sum(idf[t] for t in hit) / total if hit else 0
+            sure = score >= CLEAR or score >= GUESS and share >= 0.6 or score >= GUESS / 2 and share > 0.99
+            if sure or score >= GUESS:
+                out.append((round(score, 6), i, sure))
+        return sorted(out, key=lambda x: (-x[0], x[1]))
+
+    def translate(self, wish, use=None, terms=(), most=8):
+        """Everyday words in, professional words and one ready prompt out. `use` is "picture" (image and video tools) or "build" (games, apps, websites).
+
+        Only the best word or a whole look goes into the prompt, because a wrong word makes the result worse. Others are listed as `maybe`.
+        Without a clear match there is no prompt. `terms` are professional words that an assistant already thought of."""
+        wish = " ".join(str(wish).split())[:600]
+        given = [h["id"] for t in terms for h in self.search(t, limit=1, types=("terminology", "technique"), sayable=True) if h["confidence"] == "strong"]
+        meant, look = self._meant(wish), None
+        sure = bool(given or meant and meant[0][2])
+        near = [i for s, i, _ in meant if s >= 0.75 * meant[0][0] and self.resources[i].get("say")][:4]
+        if sure and not given:
+            look = next((self.resources[i] for s, i, _ in meant if s >= 0.9 * meant[0][0] and self.resources[i]["subcategory"] == "look"), None)
+        ids = given or (near[:1] if near and near[0] == meant[0][1] else []) + (look["items"] if look else []) if sure else []
+        ids = list(dict.fromkeys(ids))
+        if not ids and not near:
+            return None
+        if use not in ("picture", "build"):
+            found = sorted((m.start(), k) for k, m in (("picture", PICTURE.search(wish)), ("build", BUILD.search(wish))) if m)
+            first = self.resources[(ids or near)[0]]
+            use = found[0][1] if found else "picture" if (look or first)["category"] == "creative" else "build"
+            if use not in first["say"]:
+                use = "build" if use == "picture" else "picture"  # The best word only makes sense in the other one.
+        tell = lambda i: {"id": i, "name": self.resources[i]["name"], "means": self.resources[i]["say"].get("means") or self.resources[i]["summary"]}
+        said = [dict(tell(i), say=self.resources[i]["say"][use]) for i in ids if use in self.resources[i]["say"]][:most]
+        maybe = [tell(i) for i in near if i not in {w["id"] for w in said}][:3]
+        return {"wish": wish, "sure": bool(said), "for": use, "look": look and {"id": look["id"], "name": look["name"]}, "words": said, "maybe": maybe, "prompt": say_it(wish, use, said) if said else None}
+
     def current(self, technology="", code="", query=""):
         """Migration guides for a technology or snippet. Never assumes which version is installed."""
         want, out = set(tokens(technology)), []
@@ -428,6 +491,15 @@ class Index:
                 + "\n- Stop after two failed repairs and report what is unverified."
         return {"id": rid, "name": r["name"], "version": version if version != "short" or r.get("short_prompt") else "detailed", "prompt": text.rstrip(), "missing": {k: (r.get("variables") or {}).get(k, "") for k in open_names},
                 "output": r.get("output"), "checks": r.get("checks"), "failure_cases": r.get("failure_cases"), "follow_ups": r.get("follow_ups")}
+
+
+def say_it(wish, use, words):
+    """One prompt to paste. The person's own words stay first."""
+    start = wish[:1].upper() + wish[1:].rstrip(" .")
+    if use == "picture":
+        return start + ". " + " ".join(w["say"] for w in words)
+    return start + ".\n\nUse these techniques:\n" + "\n".join("- %s: %s" % (w["name"], w["say"]) for w in words) + \
+        "\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly."
 
 
 def link(r):

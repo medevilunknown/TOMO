@@ -21,6 +21,19 @@
     - Read the action with effects layers disabled.
   sources:
     - url: https://opentoonz.github.io/e/
+  say:
+    picture: "A flat 2D cartoon character talks while only the mouth, eyes and one hand move, and the body and background stay perfectly still."
+    build: "Split the character into layers for body, eyes, mouth and arms. Animate only the layers that need to move and hold all the others on one drawing."
+  heard:
+    - "only the mouth moves while the rest of the character stays frozen"
+    - "old TV cartoons where the body is still and just an arm waves"
+    - "cheap anime talking scenes with one still drawing and flapping lips"
+    - "I want just the hair and eyes to move, everything else stays put"
+    - "redrawing the whole character every frame is too much work, move only some parts"
+    - "like Flintstones style cartoons that reuse the same body drawing"
+    - "the character blinks and talks but the shoulders never shift at all"
+    - "sirf haath aur muh hile, baaki poora drawing same rahe"
+    - "purane TV cartoon jaisa, body still aur bas lips move karte hain"
   verification_status: unverified
 
 - id: creative.architecture.two-point-perspective
@@ -46,6 +59,20 @@
     - Inspect verticals and door proportions.
   sources:
     - url: https://www.blender.org/
+  say:
+    means: "A level view of a corner, where the two sides shrink toward two points on the horizon and vertical edges stay parallel."
+    picture: "A building seen from its corner at eye level, all upright edges straight and parallel, the two sides shrinking toward two points on the horizon."
+    build: "Keep the camera level with no tilt up or down, and turn it to face the corner of the building. Check that all upright edges stay parallel in the picture."
+  heard:
+    - "building seen from its corner, both sides shrinking away left and right"
+    - "walls look like they are falling backwards, I want them standing straight up"
+    - "street corner drawing where one side goes left and the other goes right"
+    - "like a property brochure picture of a house taken from the corner"
+    - "my tall building gets narrow at the top, keep its side lines upright"
+    - "draw the house so its roof lines run to two far spots on the horizon"
+    - "building ka kona saamne ho aur dono taraf ki deewar door jaati dikhe"
+    - "photo mein building peeche gir rahi hai, khadi lines bilkul seedhi chahiye"
+    - "corner shop drawn at eye height, door frames and wall edges perfectly upright"
   verification_status: unverified
 
 - id: creative.audio.dialogue-ducking
@@ -123,6 +150,19 @@
     - Mark start and end positions on a simple plan.
   checks:
     - The relationship is clear with the sound off.
+  say:
+    picture: "Wide shot of a kitchen: one person stands close to the camera on the left, while another walks from the back door to the table on the right."
+    build: "Place a marker on the floor for each spot where a character stops. Move the characters between markers on cue, and check that nobody hides another person from the camera."
+  heard:
+    - "tell each actor where to stand and when to walk"
+    - "actors keep hiding each other's faces from the camera"
+    - "everyone just stands in a row like a school play"
+    - "put tape marks on the floor so the actors know their spots"
+    - "she should cross the room and stop near the lens as he turns away"
+    - "two people talking look stuck, give them somewhere to move in the scene"
+    - "like stage rehearsal where the director walks everyone through their positions"
+    - "actor ko batao kahan khada hona hai aur kab chalna hai"
+    - "scene mein sab ek jagah khade hain, unki movement plan karo"
   relations:
     related_to:
       - creative.cinematography.screen-direction
@@ -136,9 +176,7 @@
   category: creative
   subcategory: cinematography
   aliases:
-    - color correction
     - film look
-    - teal and orange
     - video colors look different
   problem: Shots from the same scene do not match.
   use_when:
@@ -151,6 +189,19 @@
   checks:
     - Skin looks consistent across cuts.
     - Shadows keep some detail.
+  say:
+    picture: "One consistent colour grade over everything."
+    build: "Match all scenes first, then apply one subtle colour grade over the whole picture."
+  heard:
+    - "every clip in my video has different colours, make them all match"
+    - "give the whole film one mood, like teal shadows and orange skin"
+    - "my footage looks flat and grey straight out of the camera"
+    - "one shot looks yellow and the next looks blue in the same scene"
+    - "make my travel video colours feel like a Hollywood movie"
+    - "like putting one nice filter over the whole film, but done properly"
+    - "the green tint all over The Matrix, I want that kind of thing"
+    - "video ke saare shots ka colour alag lag raha hai, ek jaisa karo"
+    - "meri video ko film jaisa colour wala look dena hai"
   relations:
     works_with:
       - project.kdenlive
@@ -188,6 +239,19 @@
     - Compare face height and background scale at start, midpoint and end.
   sources:
     - url: https://docs.blender.org/manual/en/latest/
+  say:
+    picture: "Dolly zoom: the subject keeps its size while the background stretches."
+    build: "Move the camera forward while the field of view widens, so that the subject keeps its size."
+  heard:
+    - "background stretches away behind him while his face stays the same size"
+    - "that dizzy Jaws beach shot when the chief sees the shark"
+    - "hallway suddenly gets longer behind her but she doesn't move or shrink"
+    - "the world warps behind the actor at the moment of shock"
+    - "like the stairwell in Vertigo, the floor drops away but the frame stays put"
+    - "camera rolls closer while the lens pulls wider, so only the backdrop changes"
+    - "I moved the camera in and the person just got bigger, background never warped"
+    - "hero ka face same size rahe par peeche ka background door bhaagta jaye"
+    - "wo chakkar wala shot jisme peeche ki deewar khinchti hai, aadmi wahi rehta hai"
   verification_status: unverified
 
 - id: creative.cinematography.rack-focus
@@ -213,6 +277,19 @@
     - Check that sharpness transfers without a camera cut.
   sources:
     - url: https://www.blackmagicdesign.com/products/davinciresolve
+  say:
+    picture: "The focus shifts from the front to the back during the shot."
+    build: "Move the focus distance from the first thing to the second over about one second."
+  heard:
+    - "front face goes blurry and the person behind turns sharp"
+    - "camera stays still but sharpness jumps from the cup to the door"
+    - "both people stay sharp, I want our eyes pushed from one to the other"
+    - "like in crime movies, blurry gun up front then suddenly the man behind is clear"
+    - "blur swaps between the near thing and the far thing without cutting"
+    - "make the phone clear first, then the girl in the background clear"
+    - "the sharp part slides from the flower to the house in one take"
+    - "pehle aage wala banda clear, phir woh blur aur peeche wali ladki clear"
+    - "bina cut kiye blur ek cheez se doosri cheez pe shift ho jaye"
   verification_status: unverified
 
 - id: creative.cinematography.screen-direction
@@ -237,6 +314,19 @@
     - Cross the line only with a visible camera move or a neutral shot.
   checks:
     - Each person looks towards the other across the cut.
+  say:
+    picture: "A runner moves from left to right across the frame, seen from the side, and keeps moving left to right in every shot."
+    build: "Draw a line along the movement or between the two people talking. Keep every camera on the same side of that line, so left and right never swap between shots."
+  heard:
+    - "he runs left in one shot and right in the next"
+    - "the chase looks like the car turned around and drove back home"
+    - "two people talking but both seem to look the same way"
+    - "keep the army always marching left to right in every shot"
+    - "like a football match on TV filmed from only one side"
+    - "I lose track of who is facing whom when the camera switches"
+    - "camera crossed to the other side and the actors swapped places"
+    - "hero pehle right ja raha tha, agle shot mein left kyun bhaag raha hai"
+    - "dono log baat karte waqt ek dusre ki taraf dekhte hue lagne chahiye"
   relations:
     related_to:
       - creative.cinematography.shot-reverse-shot
@@ -252,7 +342,6 @@
   aliases:
     - film a conversation
     - dialogue scene
-    - over the shoulder
   problem: A dialogue scene feels unbalanced or flat.
   use_when:
     - A dialogue scene feels unbalanced or flat
@@ -262,6 +351,18 @@
     - Hold on the listener when the reaction matters more than the words.
   checks:
     - Faces are the same size on both sides unless power shifts.
+  say:
+    picture: "Two people talk at a table, shown in turn over each other's shoulder, with the same face size, one looking left and the other looking right."
+    build: "Set up two cameras on the same side of the two speakers, with equal distance, height and zoom. Switch to the camera that faces the person who is speaking or reacting."
+  heard:
+    - "camera flips between two people while they talk"
+    - "first her face, then his face, back and forth as they chat"
+    - "like the diner table talk scenes in crime movies"
+    - "over his shoulder at her, then over her shoulder at him"
+    - "show whoever is speaking, then switch to the other one answering"
+    - "like watching tennis, but with two faces having an argument"
+    - "do log baat kar rahe hain, camera baari baari dono ko dikhaye"
+    - "pehle ladke ka face, phir ladki ka reply, same size mein"
   relations:
     related_to:
       - creative.cinematography.blocking
@@ -306,7 +407,6 @@
   aliases:
     - follow character
     - camera follows person
-    - gimbal shot
   problem: Walking or chase scenes feel distant.
   use_when:
     - Walking or chase scenes feel distant
@@ -316,6 +416,19 @@
     - Plan the end frame before you start.
   checks:
     - The subject stays in the planned part of the frame.
+  say:
+    picture: "Tracking shot, the camera moves beside the subject."
+    build: "Move the camera beside the character on a smooth path."
+  heard:
+    - "camera glides beside the runner the whole way down the street"
+    - "camera stays in one spot and my actor walks out of the picture"
+    - "like filming from a car driving next to a cyclist"
+    - "follow her from behind through the corridor without cutting"
+    - "that war film look where we walk through the trenches with the soldier"
+    - "I want the viewer to walk along with the person, not watch from a corner"
+    - "the camera rolls on rails next to people while they walk and talk"
+    - "camera hero ke saath saath chale, ek jagah khada na rahe"
+    - "ladka bhaag raha hai aur camera uske side mein bhaagta rahe"
   relations:
     related_to:
       - creative.video-generation.camera-movement-language
@@ -345,6 +458,18 @@
     - Compare seam endpoints and pocket placement across poses.
   sources:
     - url: https://www.clo3d.com/
+  say:
+    picture: "The same blue jacket seen from the front, side and back, with seams, pockets, buttons and collar in the same places in every view."
+  heard:
+    - "the jacket has four buttons in front view but six from the side"
+    - "pocket jumps to the other side when the model turns around"
+    - "keep the same stitching lines on the dress in every angle"
+    - "shirt collar changes shape between the front photo and the back photo"
+    - "zip and sleeve joins should sit in the same place in all pictures"
+    - "looks like she changed into a slightly different coat between two shots"
+    - "like an online shop page where every angle shows the exact same kurta"
+    - "model ghoomti hai toh dress ki silai aur pocket badal jaate hain"
+    - "har angle se same jacket dikhni chahiye, buttons aur collar bhi same"
   verification_status: unverified
 
 - id: creative.illustration.gouache
@@ -370,6 +495,18 @@
     - Confirm the silhouette reads at thumbnail size.
   sources:
     - url: https://krita.org/
+  say:
+    picture: "Gouache: flat opaque shapes, visible dry brush at the edges."
+  heard:
+    - "thick matte paint that covers what is underneath, not see-through like watercolour"
+    - "flat chalky colour patches with rough brush ends you can see"
+    - "like painted backgrounds in old Japanese countryside cartoons"
+    - "poster paint from school, but done by a really good artist"
+    - "the painted leaves look too watery, I want solid creamy colour blocks"
+    - "light paint sitting on top of dark paint without the dark showing"
+    - "vintage travel poster trees made from a few big dull-finish brush shapes"
+    - "paint gaadha aur matte lage, watercolour jaisa paani wala nahi"
+    - "bachpan ke poster colour jaisi painting, mote brush ke sookhe kinare dikhein"
   verification_status: unverified
 
 - id: creative.illustration.manga-panel-flow
@@ -381,7 +518,6 @@
   aliases:
     - manga layout
     - comic panels
-    - storyboard manga
   problem: Readers lose their place or the action has no rhythm.
   use_when:
     - Readers lose their place or the action has no rhythm
@@ -394,12 +530,25 @@
     - Someone can follow the page without words.
     - The turning point is at the end of a page.
   difficulty: intermediate
+  say:
+    picture: "A black and white manga page read from right to left, with one large action panel, smaller panels around it, clear gaps and speed lines leading to the next panel."
+    build: "Lay out the page from right to left and top to bottom. Make the key moment the largest panel, use wider gaps between rows than between panels, and point movement toward the next panel."
+  heard:
+    - "comic page where my eye knows which box to read next"
+    - "readers get lost and read the comic boxes in the wrong order"
+    - "big box for the punch, small quick boxes before it"
+    - "Japanese comic page where the action pulls you across to the next picture"
+    - "space between comic boxes that makes a moment feel slow or fast"
+    - "character runs toward the next drawing so you follow them down the page"
+    - "all my comic boxes are the same size and the fight feels flat"
+    - "comic page aisa ho ki aankh apne aap agle box par jaye"
+    - "Naruto jaise page, jisme boxes ka order padhte hi samajh aaye"
   verification_status: unverified
 
 - id: creative.illustration.watercolor
   type: technique
   name: Watercolor
-  summary: Describe how water, pigment and paper behave instead of only naming the style.
+  summary: "Painting with pigment thinned in water, so that see-through washes, soft bleeding and white paper show."
   category: creative
   subcategory: illustration
   aliases:
@@ -418,6 +567,18 @@
   checks:
     - White areas are paper, not paint.
     - Some edges are soft and some are hard.
+  say:
+    picture: "Watercolour: pigment pools at the edges, soft bleeding, white paper shows through."
+  heard:
+    - "paint that spreads and bleeds into wet paper with soft uneven edges"
+    - "see-through washes of colour where the white paper shows through"
+    - "like a children's book page painted with a wet brush and thin colour"
+    - "dark rings at the edge where the puddle of paint dried"
+    - "my picture looks like flat digital fill, I want runny paint and paper grain"
+    - "colours that run into each other like drops on a wet page"
+    - "pale washed flowers like the ones on handmade greeting cards"
+    - "paani wale paint jaisa look, colour paper pe phailta hua"
+    - "school ke paint box jaisa, halka colour aur geele brush ke daag"
   relations:
     related_to:
       - creative.illustration.gouache
@@ -434,7 +595,6 @@
     - keep same character
     - same face every image
     - consistent character
-    - reference based generation
   problem: The face, hair or clothes change in every image.
   use_when:
     - The face, hair or clothes change in every image
@@ -448,6 +608,18 @@
   checks:
     - Compare eyes, hairline and three clothing details with the reference.
     - Reject drift at once instead of building on it.
+  say:
+    picture: "The same girl with short red hair, round glasses, freckles and a yellow raincoat in four different scenes, with the same face and clothes in each."
+  heard:
+    - "the girl's face changes in every picture the AI makes"
+    - "I want the same boy on every page of my AI storybook"
+    - "my hero has a different nose and hair in each new picture"
+    - "make ten pictures of this one woman in different places, still clearly her"
+    - "like a comic book hero you recognise in every panel"
+    - "her jacket and scar keep disappearing from one generated scene to the next"
+    - "har photo mein same ladki chahiye, AI har baar chehra badal deta hai"
+    - "meri kahani ka hero har picture mein alag aadmi lagta hai"
+    - "picture two looks like the cousin of the man in picture one"
   relations:
     works_with:
       - project.ip-adapter
@@ -481,6 +653,19 @@
   checks:
     - The subject is obvious in a thumbnail.
     - Planned text fits without covering anything.
+  say:
+    picture: "Subject placed on a third of the frame, looking into the open side."
+    build: "Frame the important thing on a third of the screen, not always in the middle."
+  heard:
+    - "make the person small in the corner with lots of empty sky"
+    - "the AI always puts my subject dead in the middle"
+    - "leave blank room on the left of the picture for my title"
+    - "the AI picture cuts off her feet, I wanted her whole body in frame"
+    - "tell the AI where things go before saying watercolour or anime"
+    - "I want the bottle to fill only a third of the generated picture"
+    - "like sketching a rough layout first, then letting the AI paint it"
+    - "AI image mein banda right side chahiye, left side khaali rakho"
+    - "photo generate karte waqt subject ka size aur jagah main decide karun"
   relations:
     related_to:
       - creative.product.product-hero-shot
@@ -498,7 +683,6 @@
     - portrait looks distorted
     - focal length
     - blurry background
-    - depth of field
   problem: Faces look distorted, or products look flat and far away.
   use_when:
     - Faces look distorted, or products look flat and far away
@@ -511,6 +695,19 @@
   checks:
     - Straight edges bend only when a wide lens was asked for.
     - The background blur fits the stated distance.
+  say:
+    picture: "Photographed with an 85 mm lens for calm proportions."
+    build: "Use a narrower field of view for faces, about 25 to 35 degrees, and a wider one for places."
+  heard:
+    - "the face looks stretched with a big nose, like a close phone selfie"
+    - "make the mountains look huge and close behind the person"
+    - "I want the whole small room to fit in the picture"
+    - "portrait should look natural, as if shot from far away and zoomed in"
+    - "the background feels too far away, pull it closer behind her"
+    - "buildings bend at the sides like a door peephole view"
+    - "tell the AI picture how zoomed in the camera should be"
+    - "photo mein naak badi lag rahi hai, door se zoom karke lo"
+    - "peeche ka pahaad bada aur paas dikhna chahiye, banda same size"
   relations:
     related_to:
       - creative.cinematography.dolly-zoom
@@ -540,6 +737,19 @@
   checks:
     - Reflections differ between two materials in the same image.
     - Highlights match the position of the light.
+  say:
+    picture: "Clear difference between rough, satin and polished surfaces."
+    build: "Set the roughness of each material on purpose. Few real surfaces are perfectly smooth."
+  heard:
+    - "the wood table shines like wet plastic, it should look dull and dry"
+    - "tell the picture which things are shiny and which are matte"
+    - "everything in my AI image looks coated in the same glossy varnish"
+    - "make the steel mirror-like but the clay pot chalky"
+    - "blurry soft reflections on brushed metal, sharp ones on the glass"
+    - "skin looks like a waxed doll because it reflects too much"
+    - "like comparing a polished marble floor with a concrete footpath"
+    - "kapda chamak raha hai plastic jaisa, usko matte aur sukha dikhao"
+    - "har cheez ki chamak alag ho, steel glossy aur mitti ekdum dull"
   relations:
     related_to:
       - creative.image-generation.motivated-lighting
@@ -554,7 +764,6 @@
   subcategory: image-generation
   aliases:
     - lighting looks fake
-    - natural light
     - where should light come from
     - ai photo looks fake
   problem: The image looks artificial because light comes from everywhere.
@@ -569,6 +778,19 @@
   checks:
     - Shadows fall in one direction.
     - Catchlights in the eyes match the source.
+  say:
+    picture: "Every light has a visible or believable source."
+    build: "Give every light a source in the scene, and remove those without one."
+  heard:
+    - "the light on her face should come from the lamp in the room"
+    - "face is lit bright but there is no window or bulb anywhere"
+    - "I can't tell where the light in this picture is coming from"
+    - "make it look lit by the candle on the table, not a studio"
+    - "orange light on one side because a fireplace is there"
+    - "looks fake, like someone held a flash in a dark cave"
+    - "blue light on him should make sense, put a TV in front of him"
+    - "kamre mein koi bulb nahi hai phir bhi chehre pe light kahan se aayi"
+    - "light aisi lage jaise sach mein khidki se aa rahi hai"
   relations:
     related_to:
       - creative.vfx.volumetric-lighting
@@ -598,6 +820,19 @@
   checks:
     - Joints and main edges match the control image.
     - Style still comes from the prompt.
+  say:
+    picture: "A person in the same pose as the reference image, with arms, legs and head in the same places, in new clothes and a new setting."
+    build: "Make a pose, edge or depth map from the reference picture and feed it to the image model as a control input. Use the text prompt only for style, clothes and setting."
+  heard:
+    - "make the AI person stand exactly like the stick figure I drew"
+    - "use my rough sketch as the skeleton for the AI picture"
+    - "I type arms crossed but the AI keeps giving random arms"
+    - "copy the body position from this photo but make a new character"
+    - "keep my room's walls and windows, only let AI change the style"
+    - "like tracing over a photo, but the AI paints the new one"
+    - "give the AI a grey near and far picture to follow the layout"
+    - "AI ko photo dekar bolna hai ki bilkul aise hi khada karo"
+    - "mere sketch ki lines same rakho, bas AI usme painting bana de"
   relations:
     works_with:
       - project.controlnet
@@ -635,6 +870,19 @@
     gentle contrast and restrained sharpening. Keep catchlights aligned with the window.
   checks:
     - Compare cheeks and eyes at native resolution for repeated texture and halos.
+  say:
+    picture: "Real skin with visible pores, fine hairs and small unevenness, no smoothing."
+    build: "Add fine pores and uneven shine to skin for close views."
+  heard:
+    - "face looks like plastic, I want to see the pores"
+    - "AI made her cheeks too smooth, like a wax doll"
+    - "tiny bumps, fine hairs and little lines on the face"
+    - "make the person look real, not airbrushed like a magazine cover"
+    - "her forehead looks like rubber under the lamp"
+    - "I want freckles, pores and peach fuzz to show in the portrait"
+    - "looks like a shop mannequin instead of a living human face"
+    - "chehra plastic jaisa lag raha hai, asli pores dikhne chahiye"
+    - "AI photo mein skin itni chikni hai ki doll lagti hai"
   relations:
     related_to:
       - creative.image-generation.material-roughness
@@ -664,6 +912,19 @@
     - The dish matches what customers get.
     - The texture is visible at phone size.
   difficulty: beginner
+  say:
+    picture: "A bowl of fresh soup on a wooden table, soft window light from behind, steam rising, shiny wet herbs on top, plain blurred background."
+    build: "Put one main dish in focus and place a soft light behind it or to its side. Add a white card in front to lift the shadows, and keep the props few and plain."
+  heard:
+    - "make the burger look juicy and fresh like on a menu board"
+    - "my curry picture looks flat and greasy, nobody would order it"
+    - "light from behind so the steam and the soup shine"
+    - "show the crispy crust and melting cheese up close"
+    - "like the dishes in a fancy cookbook or restaurant ad"
+    - "one plate is the star, the bowls around it stay quiet"
+    - "salad looks wilted and dull under my kitchen tube light"
+    - "biryani ki photo aisi ho ki dekhte hi bhookh lag jaye"
+    - "pizza ka cheese aur crust fresh dikhe, Zomato ke ad jaisa"
   verification_status: unverified
 
 - id: creative.product.product-hero-shot
@@ -690,6 +951,20 @@
     - Check typography against the master and exclude unverified claims.
   sources:
     - url: https://www.blender.org/
+  say:
+    means: "The main, most polished picture of a product, lit so that its shape and label stand out."
+    picture: "One glass bottle in the center on a plain grey background, a soft light from the side, a thin bright edge around its shape, and a sharp, readable label."
+    build: "Place the product alone on a plain background. Add a large soft light at the side and a weaker light behind it to show the edge, and keep reflections off the label."
+  heard:
+    - "one big perfect photo of the bottle with its label glowing clearly"
+    - "the main picture at the top of a shop page showing the item"
+    - "like the phone alone on black in an expensive launch advert"
+    - "my perfume box looks dull and the brand name is lost in glare"
+    - "make the can look like the star, with light tracing its edges"
+    - "single shoe floating in a studio, lit so you want to buy it"
+    - "my jar photo looks like a cheap marketplace listing, make it look premium"
+    - "bottle ki ek zabardast photo chahiye, label ekdum saaf chamke"
+    - "ad wali main photo jisme sirf cream ka dabba shaan se khada ho"
   verification_status: unverified
 
 - id: creative.product.realistic-product-image
@@ -702,7 +977,6 @@
     - make this product image look realistic
     - product looks fake
     - product photo for shop
-    - product mockup
   problem: The product looks pasted onto the background.
   use_when:
     - The product looks pasted onto the background
@@ -718,6 +992,19 @@
     - The logo and text match the original exactly.
     - The shadow touches the product.
     - The size is right beside a known object.
+  say:
+    picture: "A ceramic mug at true size on a wooden table, soft light from the left, a dark thin shadow where it touches the wood, small marks in the glaze."
+    build: "Set the product to its real size, give it a material with slight roughness, and use one main light. Add a soft shadow that is darkest where the product touches the surface."
+  heard:
+    - "bottle looks like it is floating, not sitting on the table"
+    - "make my shoe picture look like a real photo from a shop"
+    - "the perfume box looks pasted on top of the background"
+    - "AI made the mug as big as the chair beside it"
+    - "the item should have a dark line underneath where it touches the table"
+    - "leather should look like leather, not shiny plastic, in my shop picture"
+    - "light hits the jar from the left but its shadow falls left too"
+    - "product ki photo asli lage, computer se bani hui nahi"
+    - "Amazon listing jaisi photo chahiye, jisme bottle sach mein table par rakhi lage"
   relations:
     works_with:
       - project.comfyui
@@ -749,6 +1036,19 @@
   checks:
     - Readable with the sound off on a small phone.
     - Contrast holds over the brightest frame.
+  say:
+    picture: "Vertical video of a person talking, with one short line of large white text on a dark box that changes in time with the spoken words."
+    build: "Show captions of one or two short lines, starting when the words are spoken. Keep each one on screen long enough to read, and never show two captions on top of each other."
+  heard:
+    - "the words on screen come up before the person says them"
+    - "text on my reel disappears before anyone can finish reading it"
+    - "make each few words pop up exactly when I speak them"
+    - "the subtitles lag behind my voice and it feels off"
+    - "too much text at once, break it up to match my talking"
+    - "like those reels where words appear one by one with the voice"
+    - "people watching on mute can't keep up with the lines at the bottom"
+    - "jab main bolun tabhi text aaye, pehle ya baad mein nahi"
+    - "reel ka subtitle itni jaldi chala jata hai ki padh nahi paate"
   relations:
     works_with:
       - project.whisperx
@@ -805,6 +1105,19 @@
     a static caption track.
   checks:
     - Watch muted at phone size and check every phrase.
+  say:
+    picture: "Large white words appear one by one on a dark background, and the most important word grows bigger and stays still for a moment."
+    build: "Animate the text word by word in reading order. Give only the key word a larger size or stronger movement, then hold the full line still long enough to read."
+  heard:
+    - "words jump and slide on screen in time with the voice"
+    - "big words pop up one by one as the person speaks in the reel"
+    - "like those lyric videos where the words fly around to the beat"
+    - "the captions just sit there, make the important words punch and grow"
+    - "video with no people, only sentences that move, spin and hit hard"
+    - "make the word shake when he shouts and shrink when he whispers"
+    - "reel mein bolte hi words uchhal ke screen pe aane chahiye"
+    - "text beat ke saath hile aur zaroori word bada ho jaye"
+    - "an advert where moving words tell the whole story by themselves"
   relations:
     works_with:
       - project.motion-canvas
@@ -836,6 +1149,19 @@
     - Scrub both sides of each cut for direction and prop position.
   sources:
     - url: https://www.remotion.dev/
+  say:
+    picture: "A hand starts to push a door open in a wide shot, then the view cuts to a close shot where the same push continues without a break."
+    build: "Cut in the middle of a movement, not before or after it. Start the next shot at the same point of the movement, with the same direction and speed."
+  heard:
+    - "he starts opening the door, next clip finishes opening it from inside"
+    - "my cut jumps because her arm is up, then suddenly down"
+    - "throw the jacket in one clip and catch it on in the next"
+    - "cut in the middle of the jump so nobody notices the edit"
+    - "the punch starts in one shot and lands in the next one"
+    - "she sits down twice because the two clips repeat the same movement"
+    - "like fight scenes where one kick carries on through several camera shots"
+    - "ek clip mein haath uthaya, agli clip mein wahi movement continue ho"
+    - "cut ke beech mein movement toot raha hai, smooth jodna hai"
   verification_status: unverified
 
 - id: creative.short-form-video.seamless-loop
@@ -857,6 +1183,19 @@
     - Fade the sound across the join.
   checks:
     - Three plays in a row show no jump.
+  say:
+    picture: "A seamless loop, the last frame matches the first."
+    build: "Make the end of the clip lead straight into the first frame, with matching position, movement, light and sound. If the last frame is an exact copy of the first, remove it, then loop without a pause."
+  heard:
+    - "the reel starts again and you can't tell where it ended"
+    - "last frame should join the first frame so it plays forever"
+    - "there is an ugly jump when my short clip starts over"
+    - "people watch it three times before noticing it is repeating"
+    - "like a GIF that keeps going round without any cut"
+    - "make the ending sentence run straight into the opening sentence"
+    - "a video like a spinning wheel, no beginning and no end"
+    - "reel khatam hote hi wapas shuru ho, par pata na chale"
+    - "video repeat hote waqt jhatka lagta hai, usko smooth karo"
   relations:
     related_to:
       - creative.short-form-video.match-on-action
@@ -885,6 +1224,19 @@
   checks:
     - Every cut adds information.
     - The retention graph improves at the edited point.
+  say:
+    picture: "A short cooking video that moves from a wide kitchen view to close-up hands, then to the steaming pan, with each shot showing a new step."
+    build: "Cut to a new angle, action or detail each time the current shot has made its point. Remove cuts and effects that show nothing new."
+  heard:
+    - "switch the picture every couple of seconds so people don't swipe away"
+    - "my reel sits on one talking head too long and viewers leave"
+    - "new angle, caption or close-up just before it gets boring"
+    - "like those MrBeast clips where something new keeps happening on screen"
+    - "viewers drop off at second five because nothing on screen changes"
+    - "cuts come so fast that nobody can take anything in"
+    - "keep the eyes busy with fresh shots through the whole thirty seconds"
+    - "reel beech mein boring ho jati hai, har do second kuch naya dikhao"
+    - "log scroll kar dete hain kyunki same shot bahut der chalta hai"
   relations:
     related_to:
       - creative.short-form-video.hook-and-payoff
@@ -914,6 +1266,19 @@
     - Check silhouettes and cost at the intended output size.
   sources:
     - url: https://docs.blender.org/manual/en/latest/
+  say:
+    picture: "Volumetric light: visible beams through mist or dust."
+    build: "Add volumetric light in a few places with thin fog, at low resolution to keep it fast."
+  heard:
+    - "sun rays you can see coming through the dusty window"
+    - "light shafts falling between trees in a misty forest"
+    - "torch beam should show in the fog, not just the spot on the wall"
+    - "like church windows with solid stripes of sunlight in the air"
+    - "headlights cutting through smoke so you see the whole cone"
+    - "the air looks empty, I want the light itself to be visible"
+    - "concert stage beams hanging in the haze above the crowd"
+    - "jungle mein pedon ke beech se dhoop ki lakeerein dikhni chahiye"
+    - "dhuen mein torch ki poori beam dikhe, sirf deewar pe gola nahi"
   verification_status: unverified
 
 - id: creative.video-generation.believable-physics
@@ -940,6 +1305,19 @@
   checks:
     - Contact is visible on the frame where something reacts.
     - Speed changes gradually.
+  say:
+    picture: "Things have weight: they press, bend and bounce on contact."
+    build: "Let contact show: dents, dust, splashes and a small bounce."
+  heard:
+    - "AI video where the glass falls but never really hits the floor"
+    - "people in my generated clip float instead of stepping on the ground"
+    - "the ball goes through the table instead of bouncing off it"
+    - "make the heavy box look heavy when he lifts it in the clip"
+    - "when she sits, the sofa cushion should sink under her"
+    - "the AI car crash looks like two balloons touching, nothing dents"
+    - "poured water should splash and spill, not melt into the cup"
+    - "AI video mein patthar gira par paani mein chhapak hi nahi hui"
+    - "banda deewar se takraya par kuch hua hi nahi, asli jaisa lagna chahiye"
   relations:
     related_to:
       - creative.video-generation.temporal-consistency
@@ -968,6 +1346,19 @@
   checks:
     - The move has a clear start and end.
     - The subject stays readable throughout.
+  say:
+    picture: "One clear camera movement at a named speed."
+    build: "Use one camera movement in each shot, with a start and an end."
+  heard:
+    - "how do I tell the AI video which way the camera should go"
+    - "camera wanders randomly in my AI clip, I want one clear direction"
+    - "write in the prompt that the camera glides left slowly to follow her"
+    - "I asked for a cinematic video and the camera just flew everywhere"
+    - "words for telling the camera where to go and how fast"
+    - "like a director telling the cameraman exactly how to walk"
+    - "the view turns, zooms and spins all at once, pick just one"
+    - "prompt mein kaise likhu ki camera dheere se right jaye"
+    - "AI video ka camera idhar udhar bhaagta hai, ek hi direction chahiye"
   relations:
     related_to:
       - creative.cinematography.dolly-zoom
@@ -978,7 +1369,7 @@
 - id: creative.video-generation.image-to-video
   type: technique
   name: Image to video
-  summary: Approve a still image first, then animate it with one described movement.
+  summary: "Making a video clip from a still image, which is used as the first frame or visual reference, usually with a text description of the movement."
   category: creative
   subcategory: video-generation
   aliases:
@@ -998,6 +1389,19 @@
   checks:
     - The first frame matches the approved image.
     - Hands and objects keep their shape until the end.
+  say:
+    picture: "The person in this image slowly turns their head to the left while the camera stays still and everything else remains the same."
+    build: "Make a still image first and wait for my approval. Then use it as the first frame of the video, and describe only one movement and what the camera does."
+  heard:
+    - "make my photo come alive and move for a few seconds"
+    - "I have a picture I like, now make the AI move it"
+    - "like the moving portraits on the walls in the wizard school films"
+    - "the clip changes my character's face, it should start from my exact picture"
+    - "take this drawing and make her turn her head and smile"
+    - "turn one product photo into a short clip where steam rises"
+    - "get the picture right first, then add one small movement to it"
+    - "meri photo ko chalti hui clip bana do, bas baal hawa mein hile"
+    - "pehle picture final karo, phir usi ko AI se move karwao"
   relations:
     works_with:
       - model.wan2-2-i2v-a14b
@@ -1037,15 +1441,28 @@
     - Compare first, middle, last and occlusion frames for disappearing props.
   sources:
     - url: https://ffmpeg.org/
+  say:
+    picture: "A red toy car drives slowly across a table, keeping the same shape, color, wheels and size in every frame, while the background stays steady."
+  heard:
+    - "the man's face slowly turns into someone else during the AI clip"
+    - "cup on the table vanishes and comes back a second later"
+    - "her shirt keeps changing colour while she walks in the generated video"
+    - "things melt and morph like a weird dream as the video plays"
+    - "background windows shift around every few frames for no reason"
+    - "keep the same person and same room from first second to last"
+    - "dog starts with four legs and has five by the end of the clip"
+    - "AI video mein banda chalte chalte kisi aur jaisa dikhne lagta hai"
+    - "shuru se end tak chehra aur saamaan same rehna chahiye video mein"
   verification_status: unverified
 
 - id: creative.animation.code-made-animation
   type: technique
-  name: Animation made with code
+  name: "Programmatic animation"
   summary: Let an agent write a scene as code, so that a change edits one line instead of generating a new video.
   category: creative
   subcategory: animation
   aliases:
+    - animation made with code
     - make animation without ai video credits
     - deterministic video
     - three.js video
@@ -1061,6 +1478,18 @@
     - The last frame joins the first when it should loop.
   avoid_when:
     - You need photorealistic people. A video model is better for that.
+  say:
+    build: "Write this scene as code, with each object, colour, position and time as a named value at the top. When I ask for a change, edit only that value and render again."
+  heard:
+    - "moving cartoon typed out as text instructions, not filmed or drawn"
+    - "change one number in the file and the ball moves slower"
+    - "I have to regenerate the whole clip just to fix one word"
+    - "explainer video built from a script file, like those YouTube maths videos with moving graphs"
+    - "let the AI write the scene as a program I can edit later"
+    - "every new AI video changes everything, I only wanted the circle blue"
+    - "shapes and text that move because a program tells them where to go"
+    - "video ko code se banao, taaki ek line badalne se scene badal jaye"
+    - "poora video dobara generate nahi karna, bas file mein colour change karna hai"
   relations:
     works_with:
       - project.3d-animator-lite
@@ -1279,6 +1708,18 @@
   checks:
     - Nine pictures in a grid look like one set.
     - Everyone who can be recognized agreed.
+  say:
+    picture: "A set of six photos taken at the same wooden table by one window, all with soft light from the left, the same angle and the same calm colors."
+  heard:
+    - "a set of pictures from my mobile that look like they belong together"
+    - "my phone pics all look random, like ten different people took them"
+    - "shoot ten matching photos by the same window with just my phone"
+    - "like a small photo essay about my grandmother's kitchen, shot on a mobile"
+    - "I need a list of what to snap at the tea stall so the pictures match"
+    - "one afternoon, one spot, many phone pictures for a matching Instagram row"
+    - "no real camera, just my phone, but the whole album should feel connected"
+    - "phone se ek hi jagah ki 8-10 photo, sab ek jaisi lagni chahiye"
+    - "mobile se dukaan ki photos leni hain jo ek set jaisi dikhe"
   verification_status: unverified
 
 - id: creative.audio.own-voice-clone
