@@ -6,6 +6,7 @@ python3 evals/plans/run.py tasks --yes       a new AI writes tasks.json
 python3 evals/plans/run.py plans --yes       each model asks TOMO for its plans
 python3 evals/plans/run.py work --yes        144 answers at most
 python3 evals/plans/run.py judge --yes       two judges, blind
+python3 evals/plans/run.py more --yes        second part: two more repeats where TOMO had a plan
 
 The steps with --yes use your own Claude Code login. A finished part is never asked again.
 """
@@ -155,6 +156,52 @@ def judge():
     print(len(done), "verdicts")
 
 
+def more():
+    """Second part. Three answers of one model at a time, only where TOMO had a plan."""
+    rows, plan, done = load("tasks.json"), load("plans.json"), load("more.json", {"answers": {}, "verdicts": {}})
+    trials = [(t, plan[m][n], m, r) for n, t in enumerate(rows) for m in WORKERS if plan[m][n]["plan"] for r in (2, 3)]
+
+    def answer(job):
+        t, p, m, r, w = job
+        return "%s.%s.%s.%d" % (t["id"], w, m, r), claude(WORKERS[m], prompt(t, w, p), None)
+
+    def verdict(job):
+        t, _, m, r, who = job
+        keys = list(WAYS)
+        random.Random("%s%s%s%d" % (t["id"], who, m, r)).shuffle(keys)
+        texts = "\n\n".join("<answer_%s>\n%s\n</answer_%s>" % (x, done["answers"]["%s.%s.%s.%d" % (t["id"], w, m, r)], x) for x, w in zip("ABC", keys))
+        v = claude(JUDGES[who], (JUDGE % (t["request"], texts, "\n".join("%d. %s" % c for c in enumerate(t["checks"], 1)))).replace("Six answers", "Three answers").replace('"F": [...]', '"C": [...]'), "{")
+        assert sorted(v["marks"]) == sorted(v["order"]) == list("ABC") and all(len(x) == 8 for x in v["marks"].values()), "unreadable verdict"
+        name = dict(zip("ABC", keys))
+        return "%s.%s.%d.%s" % (t["id"], m, r, who), {"marks": {name[x]: y for x, y in v["marks"].items()}, "order": [name[x] for x in v["order"]]}
+    for part, call, extra in (("answers", answer, WAYS), ("verdicts", verdict, JUDGES)):
+        name = (lambda t, m, r, e: "%s.%s.%s.%d" % (t["id"], e, m, r)) if part == "answers" else (lambda t, m, r, e: "%s.%s.%d.%s" % (t["id"], m, r, e))
+        with cf.ThreadPoolExecutor(6) as pool:
+            waiting = [pool.submit(call, (t, p, m, r, e)) for t, p, m, r in trials for e in extra if name(t, m, r, e) not in done[part]]
+            for f in cf.as_completed(waiting):
+                k, v = f.result()
+                done[part][k] = v
+                save("more.json", done)
+
+
+def report_more(rows, plan, V):
+    extra = load("more.json")
+    if not extra:
+        return
+    print("\nSECOND PART, only pairs with a plan, three answers for each way")
+    mean = statistics.mean
+
+    def scores(n, m, way):
+        t = rows[n]["id"]
+        return [mean(mean(V["%s.%s" % (t, j)]["marks"]["%s.%s" % (way, m)]) for j in JUDGES)] + [mean(mean(extra["verdicts"]["%s.%s.%d.%s" % (t, m, r, j)]["marks"][way]) for j in JUDGES) for r in (2, 3)]
+    for a, b in (("tomo", "plain"), ("tomo", "generic"), ("generic", "plain")):
+        g = [mean(x) for x in ([mean(scores(n, m, a)) - mean(scores(n, m, b)) for m in WORKERS if plan[m][n]["plan"]] for n in range(len(rows))) if x]
+        rng = random.Random(7)
+        d = sorted(mean(rng.choices(g, k=len(g))) for _ in range(10000))
+        print("  %-7s - %-7s  %+.3f  (90%% interval %+.3f to %+.3f, %d tasks)  %s" % (a, b, mean(g), d[500], d[9499], len(g), "better" if mean(g) >= .05 and d[500] > 0 else "worse" if mean(g) <= -.05 and d[9499] < 0 else "no clear difference"))
+    print("  Per task, tomo - plain:", {rows[n]["id"] + "." + m: round(mean(scores(n, m, "tomo")) - mean(scores(n, m, "plain")), 2) for n in range(len(rows)) for m in WORKERS if plan[m][n]["plan"]})
+
+
 def report():
     rows, plan, answers, V = load("tasks.json"), load("plans.json"), load("answers.json"), load("verdicts.json")
     has = lambda n, m: bool(plan[m][n]["plan"])
@@ -194,11 +241,12 @@ def report():
     pairs = [(a, b) for t in rows for k in V[t["id"] + ".opus"]["marks"] for a, b in zip(V[t["id"] + ".opus"]["marks"][k], V[t["id"] + ".sonnet"]["marks"][k])]
     print("\nThe judges agree on %.0f%% of %d marks" % (100 * statistics.mean(a == b for a, b in pairs), len(pairs)))
     print("Average length in words:", {w: round(statistics.mean(len(a.split()) for k, a in answers.items() if ".%s." % w in k)) for w in WAYS})
+    report_more(rows, plan, V)
 
 
 if __name__ == "__main__":
     step = sys.argv[1] if len(sys.argv) > 1 else "report"
-    if step not in ("tasks", "plans", "work", "judge", "report"):
+    if step not in ("tasks", "plans", "work", "judge", "more", "report"):
         raise SystemExit(__doc__)
     if step != "report" and "--yes" not in sys.argv:
         raise SystemExit("This sends requests to Claude with your login. Add --yes to do it.")

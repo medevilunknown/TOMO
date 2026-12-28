@@ -24,4 +24,9 @@
 - Also reported: `tomo` against `generic`, `generic` against `plain`, each model alone, only the tasks in which TOMO had a plan, how often the judges put each way first, agreement of the judges, and length.
 - Only a call that the service refused, or that did not return readable data, is repeated. Repeats are counted.
 
+**Second part, added after the plans were stored and before any verdict existed**
+- TOMO gave a plan in only 15 of the 48 pairs of task and model. That limits what the first part can say about the plans themselves.
+- So each of these 15 pairs is done two more times in each way, with the same prompts, and judged the same way with three answers at a time.
+- Its result joins these repeats with the first answers: average difference per task, only pairs with a plan, with the same rule for "better" and "worse". The main number of the first part stays as it is.
+
 **Limits:** all writers, workers and judges are Claude models. One answer for each way and model. Written work only, no work with files, tools or people. This can show a large effect, not a small one.
