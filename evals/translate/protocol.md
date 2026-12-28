@@ -18,4 +18,12 @@ An earlier set of 50 wishes was used to improve the translator. Its result is re
 3. Headless Chrome takes one screenshot of each, with the same size and waiting time.
 4. Two judges (Claude Opus) see each pair without names, once in each order. They choose the one that fits the wish better, or a tie. A side wins only when both judges choose it.
 
+## Round 2
+
+Also written before its data existed. Round 1 showed that wrong words make a result worse, and that TOMO was too sure of itself. Changes: a higher bar for a firm answer, only the best word or a whole look in the prompt, other words shown as "maybe also", no prompt without a clear match, and more words. Then the program was frozen again.
+
+- Test 1 is repeated with 60 new wishes and 15 new unrelated questions from the same writer. A wish counts as *answered right* when TOMO is sure and both judges accept its first word, as *close* when a right word is only among the "maybe" words, and as *wrong* when TOMO is sure and the first word is not accepted by both.
+- Test 2 is repeated with 20 new wishes. Each is about something plain or wrong-looking that should get a certain look, because that is what the translator is for. Only wishes with a firm answer are built, because TOMO now stays silent on the others. The number of silent ones is reported.
+- There is no round 3 with the same claim. Later changes are described without a new score.
+
 Whatever comes out is published in [docs/usefulness.md](../../docs/usefulness.md), also when TOMO loses.

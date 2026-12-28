@@ -206,7 +206,7 @@ function sayWords(box, ids, wish, use) {
   const show = () => {
     const ws = words(use), start = wish.charAt(0).toUpperCase() + wish.slice(1).replace(/[ .]+$/, '');
     list.replaceChildren(); for (const w of ws) { const li = el(list, 'li'); jump(li, w.id); el(li, 'div', w.say.means || w.summary); }
-    pre.textContent = use === 'picture' ? start + '. ' + ws.map(w => w.say[use]).join(' ') : start + '.\n\nUse these techniques:\n' + ws.map(w => `- ${w.name}: ${w.say[use]}`).join('\n') + '\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.';
+    pre.textContent = use === 'picture' ? start + '. ' + ws.map(w => w.say[use]).join(' ') : start + '.\n\nUse these techniques:\n' + ws.map(w => `- ${w.name}: ${w.say[use]}`).join('\n') + '\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly.';
     for (const [b, u] of buttons) b.setAttribute('aria-pressed', u === use);
   };
   if (uses.length > 1) for (const [u, name] of uses) buttons.push([el(bar, 'button', name, { className: 'act', type: 'button', onclick() { use = u; show(); } }), u]);
@@ -217,6 +217,7 @@ function openWords(t) {
   el(box, 'button', 'Back to results', { id: 'back', className: 'act', type: 'button', onclick: close });
   el(box, 'h2', 'The words for it'); el(box, 'p', 'You said “' + t.wish + '”. Professionals would say:');
   sayWords(box, t.ids, t.wish, t.use);
+  if (t.maybe.length) { el(box, 'h3', 'Maybe also'); const ul = el(box, 'ul'); for (const i of t.maybe) { const li = el(ul, 'li'), w = byId.get(i); jump(li, i); el(li, 'div', w.say.means || w.summary); } }
   for (const b of document.querySelectorAll('.book')) b.dataset.id === '' ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current');
   if (matchMedia('(max-width:820px)').matches) box.scrollIntoView(); box.focus({ preventScroll: true });
 }

@@ -1876,3 +1876,382 @@
     - "haath uthane par character ka pet bhi khinch raha hai"
     - "ghutna modne par 3D body pichak jaati hai, haddi ka asar theek karo"
   verification_status: unverified
+
+- id: term.texture-streaming
+  type: terminology
+  name: Texture streaming
+  summary: Loading sharp surface images only when they are needed. When it falls behind, things look blurry for
+    a few seconds.
+  category: gaming
+  subcategory: textures
+  aliases:
+    - Mip streaming
+  say:
+    picture: A game street seen up close where every wall, sign and road surface is already sharp and full of fine
+      detail.
+    build: Turn on texture streaming, raise its memory pool to fit the graphics card, and preload the sharp textures
+      near the player before showing the scene.
+  heard:
+    - walls look blurry first then suddenly turn sharp
+    - everything looks like mud for a few seconds after loading
+    - the picture on the wall takes ages to become clear
+    - character's face is smudgy when the cutscene starts
+    - signs cannot be read until I stand there and wait
+    - game shows low quality surfaces when I move fast
+    - I want surfaces to be sharp before I get there
+    - pehle sab dhundhla dikhta hai, phir achanak saaf hota hai
+    - deewar ki photo late load hoti hai game mein
+  verification_status: unverified
+
+- id: term.peter-panning
+  type: terminology
+  name: Peter panning
+  summary: A shadow fault where the shadow is pulled away from its object, so the object seems to float above the
+    ground.
+  category: gaming
+  subcategory: shadows
+  aliases:
+    - Detached shadows
+    - Shadow offset gap
+    - Floating shadow fault
+  say:
+    picture: A wooden crate standing on a stone floor in sunlight, its dark shadow starting exactly at the bottom
+      edge with no gap.
+    build: Lower the light's shadow depth bias and normal bias in small steps until shadows touch the objects, and
+      stop before dark stripes appear. Give very thin walls some thickness.
+  heard:
+    - the shadow is not joined to the feet
+    - there is a gap between the box and its shadow
+    - my character looks like he is hovering over the floor
+    - shadow starts a little away from the wall
+    - objects sit on the ground but look like they float
+    - a line of light shows under the wall where it should be dark
+    - I want the shadow to begin right where the object stands
+    - parchhai pair se alag dikh rahi hai
+    - dabba zameen par hai par hawa mein lagta hai
+  verification_status: unverified
+
+- id: term.shadow-map-resolution
+  type: terminology
+  name: Shadow map resolution
+  summary: How much detail the stored shadow image has. When it is too low, shadow edges look blocky, jagged or
+    crawling.
+  category: gaming
+  subcategory: shadows
+  aliases:
+    - Shadow resolution
+    - Shadow quality
+  say:
+    picture: A tree in clear sunlight casting a clean shadow on a path, with each branch and leaf edge smooth and
+      easy to see.
+    build: "Raise the shadow map size, shorten the shadow distance, and use shadow cascades so the area near the camera gets the most detail. Snap cascades to whole texels to stop crawling when the camera moves."
+  heard:
+    - shadow edges look like stairs or little squares
+    - the shadows look like they are made of blocks
+    - shadow of my character is just a chunky blob
+    - edges of the shadows crawl when the sun moves
+    - shadows look fine far away but ugly up close
+    - tree shadow looks like a low quality picture
+    - I want clean shadow edges without the zigzag
+    - parchhai ke kinare seedhi jaise kate hue dikhte hain
+    - shadow mein chhote chhote dabbe dikh rahe hain
+  verification_status: unverified
+
+- id: term.transparency-sorting
+  type: terminology
+  name: Transparency sorting
+  summary: Drawing see-through things from back to front. When the order is wrong, glass, hair or smoke shows in
+    front of the wrong thing.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - Alpha sorting
+    - Transparent draw order
+    - Depth sorting
+  say:
+    picture: Three coloured glass bottles in a row, each one correctly seen through the one in front, with smoke
+      drifting behind them.
+    build: Draw solid objects first, then transparent ones from back to front with depth writing off. Use alpha
+      cutout for leaves and hair, and split large see-through meshes into parts.
+  heard:
+    - things behind the window vanish when I look through it
+    - the back of the hair shows in front of the face
+    - smoke disappears when it is behind the glass
+    - see-through objects flip in front of each other when I turn
+    - water hides the glass that should be in front
+    - leaves far away are drawn over the near leaves
+    - I want to see one glass properly through another
+    - sheeshe ke peeche ki cheez gayab ho jati hai
+    - peeche wale baal aage dikh rahe hain
+  verification_status: unverified
+
+- id: term.backface-culling
+  type: terminology
+  name: Backface culling
+  summary: Skipping the back side of each surface to save work. It can make thin or flipped surfaces invisible from
+    one side.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - Back-face removal
+    - One-sided surfaces
+    - Single-sided rendering
+  say:
+    picture: A thin red cape and an open cardboard box in a game scene, solid and visible from both the inside and
+      the outside.
+    build: Recalculate the mesh normals so they all face outward. For cloth, leaves and paper, set the material
+      to double-sided, and keep culling on for closed solid objects.
+  heard:
+    - the wall is there from outside but gone from inside
+    - I can see through my model from one side
+    - cape disappears when I look at it from behind
+    - some parts of my model look like holes
+    - inside of the house has no walls when I enter
+    - the flat leaf only shows from the front
+    - my imported model looks inside out
+    - ek taraf se dikhta hai, doosri taraf se gayab
+    - model ke andar jao to deewar nahi dikhti
+  verification_status: unverified
+
+- id: term.billboarding
+  type: terminology
+  name: Billboarding
+  summary: Using a flat picture that always turns to face the camera, often for far trees, smoke, grass or old game
+    enemies.
+  category: gaming
+  subcategory: rendering
+  aliases:
+    - Camera-facing sprite
+    - Billboard sprite
+  say:
+    picture: An old 3D shooter hallway where the enemies and barrels are flat pixel pictures that face the viewer
+      inside a 3D room.
+    build: Put the image on a flat quad and rotate it toward the camera every frame. For trees and characters, turn
+      it only around the upright axis so it does not tilt when seen from above.
+  heard:
+    - flat picture that always looks at me when I move
+    - trees far away turn with me as I walk
+    - enemies in old shooters look like paper cutouts
+    - I walk around it but only ever see its front
+    - 2D characters standing inside a 3D world
+    - the tree spins when I look down from above
+    - I want cheap far trees made from one image
+    - ped ki photo hamesha meri taraf ghoomti hai
+    - 3D game mein kagaz jaise flat dushman
+  verification_status: unverified
+
+- id: term.foliage-wind-animation
+  type: terminology
+  name: Foliage wind animation
+  summary: Making grass, leaves and branches bend and sway as if wind blows through them, usually by moving points
+    in a shader.
+  category: gaming
+  subcategory: foliage
+  aliases:
+    - Wind sway
+    - Grass sway shader
+    - Vegetation wind
+  say:
+    picture: A wide field of tall grass bending in soft waves as wind passes over it, with tree branches and leaves
+      gently moving behind.
+    build: In the vertex shader, shift each plant's points with scrolling noise based on world position. Scale the
+      movement by height so roots stay still and tips move the most.
+  heard:
+    - grass stands still like plastic and looks dead
+    - I want the trees to move a little in the breeze
+    - leaves should shake softly instead of being frozen
+    - waves moving across a big field of grass
+    - all my plants move exactly the same way together
+    - the whole bush slides around instead of just the top
+    - forest feels like a photo because nothing moves
+    - ghaas hawa mein lehrati hui dikhni chahiye
+    - ped bilkul patthar jaise khade hain, hilte nahi
+  verification_status: unverified
+
+- id: term.shader-compilation-stutter
+  type: terminology
+  name: Shader compilation stutter
+  summary: Short freezes when a game prepares the graphics code for a new effect or material at the moment it first
+    appears.
+  category: gaming
+  subcategory: performance
+  aliases:
+    - Shader stutter
+    - Pipeline compilation hitch
+    - First-time effect freeze
+  say:
+    build: Record the shader and pipeline variants used during play, then compile them behind a loading screen before
+      the level starts. Remove unused variants to keep the wait short.
+  heard:
+    - game freezes for a moment the first time I shoot
+    - new effects make it hang once, then it is fine
+    - it hitches whenever I enter a new area
+    - first explosion always jerks but the second one is smooth
+    - strong computer but the game still has tiny freezes
+    - after an update the game is choppy for the first hour
+    - I want it to prepare everything before the level begins
+    - pehli baar goli chalate hi game atak jata hai
+    - naya effect aate hi ek second hang hota hai
+  verification_status: unverified
+
+- id: term.smooth-shading
+  type: terminology
+  name: Smooth shading
+  summary: Blending light across the faces of a model so it looks round, instead of showing each flat piece.
+  category: gaming
+  subcategory: surfaces
+  aliases:
+    - Smoothed normals
+    - Gouraud or Phong shading
+    - Shade smooth
+  say:
+    picture: A round clay-coloured ball and a curved vase with light fading evenly over them, with no flat patches
+      or hard lines visible.
+    build: Average the vertex normals across curved areas and mark sharp corners as hard edges. In a modelling tool,
+      use shade smooth with an angle limit, then export the normals.
+  heard:
+    - my ball looks like a disco ball with flat patches
+    - I can see every little square on the round part
+    - the face of my character looks cut from paper
+    - I want it to look round without adding more pieces
+    - curved pipe shows hard lines along its side
+    - my box has strange dark smudges near its corners
+    - model looks chiselled but it should look soft
+    - gol cheez par chapte tukde dikh rahe hain
+    - model ko chikna aur gol dikhana hai
+  verification_status: unverified
+
+- id: term.nearest-neighbor-filtering
+  type: terminology
+  name: Nearest-neighbor filtering
+  summary: Showing the closest texture pixel without blending, so small images stay crisp and blocky when made bigger.
+  category: gaming
+  subcategory: textures
+  aliases:
+    - Point filtering
+    - Point sampling
+    - Unfiltered textures
+  say:
+    picture: A 3D room in an early console style, with crisp square pixels clearly visible on the brick walls, floor
+      and wooden door.
+    build: Set the texture filter mode to point or nearest, turn off compression for small pixel textures, and scale
+      the picture by whole numbers so every pixel stays the same size.
+  heard:
+    - my tiny drawing goes blurry when I make it bigger
+    - I want to see the sharp little squares on walls
+    - small game art looks smeared inside the engine
+    - old console look with chunky blocks on every surface
+    - block game walls should be crisp and not soft
+    - my 16 by 16 picture looks like fog on the cube
+    - edges of my sprite look soft but I drew them hard
+    - chhoti image badi karne par dhundhli ho jati hai
+    - purane game jaise saaf chaukor dabbe chahiye
+  verification_status: unverified
+
+- id: term.candy-wrapper-effect
+  type: terminology
+  name: Candy wrapper effect
+  summary: A fault where a 3D wrist or arm pinches thin when it twists, like the twisted end of a sweet wrapper.
+  category: gaming
+  subcategory: deformation
+  aliases:
+    - candy wrapper artifact
+    - twist collapse
+    - skinning twist pinch
+  say:
+    picture: A 3D character turning its palm up, with the forearm and wrist keeping their full round thickness and
+      the skin twisting evenly.
+    build: Add two or three twist bones along the forearm and share the wrist roll between them, with skin weights
+      spread evenly. If it still pinches, try dual quaternion skinning.
+  heard:
+    - the wrist gets super thin when the hand turns
+    - my character's arm looks wrung out like a wet towel
+    - forearm squeezes to nothing when the palm flips over
+    - the arm looks like the twisted end of a toffee
+    - shoulder shrinks when I rotate the arm around
+    - I want the arm to stay thick when it turns
+    - the hand turns but the skin at the wrist crumples
+    - haath ghumate hi kalai ekdum patli ho jati hai
+    - character ka haath toffee ke kagaz jaisa mud jata hai
+  verification_status: unverified
+
+- id: term.knee-popping
+  type: terminology
+  name: Knee popping
+  summary: A fault where a character's knee snaps suddenly as the leg becomes fully straight or starts to bend.
+  category: gaming
+  subcategory: legs
+  aliases:
+    - IK pop
+    - knee snap
+  say:
+    picture: Side view of a 3D character walking, each knee staying slightly bent and opening and closing smoothly
+      through every step.
+    build: Keep the foot target a little closer than full leg length so the knee never locks straight. Lower the
+      hips or use soft IK near full reach, then smooth the knee curve frame by frame.
+  heard:
+    - the leg jerks when it goes fully straight
+    - knee snaps for one frame in every step
+    - his leg suddenly locks like a stick while walking
+    - the walk is smooth except a small jump in the leg
+    - legs click straight like a folding ruler
+    - knee flicks when the foot reaches too far
+    - I want the leg to straighten softly without a jump
+    - chalte waqt ghutna achanak jhatka maarta hai
+    - pair seedha hote hi ek dum se jhatak jata hai
+  verification_status: unverified
+
+- id: term.grip-pose
+  type: terminology
+  name: Grip pose
+  summary: A hand shape made to fit an object, so the fingers wrap around it and do not float above or cut through
+    it.
+  category: gaming
+  subcategory: hands
+  aliases:
+    - hand grip pose
+    - grab pose
+    - holding pose
+  say:
+    picture: Close view of a character's hand holding a wooden sword handle, fingers wrapped around it, thumb closed
+      over, no gaps or overlap.
+    build: Make one finger pose for each object type and add a grip point to every object. On pickup, snap the object's
+      grip point to the hand socket and blend the fingers into that pose.
+  heard:
+    - the sword floats next to his open hand
+    - fingers go right through the cup she is holding
+    - hand does not close around the gun
+    - he carries the bag but his fingers stay flat
+    - looks like the tool is glued to his palm
+    - fingers should wrap around whatever he picks up
+    - the hand looks like a stiff toy holding a stick
+    - talwar haath mein hawa mein latki hui lagti hai
+    - ungliyan cup ke aar paar nikal rahi hain
+  verification_status: unverified
+
+- id: term.animation-state-machine
+  type: terminology
+  name: Animation state machine
+  summary: A map of a character's moves, such as idle, run and jump, with rules for when one may change to another.
+  category: gaming
+  subcategory: control
+  aliases:
+    - animation state graph
+    - animator controller
+    - anim state machine
+  say:
+    picture: A diagram of rounded boxes labelled Idle, Walk, Run, Jump and Land, joined by arrows that show which
+      move can follow which.
+    build: Create states for idle, walk, run, jump and land. Switch between them using speed and on-ground values,
+      give each change a short blend, and allow only one active state per layer.
+  heard:
+    - my character keeps running even after he stops
+    - he gets stuck in the jump and never lands
+    - how does the game know which move to play next
+    - walk and jump moves fight and he starts shaking
+    - I need rules for when standing turns into running
+    - boxes and arrows that decide what the character does
+    - the falling move plays while he is on the ground
+    - rukne ke baad bhi character bhaagta rehta hai
+    - kaunsa move kab chalega ye kaise set karun
+  verification_status: unverified

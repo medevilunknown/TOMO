@@ -96,7 +96,7 @@ def estimate_tokens(text):
 
 PICTURE = re.compile(r"\b(?:images?|pictures?|photos?|posters?|portraits?|selfie|videos?|films?|movies?|reels?|clips?|trailers?|shots?|covers?|wallpapers?|illustrations?|midjourney|thumbnails?|adverts?|ads?|commercials?)\b", re.I)
 BUILD = re.compile(r"\b(?:games?|unity|unreal|godot|engine|websites?|sites?|webpages?|pages?|apps?|ui|interface|three\.?js|webgl|buttons?|menus?|level|code|dashboard)\b", re.I)
-CLEAR, GUESS = 12.7, 8  # translate() is sure from the first score on, and offers a guess from the second. Few questions about other things reach the first.
+CLEAR, GUESS = 16, 8  # translate() is sure from the first score on, and only asks from the second. About 4 in 100 questions about other things reach the first.
 HEARD = 0.5  # How hard a half-said search phrase is discounted. 0 is not at all.
 
 
@@ -209,6 +209,8 @@ class Index:
                 score *= 1.25 + 0.2 * min(phrase[0], 3)
             if kinds:
                 score *= 1.7 if r["type"] in kinds else 0.8
+            if r["type"] == "terminology" and not phrase and not kinds:
+                score *= 0.75  # A word with its meaning helps less than something to use, unless people said its phrase.
             if r.get("status") in ("archived", "deprecated"):
                 score *= 0.35
             scored.append((score, coverage, rid, matched, phrase))
@@ -413,32 +415,29 @@ class Index:
     def translate(self, wish, use=None, terms=(), most=8):
         """Everyday words in, professional words and one ready prompt out. `use` is "picture" (image and video tools) or "build" (games, apps, websites).
 
-        `terms` are professional words that an assistant already thought of. TOMO adds how to say them."""
+        Only the best word or a whole look goes into the prompt, because a wrong word makes the result worse. Others are listed as `maybe`.
+        Without a clear match there is no prompt. `terms` are professional words that an assistant already thought of."""
         wish = " ".join(str(wish).split())[:600]
-        words, look = [], None
-        for t in terms:
-            words += [h["id"] for h in self.search(t, limit=1, types=("terminology", "technique"), sayable=True) if h["confidence"] == "strong"]
-        meant = self._meant(wish)
-        if meant:
-            top = meant[0][0]
-            looks = [(s, i) for s, i, _ in meant if self.resources[i]["subcategory"] == "look"]
-            if looks and looks[0][0] >= 0.85 * top:
-                look = self.resources[looks[0][1]]
-            words += [i for s, i, _ in meant if s >= 0.7 * top and self.resources[i].get("say")][:2 if look else 4]
-        if not words and not look:
+        given = [h["id"] for t in terms for h in self.search(t, limit=1, types=("terminology", "technique"), sayable=True) if h["confidence"] == "strong"]
+        meant, look = self._meant(wish), None
+        sure = bool(given or meant and meant[0][2])
+        near = [i for s, i, _ in meant if s >= 0.75 * meant[0][0] and self.resources[i].get("say")][:4]
+        if sure and not given:
+            look = next((self.resources[i] for s, i, _ in meant if s >= 0.9 * meant[0][0] and self.resources[i]["subcategory"] == "look"), None)
+        ids = given or (near[:1] if near and near[0] == meant[0][1] else []) + (look["items"] if look else []) if sure else []
+        ids = list(dict.fromkeys(ids))
+        if not ids and not near:
             return None
-        ids = list(dict.fromkeys(words + (look["items"] if look else [])))
         if use not in ("picture", "build"):
             found = sorted((m.start(), k) for k, m in (("picture", PICTURE.search(wish)), ("build", BUILD.search(wish))) if m)
-            use = found[0][1] if found else "picture" if (look or self.resources[ids[0]])["category"] == "creative" else "build"
-            if words and use not in self.resources[words[0]]["say"]:
+            first = self.resources[(ids or near)[0]]
+            use = found[0][1] if found else "picture" if (look or first)["category"] == "creative" else "build"
+            if use not in first["say"]:
                 use = "build" if use == "picture" else "picture"  # The best word only makes sense in the other one.
-        rows = [self.resources[i] for i in ids]
-        rows = [r for r in rows if (r.get("say") or {}).get(use)][:most]
-        if not rows:
-            return None
-        said = [{"id": r["id"], "name": r["name"], "means": r["say"].get("means") or r["summary"], "say": r["say"][use]} for r in rows]
-        return {"wish": wish, "sure": bool(terms) or meant[0][2], "for": use, "look": look and {"id": look["id"], "name": look["name"]}, "words": said, "prompt": say_it(wish, use, said)}
+        tell = lambda i: {"id": i, "name": self.resources[i]["name"], "means": self.resources[i]["say"].get("means") or self.resources[i]["summary"]}
+        said = [dict(tell(i), say=self.resources[i]["say"][use]) for i in ids if use in self.resources[i]["say"]][:most]
+        maybe = [tell(i) for i in near if i not in {w["id"] for w in said}][:3]
+        return {"wish": wish, "sure": bool(said), "for": use, "look": look and {"id": look["id"], "name": look["name"]}, "words": said, "maybe": maybe, "prompt": say_it(wish, use, said) if said else None}
 
     def current(self, technology="", code="", query=""):
         """Migration guides for a technology or snippet. Never assumes which version is installed."""
@@ -499,7 +498,7 @@ def say_it(wish, use, words):
     if use == "picture":
         return start + ". " + " ".join(w["say"] for w in words)
     return start + ".\n\nUse these techniques:\n" + "\n".join("- %s: %s" % (w["name"], w["say"]) for w in words) + \
-        "\n\nLook at the project first and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly."
+        "\n\nThe wish itself comes first. Look at the project and use what it already offers. Leave out what does not suit it, and say why. Add one at a time, show the result, and check that it still runs smoothly."
 
 
 def link(r):

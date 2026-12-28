@@ -120,6 +120,10 @@ class Translate(unittest.TestCase):
         self.assertEqual(self.names("jagged edges on my 3d model")[0], "Anti-aliasing")
         self.assertEqual(self.names("make it nicer", terms=["global illumination"])[0], "Global illumination")
 
+    def test_no_prompt_without_a_clear_match(self):
+        out = INDEX.translate("a messy desk of a wizard who never cleans, with potion bottles, open books and a sleeping owl")
+        self.assertTrue(out is None or (not out["sure"] and out["prompt"] is None and not out["words"] and out["maybe"]))
+
     def test_picture_and_build_say_different_things(self):
         self.assertEqual(INDEX.translate("a photo with a blurry background")["for"], "picture")
         a, b = (INDEX.translate("realistic graphics", use)["prompt"] for use in ("picture", "build"))
@@ -155,14 +159,14 @@ class Explorer(unittest.TestCase):
     def test_browser_translate_equals_python(self):
         from tomo.explorer import constants
         wishes = [q for g in ("required", "goals", "held_out") for q, _ in CASES[g]] + CASES["off_topic"] + ["i want realistic graphics in my game", "a photo with a blurry background", "trees suddenly pop in when i walk closer, very ugly", "neon lights", "", "make it", "café über nacht"]
-        code = "const f=require(process.argv[1]);let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const d=JSON.parse(s),t=f(d.rows,d.syn,d.c);console.log(JSON.stringify(d.q.map(q=>{const r=t.translate(q);return r&&[r.sure,r.use,r.words]})))})"
+        code = "const f=require(process.argv[1]);let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const d=JSON.parse(s),t=f(d.rows,d.syn,d.c);console.log(JSON.stringify(d.q.map(q=>{const r=t.translate(q);return r&&[r.sure,r.use,r.words,r.maybe]})))})"
         data = json.dumps({"rows": list(INDEX.resources.values()), "syn": INDEX.words, "c": constants(), "q": wishes})
         r = subprocess.run(["node", "-e", code, str(ROOT / "src" / "tomo" / "web" / "search.js")], input=data, capture_output=True, text=True, encoding="utf8")
         self.assertEqual(r.returncode, 0, r.stderr)
         for q, got in zip(wishes, json.loads(r.stdout)):
             with self.subTest(q):
                 want = INDEX.translate(q)
-                self.assertEqual(got, want and [want["sure"], want["for"], [w["id"] for w in want["words"]]])
+                self.assertEqual(got, want and [want["sure"], want["for"], [w["id"] for w in want["words"]], [w["id"] for w in want["maybe"]]])
 
     def test_page_is_self_contained_and_escaped(self):
         from tomo.explorer import page

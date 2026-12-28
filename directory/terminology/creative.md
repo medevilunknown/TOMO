@@ -4,7 +4,7 @@
 
 [Terminology](README.md) · [All sections](../README.md)
 
-[3D](#3d) · [Angles](#angles) · [Animation](#animation) · [Atmosphere](#atmosphere) · [Audio](#audio) · [Cinematography](#cinematography) · [Colour](#colour) · [Editing](#editing) · [Exposure](#exposure) · [Face](#face) · [Faults](#faults) · [Film](#film) · [Focus](#focus) · [Format](#format) · [Framing](#framing) · [Graphic design](#graphic-design) · [Illustration](#illustration) · [Image generation](#image-generation) · [Lens](#lens) · [Lighting](#lighting) · [Optics](#optics) · [Photography](#photography) · [Portrait](#portrait) · [Posing](#posing) · [Product](#product) · [Rendering](#rendering) · [Shots](#shots) · [Stabilising](#stabilising) · [Style](#style) · [Textures](#textures) · [Time](#time) · [Transitions](#transitions) · [Water](#water)
+[3D](#3d) · [Angles](#angles) · [Animation](#animation) · [Atmosphere](#atmosphere) · [Audio](#audio) · [Cinematography](#cinematography) · [Colour](#colour) · [Editing](#editing) · [Effects](#effects) · [Exposure](#exposure) · [Face](#face) · [Faces](#faces) · [Faults](#faults) · [Film](#film) · [Flash](#flash) · [Focus](#focus) · [Format](#format) · [Framerate](#framerate) · [Framing](#framing) · [Graphic design](#graphic-design) · [Illustration](#illustration) · [Image generation](#image-generation) · [Lens](#lens) · [Lighting](#lighting) · [Optics](#optics) · [Photography](#photography) · [Portrait](#portrait) · [Posing](#posing) · [Product](#product) · [Rendering](#rendering) · [Shots](#shots) · [Stabilising](#stabilising) · [Style](#style) · [Technique](#technique) · [Textures](#textures) · [Time](#time) · [Transitions](#transitions) · [Water](#water)
 
 <a id="3d"></a>
 
@@ -154,13 +154,25 @@
 
 ## Colour
 
+<a id="term-colour-spill"></a>**Colour spill**: Unwanted colour that bounces from a bright wall or green screen onto a person or object.
+
 <a id="term-white-balance"></a>**White balance**: A setting that removes a colour tint so that white things look white in the picture.
 
 <a id="editing"></a>
 
 ## Editing
 
+<a id="term-horizon-leveling"></a>**Horizon leveling**: Turning a tilted photo or video a little so the sea, ground or skyline sits flat.
+
 <a id="term-jump-cut"></a>**Jump cut**: A cut inside one shot that skips time, so the person seems to jump on screen.
+
+<a id="term-keystone-correction"></a>**Keystone correction**: Fixing buildings or pages that seem to lean or narrow because the camera was tilted.
+
+<a id="effects"></a>
+
+## Effects
+
+<a id="term-double-exposure"></a>**Double exposure**: Two pictures laid over each other in one frame, so both can be seen at once.
 
 <a id="exposure"></a>
 
@@ -170,15 +182,29 @@
 
 <a id="term-crushed-blacks"></a>**Crushed blacks**: Dark areas that turn solid black, so you can no longer see any detail in the shadows.
 
+<a id="term-exposure-compensation"></a>**Exposure compensation**: A camera control that makes the next shot brighter or darker than the camera chose by itself.
+
+<a id="term-high-dynamic-range"></a>**High dynamic range**: A way to keep detail in both the very bright and the very dark parts of one picture.
+
+<a id="term-image-noise"></a>**Image noise**: Tiny random specks of colour or brightness that show up in digital pictures, mostly in low light.
+
 <a id="term-light-trails"></a>**Light trails**: Long glowing lines made by moving lights while the camera takes one slow picture.
 
 <a id="term-long-exposure"></a>**Long exposure**: A photo that gathers light for a long time, so moving things blur and still things stay sharp.
+
+<a id="term-underexposure"></a>**Underexposure**: A photo or video that is too dark because the camera took in too little light.
 
 <a id="face"></a>
 
 ## Face
 
 <a id="term-lip-sync"></a>**Lip sync**: Matching the shapes of a character's mouth to the sounds in the spoken words.
+
+<a id="faces"></a>
+
+## Faces
+
+<a id="term-uncanny-valley"></a>**Uncanny valley**: The uneasy feeling people get when a face or body looks almost human but something is slightly off.
 
 <a id="faults"></a>
 
@@ -198,9 +224,17 @@
 
 <a id="term-neon-noir"></a>**Neon noir**: A modern dark crime style lit by glowing signs in strong colours such as pink, blue and red.
 
+<a id="flash"></a>
+
+## Flash
+
+<a id="term-red-eye-effect"></a>**Red-eye effect**: Pupils that look red in a photo because the flash bounces off the back of the eye.
+
 <a id="focus"></a>
 
 ## Focus
+
+<a id="term-focus-hunting"></a>**Focus hunting**: A fault where the camera keeps going blurry and sharp again while it searches for the subject.
 
 <a id="term-tilt-shift"></a>**Tilt-shift effect**: A narrow sharp strip with blur above and below, so a real place looks like a tiny model.
 
@@ -210,9 +244,21 @@
 
 <a id="term-aspect-ratio"></a>**Aspect ratio**: The shape of a picture, written as width to height, such as 16:9 for wide or 9:16 for tall.
 
+<a id="framerate"></a>
+
+## Framerate
+
+<a id="term-motion-interpolation"></a>**Motion interpolation**: Making new in-between frames so video looks smoother. On films it can look too smooth, like a cheap TV show.
+
 <a id="framing"></a>
 
 ## Framing
+
+<a id="term-headroom"></a>**Headroom**: The gap between the top of a person's head and the top edge of the picture.
+
+<a id="term-letterboxing"></a>**Letterboxing**: Black bars above and below a wide picture so all of it fits on a taller screen.
+
+<a id="term-rule-of-thirds"></a>**Rule of thirds**: Placing the main subject about a third of the way across or up the picture instead of in the middle.
 
 <a id="term-split-screen"></a>**Split screen**: Two or more pictures shown side by side in one frame at the same time.
 
@@ -254,11 +300,15 @@
 
 ## Lens
 
+<a id="term-barrel-distortion"></a>**Barrel distortion**: A lens fault where straight lines bend outward, as if the picture was wrapped around a barrel.
+
 <a id="term-chromatic-aberration"></a>**Chromatic aberration**: Thin red, blue or purple edges around things, because a lens bends colours differently.
 
 <a id="term-fisheye-lens"></a>**Fisheye lens**: A very wide lens that bends straight lines into curves, like looking through a door peephole.
 
 <a id="term-perspective-distortion"></a>**Perspective distortion**: Near things look too big and far things too small when the camera is very close.
+
+<a id="term-veiling-glare"></a>**Veiling glare**: A pale, milky wash over a picture when stray light spreads inside the lens or on a dirty lens.
 
 <a id="term-vignette"></a>**Vignette**: Edges and corners that are darker than the middle, which pulls the eye to the centre.
 
@@ -274,6 +324,8 @@
 
 <a id="term-dappled-light"></a>**Dappled light**: Small, soft spots of sunlight mixed with shade, as seen under the leaves of a tree.
 
+<a id="term-fill-light"></a>**Fill light**: A softer second light that brightens the shadows made by the main light.
+
 <a id="term-gobo"></a>**Gobo**: A cut-out shape placed in front of a light so that it throws a pattern of shadows.
 
 <a id="term-loop-lighting"></a>**Loop lighting**: A common portrait light, slightly to one side, that makes a small slanted nose shadow on the cheek.
@@ -282,9 +334,13 @@
 
 <a id="term-rembrandt-lighting"></a>**Rembrandt lighting**: Portrait light from high on one side that leaves a small triangle of light on the darker cheek.
 
+<a id="term-ring-light"></a>**Ring light**: A round, hollow lamp placed around or near the camera that lights a face evenly from the front.
+
 <a id="term-silhouette"></a>**Silhouette**: A person or object shown as a dark shape with no detail against a bright background.
 
 <a id="term-split-lighting"></a>**Split lighting**: Light from one side that leaves half of the face bright and the other half dark.
+
+<a id="term-top-lighting"></a>**Top lighting**: Light from straight above that puts dark shadows in the eye sockets and under the nose and chin.
 
 <a id="term-underlighting"></a>**Underlighting**: Light that shines up from below a face and makes it look strange or scary.
 
@@ -348,6 +404,12 @@
 
 <a id="term-stop-motion"></a>**Stop motion**: Real objects are moved a little between photos so they seem to move by themselves.
 
+<a id="technique"></a>
+
+## Technique
+
+<a id="term-light-painting"></a>**Light painting**: Drawing with a moving torch in the dark while the camera shutter stays open for several seconds.
+
 <a id="textures"></a>
 
 ## Textures
@@ -361,6 +423,8 @@
 <a id="term-bullet-time"></a>**Bullet time**: Action almost stops while the camera still moves around it at normal speed.
 
 <a id="term-freeze-frame"></a>**Freeze frame**: The video stops on one still picture for a moment while sound or a voice may go on.
+
+<a id="term-hyperlapse"></a>**Hyperlapse**: A sped-up video where the camera itself travels a long way while time rushes past.
 
 <a id="term-speed-ramp"></a>**Speed ramp**: A change of speed inside one shot, from fast to slow or back, without a cut.
 

@@ -361,6 +361,19 @@
   subcategory: cinematography
   aliases:
     - hear before see
+  say:
+    picture: "The next speaker is heard for about a second while the old picture is still showing, and then the picture changes to them."
+    build: "In the editor, unlink sound and picture. Start the sound of the next clip about half a second to two seconds before its picture, or let the old sound run on under the new picture."
+  heard:
+    - "we hear the next person talking before we see them"
+    - "voice starts early while the old picture is still there"
+    - "his words carry on while we look at her listening"
+    - "sound and picture switch together and the talk feels choppy"
+    - "hear the train first, then cut to the station"
+    - "in interviews the voice goes on over other pictures"
+    - "pehle awaaz aaye, uske baad chehra dikhe"
+    - "baat chalti rahe aur picture badal jaye"
+    - "sound of the next scene sneaks in before the scene does"
   verification_status: unverified
   relations:
     related_to:
@@ -2973,4 +2986,591 @@
     - bina extra light lagaye, jo roshni hai usi mein shoot
     - kamre ki apni light mein hi video banana hai
     - dim, honest look using only sun or street lamps
+  verification_status: unverified
+
+- id: term.underexposure
+  type: terminology
+  name: Underexposure
+  summary: A photo or video that is too dark because the camera took in too little light.
+  category: creative
+  subcategory: exposure
+  aliases:
+    - underexposed image
+    - too dark exposure
+  say:
+    picture: A person in a dim living room, photographed at a natural brightness, with a clear face, visible clothes
+      and detail in the dark corners.
+    build: Raise the camera exposure by one stop at a time until faces and mid tones are easy to see. Check the
+      histogram so the bright areas do not turn pure white.
+  heard:
+    - my whole photo came out way too dark
+    - you can hardly see anyone in the picture
+    - the room looked fine but the video is almost black
+    - looks like someone turned the brightness down
+    - I want the picture brighter so faces show
+    - the camera did not catch enough light
+    - my game scene is so dark I cannot see
+    - photo bahut dark aayi hai, kuch dikh nahi raha
+    - video mein andhera hai, thoda bright karna hai
+  verification_status: unverified
+
+- id: term.image-noise
+  type: terminology
+  name: Image noise
+  summary: Tiny random specks of colour or brightness that show up in digital pictures, mostly in low light.
+  category: creative
+  subcategory: exposure
+  aliases:
+    - digital noise
+    - high ISO noise
+    - sensor noise
+  say:
+    picture: A clean, smooth night photo of a person on a city street, with an even dark sky, clear skin detail
+      and no coloured specks.
+    build: Run a denoise step on the image or video before sharpening it. Keep the strength low enough that skin,
+      hair and fabric still show fine detail.
+  heard:
+    - my night photos are full of tiny coloured dots
+    - dark parts of the video look like crawling sand
+    - the picture gets speckled when the room is dim
+    - looks like an old TV with no signal
+    - I want a smooth clean picture at night
+    - little dots dance around in the dark areas
+    - the black sky has red and green specks
+    - raat ki photo mein chhote chhote daane dikhte hain
+    - kam light mein video saaf nahi, dots aate hain
+  verification_status: unverified
+
+- id: term.colour-spill
+  type: terminology
+  name: Colour spill
+  summary: Unwanted colour that bounces from a bright wall or green screen onto a person or object.
+  category: creative
+  subcategory: colour
+  aliases:
+    - green spill
+    - chroma spill
+    - color spill
+  say:
+    picture: A person cut out from a green screen and placed on a city street, with natural skin and hair edges
+      and no green tint anywhere.
+    build: After keying out the green screen, add a despill step that limits green to the average of red and blue.
+      Check hair, shoulders and shiny objects for leftover tint.
+  heard:
+    - my hair has a green edge after removing the background
+    - the green cloth behind me is colouring my skin
+    - there is a green outline around the person
+    - my face looks green from the wall next to me
+    - the cut out person has a weird coloured border
+    - the red wall is making my white shirt pink
+    - I want the green tint gone from my shoulders
+    - background hataya par baalon pe green color reh gaya
+    - deewar ka rang mere chehre par aa raha hai
+  verification_status: unverified
+
+- id: term.high-dynamic-range
+  type: terminology
+  name: High dynamic range
+  summary: A way to keep detail in both the very bright and the very dark parts of one picture.
+  category: creative
+  subcategory: exposure
+  aliases:
+    - HDR
+    - HDR photo
+    - HDR imaging
+  say:
+    picture: A living room with a large sunny window, where the furniture inside and the blue sky and trees outside
+      are both clear and natural.
+    build: Render the scene to a floating point colour buffer so bright values are not cut off at 1.0. Then apply
+      tone mapping as a late step to fit the result to the screen.
+  heard:
+    - either the sky is white or the ground is black
+    - I want the room and the window view both clear
+    - my eyes see everything but the camera cannot
+    - show the bright sky and dark street in one photo
+    - the phone joins several shots into one clear picture
+    - sunset looks good but the people turn black
+    - keep details in the sun and in the shade
+    - aasman aur chehra dono ek saath saaf chahiye
+    - khidki ke bahar aur kamra dono dikhna chahiye
+  verification_status: unverified
+
+- id: term.fill-light
+  type: terminology
+  name: Fill light
+  summary: A softer second light that brightens the shadows made by the main light.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - fill lighting
+    - shadow fill
+  say:
+    picture: A portrait of a woman lit by a window on one side, with a soft weak light on the other side so the
+      shadowed cheek still shows detail.
+    build: Add a large, soft light on the opposite side of the main light at about a quarter to half its strength.
+      Turn off its shadows so it only lifts the dark side.
+  heard:
+    - one side of my face is too dark
+    - I want the shadows on the face less strong
+    - a second weak lamp to brighten the dark side
+    - holding a white board to light up the cheek
+    - the dark half of my character shows no detail
+    - keep the main lamp but soften the dark areas
+    - my face against the window needs some light in front
+    - chehre ki ek side andheri hai, halki light chahiye
+    - shadow thoda kam karna hai, dusri lamp se
+  verification_status: unverified
+
+- id: term.ring-light
+  type: terminology
+  name: Ring light
+  summary: A round, hollow lamp placed around or near the camera that lights a face evenly from the front.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - ring lamp
+    - circle light
+    - selfie ring
+  say:
+    picture: A close portrait of a person facing the camera, lit evenly from the front, with very soft shadows and
+      a bright circle reflected in each eye.
+    build: Place a circle-shaped emissive mesh around the camera, facing the subject, and add soft area lights along
+      it. Check that a round reflection shows in the eyes.
+  heard:
+    - the round lamp that people use for makeup videos
+    - a bright circle shows up in their eyes
+    - that glowing hoop with a phone in the middle
+    - the donut shaped lamp on a stand
+    - I want my face evenly lit for selfie videos
+    - the lamp video creators put around their phone
+    - my glasses show a white circle when I film
+    - gol wali light jo reels banane mein lagti hai
+    - aankhon mein gol chamak dikhti hai, waisi light chahiye
+  verification_status: unverified
+
+- id: term.red-eye-effect
+  type: terminology
+  name: Red-eye effect
+  summary: Pupils that look red in a photo because the flash bounces off the back of the eye.
+  category: creative
+  subcategory: flash
+  aliases:
+    - red eye
+    - red pupils in flash photos
+  say:
+    picture: A family photo taken indoors at night with flash, where everyone has natural dark pupils and a small
+      white sparkle in each eye.
+    build: Detect the eyes in the photo and find strongly red pixels inside each pupil. Lower their colour and darken
+      them, but leave the iris and the white sparkle unchanged.
+  heard:
+    - everyone's eyes glow red in the party photo
+    - my kid looks like a demon in the picture
+    - the flash turned our pupils bright red
+    - eyes look like a vampire in night photos
+    - I want normal dark eyes in this old picture
+    - shining red dots where the pupils should be
+    - it happens when I use flash in the dark
+    - flash se photo mein aankhen laal ho gayi
+    - sabki aankhen bhoot jaisi laal chamak rahi hain
+  verification_status: unverified
+
+- id: term.light-painting
+  type: terminology
+  name: Light painting
+  summary: Drawing with a moving torch in the dark while the camera shutter stays open for several seconds.
+  category: creative
+  subcategory: technique
+  aliases:
+    - light drawing
+    - light graffiti
+  say:
+    picture: A dark field at night with a person standing still beside a large spiral and a heart drawn in the air
+      with glowing lines from a torch.
+    build: Spawn a glowing trail behind the pointer and keep every point on screen until the user clears it. Draw
+      it with additive blending on a dark background.
+  heard:
+    - writing my name in the air with a torch
+    - glowing shapes drawn in the dark in a photo
+    - people wave sparklers and it makes words
+    - a heart made of glowing lines at night
+    - swinging a torch around while the camera waits
+    - looks like neon scribbles floating in the air
+    - I want to draw with my phone torch in photos
+    - andhere mein torch se hawa mein naam likhna
+    - phuljhadi ghuma kar photo mein shape banana hai
+  verification_status: unverified
+
+- id: term.top-lighting
+  type: terminology
+  name: Top lighting
+  summary: Light from straight above that puts dark shadows in the eye sockets and under the nose and chin.
+  category: creative
+  subcategory: lighting
+  aliases:
+    - overhead lighting
+    - top light
+    - raccoon eyes lighting
+  say:
+    picture: A man sitting at a table in a dark room under one hanging lamp, with a bright forehead, eyes lost in
+      shadow and dark shade under his nose.
+    build: Place one spot light directly above the character, pointing straight down, and keep the ambient light
+      low. Check that the brow puts the eye sockets in shadow.
+  heard:
+    - the ceiling lamp makes my eyes look like black holes
+    - noon sun gives dark patches under my eyes
+    - only the forehead is bright and eyes are hidden
+    - like a police questioning room with one hanging bulb
+    - I look tired and old under the office lamps
+    - the mafia boss look where you cannot see his eyes
+    - shadows under the nose and chin at midday
+    - upar ki light se aankhon ke neeche kaala dikhta hai
+    - dopahar ki dhoop mein aankhen andhere mein chali jaati hain
+  verification_status: unverified
+
+- id: term.veiling-glare
+  type: terminology
+  name: Veiling glare
+  summary: A pale, milky wash over a picture when stray light spreads inside the lens or on a dirty lens.
+  category: creative
+  subcategory: lens
+  aliases:
+    - veiling flare
+    - washed-out flare
+  say:
+    picture: A person standing outdoors with the low sun behind them, shot through a clean shaded lens, with deep
+      blacks, clear colours and no milky wash.
+    build: Raise the black point until the darkest areas look black again, then add a little contrast and colour.
+      Use a mask if only one part of the image looks milky.
+  heard:
+    - my video looks milky when I face the sun
+    - a white fog covers the photo near bright lamps
+    - the blacks turn grey when a lamp is in front
+    - it looks like there is grease on my phone camera
+    - colours go pale when I point toward the window
+    - the picture clears up when I shade the camera
+    - like looking through a dirty window in sunshine
+    - suraj ki taraf photo lo to sab safed dhundhla
+    - camera ke saamne light aate hi rang feeke pad jaate
+  verification_status: unverified
+
+- id: term.rule-of-thirds
+  type: terminology
+  name: Rule of thirds
+  summary: Placing the main subject about a third of the way across or up the picture instead of in the middle.
+  category: creative
+  subcategory: framing
+  aliases:
+    - thirds grid
+    - off-center framing
+    - three by three grid
+  say:
+    picture: A lone hiker stands one third in from the left edge of a wide mountain view, with the skyline along
+      the top third.
+    build: Draw two evenly spaced vertical and two horizontal guide lines over the crop area. Let the user drag
+      the photo so the subject sits on a line or where two lines cross.
+  heard:
+    - person stands to one side, not in the middle
+    - my photos look boring with everything dead center
+    - those tic tac toe lines on my phone camera
+    - where to put the person so the photo looks balanced
+    - split the picture into nine boxes to place things
+    - the eye should sit where the grid lines cross
+    - subject a bit left with open view on the right
+    - photo mein banda beech mein nahi, thoda side mein chahiye
+    - camera ki nau dabbe wali lines ka use kaise kare
+  verification_status: unverified
+
+- id: term.headroom
+  type: terminology
+  name: Headroom
+  summary: The gap between the top of a person's head and the top edge of the picture.
+  category: creative
+  subcategory: framing
+  aliases:
+    - head space
+    - space above the head
+  say:
+    picture: A chest-up shot of a woman talking to the camera, with a small, even gap between her hair and the top
+      edge of the frame.
+    build: Find the face in each video frame and move the crop so the eyes sit about one third down from the top.
+      Keep a small gap above the hair and never cut into the head.
+  heard:
+    - top of the head is cut off in my video
+    - too much empty wall above the person's face
+    - how much gap to leave over someone's hair
+    - person looks like they are sinking down the picture
+    - my face sits too low on the video call
+    - hair is touching the top edge of the picture
+    - leave a little room on top of the person
+    - sar ke upar bahut khali jagah dikh rahi hai
+    - video mein sir upar se kat raha hai
+  verification_status: unverified
+
+- id: term.horizon-leveling
+  type: terminology
+  name: Horizon leveling
+  summary: Turning a tilted photo or video a little so the sea, ground or skyline sits flat.
+  category: creative
+  subcategory: editing
+  aliases:
+    - straightening
+    - horizon correction
+    - fixing a tilted horizon
+  say:
+    picture: A calm beach photo at sunset where the line between sea and sky runs perfectly flat from the left edge
+      to the right edge.
+    build: Add a rotate slider from -45 to 45 degrees with a grid on top of the photo. Zoom the photo in as it turns
+      so no empty corners show.
+  heard:
+    - the sea looks like it is sliding off the photo
+    - my beach picture came out slightly crooked
+    - turn the photo a little so the ground is flat
+    - the whole view leans to one side by mistake
+    - i held the phone crooked and the skyline slopes
+    - water in the lake looks like it is running downhill
+    - make the line between sky and sea flat
+    - photo thodi tedhi aayi hai, seedhi karni hai
+    - samundar ki line ek taraf jhuki hui lag rahi hai
+  verification_status: unverified
+
+- id: term.keystone-correction
+  type: terminology
+  name: Keystone correction
+  summary: Fixing buildings or pages that seem to lean or narrow because the camera was tilted.
+  category: creative
+  subcategory: editing
+  aliases:
+    - perspective correction
+    - vertical perspective correction
+    - fixing converging verticals
+  say:
+    picture: A tall city building seen from the street, with both side walls perfectly upright and parallel, not
+      leaning in at the top.
+    build: Let the user drag four corner points onto the building or page. Use a perspective transform to map those
+      points to a true rectangle, then crop away the empty edges.
+  heard:
+    - building looks like it is falling backwards in my photo
+    - tall tower gets narrow at the top, make sides straight
+    - photo of a paper is wider at the bottom
+    - projector picture is wider on top than the bottom
+    - walls lean in when i point the phone up
+    - make the sides of the house stand straight up
+    - turn my slanted page photo into a proper rectangle
+    - building photo mein peeche girti hui lag rahi hai
+    - kagaz ki photo upar se patli, neeche se chaudi hai
+  verification_status: unverified
+
+- id: term.barrel-distortion
+  type: terminology
+  name: Barrel distortion
+  summary: A lens fault where straight lines bend outward, as if the picture was wrapped around a barrel.
+  category: creative
+  subcategory: lens
+  aliases:
+    - bulging lines
+    - outward lens bending
+    - curved line distortion
+  say:
+    picture: A wide view of a room where door frames, shelves and wall edges are all perfectly straight, even close
+      to the picture edges.
+    build: Fix the bend with a lens profile or a radial undistort step such as OpenCV undistort, using values measured
+      for that camera. Then crop the curved edges left over.
+  heard:
+    - straight walls look bent outward in my wide photo
+    - door frame near the edge curves like a banana
+    - the middle of my picture bulges out like a balloon
+    - action camera video makes flat ground look round
+    - lines at the edges bend but the middle is fine
+    - room photo looks puffed up, make the lines straight
+    - brick wall looks swollen in the center
+    - photo ke kinare ki seedhi lines mudi hui hain
+    - wide camera se deewar bahar ko phooli lagti hai
+  verification_status: unverified
+
+- id: term.letterboxing
+  type: terminology
+  name: Letterboxing
+  summary: Black bars above and below a wide picture so all of it fits on a taller screen.
+  category: creative
+  subcategory: framing
+  aliases:
+    - black bars top and bottom
+    - cinema bars
+    - letterbox bars
+  say:
+    picture: A wide film scene of a car on a desert road, with plain black bars across the top and bottom of the
+      frame.
+    build: Scale the video to fit fully inside the screen without stretching or cropping. Center it and fill the
+      space left above and below with solid black.
+  heard:
+    - black strips on top and bottom like a movie
+    - why does the film not fill my whole tv
+    - show the whole wide video without cutting the sides
+    - those dark bars that come in during game story scenes
+    - make my clip look like cinema with black bands
+    - wide video on a tall screen with black above and below
+    - fit the video without stretching people's faces
+    - video ke upar neeche kaali patti chahiye film jaisi
+    - tv par movie ke upar neeche kaala kyun aata hai
+  verification_status: unverified
+
+- id: term.exposure-compensation
+  type: terminology
+  name: Exposure compensation
+  summary: A camera control that makes the next shot brighter or darker than the camera chose by itself.
+  category: creative
+  subcategory: exposure
+  aliases:
+    - EV compensation
+    - EV adjustment
+    - plus and minus brightness control
+  say:
+    picture: A person stands in front of a bright window, their face clear and well lit, while the window behind
+      them is very bright.
+    build: Add a slider from -2 to +2 stops that shifts the brightness the auto camera aims for. Show the change
+      live, and set it back to 0 when the user taps reset.
+  heard:
+    - face is too dark when the window is behind
+    - snow looks grey in my photo, make it white
+    - slide the little sun up to brighten the shot
+    - camera keeps picking the wrong brightness by itself
+    - the plus minus button on my camera
+    - tell the camera to go a bit darker than it wants
+    - sky is fine but my friend's face is black
+    - peeche roshni hai toh chehra kaala aa raha hai
+    - photo lene se pehle thoda bright kaise karu
+  verification_status: unverified
+
+- id: term.focus-hunting
+  type: terminology
+  name: Focus hunting
+  summary: A fault where the camera keeps going blurry and sharp again while it searches for the subject.
+  category: creative
+  subcategory: focus
+  aliases:
+    - autofocus hunting
+    - autofocus searching
+  say:
+    picture: A steady video of a person talking at a desk, their face staying sharp the whole time with no sudden
+      blur.
+    build: Lock the focus distance once the subject is sharp. If the subject moves, use continuous face tracking
+      and ignore tiny changes so the lens does not keep searching.
+  heard:
+    - video keeps going blurry then clear again
+    - camera cannot decide what to look at
+    - my face goes soft every few seconds while filming
+    - lens keeps moving back and forth in the dark
+    - picture pulses between sharp and fuzzy by itself
+    - blurs whenever i hold a product up to the camera
+    - keep my face sharp for the whole video
+    - video baar baar dhundhla hoke phir saaf hota hai
+    - camera chehre par tikta nahi, blur hota rehta hai
+  verification_status: unverified
+
+- id: term.double-exposure
+  type: terminology
+  name: Double exposure
+  summary: Two pictures laid over each other in one frame, so both can be seen at once.
+  category: creative
+  subcategory: effects
+  aliases:
+    - multiple exposure
+    - overlaid photos
+    - two images in one
+  say:
+    picture: A side view of a man's head filled with a misty pine forest, the trees fading into his face on a plain
+      white background.
+    build: Stack two photos on a canvas and set the top one to the screen blend mode. Use a mask of the person's
+      shape so the second photo shows only inside it.
+  heard:
+    - a face with a forest showing inside it
+    - two photos mixed together so you see both
+    - person's outline filled with a city at night
+    - looks like the old film was used twice
+    - see-through picture of mountains over a portrait
+    - like the opening titles where landscapes fill people's heads
+    - put my travel photo inside my side profile
+    - chehre ke andar jungle dikhe aisi photo banani hai
+    - do photo ek ke upar ek, dono dikhni chahiye
+  verification_status: unverified
+
+- id: term.hyperlapse
+  type: terminology
+  name: Hyperlapse
+  summary: A sped-up video where the camera itself travels a long way while time rushes past.
+  category: creative
+  subcategory: time
+  aliases:
+    - moving time-lapse
+    - walking time-lapse
+    - traveling time-lapse
+  say:
+    picture: The camera glides quickly down a long city street toward a tower while crowds and clouds rush past
+      in sped-up time.
+    build: Keep every tenth frame of a walking video, line the frames up on one fixed landmark, then crop the edges
+      and play it at 30 frames per second.
+  heard:
+    - fast video where the camera moves through the city
+    - i walk for an hour but it plays in seconds
+    - sped up walk toward a building, smooth not shaky
+    - clouds race by while we glide down the road
+    - like flying through a street in fast forward
+    - turn my long bike ride into a quick smooth clip
+    - people zoom past while the view keeps moving forward
+    - chalte chalte banaya video tez aur smooth chahiye
+    - poora rasta kuch second mein bhaagta hua dikhe
+  verification_status: unverified
+
+- id: term.motion-interpolation
+  type: terminology
+  name: Motion interpolation
+  summary: Making new in-between frames so video looks smoother. On films it can look too smooth, like a cheap TV
+    show.
+  category: creative
+  subcategory: framerate
+  aliases:
+    - frame interpolation
+    - soap opera effect
+    - motion smoothing
+  say:
+    picture: A runner crossing a street in very smooth 60 frames per second video, with clean edges and small even
+      steps between frames.
+    build: To smooth a clip, use an optical flow filter to create frames up to 60 fps, and check fast parts for
+      warped edges. To keep a film look, turn the filter off and export at 24 fps.
+  heard:
+    - the movie looks too smooth on my new TV
+    - film looks like a cheap daily TV drama
+    - my video is choppy and I want it to flow
+    - add extra pictures between the ones I already have
+    - everything moves weirdly smooth, like it is not a real movie
+    - turn my 24 frame clip into a 60 frame one
+    - edges bend and melt when the video is made smoother
+    - naye TV par film serial jaisi lagti hai
+    - video atak atak ke chalta hai, beech ke frame bana do
+  verification_status: unverified
+
+- id: term.uncanny-valley
+  type: terminology
+  name: Uncanny valley
+  summary: The uneasy feeling people get when a face or body looks almost human but something is slightly off.
+  category: creative
+  subcategory: faces
+  aliases:
+    - almost human effect
+    - creepy realism
+  say:
+    picture: A friendly animated woman with simple stylized features, lively eyes with small highlights, a natural
+      blink and a slightly uneven smile.
+    build: Add blinks, small eye movements, and brow and cheek motion that match the speech. If the face still feels
+      wrong, make its shape and skin more stylized instead of more realistic.
+  heard:
+    - the face looks real but gives me the creeps
+    - almost like a person but something is off
+    - her smile moves but her eyes look dead
+    - my 3D human looks like a walking wax doll
+    - the more real I make him the scarier he gets
+    - people say my character is creepy and I do not know why
+    - I want a human character that does not feel spooky
+    - chehra asli jaisa hai par dekh ke ajeeb lagta hai
+    - aankhein murda lagti hain, insaan jaisa hai par darawna
   verification_status: unverified

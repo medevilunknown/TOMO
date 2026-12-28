@@ -169,11 +169,12 @@ def cmd_translate(a, c):
     out = c.index.translate(" ".join(a.wish), a.use)
     if not out:
         raise Stop("TOMO knows no words for this yet. Say what you see, for example: tomo translate \"shiny wet street at night\"")
-    other = "build" if out["for"] == "picture" else "picture"
-    text = "%s\n%s\n\nPASTE THIS INTO YOUR AI\n\n%s\n\nWritten for %s. For %s, add: --for %s" % (
-        ("THE WORDS FOR IT" if out["sure"] else "NOT SURE. THE CLOSEST WORDS ARE") + (" (%s)" % out["look"]["name"] if out["look"] else ""), "\n".join("  %s: %s" % (w["name"], w["means"]) for w in out["words"]), out["prompt"],
-        *(("image and video tools", "a game, app or website") if other == "build" else ("a game, app or website", "image and video tools")), other)
-    return out, text, 0
+    rows = lambda ws: "\n".join("  %s: %s" % (w["name"], w["means"]) for w in ws)
+    if not out["sure"]:
+        return out, "NOT SURE WHAT YOU MEAN. IS IT ONE OF THESE?\n%s\n\nIf so, ask again with that name. If not, say what you see in other words." % rows(out["maybe"]), 0
+    here, other, flag = ("image and video tools", "a game, app or website", "build") if out["for"] == "picture" else ("a game, app or website", "image and video tools", "picture")
+    text = "THE WORDS FOR IT%s\n%s\n" % (" (%s)" % out["look"]["name"] if out["look"] else "", rows(out["words"])) + ("\nMAYBE ALSO\n%s\n" % rows(out["maybe"]) if out["maybe"] else "")
+    return out, text + "\nPASTE THIS INTO YOUR AI\n\n%s\n\nWritten for %s. For %s, add: --for %s" % (out["prompt"], here, other, flag), 0
 
 
 def cmd_suggest(a, c):

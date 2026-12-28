@@ -115,6 +115,7 @@ function tomoSearch(rows, synonyms, C) {
         if (words.size && [...words].every(t => said.has(t)) && (words.size > 1 || q.size === 1) && (!phrase || words.size > phrase[0])) phrase = [words.size, text];
       if (phrase) score *= 1.25 + 0.2 * Math.min(phrase[0], 3);
       if (kinds.size) score *= kinds.has(row.type) ? 1.7 : 0.8;
+      if (row.type === 'terminology' && !phrase && !kinds.size) score *= 0.75;
       if (row.status === 'archived' || row.status === 'deprecated') score *= 0.35;
       scored.push({ row, score, coverage, phrase, hit });
     }
@@ -152,15 +153,17 @@ function tomoSearch(rows, synonyms, C) {
     }
     if (!meant.length) return null;
     meant.sort((a, b) => b[0] - a[0] || (a[1] < b[1] ? -1 : 1));
-    const top = meant[0][0], first = meant.find(([, i]) => byId.get(i).subcategory === 'look'), look = first && first[0] >= 0.85 * top ? byId.get(first[1]) : null;
-    const words = meant.filter(([s, i]) => s >= 0.7 * top && byId.get(i).say).slice(0, look ? 2 : 4).map(([, i]) => i), ids = [...new Set([...words, ...(look ? look.items : [])])];
+    const [top, best, sure] = meant[0], near = meant.filter(([s, i]) => s >= 0.75 * top && byId.get(i).say).slice(0, 4).map(m => m[1]);
+    const lk = sure && meant.find(([s, i]) => s >= 0.9 * top && byId.get(i).subcategory === 'look'), look = lk ? byId.get(lk[1]) : null;
+    const ids = sure ? [...new Set([...(near[0] === best ? [best] : []), ...(look ? look.items : [])])] : [];
+    if (!ids.length && !near.length) return null;
     if (!use) {
-      const at = p => { const m = new RegExp(p, 'i').exec(wish); return m ? m.index : Infinity; }, p = at(C.picture), b = at(C.build);
-      use = p < b ? 'picture' : b < p ? 'build' : (look || byId.get(ids[0])).category === 'creative' ? 'picture' : 'build';
-      if (words.length && !byId.get(words[0]).say[use]) use = use === 'picture' ? 'build' : 'picture';
+      const at = p => { const m = new RegExp(p, 'i').exec(wish); return m ? m.index : Infinity; }, p = at(C.picture), b = at(C.build), first = byId.get((ids.length ? ids : near)[0]);
+      use = p < b ? 'picture' : b < p ? 'build' : (look || first).category === 'creative' ? 'picture' : 'build';
+      if (!first.say[use]) use = use === 'picture' ? 'build' : 'picture';
     }
-    const kept = ids.filter(i => byId.get(i)?.say?.[use]).slice(0, most);
-    return kept.length ? { wish, sure: meant[0][2], use, look, ids, words: kept } : null;
+    const words = ids.filter(i => byId.get(i).say[use]).slice(0, most);
+    return { wish, sure: words.length > 0, use, look, ids, words, maybe: near.filter(i => !words.includes(i)).slice(0, 3) };
   }
   return { search, byId, parse, translate };
 }

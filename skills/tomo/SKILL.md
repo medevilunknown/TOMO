@@ -52,7 +52,7 @@ Keep results under about 500 tokens for a quick answer, 1,500 for normal work an
 
 ## 5. Apply
 
-- **A look or feeling** ("make it look real", "feels expensive"): use `translate`. Show the words with their plain meaning, then the prompt. Drop words that do not suit the request.
+- **A look or feeling** ("make it look real", "feels expensive"): use `translate`. If you already know the professional word, use it and look it up. Show the words with their plain meaning, then the prompt. `maybe` words are only questions for the user, because a wrong word makes the result worse.
 - **A prompt**: replace each `{{variable}}` with facts from the user. Ask only for those you cannot find.
 - **A technique**: implement the smallest version, then run its checks.
 - **A harness** (`harness.*`): follow its stages, permissions and stop rules. It is a plan for you, not a program.

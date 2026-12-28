@@ -240,10 +240,13 @@ def _translate(s, a):
     out = s.index.translate(a["wish"], a.get("use"), a.get("terms") or ())
     if not out:
         raise Refused("TOMO knows no words for this. Use your own, and say that they are yours.")
-    out["words"] = [w for w in out["words"] if s.index.resources[w["id"]]["category"] not in s.hide["exclude_categories"] and s.index.resources[w["id"]]["type"] not in s.hide["exclude_types"]]
-    if not out["words"]:
+    shown = lambda ws: [w for w in ws if s.index.resources[w["id"]]["category"] not in s.hide["exclude_categories"] and s.index.resources[w["id"]]["type"] not in s.hide["exclude_types"]]
+    out.update(words=shown(out["words"]), maybe=shown(out["maybe"]))
+    if not out["words"] and not out["maybe"]:
         raise Refused("The entries for this are switched off in the settings.")
-    return dict(out, prompt=say_it(out["wish"], out["for"], out["words"]), next="Show the user the words with their meaning, then the prompt. Use only those that fit what they want." + ("" if out["sure"] else " TOMO is not sure here, so check each word against the wish first."))
+    if out["words"]:
+        return dict(out, prompt=say_it(out["wish"], out["for"], out["words"]), next="Tell the user the words with their meaning. Use the prompt if they fit the wish. `maybe` holds others that could be meant.")
+    return dict(out, sure=False, prompt=None, next="TOMO is not sure. If you know the professional word, call again with it in `terms`. Otherwise ask the user whether one of the `maybe` words is meant. Do not use them unasked.")
 
 
 @tool("tomo_recommend_workflow", "Plan a broad goal", "Break a broad goal into workflows, techniques, projects, skills, prompts and setups. Use for big goals, not single questions.",

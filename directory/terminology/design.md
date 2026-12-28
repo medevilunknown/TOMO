@@ -4,7 +4,7 @@
 
 [Terminology](README.md) · [All sections](../README.md)
 
-[Accessibility](#accessibility) · [Colour](#colour) · [Component](#component) · [Fault](#fault) · [Feedback](#feedback) · [Gestures](#gestures) · [Icons](#icons) · [Illustration](#illustration) · [Interaction](#interaction) · [Layout](#layout) · [Loading](#loading) · [Mobile](#mobile) · [Motion](#motion) · [Navigation](#navigation) · [Numbers](#numbers) · [Readability](#readability) · [Scrolling](#scrolling) · [Style](#style) · [Systems](#systems) · [Text](#text) · [Typography](#typography)
+[Accessibility](#accessibility) · [Colour](#colour) · [Component](#component) · [Controls](#controls) · [Fault](#fault) · [Feedback](#feedback) · [Forms](#forms) · [Gestures](#gestures) · [Icons](#icons) · [Illustration](#illustration) · [Imagery](#imagery) · [Interaction](#interaction) · [Layout](#layout) · [Loading](#loading) · [Mobile](#mobile) · [Motion](#motion) · [Navigation](#navigation) · [Numbers](#numbers) · [Readability](#readability) · [Scrolling](#scrolling) · [Style](#style) · [Systems](#systems) · [Text](#text) · [Theme](#theme) · [Typography](#typography)
 
 <a id="accessibility"></a>
 
@@ -30,6 +30,12 @@
 
 <a id="term-modal-dialog"></a>**Modal dialog**: A box that opens on top of the page and must be answered or closed before you go on.
 
+<a id="controls"></a>
+
+## Controls
+
+<a id="term-toggle-switch"></a>**Toggle switch**: A small sliding control with two states, on and off, that changes a setting right away.
+
 <a id="fault"></a>
 
 ## Fault
@@ -42,9 +48,29 @@
 
 <a id="term-toast-notification"></a>**Toast notification**: A small message that appears for a short time to say what just happened, then goes away.
 
+<a id="term-tooltip"></a>**Tooltip**: A tiny label that appears beside a button or icon when you point at it or focus on it, to explain what it does.
+
+<a id="forms"></a>
+
+## Forms
+
+<a id="term-autocomplete"></a>**Autocomplete**: A list of likely answers that appears under a box as you type, so you can pick one instead of typing it all.
+
+<a id="term-floating-label"></a>**Floating label**: A field name that sits inside an empty box, then shrinks and moves up when you start typing, so it stays visible.
+
+<a id="term-inline-validation"></a>**Inline validation**: Checking each form field as the person fills it in and showing the problem right beside that field.
+
+<a id="term-input-mask"></a>**Input mask**: A field that adds spaces, dashes or slashes for you as you type things like a phone, card or date number.
+
 <a id="gestures"></a>
 
 ## Gestures
+
+<a id="term-drag-and-drop"></a>**Drag and drop**: Picking up an item on screen with a finger or mouse, moving it, and letting go to place it somewhere else.
+
+<a id="term-pull-to-refresh"></a>**Pull to refresh**: A touch gesture where you drag a list down from its top and let go to load new content.
+
+<a id="term-rubber-banding"></a>**Rubber banding**: When you scroll past the end of a page, it stretches a little with growing resistance, then springs back.
 
 <a id="term-swipe-to-dismiss"></a>**Swipe to dismiss**: Pushing a card or message off the screen with a finger to close it.
 
@@ -60,6 +86,12 @@
 
 <a id="term-line-drawing-animation"></a>**Line drawing animation**: A line picture that seems to draw itself, stroke by stroke.
 
+<a id="imagery"></a>
+
+## Imagery
+
+<a id="term-lightbox"></a>**Lightbox**: A large view of a picture that opens on top of the page, with the page behind it dimmed.
+
 <a id="interaction"></a>
 
 ## Interaction
@@ -71,6 +103,8 @@
 <a id="term-optimistic-update"></a>**Optimistic update**: Showing the expected result before the server confirms it. See [Loading states](../techniques/design.md#design-states-loading-states).
 
 <a id="term-progressive-onboarding"></a>**Progressive onboarding**: Teaching features when they are first needed. See [First session checklist](../techniques/development.md#development-quality-first-session-checklist).
+
+<a id="term-swipe-actions"></a>**Swipe actions**: Sliding a list row sideways with a finger shows buttons such as delete or archive.
 
 <a id="layout"></a>
 
@@ -112,6 +146,8 @@
 
 <a id="term-layout-shift"></a>**Layout shift**: A fault where content jumps while the page loads, so you lose your place or tap the wrong thing.
 
+<a id="term-loading-spinner"></a>**Loading spinner**: A small turning shape that shows the app is busy when it cannot say how long the wait will be.
+
 <a id="mobile"></a>
 
 ## Mobile
@@ -119,6 +155,8 @@
 <a id="term-bottom-sheet"></a>**Bottom sheet**: A panel that slides up from the bottom of a phone screen with more choices or details.
 
 <a id="term-horizontal-overflow"></a>**Horizontal overflow**: A fault where something is wider than the screen, so the page slides sideways on a phone.
+
+<a id="term-keyboard-avoidance"></a>**Keyboard avoidance**: Moving or resizing a phone screen when the on-screen keyboard opens, so the box you type in stays visible.
 
 <a id="term-thumb-zone"></a>**Thumb zone**: The part of a phone screen that a thumb can reach easily when you hold it in one hand.
 
@@ -138,11 +176,15 @@
 
 ## Navigation
 
+<a id="term-breadcrumbs"></a>**Breadcrumbs**: A row of small links near the top of a page that shows where you are in the site and lets you step back up.
+
 <a id="term-hamburger-menu"></a>**Hamburger menu**: A button with three short lines that opens a hidden menu.
 
 <a id="term-sticky-header"></a>**Sticky header**: A top bar that stays in view while the rest of the page scrolls under it.
 
 <a id="term-tab-bar"></a>**Tab bar**: A row of icons at the bottom of an app for moving between its main parts.
+
+<a id="term-tabs"></a>**Tabs**: A row of labels above one area, where picking a label swaps what is shown there without leaving the page.
 
 <a id="numbers"></a>
 
@@ -161,6 +203,10 @@
 ## Scrolling
 
 <a id="term-infinite-scroll"></a>**Infinite scroll**: A list that keeps loading more items as you get near the end, with no page numbers.
+
+<a id="term-scroll-chaining"></a>**Scroll chaining**: When scrolling inside a popup or box reaches its end and the page behind it starts to move instead.
+
+<a id="term-scroll-hijacking"></a>**Scroll hijacking**: When a website takes over normal scrolling and changes its speed, direction or stopping points, so it feels out of your control.
 
 <a id="term-scroll-snap"></a>**Scroll snapping**: Scrolling that settles neatly on the next section or card and does not stop halfway.
 
@@ -204,7 +250,15 @@
 
 <a id="term-masked-text-reveal"></a>**Masked text reveal**: Words slide into view from behind a hidden edge, as if rising out of a slot.
 
+<a id="term-text-truncation"></a>**Text truncation**: Cutting text that is too long for its space and ending it with three dots, so the layout stays tidy.
+
 <a id="term-typewriter-effect"></a>**Typewriter effect**: Text that appears one letter at a time, as if someone is typing it.
+
+<a id="theme"></a>
+
+## Theme
+
+<a id="term-flash-of-incorrect-theme"></a>**Flash of incorrect theme**: A short flash of the wrong colours, often bright white, before a page switches to the dark or light look you chose.
 
 <a id="typography"></a>
 
@@ -213,4 +267,6 @@
 <a id="term-line-height"></a>**Line height**: The space from one line of text to the next. Too little makes a paragraph look cramped.
 
 <a id="term-line-length"></a>**Line length**: How wide a line of text runs. Very long lines make it hard to find the start of the next one.
+
+<a id="term-widows-and-orphans"></a>**Widows and orphans**: A single word or line left alone at the end or start of a paragraph, column or headline.
 
