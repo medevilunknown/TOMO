@@ -173,6 +173,11 @@ def validate(root):
     errors += _cycles(by_id)
     errors += _similar_prompts(rows)
     listed = {r["path"] for _, r in rows if r["type"] == "skill" and "path" in r}
+    # A versioned child of skill.tomo, distributed and validated with its parent.
+    child = "skills/tomo/personal/annotated-codebase"
+    if "skills/tomo" in listed and child not in listed:
+        errors += [child + ": " + p for p in check_skill(root / child)]
+        listed.add(child)
     # Compare the exact name: on Windows the pattern also matches skills/tomo/index/skill.md.
     for path in sorted(p for p in (root / "skills").rglob("*.md") if p.name == "SKILL.md"):
         rel = path.parent.relative_to(root).as_posix()
