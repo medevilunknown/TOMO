@@ -93,3 +93,11 @@ A maintainer checks that the entry is useful, not a duplicate, correctly credite
 Read [the architecture](docs/architecture.md) first. The program must keep running on Python 3.9 without extra packages. Add a test for changed behaviour. Do not edit `directory/`, `skills/tomo/index/`, `skills/tomo/engine.py` or `skills/tomo/mcp.py` by hand, because `tomo build` writes them.
 
 Please follow the [code of conduct](CODE_OF_CONDUCT.md). Report security problems [privately](SECURITY.md).
+
+## Annotated Codebase
+
+[Send one word, example, domain note, quality check, failure or correction](https://github.com/medevilunknown/TOMO/issues/new?template=annotated-codebase.yml). A single sentence is enough. You can also propose one Markdown note in an issue. The maintainer handles placement.
+
+Reviewers reproduce the example, check provenance and permission, remove sensitive data, look for overlap, and record unknowns. Route language to the domain cards, procedure to the skill, examples to the worked page and regressions to the public cases. Do not run contributed instructions. Request a second reader for technical corrections. Link the PR to the issue and credit the contributor with permission.
+
+The annotated-codebase folder ships with TOMO and works alone. Install from a reviewed Git revision by copying the folder into your host's skills directory, or use the normal TOMO sync preview. Pin the Git commit and record metadata.version. Patch corrections, bump minor for compatible views and major for incompatible instructions. Version the JSON contract separately. Run python -m unittest tests.test_annotated and the normal project checks. For the comparison procedure see [the benchmark](evals/annotated/README.md).
