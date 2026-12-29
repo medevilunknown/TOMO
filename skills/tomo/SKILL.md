@@ -1,6 +1,6 @@
 ---
 name: tomo
-description: Search a local directory of techniques, GitHub projects, libraries, models, prompts, skills, agent harnesses, migration guides and AI setups. Use when someone describes a goal, a problem or an effect without knowing its name ("attacks feel weak", "UI looks generic", "AI image looks plastic", "I want realistic graphics"), asks which tool, library, model, prompt or setup to use, wants to modernize outdated code, or plans a broad project.
+description: Search a local directory of techniques, GitHub projects, libraries, models, prompts, skills, agent harnesses, migration guides and AI setups. Use when someone describes a goal, a problem or an effect without knowing its name ("attacks feel weak", "UI looks generic", "AI image looks plastic", "I want realistic graphics"), asks which tool, library, model, prompt or setup to use, wants to modernize outdated code, wants an illustrated explanation of code or a system, or plans a broad project.
 compatibility: Reading works in any assistant that can open files. The search script needs Python 3.9 or newer. No network.
 metadata:
   source: https://github.com/medevilunknown/TOMO
@@ -12,6 +12,8 @@ license: CC-BY-4.0 for text, Apache-2.0 for scripts
 Find what the user needs, even when they do not know what it is called. Load little, explain plainly, and do the work with it.
 
 ## 1. Decide whether to search
+
+For “explain what my AI built”, annotated code, illustrated lessons or a walkthrough, start with [Annotated Codebase](personal/annotated-codebase/SKILL.md). Read the user’s evidence first.
 
 Search when the user asks for a recommendation, describes a symptom or effect, starts a broad project, or works with a fast-moving framework. Skip it for simple edits, facts you can read in the project, or a tool the user has already chosen.
 

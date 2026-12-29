@@ -13,7 +13,7 @@ from .registry import SECRETS, check_skill, front_matter
 
 MARK = ".tomo.json"
 IGNORE = {"__pycache__", "drafts", ".DS_Store", MARK}
-SHIPPED = {"current-practice", "reel-continuity"}
+SHIPPED = {"current-practice", "reel-continuity", "annotated-codebase"}
 
 
 class SkillError(Exception):

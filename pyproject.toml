@@ -46,6 +46,8 @@ packages = ["src/tomo"]
 "skills/tomo/personal/current-practice" = "tomo/_data/skills/tomo/personal/current-practice"
 "skills/tomo/personal/reel-continuity" = "tomo/_data/skills/tomo/personal/reel-continuity"
 
+"skills/tomo/personal/annotated-codebase" = "tomo/_data/skills/tomo/personal/annotated-codebase"
+
 [tool.hatch.build.targets.sdist]
 include = ["src", "skills", "registry", "schemas", "tests", "evals", "README.md", "pyproject.toml"]
-exclude = ["skills/tomo/drafts", "skills/tomo/personal/*", "!skills/tomo/personal/current-practice", "!skills/tomo/personal/reel-continuity", "**/__pycache__"]
+exclude = ["skills/tomo/drafts", "skills/tomo/personal/*", "!skills/tomo/personal/current-practice", "!skills/tomo/personal/reel-continuity", "!skills/tomo/personal/annotated-codebase", "**/__pycache__"]

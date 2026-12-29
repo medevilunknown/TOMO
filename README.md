@@ -98,6 +98,8 @@ TOMO picks one method and a few helpers, lists what needs your permission and sa
 
 ## Browse
 
+**[Annotated Codebase](skills/tomo/personal/annotated-codebase/SKILL.md)** · Ask “What did my AI build? Walk me through one request as a beginner.” [Try the worked example](skills/tomo/personal/annotated-codebase/examples.md) or [contribute a correction](https://github.com/medevilunknown/TOMO/issues/new?template=annotated-codebase.yml).
+
 **[AI film workshop](skills/tomo/personal/reel-continuity/workshop/README.md)** · Plan a six-second scene with blocking diagrams you draw, a downloadable shot sheet, reusable prompts and an 18-point review. [Suggest a workshop or file](https://github.com/medevilunknown/TOMO/issues/new?template=12-workshop.yml)
 
 <img align="right" src="assets/characters/tiger-book.webp" alt="" width="150">
