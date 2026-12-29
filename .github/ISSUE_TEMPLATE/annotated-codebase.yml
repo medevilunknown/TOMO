@@ -1,0 +1,33 @@
+name: Improve an explanation
+description: Share a word, example, correction or check for Annotated Codebase. No coding needed.
+title: "[Explanation] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you adding?
+      options:
+        - Terminology
+        - Example
+        - Domain knowledge
+        - Quality criterion
+        - Failure case
+        - Correction
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: What should a reader understand?
+      placeholder: "An import alone cannot tell us if a function ever ran."
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Domain and audience (optional)
+  - type: textarea
+    id: proof
+    attributes:
+      label: Public source, example or test (optional)
+      description: Skip private code and personal details. Unknown is fine.
